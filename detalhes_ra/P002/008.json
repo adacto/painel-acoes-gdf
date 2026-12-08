@@ -35,6 +35,6 @@
       "quantidade": "3 (contagem das linhas)"
     }
   ],
-  "ressalvas": "O arquivo é uma listagem de tickets (cabeçalho 'Atualizado em 18/11/2026'), sem total e sem datas de execução; o painel não publica número. As quantidades acima NÃO estão escritas no arquivo: são contagem manual das linhas no texto extraído e devem ser reconferidas antes de uso oficial. Um bloco de 9 tickets aparece repetido no texto (83 linhas no total, 74 tickets distintos). Demais status, 1 ticket cada: 'Solicitado', 'Encerrado Administração', 'Não recebido', 'Pendente'. Três dos 'Completo' estão marcados como 'Duplicado' em outras linhas não (são tickets diferentes). A lista traz endereços, inclusive de casas, não reproduzidos aqui. O campo Nº SEI vem zerado em todas as linhas.",
+  "ressalvas": "O arquivo é uma listagem de tickets (cabeçalho 'Atualizado em 18/11/2026'), sem total e sem datas de execução; o painel não publica número. As quantidades acima NÃO estão escritas no arquivo: são contagem manual das linhas no texto extraído e devem ser reconferidas antes de uso oficial. Um bloco de 9 tickets aparece repetido no texto (83 linhas no total, 74 tickets distintos). Demais status, 1 ticket cada: 'Solicitado', 'Encerrado Administração', 'Não recebido', 'Pendente'. A lista traz endereços, inclusive de casas, não reproduzidos aqui. O campo Nº SEI vem zerado em todas as linhas.",
   "conta": null
 }
