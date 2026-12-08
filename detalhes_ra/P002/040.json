@@ -1,0 +1,36 @@
+{
+  "orgao": "040 - CODHAB",
+  "cod_ra": "P002",
+  "file_id": "1zyo4IyWyBuSDS3XbAd7LGdYbOtxDQSaQ",
+  "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - Paranoá.pdf",
+  "leitura": "ok",
+  "periodo": "13 de abril a 17 de abril de 2026",
+  "local": "Ao lado da Administração Regional do Paranoá - Praça Central",
+  "atuacao": "Carreta da Regularização: orientações ao público e consultas de processos de regularização fundiária.",
+  "total_declarado": 228,
+  "total_trecho": "totalizando 228 atendimentos nesse período",
+  "itens": [
+    {
+      "servico": "Atendimentos no dia 13 de abril de 2026",
+      "quantidade": "50"
+    },
+    {
+      "servico": "Atendimentos no dia 14 de abril de 2026",
+      "quantidade": "51"
+    },
+    {
+      "servico": "Atendimentos no dia 15 de abril de 2026",
+      "quantidade": "30"
+    },
+    {
+      "servico": "Atendimentos no dia 16 de abril de 2026",
+      "quantidade": "60"
+    },
+    {
+      "servico": "Atendimentos no dia 17 de abril de 2026",
+      "quantidade": "37"
+    }
+  ],
+  "ressalvas": "Confere com o painel (228); a soma dos dias fecha (50+51+30+60+37). O relatório ressalta que todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária'. Em cada dia a frase termina com 'conforme .' (referência em branco no arquivo).",
+  "conta": "atendimentos na Carreta da Regularização"
+}

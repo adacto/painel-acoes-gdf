@@ -1,0 +1,24 @@
+{
+ "orgao": "022 - IBRAM",
+ "cod_ra": "P016",
+ "file_id": "1aCBq635J8mfK7ymNH44D0Hw_J0L4MEUEYBaMEU9Rj3A",
+ "arquivo": "Atendimento IBRAM",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Cartazes e mudas.",
+ "total_declarado": 5005,
+ "total_trecho": "Total de Atendimentos – 5005",
+ "itens": [
+  {
+   "servico": "Cartazes",
+   "quantidade": "450"
+  },
+  {
+   "servico": "Mudas",
+   "quantidade": "100"
+  }
+ ],
+ "ressalvas": "DIVERGE do painel: o arquivo escreve 'Total de Atendimentos – 5005', e o painel traz 100, que corresponde à linha 'Mudas: 100'. O total escrito (5005) não fecha com os dois itens discriminados (450 + 100 = 550); o arquivo não explica. O documento tem apenas três linhas: não cita Santa Maria, o programa, datas nem local (a vinculação à RA decorre da pasta em que foi depositado).",
+ "conta": "mudas"
+}

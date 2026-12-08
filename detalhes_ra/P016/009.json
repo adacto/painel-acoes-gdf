@@ -1,0 +1,24 @@
+{
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P016",
+ "file_id": "1amHkVflWfr-z_kOmmWHR9aZLzB828rdU",
+ "arquivo": "Relatório Semana 16",
+ "leitura": "ok",
+ "periodo": "08/09/2026 a 12/09/2026",
+ "local": "Região Administrativa de Santa Maria",
+ "atuacao": "Atendimento de demandas relativas à ouvidoria e aos Cartões (BRB).",
+ "total_declarado": 11,
+ "total_trecho": "Foram realizados um total de 11 atendimentos",
+ "itens": [
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Demandas relativas à ouvidoria",
+   "quantidade": "3"
+  }
+ ],
+ "ressalvas": "Confere com o painel (11). O arquivo traz relação nominal das pessoas atendidas (8 linhas de cartão, com um nome repetido em duas linhas; 3 manifestações de ouvidoria com número de protocolo, 2 delas anônimas) — nomes e protocolos não copiados. Todas as 8 solicitações de cartão são do tipo 'INFORMAÇÃO'; as 3 ouvidorias tratam de 'LINHA DE ÔNIBUS'. O relatório se intitula 'Relatório de Ação de Zeladoria'.",
+ "conta": "atendimentos (ouvidoria e cartões BRB)"
+}

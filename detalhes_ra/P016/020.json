@@ -1,0 +1,15 @@
+{
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P016",
+ "file_id": "194osd6YaUyMzuLtWka1QbXV7dFZVR_52",
+ "arquivo": "Relatório Santa Maria.pdf",
+ "leitura": "falhou: PDF sem texto extraível (documento SEI em imagem); a leitura devolveu apenas o cabeçalho \"DEFENSORIA PÚBLICA DO DISTRITO FEDERAL\" e marcas de assinatura eletrônica",
+ "periodo": null,
+ "local": null,
+ "atuacao": null,
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "Conteúdo do relatório não pôde ser lido; nenhum número foi extraído deste arquivo. Painel = 274 não pôde ser conferido aqui. O texto extraído cita apenas o nome interno 'SEI_215206057_Relatorio_117.pdf'.",
+ "conta": null
+}

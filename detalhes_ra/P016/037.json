@@ -1,0 +1,20 @@
+{
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P016",
+ "file_id": "1me0-DYA-ti_rQCHn7hGD06mdBo1cNge5",
+ "arquivo": "Santa Maria.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Região Administrativa de Santa Maria",
+ "atuacao": "Projeto Mala do Livro: distribuição gratuita de exemplares à população e informações sobre o programa.",
+ "total_declarado": 600,
+ "total_trecho": "distribuição gratuita de aproximadamente 600 exemplares à população",
+ "itens": [
+  {
+   "servico": "Exemplares distribuídos (Projeto Mala do Livro)",
+   "quantidade": "aproximadamente 600"
+  }
+ ],
+ "ressalvas": "Número aproximado ('aproximadamente 600 exemplares'); painel = 600. É contagem de livros distribuídos, não de pessoas atendidas. O relatório não informa datas nem endereço.",
+ "conta": "livros distribuídos (Mala do Livro)"
+}

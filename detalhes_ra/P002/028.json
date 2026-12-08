@@ -1,0 +1,52 @@
+{
+  "orgao": "028 - CACI",
+  "cod_ra": "P002",
+  "file_id": "1CqDhAZ_v0RAwE_1HsDEi24kpePXDQZum",
+  "arquivo": "2º RELATÓRIO_GDF_NA_SUA_PORTA_PARANOÁ_CACI.pdf",
+  "leitura": "ok",
+  "periodo": "13 de abril de 2026 (segunda-feira) e 14 de abril de 2026 (terça-feira), 09h",
+  "local": "pontos mapeados no Paranoá (11 pontos em 13/04; 5 pontos em 14/04)",
+  "atuacao": "Ações Integradas de Acolhimento para População em Situação de Rua (PAI 01/2024): abordagem social e zeladoria.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Quantitativo de servidores (13/04)",
+      "quantidade": "52"
+    },
+    {
+      "servico": "Pessoas em situação de rua encontradas em 13/04 (pontos 05 e 11)",
+      "quantidade": "2 (soma dos lançamentos por ponto)"
+    },
+    {
+      "servico": "Pessoas em situação de rua encontradas em 14/04 (pontos 01 a 05)",
+      "quantidade": "7 (soma dos lançamentos por ponto)"
+    },
+    {
+      "servico": "SEDES – abordagens (13/04 / 14/04)",
+      "quantidade": "02 / 07"
+    },
+    {
+      "servico": "SEDET – abordagens (13/04 / 14/04)",
+      "quantidade": "01 / 07"
+    },
+    {
+      "servico": "SEDET – emissões de carta para entrevista de emprego (14/04)",
+      "quantidade": "02"
+    },
+    {
+      "servico": "SEDES – aceite de abrigo com acompanhamento (14/04)",
+      "quantidade": "01"
+    },
+    {
+      "servico": "CODHAB – atendimentos (14/04)",
+      "quantidade": "07"
+    },
+    {
+      "servico": "Zeladoria – caminhões de resíduos recolhidos e encaminhados para URE (13/04 / 14/04)",
+      "quantidade": "03 / 03"
+    }
+  ],
+  "ressalvas": "O relatório NÃO declara total de atendimentos. O painel (9) parece corresponder à soma das pessoas em situação de rua encontradas nos pontos (2 em 13/04 + 7 em 14/04), soma feita aqui e não escrita no arquivo. As abordagens são contadas por órgão (SEEDF, CODHAB, SEDES, SEDET) sobre as mesmas pessoas — não somar entre órgãos. Em 14/04, a maioria recusou acolhimento (1 aceite de abrigo). O 'quantitativo de servidores' de 14/04 está em branco. O relatório cobre só segunda e terça, conforme o escopo que ele mesmo descreve. Um trecho cita que objetos de uma barraca ficaram com uma moradora (sem identificação).",
+  "conta": "pessoas em situação de rua encontradas nos pontos"
+}

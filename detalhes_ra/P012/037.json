@@ -1,0 +1,26 @@
+{
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P012",
+ "file_id": [
+  "17RK_Z_1tnRa0wAjVW4wcOltoiJrmsrSm",
+  "1TyyuVpmwf_RwdnsjwxAwLIlypS5QuBAS"
+ ],
+ "arquivo": [
+  "Sobradinho e Sobradinho II.pdf",
+  "Sobradinho e Sobradinho II.pdf"
+ ],
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Projeto Mala do Livro: distribuição gratuita de exemplares à população e informações sobre o programa",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Exemplares distribuídos gratuitamente (Projeto Mala do Livro) – Sobradinho e Sobradinho II, sem separação",
+   "quantidade": "aproximadamente 500"
+  }
+ ],
+ "ressalvas": "O relatório NÃO declara total de atendimentos nem de pessoas. Painel = 500 vem de 'distribuição gratuita de aproximadamente 500 exemplares': é quantidade de LIVROS, e é número aproximado. O número é único para Sobradinho e Sobradinho II (o relatório não separa as regiões). Não informa período nem local. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata; não contar duas vezes).",
+ "conta": "livros distribuídos (Mala do Livro)"
+}

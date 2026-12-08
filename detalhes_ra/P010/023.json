@@ -1,0 +1,40 @@
+{
+  "orgao": "023 - NEOENERGIA",
+  "cod_ra": "P010",
+  "file_id": "1jx4JlVD5eBeBl6kEsjuleQ3Dpyfn9DzBSEkMmGtSnjM",
+  "arquivo": "NeoEnergia GDF_na_Sua_Porta_Resultados_2026_Recanto das Emas",
+  "leitura": "ok",
+  "periodo": "jul.-26",
+  "local": "Recanto das Emas",
+  "atuacao": "Neoenergia: orientação e cadastro na TSEE, troca de lâmpadas e atendimentos comerciais.",
+  "total_declarado": 867,
+  "total_trecho": "Subtotal 867 / Total detalhado 867",
+  "conta": "subtotal: lâmpadas trocadas + clientes + atendimentos comerciais + TSEE",
+  "itens": [
+    {
+      "servico": "Lâmpadas trocadas",
+      "quantidade": "521"
+    },
+    {
+      "servico": "Atendimentos comerciais",
+      "quantidade": "211"
+    },
+    {
+      "servico": "Clientes atendidos em troca de lâmpadas",
+      "quantidade": "123"
+    },
+    {
+      "servico": "Orientados TSEE",
+      "quantidade": "9"
+    },
+    {
+      "servico": "Cadastrados TSEE",
+      "quantidade": "3"
+    },
+    {
+      "servico": "Podas",
+      "quantidade": "0"
+    }
+  ],
+  "ressalvas": "Confere com o painel (867) e a soma fecha (9+3+123+521+211+0=867). O subtotal soma unidades diferentes: 521 são lâmpadas trocadas (objetos) e 123 são os clientes atendidos nessa mesma troca; pessoas/atendimentos somam 346 (9+3+123+211, soma feita aqui). O período aparece só como \"jul.-26\"."
+}

@@ -1,0 +1,24 @@
+{
+  "orgao": "044 - Família",
+  "cod_ra": "P001",
+  "file_id": "1cOGHDJ4nAmFyaTHCTUa7dCahX9I0lFyC",
+  "arquivo": "RELATÓRIO ITAPOA.pdf",
+  "leitura": "ok",
+  "periodo": "15 a 19 de Abril de 2026",
+  "local": "Região Administrativa de Itapoá/DF",
+  "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria.",
+  "total_declarado": 11,
+  "total_trecho": "Atendimentos realizados: aproximadamente 11",
+  "conta": "atendimentos realizados",
+  "itens": [
+    {
+      "servico": "Atendimentos realizados",
+      "quantidade": "aproximadamente 11"
+    },
+    {
+      "servico": "Encaminhamentos de material educacional realizados",
+      "quantidade": "11"
+    }
+  ],
+  "ressalvas": "Confere com o painel (11), mas o número é aproximado ('aproximadamente 11'). ARQUIVO CITA OUTRA DATA E OUTRA RA: o período informado é 15 a 19 de abril de 2026 (segunda a sexta), não 30/03 a 01/04/2026, e a conclusão diz que a ação foi 'realizada na Região Administrativa da Ceilândia'; o restante do texto diz 'Itapoá'. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) registra a SEFAMI como 'Não teve participação no evento'. O relatório registra alcance inferior ao estimado e não tem registros fotográficos."
+}

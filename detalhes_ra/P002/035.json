@@ -1,0 +1,40 @@
+{
+  "orgao": "035 - SETUR (Turismo)",
+  "cod_ra": "P002",
+  "file_id": "1-b4ibH50CcIp7_RZ5y6gu4O4CNwMlBQe",
+  "arquivo": "ATENDIMENTO PARANOÃ.xls",
+  "leitura": "ok",
+  "periodo": "13/04/2026 a 17/04/2026",
+  "local": "PARANOÁ",
+  "atuacao": "Atendimento carteiras de artesãos e manualistas.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Atendimentos em 13/04/2026",
+      "quantidade": "2"
+    },
+    {
+      "servico": "Atendimentos em 14/04/2026",
+      "quantidade": "3"
+    },
+    {
+      "servico": "Atendimentos em 15/04/2026",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Atendimentos em 16/04/2026",
+      "quantidade": "4"
+    },
+    {
+      "servico": "Atendimentos em 17/04/2026",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Atendimentos de carteiras de artesãos e manualistas",
+      "quantidade": "11 (soma dos lançamentos diários)"
+    }
+  ],
+  "ressalvas": "A planilha traz os atendimentos por dia, mas NÃO tem linha de total. O painel (11) corresponde à soma dos cinco dias (2+3+1+4+1). Arquivo .xls que o leitor de texto do Drive não abre; foi lido pelo download do próprio arquivo (uma aba, 'PARANOÁ'). O cabeçalho chama o programa de 'PROGRAMA GDF BATE À SUA PORTA'. O título do arquivo vem do Drive como 'PARANOÃ'.",
+  "conta": "atendimentos de carteiras de artesãos e manualistas"
+}

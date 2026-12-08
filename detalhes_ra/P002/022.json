@@ -1,0 +1,20 @@
+{
+  "orgao": "022 - IBRAM",
+  "cod_ra": "P002",
+  "file_id": "1wZJNu_LNdk7P1ZmhHuiyl_c7_PmGNCqU",
+  "arquivo": "Relatorio de Atividades - Paranoa (2).pdf",
+  "leitura": "parcial",
+  "periodo": "13/04/2026 a 17/04/2026",
+  "local": "Paranoá (RA VII)",
+  "atuacao": "Atendimento presencial, orientações técnicas, registro de demandas de ouvidoria e educação ambiental.",
+  "total_declarado": 99,
+  "total_trecho": "4. Registros de Ouvidoria - 99 manifestações",
+  "itens": [
+    {
+      "servico": "Registros de Ouvidoria – manifestações",
+      "quantidade": "99"
+    }
+  ],
+  "ressalvas": "LEITURA PARCIAL: o texto extraído traz só a 'Página 1 de 4' (as demais parecem ser registro fotográfico). O painel NÃO publica número para o IBRAM, embora o relatório declare 99 manifestações de ouvidoria. O número é de manifestações de ouvidoria, 'inclusive demandas relacionadas a assuntos de competência de outros órgãos', não de atendimentos do IBRAM; no quadro, 'Atendimentos Presenciais' e 'Cartazes Informativos' estão sem quantidade. O mesmo número (99) é o total do relatório da Ouvidoria (027), que cita o IBRAM entre as ouvidorias presentes: pode ser a mesma contagem — não somar os dois sem confirmar. O cabeçalho cita o programa como 'GDF Na Sua Porta / GDF na Sua Casa' e o rodapé traz um processo SEI de 2025.",
+  "conta": "manifestações registradas na ouvidoria"
+}

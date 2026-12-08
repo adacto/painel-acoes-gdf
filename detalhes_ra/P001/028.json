@@ -1,0 +1,56 @@
+{
+  "orgao": "028 - CACI",
+  "cod_ra": "P001",
+  "file_id": "18rn-EEze6BGHEPPL9-li-mSklQEQIeTP",
+  "arquivo": "1º RELATÓRIO_GDF_NA_SUA_PORTA_CACI_ITAPOÃ.pdf",
+  "leitura": "ok",
+  "periodo": "30 de março de 2026 (segunda-feira, 14h) e 31 de março de 2026 (terça-feira, 09h)",
+  "local": "QR 367 Del Lago II; ao lado do Restaurante Comunitário de Itapoã; ao lado da Biblioteca Qd 61 Cj E; NR Bálsamo – Marginal DF 001",
+  "atuacao": "Ações Integradas de Acolhimento para População em Situação de Rua (PAI 01/2024): abordagem social, atendimentos de SEDES, SEDET e CODHAB e zeladoria.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "pessoas em situação de rua identificadas",
+  "itens": [
+    {
+      "servico": "Pessoas em situação de rua identificadas – 30/03, Ponto 01 (QR 367 Del Lago II)",
+      "quantidade": "05 (cinco)"
+    },
+    {
+      "servico": "Pessoas em situação de rua identificadas – 30/03, Ponto 02 (ao lado do Restaurante Comunitário)",
+      "quantidade": "02 (duas)"
+    },
+    {
+      "servico": "Pessoas em situação de rua encontradas – 31/03, NR Bálsamo, Coordenada 06",
+      "quantidade": "05 (cinco)"
+    },
+    {
+      "servico": "SEDES – atendimentos (30/03: 05, com 05 recusas de acolhimento; 31/03: 02, com 02 recusas)",
+      "quantidade": "05 e 02"
+    },
+    {
+      "servico": "SEDET – atendimentos (30/03: 05, com 05 recusas de entrevista; 31/03: 02, com 01 carta para entrevista de emprego)",
+      "quantidade": "05 e 02"
+    },
+    {
+      "servico": "CODHAB – atendimentos (30/03: 03, sendo 02 recusas; 31/03: 05 abordagens, 03 atendimentos/orientações)",
+      "quantidade": "03 e 03"
+    },
+    {
+      "servico": "Caminhões de materiais inservíveis/resíduos recolhidos e encaminhados para URE (30/03 e 31/03)",
+      "quantidade": "02 e 09"
+    },
+    {
+      "servico": "Estruturas precárias desmontadas (31/03)",
+      "quantidade": "02 (duas)"
+    },
+    {
+      "servico": "Animais de pequeno porte identificados (30/03): 05 cachorros e 02 gatos",
+      "quantidade": "07 (sete)"
+    },
+    {
+      "servico": "Quantitativo de servidores (30/03 e 31/03)",
+      "quantidade": "44 e 50"
+    }
+  ],
+  "ressalvas": "O relatório não declara total. Painel = 12 corresponde à soma das pessoas em situação de rua identificadas nos pontos (5+2 em 30/03 e 5 em 31/03); são pessoas abordadas, e o relatório registra recusas de acolhimento, de entrevista de emprego e de atendimento na maior parte dos casos. Os atendimentos listados por SEDES, SEDET e CODHAB referem-se a essas mesmas pessoas. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) apresenta para a Casa Civil um TOTAL de 34, com outra forma de contar."
+}

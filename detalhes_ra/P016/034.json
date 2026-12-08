@@ -1,0 +1,56 @@
+{
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P016",
+ "file_id": "1DxlCm-WKgZmlFZCpBk-0RPJmrbBFWtru",
+ "arquivo": "GDF NA SUA PORTA - SANTA MARIA - SEAC.pdf",
+ "leitura": "ok",
+ "periodo": "08/09/2026 a 12/09/2026",
+ "local": "SANTA MARIA",
+ "atuacao": "Projeto Atendimento em Movimento: registro de demandas e atendimentos lúdicos.",
+ "total_declarado": 189,
+ "total_trecho": "TOTAL 189 88 (colunas DEMANDAS e CPF)",
+ "itens": [
+  {
+   "servico": "Demandas – total",
+   "quantidade": "189"
+  },
+  {
+   "servico": "CPF – total",
+   "quantidade": "88"
+  },
+  {
+   "servico": "Serviços – atendimentos lúdicos",
+   "quantidade": "113"
+  },
+  {
+   "servico": "TOTAL DE ATENDIMENTOS REALIZADOS",
+   "quantidade": "113"
+  },
+  {
+   "servico": "TOTAL DE SERVIÇOS REALIZADOS",
+   "quantidade": "363"
+  },
+  {
+   "servico": "08/09/2026 – demandas / CPF",
+   "quantidade": "48 / 21"
+  },
+  {
+   "servico": "09/09/2026 – demandas / CPF",
+   "quantidade": "46 / 20"
+  },
+  {
+   "servico": "10/09/2026 – demandas / CPF",
+   "quantidade": "57 / 27"
+  },
+  {
+   "servico": "11/09/2026 – demandas / CPF",
+   "quantidade": "28 / 13"
+  },
+  {
+   "servico": "12/09/2026 – demandas / CPF",
+   "quantidade": "10 / 7"
+  }
+ ],
+ "ressalvas": "Painel = 189 corresponde ao total da coluna DEMANDAS, adotado aqui como 'total_declarado'. ATENÇÃO: o relatório traz outros totais com rótulo próprio — 'TOTAL DE ATENDIMENTOS REALIZADOS 113' (linha de atendimentos lúdicos) e 'TOTAL DE SERVIÇOS REALIZADOS 363'. O 363 não corresponde a nenhuma soma evidente dos números do arquivo (189 + 113 = 302; 189 + 88 + 113 = 390); o arquivo não explica. A coluna CPF soma 88 (o arquivo não explica a coluna). Os totais de demandas e CPF fecham com os lançamentos diários. Não descreve os tipos de demanda nem informa endereço.",
+ "conta": "demandas registradas"
+}

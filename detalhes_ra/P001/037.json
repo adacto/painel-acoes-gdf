@@ -1,0 +1,20 @@
+{
+  "orgao": "037 - CULTURA",
+  "cod_ra": "P001",
+  "file_id": "1VvfG7m49Tcm2tTdDCChc-QLmaDlqUNUg",
+  "arquivo": "Itapoã.pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "Região Administrativa do Itapoã",
+  "atuacao": "Apresentação do programa Mala do Livro, atendimento ao público sobre seu funcionamento e distribuição de livros.",
+  "total_declarado": 584,
+  "total_trecho": "foram distribuídos 584 livros",
+  "conta": "livros distribuídos (mala do livro)",
+  "itens": [
+    {
+      "servico": "Livros distribuídos (programa Mala do Livro)",
+      "quantidade": "584"
+    }
+  ],
+  "ressalvas": "Confere com o painel (584), mas o número é de livros distribuídos, não de pessoas atendidas; o relatório não informa quantas pessoas foram atendidas nem as datas. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) traz números diferentes para a Cultura: atendimento de 200 pessoas e 'cerca de 250 livros'."
+}

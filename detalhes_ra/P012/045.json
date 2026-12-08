@@ -1,0 +1,21 @@
+{
+ "orgao": "045 - SEPE",
+ "cod_ra": "P012",
+ "file_id": [
+  "1uipeyuwQIho6GFyguR68gMxaUKwn0eoM",
+  "1Eo8A5vSRxs-EooSNWD4K-iDZ0qyiMQ96"
+ ],
+ "arquivo": [
+  "Relatorio_GDF_Porta_Sobradinho_II.pdf",
+  "Relatorio_GDF_Porta_Sobradinho_I.pdf"
+ ],
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Programa Adote uma Praça: visitas, diagnóstico de espaços públicos, escuta de moradores e identificação de potenciais parceiros",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "Os dois arquivos são um por região (Sobradinho I e Sobradinho II), com texto praticamente idêntico, mudando só o nome da região. Nenhum traz número relativo à edição: não informam datas do evento, quantidade de visitas, de praças, de atendimentos ou de adoções. Os únicos números do texto são do programa em todo o DF desde 2019 ('mais de 229 áreas públicas' recuperadas e 'mais de R$ 72 milhões em investimentos privados'), que não são resultado desta edição e por isso não foram lançados em itens. Sem total declarado; painel sem número. No arquivo de Sobradinho I a numeração das seções pula de 2 para 4.",
+ "conta": null
+}

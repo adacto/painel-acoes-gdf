@@ -1,0 +1,36 @@
+{
+  "orgao": "040 - CODHAB",
+  "cod_ra": "P004",
+  "file_id": "15QlubYgvQQSD9uaYtTdApq0UW92gCye-",
+  "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - Samambaia.pdf",
+  "leitura": "ok",
+  "periodo": "18 de maio a 22 de maio de 2026",
+  "local": "Quadra 301 Conjunto 05, lote 01 - estacionamento do Complexo Cultural de Samambaia",
+  "atuacao": "Carreta da Regularização: esclarecimento de dúvidas sobre regularização fundiária, orientações ao público e consultas de processos.",
+  "total_declarado": 672,
+  "total_trecho": "totalizando 672 atendimentos nesse período",
+  "itens": [
+    {
+      "servico": "Atendimentos em 18 de maio de 2026",
+      "quantidade": "124"
+    },
+    {
+      "servico": "Atendimentos em 19 de maio de 2026",
+      "quantidade": "147"
+    },
+    {
+      "servico": "Atendimentos em 20 de maio de 2026",
+      "quantidade": "94"
+    },
+    {
+      "servico": "Atendimentos em 21 de maio de 2026",
+      "quantidade": "227"
+    },
+    {
+      "servico": "Atendimentos em 22 de maio de 2026",
+      "quantidade": "80"
+    }
+  ],
+  "ressalvas": "Confere com o painel (672) e a soma diária fecha (124+147+94+227+80). O relatório ressalva que todos os atendimentos \"referem-se exclusivamente a dúvidas acerca da regularização fundiária, incluindo orientações ao público e consultas de processos\".",
+  "conta": "atendimentos na Carreta da Regularização"
+}

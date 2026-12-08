@@ -1,0 +1,56 @@
+{
+  "orgao": "030 - Juventude",
+  "cod_ra": "P004",
+  "file_id": "1ucnmaT0yauAccTS3MNYZ_Pz9Ugmf25Ss",
+  "arquivo": "Relatorio_Completo_SEJUVE_Samambaia_Sul_V2.pdf",
+  "leitura": "ok",
+  "periodo": "18/05/2026 a 22/05/2026",
+  "local": "Região Administrativa de Samambaia Sul (RA XII)",
+  "atuacao": "Oficinas de Inteligência Artificial e Confeitaria, atividades do Centro Olímpico (pilates, capoterapia, karatê), ID Jovem e entrega de certificados.",
+  "total_declarado": 130,
+  "total_trecho": "TOTAL ACUMULADO 130",
+  "itens": [
+    {
+      "servico": "Jovens atendidos",
+      "quantidade": "130"
+    },
+    {
+      "servico": "Sessões realizadas",
+      "quantidade": "10"
+    },
+    {
+      "servico": "Atendimentos em 18/05",
+      "quantidade": "20"
+    },
+    {
+      "servico": "Atendimentos em 19/05",
+      "quantidade": "30"
+    },
+    {
+      "servico": "Atendimentos em 20/05",
+      "quantidade": "30"
+    },
+    {
+      "servico": "Atendimentos em 21/05",
+      "quantidade": "30"
+    },
+    {
+      "servico": "Atendimentos em 22/05",
+      "quantidade": "20"
+    },
+    {
+      "servico": "Participantes de 19 a 21 anos",
+      "quantidade": "48"
+    },
+    {
+      "servico": "Participantes de 16 a 18 anos",
+      "quantidade": "35"
+    },
+    {
+      "servico": "Participantes de 22 a 25 anos",
+      "quantidade": "28"
+    }
+  ],
+  "ressalvas": "Confere com o painel (130); as somas por dia, por faixa etária e por sessão (10 sessões de 10 ou 15) fecham em 130. O relatório fala em \"130 participantes certificados e assistidos\"; a tabela de faixa etária inclui 7 participantes de 26 a 30 anos e 12 de até 15 anos. Pintura de rosto e distribuição de algodão doce e pipoca são citadas sem número. O arquivo cita \"Samambaia Sul\".",
+  "conta": "jovens atendidos nas oficinas e atividades"
+}

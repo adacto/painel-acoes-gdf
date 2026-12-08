@@ -1,0 +1,28 @@
+{
+  "orgao": "032 - Ciências e Tecnologia",
+  "cod_ra": "P013",
+  "file_id": "18P2ead6DVbxoV5re96xixbyiVn98_4K7",
+  "arquivo": "GDF Sol Nascente.xlsx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "GDF Sol Nascente (coluna 'Local de atendimento')",
+  "atuacao": "Listas nominais por trilha: Inteligência Artificial, Audiovisual e Informática.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "linhas nas listas das trilhas (inteligência artificial, audiovisual, informática)",
+  "itens": [
+    {
+      "servico": "Aba 'Inteligência Artificial' – pessoas listadas",
+      "quantidade": "79 (contagem das linhas; o arquivo não traz total)"
+    },
+    {
+      "servico": "Aba 'Audiovisual' – pessoas listadas",
+      "quantidade": "79 (contagem das linhas; o arquivo não traz total)"
+    },
+    {
+      "servico": "Aba 'Informática' – pessoas listadas",
+      "quantidade": "79 (contagem das linhas; o arquivo não traz total)"
+    }
+  ],
+  "ressalvas": "DIVERGE no sentido de que o arquivo NÃO declara total. Painel = 237 corresponde à soma das linhas das três abas (79+79+79), contagem feita fora do relatório. ATENÇÃO: as três abas trazem as MESMAS 79 pessoas (mesmos 79 CPFs em cada aba, conferido); são 79 pessoas distintas, cada uma listada nas três trilhas — 237 conta registros por trilha, não pessoas. O arquivo é só lista nominal (colunas Nome, CPF, Região, Local de atendimento, Trilha), sem datas e sem descrição da atividade; nomes e CPFs NÃO copiados. Região = 'Sol Nascente' em todas as linhas."
+}

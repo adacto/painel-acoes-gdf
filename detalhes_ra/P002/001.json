@@ -1,0 +1,56 @@
+{
+  "orgao": "001 - SES",
+  "cod_ra": "P002",
+  "file_id": "1F2gwDu-AckK6kPMJcJIcOuO_axDk3q4Zvf-yrDoCzGw",
+  "arquivo": "Relatórios de Atendimentos - GDF Na sua porta - Paranoá",
+  "leitura": "ok",
+  "periodo": "13/04/2026 a 17/04/2026",
+  "local": null,
+  "atuacao": "Ofertas em saúde da SES/DF: vacinação, consultas, Implanon, higiene bucal, saúde mental, vigilância ambiental, vacinação antirrábica.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE – SAIS (Subsecretaria de Atenção Integral à Saúde)",
+      "quantidade": "17390"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE – SUSAM (Subsecretaria de Saúde Mental)",
+      "quantidade": "315"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE – SVS (Subsecretaria de Vigilância em Saúde)",
+      "quantidade": "6117"
+    },
+    {
+      "servico": "Entrega kit higiene bucal – kits entregues",
+      "quantidade": "6300"
+    },
+    {
+      "servico": "Orientação higiene bucal – pessoas orientadas",
+      "quantidade": "4300"
+    },
+    {
+      "servico": "Entrega absorventes – unidades entregues",
+      "quantidade": "3085"
+    },
+    {
+      "servico": "Vacinação – TOTAL DE DOSES",
+      "quantidade": "902"
+    },
+    {
+      "servico": "Implanon – Implanons inseridos",
+      "quantidade": "118"
+    },
+    {
+      "servico": "Consulta médica (família e comunidade) – consultas realizadas",
+      "quantidade": "98"
+    },
+    {
+      "servico": "Vacinação antirrábica – TOTAL DE ANIMAIS",
+      "quantidade": "256"
+    }
+  ],
+  "ressalvas": "O relatório NÃO declara um total geral: traz três quadros, cada um com seu 'TOTAL DE OFERTAS EM SAÚDE' (SAIS 17390, SUSAM 315, SVS 6117). A soma dos três, feita aqui, dá 23.822; o painel publica 23.826 (4 a mais) — não foi possível localizar no arquivo a origem dessa diferença. Os totais são de 'ofertas em saúde', não de pessoas: somam itens de natureza diferente (kits e absorventes entregues, doses, imóveis e depósitos inspecionados, animais vacinados, pessoas orientadas). O arquivo não informa endereço.",
+  "conta": "ofertas em saúde (soma dos quadros SAIS, SUSAM e SVS)"
+}

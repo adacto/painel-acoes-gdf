@@ -1,0 +1,36 @@
+{
+  "orgao": "038 - Deficiência",
+  "cod_ra": "P004",
+  "file_id": "1_uzQnAJ02mogj9b_u4gj3WsaL5ZEUo7X",
+  "arquivo": "Relatório de Atividade da Região Administrativa da Samambaia.pdf",
+  "leitura": "ok",
+  "periodo": "18 de maio de 2026 a 22 de maio de 2026, de 9h às 16h",
+  "local": "região administrativa da Samambaia",
+  "atuacao": "Cadastro da Pessoa com Deficiência, orientações sobre benefícios do INSS/BPC, direitos e passe livre.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Realização do Cadastro da Pessoa com Deficiência",
+      "quantidade": "21 atendimentos"
+    },
+    {
+      "servico": "Orientações de benefícios do INSS, principalmente BPC",
+      "quantidade": "3 atendimentos"
+    },
+    {
+      "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
+      "quantidade": "5 atendimentos"
+    },
+    {
+      "servico": "Passe livre Interestadual",
+      "quantidade": "6 atendimentos"
+    },
+    {
+      "servico": "Passe livre do Distrito Federal",
+      "quantidade": "3 atendimentos"
+    }
+  ],
+  "ressalvas": "O relatório não declara total; painel = 38 corresponde à soma dos cinco itens (21+3+5+6+3), soma que não está escrita no arquivo.",
+  "conta": "atendimentos (cadastro PcD, orientações e passe livre)"
+}

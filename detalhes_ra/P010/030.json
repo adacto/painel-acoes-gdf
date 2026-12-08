@@ -1,0 +1,15 @@
+{
+  "orgao": "030 - Juventude",
+  "cod_ra": "P010",
+  "file_id": "1jB1nf1oF3j791Tx4JhQEPEEtbylWyaIU",
+  "arquivo": "Relatorio_SEJUVE_RecantoEmas_Julho2026.pdf",
+  "leitura": "falhou: leitura devolveu conteúdo vazio (PDF sem texto extraível, provavelmente só imagem)",
+  "periodo": null,
+  "local": null,
+  "atuacao": null,
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": null,
+  "itens": [],
+  "ressalvas": "Não foi possível ler o conteúdo: o Drive devolveu texto vazio para o PDF (arquivo de cerca de 1,8 MB). Nenhum dado registrado; o painel (60) não pôde ser conferido."
+}

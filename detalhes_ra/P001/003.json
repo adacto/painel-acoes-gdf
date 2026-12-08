@@ -1,0 +1,32 @@
+{
+  "orgao": "003 - SSP",
+  "cod_ra": "P001",
+  "file_id": "13V9yuk4ozriAs1EKs4xQvxnGmAsTJ7s1",
+  "arquivo": "Relatório GDF na Sua Porta - Itapoã -2 .pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "Itapoã",
+  "atuacao": "Informações sobre o Programa de Videomonitoramento Urbano e Rural: câmeras integradas e ações em andamento.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Câmeras integradas ao sistema da SSPDF (PVU/PVR)",
+      "quantidade": "32"
+    },
+    {
+      "servico": "Novos pontos de captura com câmeras fixas LPR – Ordem de Serviço emitida",
+      "quantidade": "5 (cinco)"
+    },
+    {
+      "servico": "Substituição de câmeras obsoletas por câmeras móveis PTZ – Ordem de Serviço emitida",
+      "quantidade": "5 (cinco)"
+    },
+    {
+      "servico": "Câmera fixa com reconhecimento facial no Restaurante Comunitário – Concluído",
+      "quantidade": "1 (uma)"
+    }
+  ],
+  "ressalvas": "O arquivo não traz atendimentos nem total; é resposta a demanda da Administração Regional, sem data. Das ações listadas só a câmera de reconhecimento facial consta como concluída; as demais têm Ordem de Serviço emitida, com prazo até 05 de junho. Painel sem número. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) traz para a SSP números que não constam neste arquivo (113 carteiras de identidade, 30 atendimentos DEAM, 1 ocorrência) e 06 dispositivos LPR, onde este arquivo diz 5."
+}

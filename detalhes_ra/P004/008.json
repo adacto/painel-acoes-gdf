@@ -1,0 +1,15 @@
+{
+  "orgao": "008 - NOVACAP",
+  "cod_ra": "P004",
+  "file_id": "1zds-MnKwMYeH4uytl0bzZbLU9zuRHq2N",
+  "arquivo": "GDF na sua Porta -SAMAMBAIA (7).pdf",
+  "leitura": "parcial",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Listagem de tickets (Nº ticket, SEI, status, data de abertura, data limite, RA, órgão executor, local, endereço).",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [],
+  "ressalvas": "Leitura parcial: o PDF é uma tabela cujo texto veio com as colunas misturadas. O arquivo não traz total, texto descritivo, tipo de serviço em coluna própria nem o período da ação; traz apenas \"Atualizado em 18/11/2026\". Contagem feita por mim sobre o texto extraído (conferir no PDF): 226 tickets, com status Solicitado 137, Completo 26, Em Programação 24, Nada Atender 10, Aguardando Vistoria 9, Reencaminhado 4, Em Execução 4, Não recebido 4, Encerrado Administração 4, Duplicado 4. As datas de abertura vão de 27/04/2026 a 12/05/2026 (anteriores à semana de 18 a 22/05/2026 citada pelos demais órgãos); datas limite de 24/10/2026 a 08/11/2026. RA \"Samambaia\" e executor NOVACAP em todas as linhas legíveis. Há campos de texto livre com relatos de moradores, não copiados. Painel sem número; relatório também não traz total.",
+  "conta": null
+}

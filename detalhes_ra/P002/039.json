@@ -1,0 +1,44 @@
+{
+  "orgao": "039 - SEAGRI",
+  "cod_ra": "P002",
+  "file_id": "1EPWf_IL8YTZg5wF48YoHwmzZ0w4F4Ach",
+  "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA PARANOÁ.pdf",
+  "leitura": "ok",
+  "periodo": "13 a 16 de abril de 2026",
+  "local": "Região Administrativa do Paranoá",
+  "atuacao": "Orientações sobre serviços da SEAGRI, principalmente a produtores rurais; Programa Reflorestar com mudas e kits de sementes.",
+  "total_declarado": 215,
+  "total_trecho": "Foram realizados 215 atendimentos",
+  "itens": [
+    {
+      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+      "quantidade": "180"
+    },
+    {
+      "servico": "Defesa Agropecuária",
+      "quantidade": "17"
+    },
+    {
+      "servico": "Ouvidoria",
+      "quantidade": "08"
+    },
+    {
+      "servico": "Apreensão de Animais",
+      "quantidade": "06"
+    },
+    {
+      "servico": "Regularização Fundiária",
+      "quantidade": "04"
+    },
+    {
+      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+      "quantidade": "60"
+    },
+    {
+      "servico": "Kits de sementes distribuídos",
+      "quantidade": "130"
+    }
+  ],
+  "ressalvas": "Confere com o painel (215); a soma dos itens fecha (4+8+17+6+180). ARQUIVO CITA OUTRA RA NO CORPO: o parágrafo final fala em 'atendimento direto à população do Sol Nascente', embora título, local e período sejam do Paranoá. O período informado é 13 a 16 de abril (quatro dias, sem o dia 17). 180 dos 215 atendimentos são do Programa Reflorestar (informações e mudas); mudas (60) e kits de sementes (130) somam 190, número diferente dos 180 atendimentos. O arquivo traz nome e matrícula da servidora responsável (não copiados).",
+  "conta": "atendimentos da SEAGRI (180 do Programa Reflorestar)"
+}

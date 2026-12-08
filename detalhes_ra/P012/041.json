@@ -1,0 +1,30 @@
+{
+ "orgao": "041 - TERRACAP",
+ "cod_ra": "P012",
+ "file_id": [
+  "1lvYNVdbxJyYj_46Wx2s9Ib3npFMVfdFkiWrcMCNftS4",
+  "1MrPagezNhTtftBHGCQAi7kRH6hNEtTGs"
+ ],
+ "arquivo": [
+  "Dados - Terracap",
+  "Dados - Terracap.xlsx"
+ ],
+ "leitura": "ok",
+ "periodo": "10/08 a 14/08",
+ "local": "Sobradinho II (campo 'Cidade' de um arquivo); 'Sol Nascente' no outro",
+ "atuacao": "Atendimento GEATE",
+ "total_declarado": 56,
+ "total_trecho": "Total | 56",
+ "itens": [
+  {
+   "servico": "Atendimento GEATE – arquivo com 'Cidade: Sobradinho II'",
+   "quantidade": "56"
+  },
+  {
+   "servico": "Atendimento GEATE – arquivo com 'Cidade: Sol Nascente'",
+   "quantidade": "56"
+  }
+ ],
+ "ressalvas": "ARQUIVO CITA OUTRA RA: os dois arquivos têm a mesma planilha (período 10/08 a 14/08, Atendimento GEATE 56, Total 56) e diferem só no campo 'Cidade': a planilha Google diz 'Sobradinho II' e o .xlsx diz 'Sol Nascente'. Aparentam ser o mesmo dado em duas versões; o 56 não deve ser contado duas vezes. As linhas 'Termos e Contratos', 'Certidões' e 'Pró-DF' estão em branco, e o total é igual ao único item preenchido. Não há ano no período. Nenhum arquivo traz dado identificado como Sobradinho (I). Painel sem número, embora o relatório declare total de 56.",
+ "conta": "atendimentos GEATE"
+}

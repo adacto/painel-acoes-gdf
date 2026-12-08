@@ -1,0 +1,36 @@
+{
+  "orgao": "040 - CODHAB",
+  "cod_ra": "P010",
+  "file_id": "1U-TJoKcyTWdbnPKu2NZ69ZRUJ1KXnUuI",
+  "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - Recanto das Emas.pdf",
+  "leitura": "ok",
+  "periodo": "13 de julho a 17 de julho de 2026",
+  "local": "Quadra 206, Área Especial 1, ao lado do Skate Parque do Recanto",
+  "atuacao": "Carreta da Regularização (CODHAB): dúvidas sobre regularização fundiária, orientações ao público e consultas de processos.",
+  "total_declarado": 614,
+  "total_trecho": "totalizando 614 atendimentos nesse período",
+  "conta": "atendimentos na carreta da regularização",
+  "itens": [
+    {
+      "servico": "Atendimentos em 13 de julho de 2026",
+      "quantidade": "104"
+    },
+    {
+      "servico": "Atendimentos em 14 de julho de 2026",
+      "quantidade": "106"
+    },
+    {
+      "servico": "Atendimentos em 15 de julho de 2026",
+      "quantidade": "131"
+    },
+    {
+      "servico": "Atendimentos em 16 de julho de 2026",
+      "quantidade": "138"
+    },
+    {
+      "servico": "Atendimentos em 17 de julho de 2026",
+      "quantidade": "135"
+    }
+  ],
+  "ressalvas": "Confere com o painel (614) e a soma diária fecha (104+106+131+138+135=614). O relatório ressalva que todos os atendimentos se referem exclusivamente a dúvidas sobre regularização fundiária (orientações e consultas de processos)."
+}

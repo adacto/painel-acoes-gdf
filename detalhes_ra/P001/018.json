@@ -1,0 +1,20 @@
+{
+  "orgao": "018 - SLU",
+  "cod_ra": "P001",
+  "file_id": "1KoYiR71GLMPOzc_YPrC3hoLX-ciRj95N",
+  "arquivo": "de_cara_nova.xlsx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Planilha com uma única linha: serviço 'GDF de cara nova'.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": null,
+  "itens": [
+    {
+      "servico": "GDF de cara nova",
+      "quantidade": "1"
+    }
+  ],
+  "ressalvas": "O arquivo tem só o cabeçalho 'Serviço, Quantidade' e a linha 'GDF de cara nova, 1'; não cita RA, data, local nem o que foi executado. Sem total de atendimentos. Painel sem número. Os quantitativos do SLU que aparecem na 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) (coletas, varrição etc.) não constam deste arquivo."
+}

@@ -1,0 +1,20 @@
+{
+  "orgao": "011 - CAESB",
+  "cod_ra": "P010",
+  "file_id": "1aXmx2tXFQAUGlAwfRf5eIA7t4n6AGCqB",
+  "arquivo": "CAESB - Plano de Ação - Recanto das Emas - Executado.pdf",
+  "leitura": "ok",
+  "periodo": "Período do filtro: 01/01/2025 a 08/07/2026 (gerado em 08/07/2026)",
+  "local": "Quadra 103, Recanto das Emas (endereço do único ticket)",
+  "atuacao": "Relatório de Plano de Ação CAESB, atividade Rede de Esgoto: um ticket de desentupimento.",
+  "total_declarado": 1,
+  "total_trecho": "Total de registros: 1",
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Tickets de Rede de Esgoto – Desentupimento",
+      "quantidade": "1"
+    }
+  ],
+  "ressalvas": "DIVERGE do painel: painel = 74; o arquivo declara \"Total de registros: 1\" e não contém o número 74 em lugar nenhum. O relatório foi gerado em 08/07/2026, antes da semana do evento (13 a 17/07/2026), com filtro de 01/01/2025 a 08/07/2026; o único ticket foi aberto em 14/06/2026 e tem execução em 16/06/2026. Não é relatório de atendimentos do evento. Origem do 74 não localizada neste arquivo."
+}

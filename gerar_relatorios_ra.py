@@ -131,9 +131,7 @@ def secao_orgao(i, n, nome, v, d, entrega, slu, e):
         corpo = "".join(f'<tr><td>{e(a)}</td><td class="n">{e(str(q)) if q not in (None, "") else "–"}</td></tr>'
                         for a, q in linhas)
         tab = f'<table><thead><tr><th>Ações / Serviços</th><th>Total</th></tr></thead><tbody>{corpo}</tbody></table>'
-    fim = ""
-    if d.get("observacao"):
-        fim += f'<p class="obs"><b>Observação:</b> {e(d["observacao"])}</p>'
+    fim = ""   # sem caixa de observação: decisão da chefia em 08/12/2026
     return f'<div class="org"><div class="topo-s">{topo}</div>{tab}{fim}</div>'
 
 
@@ -184,14 +182,10 @@ def montar(ra, social, cobertura, tpl, logos, nomes):
     apres = [
         f'Este documento consolida a prestação de contas do programa GDF na sua Porta na Região Administrativa '
         f'de {e(ra["ra"])}, referente à <b>{ra["ed"]}ª edição</b>{quando}.{onde}',
-        f'Constam deste relatório <b>{len(todos)} órgãos e entidades</b>. Desses, {len(com)} informaram número de '
-        f'atendimentos ou de entregas, que somam <b>{milhar(total)}</b>. Os demais atuaram com serviços de outra '
-        f'natureza: limpeza urbana, fiscalização, segurança, obras e apoio ao evento.',
-        'O relatório traz, primeiro, um quadro-resumo com o número de cada órgão e o que esse número conta. '
-        'Em seguida, uma seção por órgão descreve o que foi feito, com os serviços e as quantidades como constam '
-        'do relatório que o próprio órgão depositou na pasta oficial de prestação de contas.',
-        'Os números são os informados pelos órgãos e não foram auditados. Onde o relatório traz valor aproximado, '
-        'unidade diferente de pessoa atendida ou informação a confirmar, a seção do órgão registra uma observação.',
+        f'Os órgãos e entidades do Governo do Distrito Federal informaram, juntos, '
+        f'<b>{milhar(total)} atendimentos e entregas</b> na região.',
+        'A seguir, uma seção por órgão descreve o que foi feito, com os serviços e as quantidades como constam '
+        'do relatório de cada órgão.',
     ]
     apres_html = "\n".join(f'<p class="txt">{p}</p>' for p in apres)
 

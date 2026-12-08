@@ -1,0 +1,56 @@
+{
+ "orgao": "002 - SEE",
+ "cod_ra": "P016",
+ "file_id": "1DYna3Lc2fvozlFmkF_tAPu1c0wcMtgcE",
+ "arquivo": "GDF NA SUA PORTA - SANTA MARIA.pdf",
+ "leitura": "ok",
+ "periodo": "08 a 13 de Setembro de 2026",
+ "local": "SANTA MARIA",
+ "atuacao": "Atendimentos à comunidade: orientações sobre Cartão Uniforme, inscrição para creche, matrículas na rede pública e encaminhamentos.",
+ "total_declarado": 65,
+ "total_trecho": "Total de atendimentos registrados 65",
+ "itens": [
+  {
+   "servico": "Orientações para inscrição em creche",
+   "quantidade": "26"
+  },
+  {
+   "servico": "Orientações sobre matrículas na rede pública",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Informações sobre transporte",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Encaminhamentos para creche",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Dúvidas sobre Cartão Uniforme",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Orientações sobre Educação Precoce",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Informações sobre consulta oftalmológica",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Informações sobre EJA",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Informações sobre o Programa Pé de Meia",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Recusa de vaga em creche",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "Confere com o painel (65); a soma das 14 linhas da tabela fecha em 65 (4 linhas de 1 atendimento ficaram fora de 'itens' pelo limite de 10). O relatório escreve o período como '08 a 13 de Setembro de 2026', enquanto os demais órgãos desta edição indicam 08 a 12/09. O quadro 'Atendimentos Coletivos' está vazio. Endereço não informado.",
+ "conta": "atendimentos diretos registrados"
+}

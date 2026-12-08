@@ -1,0 +1,32 @@
+{
+  "orgao": "012 - CEB",
+  "cod_ra": "P002",
+  "file_id": "1oik7c-SrXDE1Dku8faBHz9b6efpMx8D5",
+  "arquivo": "Relatório_24h_CEB-IP-Paranoá.pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "endereços diversos do Paranoá (um por ticket, com coordenadas)",
+  "atuacao": "Lista de tickets de iluminação pública (luminária apagada, pontos apagados, reinstalação de poste/braço, implantação), todos com status 'Atendido'.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Tickets de iluminação pública listados, todos com status 'Atendido'",
+      "quantidade": "92 (contagem das linhas da lista; o arquivo não traz total)"
+    },
+    {
+      "servico": "Tickets com motivo 'Rele queimado'",
+      "quantidade": "68 (contagem das linhas)"
+    },
+    {
+      "servico": "Tickets com motivo 'Cabo danificado'",
+      "quantidade": "11 (contagem das linhas)"
+    },
+    {
+      "servico": "Tickets com motivo 'Encontrado normal'",
+      "quantidade": "3 (contagem das linhas)"
+    }
+  ],
+  "ressalvas": "O arquivo é uma listagem de tickets, sem total declarado e sem datas. O painel (92) corresponde à quantidade de linhas da lista, contadas manualmente aqui no texto extraído (reconferir antes de uso oficial). 3 tickets constam como 'Encontrado normal' e 3 como 'Impossibilidade de acesso', embora com status 'Atendido'. Demais motivos: 'Problemas no quadro de comando' 3, 'Modernização' 2, 'Problemas na conexão' 1, 1 sem motivo. Vários tickets repetem o mesmo endereço/coordenada, e alguns números de 'Protocolo CEB' coincidem com números de 'Ticket' de outras linhas.",
+  "conta": "tickets de iluminação pública com status atendido"
+}

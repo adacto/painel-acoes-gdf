@@ -1,0 +1,48 @@
+{
+  "orgao": "039 - SEAGRI",
+  "cod_ra": "P001",
+  "file_id": "1Uf9zj8HFxQddyXQaJZPBHPuG9EulfcGk",
+  "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA  ITAPOÃ.pdf",
+  "leitura": "ok",
+  "periodo": "30 de março a 01 de abril de 2026",
+  "local": "Região Administrativa do Itapoã",
+  "atuacao": "Orientações sobre serviços da SEAGRI, principalmente a produtores rurais, e Programa Reflorestar com disponibilização de mudas e kits de sementes.",
+  "total_declarado": 102,
+  "total_trecho": "Foram realizados 102 atendimentos",
+  "conta": "atendimentos realizados",
+  "itens": [
+    {
+      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+      "quantidade": "83"
+    },
+    {
+      "servico": "Defesa Agropecuária",
+      "quantidade": "08"
+    },
+    {
+      "servico": "Regularização Fundiária",
+      "quantidade": "05"
+    },
+    {
+      "servico": "Ouvidorias registradas",
+      "quantidade": "04"
+    },
+    {
+      "servico": "Apreensão de Animais",
+      "quantidade": "02"
+    },
+    {
+      "servico": "Total de Atendimentos",
+      "quantidade": "102"
+    },
+    {
+      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+      "quantidade": "50"
+    },
+    {
+      "servico": "Kits de sementes distribuídos",
+      "quantidade": "60"
+    }
+  ],
+  "ressalvas": "Confere com o painel (102) e a soma dos itens fecha (5+8+2+4+83). Mudas (50) e kits de sementes (60) são informados à parte do total. O texto final fala em 'atendimento direto à população do Sol Nascente', embora o relatório seja do Itapoã. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) lista para a SEAGRI serviços de roçagem e manutenção de estradas, que não constam deste arquivo."
+}

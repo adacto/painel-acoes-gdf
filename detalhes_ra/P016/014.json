@@ -1,0 +1,32 @@
+{
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P016",
+ "file_id": "1BE5ylHgBapVsgheS3D8je0pw98dhHflt",
+ "arquivo": "GDF na Sua Porta SANTA MARIA.pdf",
+ "leitura": "ok",
+ "periodo": "8 a 12 de setembro",
+ "local": "SANTA MARIA/DF",
+ "atuacao": "Vagas de castração distribuídas ao público nas clínicas credenciadas para o Programa de Castração.",
+ "total_declarado": 494,
+ "total_trecho": "foram distribuídas ao público 494 vagas de castração",
+ "itens": [
+  {
+   "servico": "Vagas de castração – cadelas",
+   "quantidade": "162"
+  },
+  {
+   "servico": "Vagas de castração – gatas",
+   "quantidade": "120"
+  },
+  {
+   "servico": "Vagas de castração – cachorros",
+   "quantidade": "113"
+  },
+  {
+   "servico": "Vagas de castração – gatos",
+   "quantidade": "99"
+  }
+ ],
+ "ressalvas": "Confere com o painel (494); a soma por espécie/sexo fecha em 494. O número é de vagas distribuídas, não de castrações realizadas nem de pessoas atendidas. Ano não escrito no texto. Endereço não informado.",
+ "conta": "vagas de castração distribuídas"
+}

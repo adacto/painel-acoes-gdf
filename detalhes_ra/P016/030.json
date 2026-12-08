@@ -1,0 +1,36 @@
+{
+ "orgao": "030 - Juventude",
+ "cod_ra": "P016",
+ "file_id": "1phCVq5a88nqS_1V5Mu811W7R-RjAuEw1",
+ "arquivo": "Relatorio_SEJUVE_SantaMaria_Setembro2026.pdf",
+ "leitura": "ok",
+ "periodo": "8 a 12 de Setembro de 2026",
+ "local": "Espaço SEJUVE no GDF na Sua Porta — Santa Maria, ação conjunta com CODHAB",
+ "atuacao": "Oficinas de Elaboração de Currículo e de Confeitaria, atendimento ao público e orientações sobre ID Jovem e Estatuto da Juventude.",
+ "total_declarado": 74,
+ "total_trecho": "TOTAL 5 dias 74 (74 CADASTROS)",
+ "itens": [
+  {
+   "servico": "Oficina de Confeitaria (09/09 e 11/09) – cadastros",
+   "quantidade": "36"
+  },
+  {
+   "servico": "Orientação sobre ID Jovem – ao longo da semana",
+   "quantidade": "32"
+  },
+  {
+   "servico": "Oficina de Elaboração de Currículo (08/09) – cadastros",
+   "quantidade": "6"
+  },
+  {
+   "servico": "Oficina de Confeitaria 09/09 – participantes",
+   "quantidade": "17"
+  },
+  {
+   "servico": "Oficina de Confeitaria 11/09 – participantes",
+   "quantidade": "19"
+  }
+ ],
+ "ressalvas": "Confere com o painel (74). O próprio relatório ressalva: 'Total geral de 74 cadastros = 42 participantes das oficinas (Currículo e Confeitaria) + 32 jovens orientados sobre o ID Jovem ao longo da semana, com possível participação em mais de uma atividade', e que as 36 participações em Confeitaria são 'não necessariamente 36 pessoas distintas'. Logo 74 são cadastros, não pessoas distintas. Em 10/09 e 12/09 houve só atendimento ao público, sem cadastros registrados.",
+ "conta": "cadastros em oficinas e orientações sobre ID Jovem"
+}

@@ -1,0 +1,40 @@
+{
+  "orgao": "026 - CGDF",
+  "cod_ra": "P001",
+  "file_id": "13BXySE1pfVTCyPvawOttBW_x1BFBz1eD",
+  "arquivo": "Relatório CGDF - Manifestações de ouvidoria - GDF na sua porta Itapoã.pdf",
+  "leitura": "ok",
+  "periodo": "manifestações datadas de 30/03/2026 a 01/04/2026",
+  "local": "Itapoã",
+  "atuacao": "Relação de manifestações de ouvidoria registradas no GDF na sua Porta – Itapoã, com classificação, situação e relato.",
+  "total_declarado": 34,
+  "total_trecho": "Total de Manifestação 34",
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Total de Manifestação",
+      "quantidade": "34"
+    },
+    {
+      "servico": "Reclamação",
+      "quantidade": "16"
+    },
+    {
+      "servico": "Elogio",
+      "quantidade": "14"
+    },
+    {
+      "servico": "Solicitação",
+      "quantidade": "2"
+    },
+    {
+      "servico": "Informação",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Sugestão",
+      "quantidade": "1"
+    }
+  ],
+  "ressalvas": "Painel sem número; o arquivo declara 34 manifestações de ouvidoria (não são atendimentos de serviço) e a soma do quadro-resumo fecha (14+16+1+2+1). O quadro-resumo vem misturado às linhas da tabela no texto extraído; conferir no PDF. O número 34 é o que a 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) atribui à Ouvidoria-Geral. As manifestações são dirigidas a vários órgãos (SES, CAESB, SEDES, SEMOB, PCDF, SEAGRI etc.). O arquivo traz o relato de cada manifestação, com situações pessoais de cidadãos e prenomes de atendentes e servidores (nada disso copiado)."
+}

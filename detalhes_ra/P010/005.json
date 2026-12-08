@@ -1,0 +1,48 @@
+{
+  "orgao": "005 - SEDET",
+  "cod_ra": "P010",
+  "file_id": "1dCgj1zFsU9DkBpYCMUZeJhIBoxjHCwVB",
+  "arquivo": "Relatório Programa GDF na Sua Porta Recanto das Emas .pdf",
+  "leitura": "ok",
+  "periodo": "13/07 a 17/07/2026 das 9h às 16h",
+  "local": "Quadra 206, Área Especial 1, ao lado do Skate Parque do Recanto",
+  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: Cesta do Trabalhador, vagas de emprego, Seguro-Desemprego, CTPS Digital, orientações.",
+  "total_declarado": 861,
+  "total_trecho": "foram realizados 861 atendimentos",
+  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
+  "itens": [
+    {
+      "servico": "Cestas do Trabalhador entregues",
+      "quantidade": "330"
+    },
+    {
+      "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
+      "quantidade": "235"
+    },
+    {
+      "servico": "Solicitações indeferidas (requerentes recebendo benefícios incompatíveis)",
+      "quantidade": "188"
+    },
+    {
+      "servico": "Cartas de encaminhamento para oportunidades de trabalho",
+      "quantidade": "69"
+    },
+    {
+      "servico": "Atendimentos relacionados ao Seguro-Desemprego",
+      "quantidade": "22"
+    },
+    {
+      "servico": "Orientações e emissões da Carteira de Trabalho Digital (CTPS Digital)",
+      "quantidade": "07"
+    },
+    {
+      "servico": "Orientações contábeis",
+      "quantidade": "05"
+    },
+    {
+      "servico": "Orientações jurídicas",
+      "quantidade": "03"
+    }
+  ],
+  "ressalvas": "Confere com o painel (861). A soma dos itens discriminados dá 859 (330+188+22+7+235+69+3+5), 2 a menos que o total declarado de 861. O total inclui 188 solicitações indeferidas. O texto diz \"ao longo dos quatro dias de ação\", mas informa o período de 13/07 a 17/07/2026."
+}

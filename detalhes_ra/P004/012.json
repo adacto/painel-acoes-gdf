@@ -1,0 +1,40 @@
+{
+  "orgao": "012 - CEB",
+  "cod_ra": "P004",
+  "file_id": "1BYbzRBEow6uZMyNIYpglALFzPdkQMUFn",
+  "arquivo": "GDF_NaSuaPorta_Edicao_Samambaia.pdf",
+  "leitura": "ok",
+  "periodo": "\"no período do evento\" (sem datas)",
+  "local": null,
+  "atuacao": "Dados de manutenção (atendimentos a solicitações registradas) e dados de obras concluídas de iluminação pública.",
+  "total_declarado": 222,
+  "total_trecho": "Atendimentos: 222",
+  "itens": [
+    {
+      "servico": "Atendimentos (solicitações registradas no Administração 24 Horas, sistemas da CEB-IPES, Aplicativo e Central de Atendimento)",
+      "quantidade": "222"
+    },
+    {
+      "servico": "Obra concluída - SMSE 01 CJ 01",
+      "quantidade": "R$ 24.756,04; população impactada 2.040"
+    },
+    {
+      "servico": "Obra concluída - Centro Urbano Q 301, Conjunto 06, Lote 01",
+      "quantidade": "R$ 160.963,70; população impactada 3.715"
+    },
+    {
+      "servico": "Obra concluída - QS 118, Conjunto 04",
+      "quantidade": "R$ 33.160,48; população impactada 4.284"
+    },
+    {
+      "servico": "Obra concluída - QS 412/414 - Escola da 414",
+      "quantidade": "R$ 1.935,62; população impactada 2.300"
+    },
+    {
+      "servico": "Obra concluída - QR 314 Conjunto 3 e 4",
+      "quantidade": "R$ 14.974,15; população impactada 976"
+    }
+  ],
+  "ressalvas": "Confere com o painel (222). Os 222 \"atendimentos\" são solicitações de manutenção registradas nos sistemas e canais da CEB-IPES \"no período do evento\", não atendimentos presenciais no local. O arquivo não informa datas. Traz também cinco obras concluídas com valor investido e população impactada (não somados no arquivo).",
+  "conta": "solicitações de manutenção registradas no período do evento"
+}

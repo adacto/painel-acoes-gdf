@@ -1,0 +1,36 @@
+{
+  "orgao": "014 - SEPAN",
+  "cod_ra": "P002",
+  "file_id": "12RlPKG1i6DxeirZ_ezpTIRO-Tv3f3XO7",
+  "arquivo": "Programa GDF Na Sua Porta – Paranoá_DF.pdf",
+  "leitura": "ok",
+  "periodo": "13 a 17 de abril de 2026",
+  "local": null,
+  "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas.",
+  "total_declarado": 313,
+  "total_trecho": "foram distribuídas ao público 313 vagas de castração",
+  "itens": [
+    {
+      "servico": "Vagas de castração – dia 13/04/2026",
+      "quantidade": "73"
+    },
+    {
+      "servico": "Vagas de castração – dia 14/04/2026",
+      "quantidade": "78"
+    },
+    {
+      "servico": "Vagas de castração – dia 15/04/2026",
+      "quantidade": "53"
+    },
+    {
+      "servico": "Vagas de castração – dia '16/03/2026'",
+      "quantidade": "56"
+    },
+    {
+      "servico": "Vagas de castração – dia 17/04/2026",
+      "quantidade": "53"
+    }
+  ],
+  "ressalvas": "Confere com o painel (313); a soma dos dias fecha (73+78+53+56+53=313) e o detalhamento por cachorros/cadelas/gatas/gatos fecha em cada dia. O número é de VAGAS distribuídas, não de castrações realizadas nem de pessoas. O quarto dia está escrito '16/03/2026' (março) no arquivo, aparentemente no lugar de 16/04. Das cinco clínicas credenciadas citadas, quatro ficam em outras RAs (Gama, Samambaia, Sobradinho, Recanto das Emas). Não informa o local da distribuição.",
+  "conta": "vagas de castração distribuídas ao público"
+}

@@ -1,0 +1,36 @@
+{
+  "orgao": "009 - SEMOB",
+  "cod_ra": "P001",
+  "file_id": "1y9-dkJfcR60Yauj3h_k3AQ0_IuNFwXe4",
+  "arquivo": "Relatório - Semana 01",
+  "leitura": "ok",
+  "periodo": "30/03/2026 a 01/04/2026",
+  "local": "Região Administrativa do Itapoã – Praça dos Direitos",
+  "atuacao": "Atendimentos sobre Cartão Mobilidade e informações; implantação de abrigos de passageiros no Itapoã Parque; registro de demanda sobre abrigo.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "atendimentos realizados (cartão mobilidade, informações, esclarecimento)",
+  "itens": [
+    {
+      "servico": "Solicitações de emissão do Cartão Mobilidade",
+      "quantidade": "5 atendimentos"
+    },
+    {
+      "servico": "Pedidos de informações gerais sobre o evento",
+      "quantidade": "7 atendimentos"
+    },
+    {
+      "servico": "Esclarecimento sobre as atribuições da SEMOB",
+      "quantidade": "1 atendimento"
+    },
+    {
+      "servico": "Implantação de abrigos de passageiros no Itapoã Parque",
+      "quantidade": "4 (quatro)"
+    },
+    {
+      "servico": "Ordem de serviço assinada para implantação/substituição de mais abrigos de passageiros na região",
+      "quantidade": "20 (vinte)"
+    }
+  ],
+  "ressalvas": "O relatório não declara total; painel = 13 corresponde à soma das três linhas com 'atendimentos' (5+7+1). Os 20 abrigos são ordem de serviço assinada, não execução. O arquivo traz ainda uma tabela de pontos de parada/abrigos do Itapoã numerada até 36 (endereço, coordenadas, tipo) e duas linhas de ônibus (764.1 e 765.3), sem dizer o que foi feito em cada ponto. Título do arquivo no Drive: 'Relatório - Semana 01'."
+}

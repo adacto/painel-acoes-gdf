@@ -1,0 +1,62 @@
+{
+ "orgao": "038 - Deficiência",
+ "cod_ra": "P012",
+ "file_id": [
+  "1mFYSdR84Mf_M3uQ3EgLHQq3n4MefvjB7",
+  "1-P1D_DwsFIWn1D9CE_k3xpU9jjOwvrVW"
+ ],
+ "arquivo": [
+  "Relatório de Atividade da Região Administrativa de Sobradinho I e II.pdf",
+  "Relatório de Atividade da Região Administrativa de Sobradinho I e II.pdf"
+ ],
+ "leitura": "ok",
+ "periodo": "10 a 14 de agosto de 2026",
+ "local": "região administrativa de Sobradinho (Carreta da Inclusão)",
+ "atuacao": "Atendimento na Carreta da Inclusão: carteirinhas, cadastro da pessoa com deficiência, passe livre, orientações e agendamentos",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Entrega de Carteirinhas da Pessoa com Deficiência",
+   "quantidade": "197 unidades"
+  },
+  {
+   "servico": "Passe Livre do Distrital",
+   "quantidade": "164 atendimentos"
+  },
+  {
+   "servico": "Cadastro da Pessoa com Deficiência",
+   "quantidade": "161 atendimentos"
+  },
+  {
+   "servico": "Passe Livre Interestadual",
+   "quantidade": "148 atendimentos"
+  },
+  {
+   "servico": "Agendamento do Cras",
+   "quantidade": "87 agendamentos"
+  },
+  {
+   "servico": "Inscrição e Pendência da CODHAB – Habitação",
+   "quantidade": "68 atendimentos"
+  },
+  {
+   "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
+   "quantidade": "45 atendimentos"
+  },
+  {
+   "servico": "Orientações de benefícios do INSS (BPC e aposentadorias)",
+   "quantidade": "37 atendimentos"
+  },
+  {
+   "servico": "Inclusão Profissional para Pessoas com Deficiência",
+   "quantidade": "8 atendimentos"
+  },
+  {
+   "servico": "Defensoria Pública do DF",
+   "quantidade": "3 atendimentos"
+  }
+ ],
+ "ressalvas": "O relatório NÃO declara um total; traz apenas os 10 itens. Painel = 634 corresponde à soma dos 8 itens rotulados como 'atendimentos' (161+37+45+148+164+3+8+68 = 634), soma feita fora do relatório; ficam de fora as 197 carteirinhas ('unidades') e os 87 agendamentos do Cras. A soma dos 10 itens daria 918. Uma mesma pessoa pode constar em mais de um item (o relatório não diz). O relatório é único para 'Sobradinho I e II', sem separar as regiões. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata). Nome do signatário não copiado.",
+ "conta": "atendimentos na Carreta da Inclusão (itens rotulados como atendimentos)"
+}

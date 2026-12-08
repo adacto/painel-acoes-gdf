@@ -1,0 +1,20 @@
+{
+  "orgao": "051 - INAS",
+  "cod_ra": "P010",
+  "file_id": "162w0bNu9J8lnK6zIWktHoVf9FLUjPITdyyjC9skoc5s",
+  "arquivo": "Recanto dia 13-07-2026",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Atendimentos de pressão intraocular (Oftalmed).",
+  "total_declarado": 160,
+  "total_trecho": "INAS | 160 | atendimentos | pressão intraocular",
+  "conta": "atendimentos de pressão intraocular",
+  "itens": [
+    {
+      "servico": "Atendimentos – pressão intraocular",
+      "quantidade": "160"
+    }
+  ],
+  "ressalvas": "Confere com o painel (160). A planilha tem uma única linha e não traz data nem local no conteúdo; o título do arquivo é \"Recanto dia 13-07-2026\", o que indica apenas o dia 13/07 — o arquivo não diz se os 160 são de um dia ou da semana. Menciona o prestador (Oftalmed) e o primeiro nome de uma atendente, não copiado."
+}

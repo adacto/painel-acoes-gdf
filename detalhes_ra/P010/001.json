@@ -1,0 +1,56 @@
+{
+  "orgao": "001 - SES",
+  "cod_ra": "P010",
+  "file_id": "1AsJIprAX4AFwE7zY0ebNYMtuLpnloE9Z",
+  "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Recanto das Emas.pdf",
+  "leitura": "ok",
+  "periodo": "13/07/2026 a 17/07/2026 (colunas diárias)",
+  "local": null,
+  "atuacao": "Ofertas em saúde da SES/DF (SAIS, SUSAM e SVS): saúde bucal, consultas, Implanon, testes rápidos, vacinação, visitas domiciliares.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "ofertas em saúde (soma dos quadros SAIS, SUSAM e SVS)",
+  "itens": [
+    {
+      "servico": "Entrega kit higiene bucal – kits entregues",
+      "quantidade": "3.272"
+    },
+    {
+      "servico": "Orientação higiene bucal – pessoas orientadas",
+      "quantidade": "2.456"
+    },
+    {
+      "servico": "Entrega absorventes – unidades entregues",
+      "quantidade": "970"
+    },
+    {
+      "servico": "Visitas domiciliares – imóveis inspecionados",
+      "quantidade": "821"
+    },
+    {
+      "servico": "Total de doses (vacinação)",
+      "quantidade": "676"
+    },
+    {
+      "servico": "Implanons inseridos",
+      "quantidade": "574"
+    },
+    {
+      "servico": "Total de testes rápidos",
+      "quantidade": "348"
+    },
+    {
+      "servico": "Consulta médica (família e comunidade) – consultas realizadas",
+      "quantidade": "170"
+    },
+    {
+      "servico": "Consulta de enfermagem – consultas realizadas",
+      "quantidade": "120"
+    },
+    {
+      "servico": "Vacinação antirrábica – total de animais",
+      "quantidade": "96"
+    }
+  ],
+  "ressalvas": "O relatório não traz um total geral único: traz três quadros, cada um com sua linha \"TOTAL DE OFERTAS EM SAÚDE\": SAIS 10016, SUSAM 149 e SVS 3862. Painel = 14027 corresponde à soma desses três totais (soma feita aqui, não declarada no arquivo). Os totais contam \"ofertas\" (kits, unidades de absorventes, triagens, doses, testes, imóveis e depósitos inspecionados, animais vacinados), não pessoas; a mesma pessoa pode aparecer em mais de uma linha (ex.: triagem e consulta têm os mesmos 170; triagem e Implanon os mesmos 574). O quadro SVS (3862) inclui 2264 depósitos inspecionados e 306 imóveis fechados."
+}

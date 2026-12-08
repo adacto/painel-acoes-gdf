@@ -1,0 +1,28 @@
+{
+  "orgao": "013 - DFLEGAL",
+  "cod_ra": "P004",
+  "file_id": "12Psl8GLe_BUOJqEY3Z9gjUe_5VL8pLJm",
+  "arquivo": "SAMAMBAIA.pdf",
+  "leitura": "parcial",
+  "periodo": "18/05/2026 a 22/05/2026",
+  "local": "Região Administrativa: Samambaia",
+  "atuacao": "Relatório operacional (painel) de ações fiscais realizadas, manifestações da ouvidoria e atendimentos ao cidadão.",
+  "total_declarado": 183,
+  "total_trecho": "TOTAL DE AÇÕES REALIZADAS: 183",
+  "itens": [
+    {
+      "servico": "Total de ações realizadas (ações fiscais)",
+      "quantidade": "183"
+    },
+    {
+      "servico": "Manifestações da ouvidoria",
+      "quantidade": "506"
+    },
+    {
+      "servico": "Atendimentos ao cidadão",
+      "quantidade": "66"
+    }
+  ],
+  "ressalvas": "Leitura parcial: o PDF é uma tela de painel (dashboard) e o texto extraído separa rótulos e números. Estão inequívocos \"TOTAL DE AÇÕES REALIZADAS: 183\" e \"MANIFESTAÇÕES DA OUVIDORIA: 506\"; o valor 66 aparece logo após o rótulo \"ATENDIMENTOS AO CIDADÃO\". Os números 9, 45, 0, 5 e 25 aparecem perto dos rótulos de especialidade fiscal (Atividades Econômicas, Resíduos, Obras, Operações) e 27, 1 e 5 perto dos tipos (Vistorias, Autos de Notificação, Autos de Interdição), sem que se possa afirmar a qual rótulo cada um pertence — conferir no PDF. O total declarado (183) é de ações fiscais, não de atendimentos a pessoas. Painel sem número para este órgão. Fonte citada: SISAF, informados pela SUTEC/DF-Legal.",
+  "conta": null
+}

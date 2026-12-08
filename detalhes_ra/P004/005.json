@@ -1,0 +1,48 @@
+{
+  "orgao": "005 - SEDET",
+  "cod_ra": "P004",
+  "file_id": "1h-Do0EWE5VorI1nz3jk9x0oDKEyKwXOf",
+  "arquivo": "GDF na sua porta Samambaia.pdf",
+  "leitura": "ok",
+  "periodo": "18 a 22 de maio de 2026",
+  "local": "estacionamento do Complexo Cultural de Samambaia, Quadra 301, Conjunto 05, Lote 01, Samambaia Sul",
+  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: intermediação de emprego, Cesta do Trabalhador, CTPS Digital, orientações.",
+  "total_declarado": 829,
+  "total_trecho": "foram realizados 829 atendimentos",
+  "itens": [
+    {
+      "servico": "Cestas do Trabalhador entregues",
+      "quantidade": "193"
+    },
+    {
+      "servico": "Solicitações indeferidas (requerentes já recebendo benefícios incompatíveis)",
+      "quantidade": "175"
+    },
+    {
+      "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
+      "quantidade": "225"
+    },
+    {
+      "servico": "Cartas de encaminhamento para oportunidades de emprego",
+      "quantidade": "172"
+    },
+    {
+      "servico": "Orientações e emissões de Carteira de Trabalho Digital (CTPS Digital)",
+      "quantidade": "29"
+    },
+    {
+      "servico": "Orientações sobre o Programa Prospera",
+      "quantidade": "21"
+    },
+    {
+      "servico": "Orientações contábeis",
+      "quantidade": "13"
+    },
+    {
+      "servico": "Orientação jurídica",
+      "quantidade": "01"
+    }
+  ],
+  "ressalvas": "Confere com o painel (829) e a soma dos itens fecha (193+175+225+172+29+21+13+1=829). O total de 829 atendimentos inclui 175 solicitações indeferidas de Cesta do Trabalhador.",
+  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante"
+}

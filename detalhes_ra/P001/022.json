@@ -1,0 +1,20 @@
+{
+  "orgao": "022 - IBRAM",
+  "cod_ra": "P001",
+  "file_id": "1Ak9Xev1Ypn6T0H_da-Sw0ZoA-4JyIYs8",
+  "arquivo": "Itapoa.pdf",
+  "leitura": "ok",
+  "periodo": "30 de março a 01 de abril",
+  "local": "Itapoã",
+  "atuacao": "Atendimento presencial com orientações técnicas, registro de demandas de ouvidoria e ações de conscientização sobre preservação ambiental.",
+  "total_declarado": 57,
+  "total_trecho": "REGISTROS DE OUVIDORIA – 57 manifestações registradas",
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Manifestações de ouvidoria registradas",
+      "quantidade": "57"
+    }
+  ],
+  "ressalvas": "Painel sem número; o único número do relatório é 57 manifestações de ouvidoria registradas, que não é total de atendimentos: a coluna 'Quantidade / Volume' dos atendimentos presenciais traz só os textos 'Atendimento Direto' e 'Material Institucional'. O relatório diz que parte das manifestações trata de matérias de outros órgãos. O mesmo número 57 é o total de manifestações do relatório da Ouvidoria-Geral (órgão 027) para todo o evento; o arquivo não esclarece se é a mesma contagem. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) afirma que o IBRAM não teve atividade presencial no evento e atendeu 01 morador por telefone, o que diverge deste arquivo. Não informa ano nem endereço."
+}

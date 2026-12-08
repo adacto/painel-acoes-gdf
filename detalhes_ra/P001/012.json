@@ -1,0 +1,32 @@
+{
+  "orgao": "012 - CEB",
+  "cod_ra": "P001",
+  "file_id": "1eVOEhAd2fsZCe9Gh1x4mr--QNeYXgRpY",
+  "arquivo": "ADM24h no Itapoã_Protocolo-IP.xlsx",
+  "leitura": "ok",
+  "periodo": "solicitações datadas de 02-fev.-26 a 31-mar.-26",
+  "local": "RA Itapoã",
+  "atuacao": "Lista exportada de solicitações de origem ADM24H na RA Itapoã, com protocolo, data e status.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "solicitações adm24h atendidas",
+  "itens": [
+    {
+      "servico": "Solicitações listadas (todas com status 'Atendida' / 'Atendido no Prazo')",
+      "quantidade": "61 (contagem das linhas da lista)"
+    },
+    {
+      "servico": "Solicitações com data de fevereiro de 2026 (02 a 25-fev.-26)",
+      "quantidade": "9 (contagem das linhas da lista)"
+    },
+    {
+      "servico": "Solicitações com data 30-mar.-26",
+      "quantidade": "51 (contagem das linhas da lista)"
+    },
+    {
+      "servico": "Solicitações com data 31-mar.-26",
+      "quantidade": "1 (contagem das linhas da lista)"
+    }
+  ],
+  "ressalvas": "O arquivo é uma lista sem linha de total; por isso total_declarado é nulo. Contei 61 linhas, o que coincide com o painel (61). ATENÇÃO: 9 das 61 solicitações têm data de fevereiro de 2026, anterior ao evento (30/03 a 01/04/2026). A lista não diz qual serviço foi executado em cada protocolo. Contém coluna com nome do solicitante (lista nominal; nomes não copiados)."
+}

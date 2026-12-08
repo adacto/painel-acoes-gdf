@@ -1,0 +1,24 @@
+{
+ "orgao": "044 - Família",
+ "cod_ra": "P012",
+ "file_id": "1T5tjdxV7sdtEy9825UmyRr-m0o8tV_uc",
+ "arquivo": "RELATÓRIO SOBRADINHO 1.pdf",
+ "leitura": "ok",
+ "periodo": "10 a 14 de Agosto de 2026",
+ "local": "Região Administrativa de Sobradinho 1",
+ "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria",
+ "total_declarado": 44,
+ "total_trecho": "Atendimentos realizados: aproximadamente 44",
+ "itens": [
+  {
+   "servico": "Atendimentos realizados",
+   "quantidade": "aproximadamente 44"
+  },
+  {
+   "servico": "Encaminhamentos de material educacional realizados",
+   "quantidade": "aproximadamente 44"
+  }
+ ],
+ "ressalvas": "Total é aproximado: o relatório diz 'aproximadamente 44'. Confere com o painel (44). Os encaminhamentos de material educacional têm o mesmo número (aproximadamente 44) e não devem ser somados aos atendimentos. O relatório refere-se apenas a 'Sobradinho 1'; não há arquivo de Sobradinho II para este órgão.",
+ "conta": "atendimentos (valor aproximado)"
+}

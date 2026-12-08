@@ -1,0 +1,32 @@
+{
+  "orgao": "038 - Deficiência",
+  "cod_ra": "P003",
+  "file_id": "1RjzjnTDoTA14Z5E1OHspLrvpa_CRRycY",
+  "arquivo": "Relatório de Atividade do Riacho Fundo II.pdf",
+  "leitura": "ok",
+  "periodo": "04 de maio de 2026 a 08 de maio de 2026, de 9h às 16h",
+  "local": null,
+  "atuacao": "Atendimento e orientações sobre direitos e benefícios da Pessoa com Deficiência, incluindo Cadastro da Pessoa com Deficiência.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Realização do Cadastro da Pessoa com Deficiência",
+      "quantidade": "30 atendimentos"
+    },
+    {
+      "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
+      "quantidade": "8 atendimentos"
+    },
+    {
+      "servico": "Consulta de cadastros ao status do processo do CADPCD",
+      "quantidade": "3 atendimentos"
+    },
+    {
+      "servico": "Passe livre do Distrito Federal",
+      "quantidade": "2 atendimentos"
+    }
+  ],
+  "conta": "atendimentos à pessoa com deficiência (soma dos itens do relatório)",
+  "ressalvas": "O relatório não declara um total. Painel = 43 corresponde à soma dos quatro itens com quantidade (30+3+8+2). O item 'Entrada e orientações de benefícios do INSS, principalmente o BPC' aparece sem quantidade."
+}

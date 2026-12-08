@@ -1,0 +1,28 @@
+{
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P016",
+ "file_id": "1PybIgoBohHzM2-bQ_Wqzlh3phaqoJO3Z",
+ "arquivo": "SANTA MARIA.pdf",
+ "leitura": "parcial",
+ "periodo": "08/09/2026 à 12/09/2026",
+ "local": "SANTA MARIA",
+ "atuacao": "Ações fiscais realizadas na Região Administrativa (relatório operacional com dados do SISAF).",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "TOTAL DE AÇÕES REALIZADAS",
+   "quantidade": "15"
+  },
+  {
+   "servico": "MANIFESTAÇÕES DA OUVIDORIA",
+   "quantidade": "347"
+  },
+  {
+   "servico": "ATENDIMENTOS AO CIDADÃO",
+   "quantidade": "4"
+  }
+ ],
+ "ressalvas": "Infográfico: o texto extraído traz os números dos gráficos (5, 0, 0, 0, 6, 0, 0) separados dos rótulos (resíduos, obras, operações, vistorias, autos de notificação, autos de interdição), sem correspondência segura; por isso especialidades e tipos de ação ficaram fora de 'itens'. O número 4 aparece logo após o rótulo 'ATENDIMENTOS AO CIDADÃO', mas em infográfico a associação não é garantida. O total de 15 é de ações fiscais, não de atendimentos a pessoas; por isso 'total_declarado' ficou nulo. O arquivo não diz a que período se referem as 347 manifestações da ouvidoria. Painel sem número para este órgão.",
+ "conta": null
+}

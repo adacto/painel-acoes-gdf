@@ -1,0 +1,62 @@
+{
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P012",
+ "file_id": [
+  "11SFZ3aaE9AYSA5DlTYqUq3DhbWNJn-tX",
+  "1WrnSdvtL14X9sx4sVoRAvYgxY0X0wNmH"
+ ],
+ "arquivo": [
+  "SOBRADINHO 2 - MAIO 2026.pdf",
+  "RELATÓRIO DE ATENDIMENTO GDF na sua porta.pdf"
+ ],
+ "leitura": "ok",
+ "periodo": "10 a 14 de agosto de 2026, das 9h às 16h (atendimento); 04/05/2026 a 29/05/2026 (recuperação de estradas)",
+ "local": "Região Administrativa de Sobradinho (atendimento); Lago Oeste, Sobradinho II (estradas)",
+ "atuacao": "Atendimento ao público sobre agrodefesa, apreensão de animais, regularização e Programa Reflorestar; recuperação de estradas no Lago Oeste",
+ "total_declarado": 175,
+ "total_trecho": "foram realizados 175 atendimentos ao público",
+ "itens": [
+  {
+   "servico": "Sobradinho – Programa Reflorestar e orientações sobre mudas e sementes",
+   "quantidade": "113"
+  },
+  {
+   "servico": "Sobradinho – Outros atendimentos",
+   "quantidade": "37"
+  },
+  {
+   "servico": "Sobradinho – Agrodefesa",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Sobradinho – Apreensão de animais",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Sobradinho – Regularização",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Sobradinho – Kits de sementes distribuídos",
+   "quantidade": "200"
+  },
+  {
+   "servico": "Sobradinho – Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "35"
+  },
+  {
+   "servico": "Sobradinho II – Recuperação de estradas, Lago Oeste (04/05 a 08/05/2026)",
+   "quantidade": "5,0 km"
+  },
+  {
+   "servico": "Sobradinho II – Recuperação de estradas, Lago Oeste rua 25 (11/05 a 15/05 e 18/05 a 22/05/2026)",
+   "quantidade": "2,7 km e 4,2 km"
+  },
+  {
+   "servico": "Sobradinho II – Recuperação de estradas, Rua 24 Lago Oeste (25/05 a 29/05/2026)",
+   "quantidade": "2,5 km"
+  }
+ ],
+ "ressalvas": "Confere com o painel (175) e a soma da tabela fecha (15+7+3+37+113 = 175). Os dois arquivos são de naturezas e regiões diferentes: (1) 'RELATÓRIO DE ATENDIMENTO' = atendimentos ao público na Região Administrativa de Sobradinho, 10 a 14/08/2026 (175); (2) 'SOBRADINHO 2 - MAIO 2026' = planilha de serviços de recuperação de estradas em Sobradinho II (Lago Oeste), com datas de MAIO de 2026 (04/05 a 29/05/2026), fora da semana do evento, em km (4 linhas: 5,0; 2,7; 4,2; 2,5), sem total. As 35 mudas e os 200 kits de sementes são itens distribuídos, não somados aos 175. Nome da responsável pelo atendimento não copiado.",
+ "conta": "atendimentos ao público (Sobradinho)"
+}

@@ -1,0 +1,15 @@
+{
+  "orgao": "013 - DFLEGAL",
+  "cod_ra": "P002",
+  "file_id": "1BlyrpEkG_St51sYaTG84o4a2ZDr2iG3C",
+  "arquivo": "DF LEGAL_ INFOGRÁFICO_GDF NA SUA RUA_PARANOÁ_2026.pdf",
+  "leitura": "parcial",
+  "periodo": "13/04/2026 a 17/04/2026 (ações fiscais); janeiro a março 2026 (manifestações de ouvidoria)",
+  "local": "Paranoá",
+  "atuacao": "Infográfico de ações fiscais realizadas (vistorias, autos de notificação, autos de interdição) e atendimentos ao cidadão.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [],
+  "ressalvas": "LEITURA PARCIAL: o arquivo é um infográfico; o texto extraído traz os rótulos ('TOTAL DE AÇÕES FISCAIS REALIZADAS', 'VISTORIAS', 'AUTOS DE NOTIFICAÇÃO', 'AUTOS DE INTERDIÇÃO', 'ATENDIMENTOS AO CIDADÃO', 'ATIVIDADES ECONÔMICAS', 'RESÍDUOS', 'OBRAS', 'OPERAÇÕES', 'MANIFESTAÇÕES DE OUVIDORIA') e os números (06, 27, 35, 07, 02, 01, 0, 48, 68) soltos e duplicados, sem que seja possível associar com segurança cada número ao seu rótulo. Por isso nenhum item foi registrado: é preciso conferir visualmente o PDF. O título do arquivo diz 'GDF NA SUA RUA'. As manifestações de ouvidoria referem-se a janeiro–março de 2026, fora da semana da edição. O painel não publica número.",
+  "conta": null
+}

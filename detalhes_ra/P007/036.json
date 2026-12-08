@@ -1,0 +1,20 @@
+{
+  "orgao": "036 - SEL",
+  "cod_ra": "P007",
+  "file_id": "1y4Dj2pffLiKsuqfdi9sEixU6fqIOvdmK",
+  "arquivo": "Inscritos COP Planaltina - 15-06 a 19-06.pdf",
+  "leitura": "ok",
+  "periodo": "15/06/26 À 19/06/26",
+  "local": "Centro Olímpico e Paraolímpico: Planaltina",
+  "atuacao": "Relatório 'Lista de Inscritos' do Sistema de Inscrições e Gestão dos Centros Olímpicos e Paraolímpicos, filtro 'Inscrito', período solicitado.",
+  "total_declarado": 109,
+  "total_trecho": "Quantitativo [ 109 ]",
+  "conta": "inscritos no Centro Olímpico e Paraolímpico de Planaltina",
+  "itens": [
+    {
+      "servico": "Quantitativo (Lista de Inscritos, 15/06/26 a 19/06/26)",
+      "quantidade": "109"
+    }
+  ],
+  "ressalvas": "Confere com o painel (109). O arquivo é uma lista nominal de inscritos (nº de inscrição e nome completo; filtro 'De 0 à 100 anos', portanto pode incluir menores) — nomes NÃO copiados; só a contagem declarada (109). O relatório é do sistema do Centro Olímpico (emitido em 26/06/2026) e não menciona o programa GDF na Sua Porta; o vínculo com a edição é apenas o período solicitado. Os números de inscrição têm prefixos 24, 25 e 26. Modalidade não informada ('-')."
+}

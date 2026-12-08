@@ -43,7 +43,7 @@ body{font-family:'Inter','Segoe UI',Arial,sans-serif;color:var(--txt);font-size:
 .capa .sub{font-size:12pt;font-weight:500;margin-top:7mm;color:#e3f2fb;max-width:140mm;line-height:1.4}
 .capa .meta{margin-top:11mm;font-size:9.6pt;line-height:1.6;color:#d5e9f6;max-width:140mm}
 .capa .meta b{color:#fff;font-weight:700}
-.capa .kpis{position:absolute;left:17mm;right:17mm;bottom:17mm;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:4mm;z-index:1}
+.capa .kpis{position:absolute;left:17mm;right:17mm;bottom:17mm;display:grid;grid-template-columns:78mm;gap:4mm;z-index:1}
 .capa .kpis div{background:#fff;border-radius:3mm;padding:5mm 5mm 4.4mm;color:var(--txt)}
 .capa .kpis b{display:block;font-family:'Unbounded',sans-serif;font-weight:800;font-size:22pt;line-height:1;color:var(--az)}
 .capa .kpis div:first-child b{color:var(--rx);font-size:26pt}
@@ -64,6 +64,8 @@ p.local{display:none}
 .pan div:nth-child(3){background:var(--rx)}
 .pan b{display:block;font-family:'Unbounded',sans-serif;font-weight:800;font-size:17pt;line-height:1.05}
 .pan span{display:block;font-size:7.8pt;font-weight:500;margin-top:1.8mm;line-height:1.3;opacity:.95}
+.pan.um{grid-template-columns:1fr}
+.pan.um div{background:var(--rx)}
 .pan.claro div{background:var(--bg);color:var(--txt);border:.3mm solid var(--line);border-top:1mm solid var(--az-md)}
 .pan.claro div:nth-child(3){background:var(--bg)}
 .pan.claro b{font-size:13.5pt;color:var(--az)}
@@ -127,8 +129,6 @@ table.res td.o{font-weight:600;width:62mm}
     <div class="meta">__META__</div>
     <div class="kpis">
       <div><b>__TOTAL__</b><span>atendimentos e entregas informados pelos órgãos</span></div>
-      <div><b>__N_PARTICIPANTES__</b><span>órgãos e entidades neste relatório</span></div>
-      <div><b>__N_COM_NUMERO__</b><span>órgãos com número no total da região</span></div>
     </div>
   </div>
   <div class="pe"><img src="__LOGO_GDF_BRANCA__" alt="Governo do Distrito Federal"><span>Brasília – DF, __DATA_EXTENSO__</span></div>
@@ -138,24 +138,13 @@ table.res td.o{font-weight:600;width:62mm}
 __APRESENTACAO__
 
 <h3>Panorama geral</h3>
-<div class="pan">
-  <div><b>__N_PARTICIPANTES__</b><span>órgãos neste relatório</span></div>
-  <div><b>__N_COM_NUMERO__</b><span>órgãos com número no total</span></div>
-  <div><b>__TOTAL__</b><span>atendimentos e entregas</span></div>
+<div class="pan um">
+  <div><b>__TOTAL__</b><span>atendimentos e entregas na região</span></div>
 </div>
 <h3>Os seis maiores números</h3>
 <div class="pan claro">
 __PANORAMA_FRENTES__
 </div>
-
-<h2 class="s" style="break-before:page">Quadro-resumo por órgão</h2>
-<table class="res">
-  <thead><tr><th>Seção</th><th>Órgão</th><th>O que o número conta</th><th>Quantidade</th></tr></thead>
-  <tbody>
-__LINHAS_RESUMO__
-  </tbody>
-</table>
-<p class="nota">O total soma um número por órgão: atendimentos a pessoas e entregas de itens. Serviços medidos em unidade física (limpeza urbana, fiscalização, obras, segurança) estão descritos nas seções dos órgãos e não entram na soma.</p>
 
 <h2 class="s" style="break-before:page;margin-bottom:7mm">O que cada órgão fez</h2>
 __SECOES_ORGAOS__

@@ -1,0 +1,28 @@
+{
+  "orgao": "044 - Família",
+  "cod_ra": "P002",
+  "file_id": "1sfCu_UPyDmOCITxTrZ8jApgKmohUh-3D",
+  "arquivo": "RELATÓRIO DA AÇÃO NO PARANOÁ-1.pdf",
+  "leitura": "ok",
+  "periodo": "13 a 17 de abril de 2026",
+  "local": "Região Administrativa de Paranoá/DF",
+  "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público; Ouvidoria da SEFAMI.",
+  "total_declarado": 32,
+  "total_trecho": "Atendimentos realizados: aproximadamente 32",
+  "itens": [
+    {
+      "servico": "Atendimentos realizados",
+      "quantidade": "aproximadamente 32"
+    },
+    {
+      "servico": "Encaminhamentos realizados",
+      "quantidade": "23"
+    },
+    {
+      "servico": "Ouvidoria Coletada",
+      "quantidade": "05"
+    }
+  ],
+  "ressalvas": "Confere com o painel (32), mas o número é APROXIMADO no próprio relatório ('aproximadamente 32'). O arquivo não detalha os atendimentos por dia nem por tipo e não informa o endereço.",
+  "conta": "atendimentos dos programas Família Protegida e Família Resiliente"
+}

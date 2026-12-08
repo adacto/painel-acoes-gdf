@@ -1,0 +1,56 @@
+{
+  "orgao": "027 - Ouvidoria Geral",
+  "cod_ra": "P001",
+  "file_id": "10Xqi2EGp1zIWg0IlvKlCTF28tlISgY4h",
+  "arquivo": "Relatório da Ouvidoria da RA Itapoã",
+  "leitura": "ok",
+  "periodo": "30/03/2026 a 01/04/2026",
+  "local": "Região Administrativa do Itapoã",
+  "atuacao": "Relatório analítico das manifestações de ouvidoria registradas no período do evento, por classificação, situação, canal e órgão.",
+  "total_declarado": 57,
+  "total_trecho": "Esta análise consolida 57 manifestações registradas no período do evento",
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Manifestações registradas no período do evento",
+      "quantidade": "57"
+    },
+    {
+      "servico": "Reclamações",
+      "quantidade": "37 (64,9%)"
+    },
+    {
+      "servico": "Elogios",
+      "quantidade": "13 (22,8%)"
+    },
+    {
+      "servico": "Solicitações",
+      "quantidade": "4 (7,0%)"
+    },
+    {
+      "servico": "Denúncias",
+      "quantidade": "2 (3,5%)"
+    },
+    {
+      "servico": "Sugestões",
+      "quantidade": "1 (1,8%)"
+    },
+    {
+      "servico": "Registros realizados diretamente no evento (canal 'Eventos')",
+      "quantidade": "16 (28,1%)"
+    },
+    {
+      "servico": "Registradas pelo sistema Participa-DF",
+      "quantidade": "24"
+    },
+    {
+      "servico": "Registradas pela Central 162",
+      "quantidade": "15"
+    },
+    {
+      "servico": "Em análise",
+      "quantidade": "39 (68,4%)"
+    }
+  ],
+  "ressalvas": "DIVERGE DO PAINEL: o relatório declara 57 manifestações; painel = 91, número que não aparece no arquivo. Observação aritmética, não afirmada em nenhum arquivo: 91 = 57 (este relatório) + 34 (total do arquivo do órgão 026); se for essa a origem, pode haver sobreposição, pois os dois arquivos tratam de manifestações do mesmo evento. Das 57, só 16 foram registradas diretamente no evento; as demais vieram de canais remotos (24 Participa-DF e 15 Central 162), e 16+24+15 = 55, não 57. O relatório diz que as 2 denúncias não decorrem do atendimento presencial e que 37 manifestações (65%) não têm identificação da região. São manifestações de ouvidoria, não atendimentos de serviço. O cabeçalho do documento é 'CGDF — Ouvidoria-Geral'."
+}

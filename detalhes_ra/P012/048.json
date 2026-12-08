@@ -1,0 +1,24 @@
+{
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P012",
+ "file_id": "1VHDh-EcE_Rggk3-TGa2bCt1yBMXVo-ar",
+ "arquivo": "Relatório GDF - Sobradinho.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Articulação da participação de Embaixadas com atividades culturais, educativas e institucionais em espaço do programa",
+ "total_declarado": 320,
+ "total_trecho": "participação de 23 Embaixadas, com aproximadamente 320 atendimentos à população",
+ "itens": [
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "aproximadamente 320"
+  },
+  {
+   "servico": "Embaixadas participantes",
+   "quantidade": "23"
+  }
+ ],
+ "ressalvas": "Painel = 320 corresponde a 'aproximadamente 320 atendimentos' (número aproximado). O texto não diz o período nem o local, e não deixa claro que os 320 atendimentos e as 23 Embaixadas se referem só a Sobradinho: a frase trata da participação no Programa 'nas ações itinerantes realizadas nas Regiões Administrativas', e Sobradinho só é citado no destaque sobre a Embaixada de El Salvador. A relação de países lista 23 nomes, igual ao número declarado. Nomes de autoridades (embaixador, secretário) não copiados. Não menciona Sobradinho II.",
+ "conta": "atendimentos em estandes de embaixadas (valor aproximado)"
+}

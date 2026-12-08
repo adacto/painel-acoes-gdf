@@ -1,0 +1,56 @@
+{
+  "orgao": "006 - DER/DF",
+  "cod_ra": "P002",
+  "file_id": "1p1OVdlPeANGC5zCP6WBfJacQCVUg4KVD",
+  "arquivo": "GDF NA SUA PORTA - PARANOÁ (1).xlsx",
+  "leitura": "ok",
+  "periodo": "colunas Março, Abril e Maio (sem dias)",
+  "local": "DF-250, DF-005, DF-015, DF-001 (Paranoá)",
+  "atuacao": "Serviços executados pelo DER-DF: limpeza, instalação e substituição de placas, recapeamento, pavimentação; Escola Vivencial de Trânsito.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Limpeza de placas – DF-250 (Março)",
+      "quantidade": "16"
+    },
+    {
+      "servico": "Limpeza de placas – DF-005 (Março)",
+      "quantidade": "12"
+    },
+    {
+      "servico": "Limpeza de placas – DF-015 (Abril)",
+      "quantidade": "10"
+    },
+    {
+      "servico": "Instalação e substituição de placas – DF-250 (Março)",
+      "quantidade": "12"
+    },
+    {
+      "servico": "Instalação e substituição de placas – DF-005 (Março)",
+      "quantidade": "12"
+    },
+    {
+      "servico": "Instalação e substituição de placas – DF-015 (Abril)",
+      "quantidade": "8"
+    },
+    {
+      "servico": "Recapeamento DF-015 (Abril / Maio / Total)",
+      "quantidade": "1.218,63T / 311,62T / 1,5 km"
+    },
+    {
+      "servico": "Fresagem e Recapeamento DF-005 até barragem (Total)",
+      "quantidade": "1,0 km"
+    },
+    {
+      "servico": "Pavimentação do acesso Escola Classe Natureza (m²) (Abril / Maio)",
+      "quantidade": "21,6T / 74,88T"
+    },
+    {
+      "servico": "Total R$ (última linha da planilha)",
+      "quantidade": "R$ 2,707,000"
+    }
+  ],
+  "ressalvas": "O relatório não traz total de atendimentos e o painel não publica número. A planilha é organizada por mês (Março, Abril, Maio), não pelos dias da edição: os serviços não estão limitados à semana do evento. As atividades da Escola Vivencial de Trânsito (crianças e adultos) e várias linhas (instalação de placas da Superintendência de Operações, sinalização horizontal da ciclovia DF 250 e DF 001, recuperação de meios-fios, baias de ônibus DF-005, Núcleo Rural Cachoeira do Bálsamo) estão sem quantidade. A linha de pavimentação tem unidade 'm²' no nome e valores em 'T'. A coluna 'Total R$' traz valores em reais por serviço.",
+  "conta": null
+}

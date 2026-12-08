@@ -1,0 +1,36 @@
+{
+  "orgao": "040 - CODHAB",
+  "cod_ra": "P013",
+  "file_id": "1JIKDTfBnUHgGh0AzOKTeSs2zRKfyoyF0",
+  "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - Sol Nascente.pdf",
+  "leitura": "ok",
+  "periodo": "17 de agosto a 21 de 2026",
+  "local": "Região Administrativa do Sol Nascente e Pôr do Sol",
+  "atuacao": "Carreta da Regularização: esclarecimentos sobre regularização fundiária, orientações ao público e consultas de processos.",
+  "total_declarado": 354,
+  "total_trecho": "totalizando 354 atendimentos nesse período",
+  "conta": "atendimentos na carreta da regularização",
+  "itens": [
+    {
+      "servico": "Atendimentos no dia 17 de agosto de 2026",
+      "quantidade": "88"
+    },
+    {
+      "servico": "Atendimentos no dia 18 de agosto de 2026",
+      "quantidade": "48"
+    },
+    {
+      "servico": "Atendimentos no dia 19 de agosto de 2026",
+      "quantidade": "90"
+    },
+    {
+      "servico": "Atendimentos no dia 20 de agosto de 2026",
+      "quantidade": "78"
+    },
+    {
+      "servico": "Atendimentos no dia 21 de agosto de 2026",
+      "quantidade": "50"
+    }
+  ],
+  "ressalvas": "Confere com o painel (354) e a soma dos dias fecha (88+48+90+78+50=354). O relatório destaca que todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária, incluindo orientações ao público e consultas de processos'. O período está grafado '17 de agosto a 21 de 2026' (falta o mês final)."
+}

@@ -1,0 +1,36 @@
+{
+  "orgao": "002 - SEE",
+  "cod_ra": "P013",
+  "file_id": "1vOYqAoFFL66ZMvdY_k_gibh20zfVdwao",
+  "arquivo": "_GDF NA SUA PORTA - SOL NASCENTE.pdf",
+  "leitura": "ok",
+  "periodo": "17 a 21 de agosto de 2026",
+  "local": null,
+  "atuacao": "Orientações sobre Cartão Uniforme, inscrição para creche, matrículas na rede pública, encaminhamentos e registro de demandas.",
+  "total_declarado": 6,
+  "total_trecho": "Total de atendimentos registrados 6",
+  "conta": "atendimentos diretos (orientações da SEEDF)",
+  "itens": [
+    {
+      "servico": "Orientações sobre Transporte Escolar",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Orientações para inscrição em creche",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Orientações sobre matrículas na rede pública",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Orientações sobre transferência de escola",
+      "quantidade": "2"
+    },
+    {
+      "servico": "Orientações sobre oferta de atendimento nas escolas",
+      "quantidade": "1"
+    }
+  ],
+  "ressalvas": "Confere com o painel (6) e a soma dos itens fecha (1+1+1+2+1=6). A tabela 'Atendimentos Coletivos' vem em branco ('-'). Arquivo não informa endereço."
+}

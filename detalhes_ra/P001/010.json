@@ -1,0 +1,32 @@
+{
+  "orgao": "010 - DETRAN",
+  "cod_ra": "P001",
+  "file_id": "1fLfNinr-a6CWnEQFb0VCcNZnjPT0oPeNTNOrBTGNV3k",
+  "arquivo": "Cópia de Planilha GDF NA SUA PORTA - 2026",
+  "leitura": "ok",
+  "periodo": "Segunda - 30/03, Terça - 31/03, Quarta - 01/04",
+  "local": "Itapoã",
+  "atuacao": "Planilha com o público atendido por dia no evento GDF na sua Porta – edição Itapoã.",
+  "total_declarado": 944,
+  "total_trecho": "Público atendido | 600 | 194 | 150 | TOTAL 944",
+  "conta": "público atendido",
+  "itens": [
+    {
+      "servico": "Público atendido – Segunda 30/03",
+      "quantidade": "600"
+    },
+    {
+      "servico": "Público atendido – Terça 31/03",
+      "quantidade": "194"
+    },
+    {
+      "servico": "Público atendido – Quarta 01/04",
+      "quantidade": "150"
+    },
+    {
+      "servico": "Público atendido – TOTAL",
+      "quantidade": "944"
+    }
+  ],
+  "ressalvas": "Confere com o painel (944) e a soma fecha (600+194+150). A planilha só traz a linha 'Público atendido', sem dizer qual serviço foi prestado."
+}

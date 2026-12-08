@@ -1,0 +1,28 @@
+{
+  "orgao": "020 - Defensoria",
+  "cod_ra": "P001",
+  "file_id": "1Wd1kbXxAd1qNr-UE88QrIMPntO-q4H6p",
+  "arquivo": "RELATÓRIO ITAPOÃ.pdf",
+  "leitura": "ok",
+  "periodo": "30 e 31/03 e 01/04, das 09h às 16h",
+  "local": "Praça dos Direitos do Itapoã",
+  "atuacao": "Núcleo de Assistência Jurídica Itinerante: atendimento jurídico e psicossocial gratuito, com orientação e encaminhamentos.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "atendimentos realizados",
+  "itens": [
+    {
+      "servico": "Atendimentos no dia 30/03",
+      "quantidade": "37 (trinta e sete)"
+    },
+    {
+      "servico": "Atendimentos no dia 31/03",
+      "quantidade": "31 (trinta e um)"
+    },
+    {
+      "servico": "Atendimentos no dia 01/04",
+      "quantidade": "25 (vinte e cinco)"
+    }
+  ],
+  "ressalvas": "O relatório traz os atendimentos por dia e não declara o total; por isso total_declarado é nulo. Painel = 93 corresponde à soma dos três dias (37+31+25). O relatório registra que o evento, previsto para quatro dias, foi cancelado no último dia (02/04). A planilha do Na Hora (órgão 021) lista 61 atendimentos 'DPDF' na unidade móvel; o arquivo da Defensoria não esclarece a relação entre os dois números. Relatório datado de 05 de abril de 2026."
+}

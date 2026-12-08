@@ -1,0 +1,20 @@
+{
+ "orgao": "052 - JUCIS",
+ "cod_ra": "P016",
+ "file_id": "12r23rV5qkD2WB9k5sHuY-XYV_RUSflQN",
+ "arquivo": "Santa Maria.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Santa Maria",
+ "atuacao": "Atendimentos JUCIS DF: não houve registro de atendimento.",
+ "total_declarado": 0,
+ "total_trecho": "0 Não houve registro de atendimento",
+ "itens": [
+  {
+   "servico": "Atendimentos JUCIS DF",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "O relatório declara 0 atendimento ('Não houve registro de atendimento'); painel sem número para este órgão. Não informa datas.",
+ "conta": null
+}

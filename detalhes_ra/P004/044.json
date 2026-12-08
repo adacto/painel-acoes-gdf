@@ -1,0 +1,24 @@
+{
+  "orgao": "044 - Família",
+  "cod_ra": "P004",
+  "file_id": "1RIML2jVr4hrfIvX-R9IIlCT12kBfDT_s",
+  "arquivo": "RELATÓRIO SAMAMBAIA-2.pdf",
+  "leitura": "ok",
+  "periodo": "18 a 22 de maio de 2026",
+  "local": "Região Administrativa da Samambaia/DF",
+  "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria.",
+  "total_declarado": 7,
+  "total_trecho": "Atendimentos realizados: aproximadamente 7",
+  "itens": [
+    {
+      "servico": "Atendimentos realizados",
+      "quantidade": "aproximadamente 7"
+    },
+    {
+      "servico": "Encaminhamentos de material educacional realizados",
+      "quantidade": "7"
+    }
+  ],
+  "ressalvas": "Confere com o painel (7), mas o número é aproximado (\"aproximadamente 7\"). O próprio relatório registra que o alcance dos atendimentos \"apresentou resultado inferior ao estimado\".",
+  "conta": "atendimentos (Família Protegida e Família Resiliente), número aproximado"
+}

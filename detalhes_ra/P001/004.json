@@ -1,0 +1,56 @@
+{
+  "orgao": "004 - SEDES",
+  "cod_ra": "P001",
+  "file_id": "1UjeE2i4x8LRhK8thDYyKd8C2LmKXzR81",
+  "arquivo": "Relatório GDF na sua porta_SUBSAS_SEDES.xlsx - GDF na sua porta.pdf",
+  "leitura": "ok",
+  "periodo": "Segunda, Terça e Quarta (o arquivo não traz datas)",
+  "local": null,
+  "atuacao": "Atendimento a famílias: cestas emergenciais, solicitações Prato Cheio, prontuário, agendamento, consultas cadastrais, Carteira do Idoso e orientação.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "pessoas atendidas",
+  "itens": [
+    {
+      "servico": "Total de pessoas atendidas",
+      "quantidade": "231 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Total de Famílias atendidas",
+      "quantidade": "228 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Cestas emergenciais",
+      "quantidade": "21 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Solicitações Prato Cheio",
+      "quantidade": "67 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Agendamento de atendimento",
+      "quantidade": "79 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Consulta situação cadastral ou do PBF",
+      "quantidade": "60 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Abertura/atualização de Prontuário",
+      "quantidade": "37 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Apresentação dos Serviços",
+      "quantidade": "38 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Orientação",
+      "quantidade": "52 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Orientação – GDF na sua porta (Subsan)",
+      "quantidade": "32 (soma dos lançamentos diários)"
+    }
+  ],
+  "ressalvas": "O arquivo só traz valores por dia (Segunda/Terça/Quarta), sem coluna de total; por isso total_declarado é nulo. Painel = 231 corresponde à soma da linha 'Total de pessoas atendidas' (91+98+42). O arquivo não informa datas, local nem RA no corpo. As linhas de ações (prontuário, agendamento etc.) somam mais que o total de pessoas, pois são ações, não pessoas."
+}

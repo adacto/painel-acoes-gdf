@@ -1,0 +1,40 @@
+{
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P016",
+ "file_id": "12sKpZljz2rNarnxTEjxo91NDyx12jbiw",
+ "arquivo": "relatorio_atendimentos_neoenergia_separado.xlsx",
+ "leitura": "ok",
+ "periodo": "set-26",
+ "local": "Santa Maria",
+ "atuacao": "Orientação e cadastro na TSEE e atendimentos comerciais.",
+ "total_declarado": 201,
+ "total_trecho": "TOTAL DE ATENDIMENTOS / AÇÕES,201",
+ "itens": [
+  {
+   "servico": "Atendimentos Comerciais",
+   "quantidade": "103"
+  },
+  {
+   "servico": "Orientados TSEE",
+   "quantidade": "72"
+  },
+  {
+   "servico": "Cadastrados TSEE",
+   "quantidade": "26"
+  },
+  {
+   "servico": "Clientes Atendidos em Troca de Lâmpadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Lâmpadas Trocadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Podas de Árvores",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "Confere com o painel (201); a soma das linhas fecha em 201 (103 + 72 + 26). O período está escrito apenas como 'set-26', sem dias. A planilha não explica a sigla TSEE. Troca de lâmpadas e podas de árvores constam com 0.",
+ "conta": "atendimentos e ações (TSEE e atendimento comercial)"
+}

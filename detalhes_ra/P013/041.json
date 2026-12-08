@@ -1,0 +1,32 @@
+{
+  "orgao": "041 - TERRACAP",
+  "cod_ra": "P013",
+  "file_id": "1APXZngCkgTBFt0WRBSaaBnhj6ikm2vGSjKzW9vcOT0s",
+  "arquivo": "Cópia de Dados - Terracap",
+  "leitura": "ok",
+  "periodo": "17/08 a 21/08",
+  "local": "Sol Nascente",
+  "atuacao": "Planilha de atendimentos da Terracap: Atendimento GEATE (andamento de processos, formalização de doação, outros assuntos).",
+  "total_declarado": 20,
+  "total_trecho": "Total 20",
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Atendimento GEATE",
+      "quantidade": "20"
+    },
+    {
+      "servico": "Andamento de processos",
+      "quantidade": "02 atendimentos"
+    },
+    {
+      "servico": "Formalização de doação",
+      "quantidade": "13 atendimentos"
+    },
+    {
+      "servico": "Outros assuntos",
+      "quantidade": "05 atendimentos"
+    }
+  ],
+  "ressalvas": "DIVERGE do painel: o relatório declara 'Total 20' (Atendimento GEATE: 20 = 02 andamento de processos + 13 formalização de doação + 05 outros assuntos), mas o painel não tem número para o órgão. As linhas 'Termos e Contratos', 'Certidões' e 'Pró-DF' estão em branco. O ano não aparece no arquivo; o título é 'Cópia de Dados - Terracap'."
+}

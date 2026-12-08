@@ -1,0 +1,36 @@
+{
+  "orgao": "034 - Atendimento a Comunidade",
+  "cod_ra": "P001",
+  "file_id": "1X-OXn8nMb2FbXCrnPCor2wUDcHrrtUOJ",
+  "arquivo": "GDF NA SUA PORTA - ITAPOA - SEAC.pdf",
+  "leitura": "ok",
+  "periodo": "30/03/2026 e 31/03/2026 (linhas de demandas)",
+  "local": "Itapoã",
+  "atuacao": "Projeto Atendimento em Movimento: registro de demandas e atendimentos em serviços lúdicos.",
+  "total_declarado": 320,
+  "total_trecho": "TOTAL DE ATENDIMENTOS REALIZADOS 320",
+  "conta": "atendimentos realizados (serviços lúdicos)",
+  "itens": [
+    {
+      "servico": "Serviços lúdicos – atendimentos",
+      "quantidade": "320"
+    },
+    {
+      "servico": "TOTAL DE ATENDIMENTOS REALIZADOS",
+      "quantidade": "320"
+    },
+    {
+      "servico": "TOTAL DE SERVIÇOS REALIZADOS",
+      "quantidade": "320"
+    },
+    {
+      "servico": "Demandas (30/03: 18; 31/03: 18) – TOTAL",
+      "quantidade": "36"
+    },
+    {
+      "servico": "CPF (30/03: 11; 31/03: 10) – TOTAL",
+      "quantidade": "21"
+    }
+  ],
+  "ressalvas": "Confere com o painel (320). Os 320 atendimentos são todos de serviços 'LÚDICOS'; as 36 demandas registradas (21 na coluna 'CPF') não entram no total. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) traz números diferentes para a SEAC: 296 pessoas em serviços lúdicos e 320 atendimentos via unidade móvel. A tabela de demandas só cobre 30/03 e 31/03."
+}

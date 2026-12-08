@@ -1,0 +1,32 @@
+{
+  "orgao": "002 - SEE",
+  "cod_ra": "P002",
+  "file_id": "1rLHhHfPKFSNjzZwYsxHsAycDJCDE_vjJ",
+  "arquivo": "GDF NA SUA PORTA - PARANOÁ.pdf",
+  "leitura": "ok",
+  "periodo": "13 A 17 de Abril de 2026",
+  "local": null,
+  "atuacao": "Atendimentos à comunidade e orientações educacionais: Cartão Creche, inscrição em creche, matrículas, remanejamento de ENEEs.",
+  "total_declarado": 85,
+  "total_trecho": "Total de atendimentos registrados 85",
+  "itens": [
+    {
+      "servico": "Orientações sobre matrículas na rede pública",
+      "quantidade": "39"
+    },
+    {
+      "servico": "Orientações inscrição em creche",
+      "quantidade": "21"
+    },
+    {
+      "servico": "Orientações de remanejamento de ENEEs",
+      "quantidade": "16"
+    },
+    {
+      "servico": "Orientações Cartão Creche",
+      "quantidade": "9"
+    }
+  ],
+  "ressalvas": "Confere com o painel (85); a soma dos itens fecha (9+16+21+39=85). O quadro de 'Atendimentos Coletivos' está em branco ('-'). A lista de serviços fala em 'Cartão Uniforme', mas a tabela registra 'Cartão Creche'. O arquivo não informa endereço.",
+  "conta": "atendimentos individuais registrados pela SEEDF"
+}

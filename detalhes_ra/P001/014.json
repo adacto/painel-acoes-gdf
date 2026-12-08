@@ -1,0 +1,36 @@
+{
+  "orgao": "014 - SEPAN",
+  "cod_ra": "P001",
+  "file_id": "1xwRLCn83sL_KaN53Ri4vbmnEDCLZkEmE",
+  "arquivo": "GDF na sua porta - Itapoã.pdf",
+  "leitura": "ok",
+  "periodo": "30/03/2026, 31/03/2026 e 01/04/2026",
+  "local": "vagas na clínica Vidas que Salvam Pets, do Paranoá",
+  "atuacao": "Oferta e distribuição ao público de vagas de castração de cães e gatos.",
+  "total_declarado": 189,
+  "total_trecho": "Dessas, 189 foram distribuídas ao público",
+  "conta": "vagas de castração distribuídas ao público",
+  "itens": [
+    {
+      "servico": "Vagas de castração ofertadas",
+      "quantidade": "234"
+    },
+    {
+      "servico": "Vagas distribuídas ao público",
+      "quantidade": "189"
+    },
+    {
+      "servico": "Dia 30/03/2026 (12 cachorros, 14 cadelas, 11 gatos, 12 gatas)",
+      "quantidade": "49 vagas"
+    },
+    {
+      "servico": "Dia 31/03/2026 (8 cachorros, 23 cadelas, 14 gatos, 21 gatas)",
+      "quantidade": "66 vagas"
+    },
+    {
+      "servico": "Dia 01/04/2026 (13 cachorros, 31 cadelas, 9 gatos, 21 gatas)",
+      "quantidade": "74 vagas"
+    }
+  ],
+  "ressalvas": "Confere com o painel (189) e a soma dos dias fecha (49+66+74). O número é de vagas de castração distribuídas, não de castrações realizadas; a clínica indicada fica no Paranoá."
+}

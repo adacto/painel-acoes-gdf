@@ -1,0 +1,56 @@
+{
+  "orgao": "001 - SES",
+  "cod_ra": "P004",
+  "file_id": "1E1ydn4x03yaNLrx3ecCEJewSa1cAE3XQ",
+  "arquivo": "Relatórios de Atendimentos - GDF Na sua porta - SES_DF - Samambaia.pdf",
+  "leitura": "ok",
+  "periodo": "18/05/2026 a 22/05/2026",
+  "local": null,
+  "atuacao": "Ofertas em saúde: kits de higiene bucal, odontologia móvel, consultas, Implanon, testes rápidos, vacinação, saúde mental, visitas domiciliares, vigilância sanitária.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Kits de higiene bucal entregues",
+      "quantidade": "2622"
+    },
+    {
+      "servico": "Implanons inseridos",
+      "quantidade": "256"
+    },
+    {
+      "servico": "Consulta médica (família e comunidade) - consultas realizadas",
+      "quantidade": "129"
+    },
+    {
+      "servico": "Atendimento Básico - Unidade de Odontologia Móvel - pessoas atendidas",
+      "quantidade": "206"
+    },
+    {
+      "servico": "Total de testes rápidos (HIV, Sífilis, Hepatite B, Hepatite C)",
+      "quantidade": "150"
+    },
+    {
+      "servico": "Vacinação - total de doses",
+      "quantidade": "782"
+    },
+    {
+      "servico": "Educação em Saúde Mental e prevenção da violência - participantes",
+      "quantidade": "143"
+    },
+    {
+      "servico": "Vacinação antirrábica - total de animais",
+      "quantidade": "105"
+    },
+    {
+      "servico": "Visitas domiciliares - imóveis inspecionados",
+      "quantidade": "4718"
+    },
+    {
+      "servico": "Visitas domiciliares - depósitos inspecionados",
+      "quantidade": "10680"
+    }
+  ],
+  "ressalvas": "O relatório não traz total geral único: traz três quadros (SAIS, SUSAM, SVS), cada um com sua linha 'TOTAL DE OFERTAS EM SAÚDE' (5112, 304 e 20955). Painel = 26371 corresponde à soma desses três totais (5112+304+20955), soma que não está escrita no arquivo. São 'ofertas em saúde', não pessoas: os totais contam triagem e procedimento em linhas separadas (ex.: Implanon 256 + triagem para Implanon 256; saúde mental 143 + triagem SAMIA 143) e o quadro da SVS (20955) inclui imóveis inspecionados (4718), fechados (1484), recusados (18), tratados (1132), depósitos inspecionados (10680), tratados (2013), eliminados (50), amostras (15) e atividade via drone. Arquivo não informa local.",
+  "conta": "ofertas em saúde (soma dos três quadros SAIS, SUSAM e SVS)"
+}

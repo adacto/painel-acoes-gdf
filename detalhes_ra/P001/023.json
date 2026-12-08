@@ -1,0 +1,40 @@
+{
+  "orgao": "023 - NEOENERGIA",
+  "cod_ra": "P001",
+  "file_id": "14liM--z-_3533P2Y2ap574tt3HyyxArYcrP5oK1sJIg",
+  "arquivo": "NeoEnergia GDF_na_Sua_Porta_Resultados_2026_Itapoã",
+  "leitura": "ok",
+  "periodo": "mar.-26",
+  "local": "Itapoã",
+  "atuacao": "Tabela de resultados por localidade: orientados TSEE, troca de lâmpadas, atendimentos comerciais e podas.",
+  "total_declarado": 656,
+  "total_trecho": "Total detalhado | 99 | 0 | 42 | 311 | 60 | 144 | 656 (coluna Subtotal)",
+  "conta": "subtotal de orientados tsee, troca de lâmpadas, atendimentos comerciais e podas",
+  "itens": [
+    {
+      "servico": "Orientados TSEE",
+      "quantidade": "99"
+    },
+    {
+      "servico": "Clientes atendidos em troca de lâmpadas",
+      "quantidade": "42"
+    },
+    {
+      "servico": "Lâmpadas trocadas",
+      "quantidade": "311"
+    },
+    {
+      "servico": "Atendimentos comerciais",
+      "quantidade": "60"
+    },
+    {
+      "servico": "Podas",
+      "quantidade": "144"
+    },
+    {
+      "servico": "Subtotal",
+      "quantidade": "656"
+    }
+  ],
+  "ressalvas": "Confere com o painel (656) e a soma fecha (99+42+311+60+144). ATENÇÃO: o subtotal soma grandezas diferentes — pessoas (99 orientados, 42 clientes, 60 atendimentos comerciais = 201), 311 lâmpadas trocadas e 144 podas — e não é número de pessoas atendidas. 'Cadastrados TSEE' está em branco (total 0). A planilha só indica o mês (mar.-26), sem dias."
+}

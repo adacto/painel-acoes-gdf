@@ -1,0 +1,20 @@
+{
+  "orgao": "017 - PROCON",
+  "cod_ra": "P004",
+  "file_id": "1xk7lkQbSkF-UFznxuNWew26sReddP9_W",
+  "arquivo": "GDF na Sua Porta - Samambaia - PROCON.docx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Atendimento para tirar dúvidas e registro de reclamações.",
+  "total_declarado": 4,
+  "total_trecho": "TOTAL DE ATENDIMENTOS: 4",
+  "itens": [
+    {
+      "servico": "Total de atendimentos",
+      "quantidade": "4"
+    }
+  ],
+  "ressalvas": "Confere com o painel (4). Arquivo não informa período nem local (só \"Samambaia\" no título).",
+  "conta": "atendimentos para dúvidas e registro de reclamações"
+}

@@ -1,0 +1,28 @@
+{
+  "orgao": "009 - SEMOB",
+  "cod_ra": "P010",
+  "file_id": "1E2R3tXBZpZJ_58BpNJHiLINSK-c14BlI",
+  "arquivo": "Relatório - Semana 10",
+  "leitura": "ok",
+  "periodo": "13/07/2026 a 17/07/2026",
+  "local": "Região Administrativa de Recanto das Emas",
+  "atuacao": "Atendimentos da SEMOB: demandas de Ouvidoria, Cartões (BRB) e Motoristas de Aplicativos.",
+  "total_declarado": 16,
+  "total_trecho": "Foram realizados um total de 16 atendimentos",
+  "conta": "atendimentos (ouvidoria, cartões BRB e motoristas de aplicativo)",
+  "itens": [
+    {
+      "servico": "Demandas relativas aos Cartões (BRB)",
+      "quantidade": "11"
+    },
+    {
+      "servico": "Demandas relativas à Ouvidoria",
+      "quantidade": "3"
+    },
+    {
+      "servico": "Demandas relativas aos Motoristas de Aplicativos",
+      "quantidade": "2"
+    }
+  ],
+  "ressalvas": "Confere com o painel (16) e a soma fecha (3+11+2=16). O arquivo traz lista nominal de 16 pessoas atendidas (3 com protocolo de ouvidoria, 11 de cartões, 2 de emissão de QR Code) — nomes não copiados. O documento se intitula \"Relatório de Ação de Zeladoria\"."
+}

@@ -1,0 +1,40 @@
+{
+  "orgao": "008 - NOVACAP",
+  "cod_ra": "P002",
+  "file_id": "16Ks2TX-o2LyUjhvQC8JidENFJFvS0xTK",
+  "arquivo": "GDF na sua Porta -PARANOÁ (8).pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "endereços diversos do Paranoá (um por ticket)",
+  "atuacao": "Lista de tickets de INFRAESTRUTURA – PODA DE ÁRVORE na RA Paranoá, com status de cada um.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Tickets de poda de árvore listados (distintos)",
+      "quantidade": "74 (contagem das linhas da lista; o arquivo não traz total)"
+    },
+    {
+      "servico": "Tickets com status 'Completo'",
+      "quantidade": "54 (contagem das linhas)"
+    },
+    {
+      "servico": "Tickets com status 'Nada Atender'",
+      "quantidade": "6 (contagem das linhas)"
+    },
+    {
+      "servico": "Tickets com status 'Em Execução'",
+      "quantidade": "4 (contagem das linhas)"
+    },
+    {
+      "servico": "Tickets com status 'Reencaminhado'",
+      "quantidade": "3 (contagem das linhas)"
+    },
+    {
+      "servico": "Tickets com status 'Duplicado'",
+      "quantidade": "3 (contagem das linhas)"
+    }
+  ],
+  "ressalvas": "O arquivo é uma listagem de tickets (cabeçalho 'Atualizado em 18/11/2026'), sem total e sem datas de execução; o painel não publica número. As quantidades acima NÃO estão escritas no arquivo: são contagem manual das linhas no texto extraído e devem ser reconferidas antes de uso oficial. Um bloco de 9 tickets aparece repetido no texto (83 linhas no total, 74 tickets distintos). Demais status, 1 ticket cada: 'Solicitado', 'Encerrado Administração', 'Não recebido', 'Pendente'. Três dos 'Completo' estão marcados como 'Duplicado' em outras linhas não (são tickets diferentes). A lista traz endereços, inclusive de casas, não reproduzidos aqui. O campo Nº SEI vem zerado em todas as linhas.",
+  "conta": null
+}

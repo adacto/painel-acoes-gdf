@@ -1,0 +1,40 @@
+{
+ "orgao": "012 - CEB",
+ "cod_ra": "P016",
+ "file_id": "15gh6-IusaZC5tfgd4J3QybQl460EasJH",
+ "arquivo": "GDF_NaSuaPorta_SantaMaria_Atualizacao.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Santa Maria",
+ "atuacao": "Dados de manutenção da iluminação pública (atendimentos de solicitações) e dados de obra em execução.",
+ "total_declarado": 12,
+ "total_trecho": "Atendimentos: 12",
+ "itens": [
+  {
+   "servico": "Atendimentos (solicitações registradas no período do evento)",
+   "quantidade": "12"
+  },
+  {
+   "servico": "Obra em execução – No entorno da UBS nº 9, CL 109 (valor investido / população impactada)",
+   "quantidade": "R$ 107.978,97 / 1.185"
+  },
+  {
+   "servico": "Obra em execução – CL 115; SHR Porto Rico (valor investido / população impactada)",
+   "quantidade": "R$ 15.768,55 / 1.527"
+  },
+  {
+   "servico": "Obra em execução – CL 101 (valor investido / população impactada)",
+   "quantidade": "R$ 65.455,35 / 1.645"
+  },
+  {
+   "servico": "Obra em execução – Estacionamentos A e B, Quadra 100 (valor investido / população impactada)",
+   "quantidade": "R$ 57.471,92 / 1.891"
+  },
+  {
+   "servico": "Obra em execução – CL 101 - Campo de Futebol (valor investido / população impactada)",
+   "quantidade": "R$ 81.394,00 / 1.400"
+  }
+ ],
+ "ressalvas": "Confere com o painel (12). Os 12 atendimentos são solicitações registradas 'no Sistema Administração 24 Horas, nos Sistemas de Registro da CEB-IPES, as registradas via Aplicativo e na Central de Atendimento, no período do evento' — não são atendimentos presenciais no evento. As 5 obras constam como 'Em Execução'; o arquivo diz: 'Nenhum item consta como Concluído na GEO v16 até o momento — valores mantidos conforme Briefing (Ofício nº 1965/2026)'. O arquivo não escreve as datas do evento (só '16ª Edição · Santa Maria').",
+ "conta": "solicitações de iluminação pública registradas no período"
+}

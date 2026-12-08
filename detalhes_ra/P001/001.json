@@ -1,0 +1,56 @@
+{
+  "orgao": "001 - SES",
+  "cod_ra": "P001",
+  "file_id": "1KedWTXAkpzcl3pUSe2UEPz5S0fRe562cZ8KQIMMdkLM",
+  "arquivo": "Relatórios de Atendimentos - GDF Na sua porta - Itapoã",
+  "leitura": "ok",
+  "periodo": "30/03/2026 a 01/04/2026 (SAIS); 30/03 a 02/04/2026 (SUSAM); 27 e 28/03 e 30/03 a 01/04/2026 (SVS)",
+  "local": "Itapoã",
+  "atuacao": "Consultas, vacinação, kits de higiene bucal, absorventes, Implanon, saúde mental, vacinação antirrábica e visitas domiciliares (SAIS, SUSAM, SVS).",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": null,
+  "itens": [
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE – SAIS",
+      "quantidade": "3214"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE – SUSAM",
+      "quantidade": "119"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE – SVS",
+      "quantidade": "1253"
+    },
+    {
+      "servico": "Vacinação – TOTAL DE DOSES",
+      "quantidade": "453"
+    },
+    {
+      "servico": "Entrega kit higiene bucal – kits entregues",
+      "quantidade": "697"
+    },
+    {
+      "servico": "Entrega absorventes – pessoas atendidas",
+      "quantidade": "628"
+    },
+    {
+      "servico": "Consulta em Nefrologia – consultas realizadas",
+      "quantidade": "36"
+    },
+    {
+      "servico": "Implanon – implanons inseridos",
+      "quantidade": "63"
+    },
+    {
+      "servico": "Vacinação antirrábica – TOTAL DE ANIMAIS",
+      "quantidade": "159"
+    },
+    {
+      "servico": "Visitas domiciliares (DIVAL) – imóveis inspecionados",
+      "quantidade": "283"
+    }
+  ],
+  "ressalvas": "DIVERGE DO PAINEL: o relatório não traz um total geral, e sim três 'TOTAL DE OFERTAS EM SAÚDE' por subsecretaria (SAIS 3214, SUSAM 119, SVS 1253), cuja soma é 4586; painel = 4729, número que não aparece no arquivo (diferença de 143, origem não localizada). Os totais contam 'ofertas' de naturezas diferentes (consultas, doses, kits e unidades entregues, pessoas orientadas, animais vacinados, imóveis e depósitos inspecionados), não pessoas. A parte da SVS inclui 27 e 28/03/2026 (antes do período do evento) e a da SUSAM inclui 02/04/2026. Na tabela da SVS a extração do texto desalinha algumas colunas diárias; os totais por linha estão legíveis."
+}

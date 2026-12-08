@@ -1,0 +1,20 @@
+{
+  "orgao": "018 - SLU",
+  "cod_ra": "P002",
+  "file_id": "1aw4VSyNXa7we7we-PG2vNGm0VaPJoB4C",
+  "arquivo": "de_cara_nova.xlsx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Planilha com uma linha: serviço 'GDF de cara nova'.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "GDF de cara nova",
+      "quantidade": "1"
+    }
+  ],
+  "ressalvas": "A planilha tem só uma linha de dados ('GDF de cara nova', quantidade 1), sem dizer o que é a unidade, sem RA, data, local, peso ou volume de resíduos. O painel não publica número.",
+  "conta": null
+}

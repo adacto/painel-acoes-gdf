@@ -1,0 +1,24 @@
+{
+  "orgao": "048 - SERINTER",
+  "cod_ra": "P010",
+  "file_id": "11kmechgz2s4KEyc18Pd3weCab9A3eYvD",
+  "arquivo": "gdf relatório.docx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Participação de embaixadas em espaço institucional: materiais, vídeos, aulas de yoga, danças típicas, degustação de comidas tradicionais.",
+  "total_declarado": 125,
+  "total_trecho": "um total de 23 Embaixadas e cerca de 125 atendimentos a população",
+  "conta": "atendimentos à população pelas embaixadas",
+  "itens": [
+    {
+      "servico": "Atendimentos à população",
+      "quantidade": "cerca de 125"
+    },
+    {
+      "servico": "Embaixadas participantes",
+      "quantidade": "23"
+    }
+  ],
+  "ressalvas": "Painel = 125 corresponde a \"cerca de 125 atendimentos a população\" — número aproximado. ATENÇÃO: o arquivo não cita o Recanto das Emas nem o período; fala da participação \"nas edições do Programa\" e \"nas Regiões Administrativas\" em geral, de modo que não dá para afirmar pelo texto que os 125 atendimentos são desta edição. Documento datado de 17/07/2026. Lista 23 países."
+}

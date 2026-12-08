@@ -1,0 +1,28 @@
+{
+  "orgao": "042 - POLO RURAL",
+  "cod_ra": "P002",
+  "file_id": "1xzXvM-4_rVTYqwdsbFHiiUu4T1flRCSA",
+  "arquivo": "RELATORIO POLO RURAL GDF NA SUA PORTA PARANOÁ 2.xlsx - Plan1.pdf",
+  "leitura": "ok",
+  "periodo": "4/13/2026 a 4/22/2026 (datas de início e fim, como escritas)",
+  "local": "Paranoá Café sem Troco",
+  "atuacao": "SEAGRI: manutenção de estrada não pavimentada com máquinas, transporte de cascalho e restauração de bolsão de retenção de água.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Manutenção de estrada não pavimentada com o uso de máquinas",
+      "quantidade": "13.100 KM"
+    },
+    {
+      "servico": "Transporte e descarga de material do tipo cascalho",
+      "quantidade": "80 caminhões"
+    },
+    {
+      "servico": "Restauração de bolsão para retenção de água (10X15)",
+      "quantidade": "1"
+    }
+  ],
+  "ressalvas": "O relatório não traz atendimentos a pessoas e o painel não publica número: são serviços em estrada rural. O órgão que consta nas três linhas é a 'Secretaria de Agricultura – SEAGRI'. As datas vão de 13/04 a 22/04/2026, além da semana da edição. A quantidade da estrada está escrita '13.100 KM' — copiada como está; o arquivo não esclarece se são 13,1 km ou 13.100 m. As datas estão no formato mês/dia/ano.",
+  "conta": null
+}

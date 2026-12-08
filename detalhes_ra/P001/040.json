@@ -1,0 +1,24 @@
+{
+  "orgao": "040 - CODHAB",
+  "cod_ra": "P001",
+  "file_id": "10J4F9EokV3WWbT761dWB1JcdNxjSR4X1",
+  "arquivo": "Relatório de Atendimento - Carreta da Regularização.pdf",
+  "leitura": "ok",
+  "periodo": "30 de março a 01 de abril de 2026",
+  "local": "Praça dos Direitos, Itapoã",
+  "atuacao": "Carreta da Regularização: atendimentos sobre dúvidas de regularização fundiária, com orientações ao público e consultas de processos.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "atendimentos sobre regularização fundiária (carreta da regularização)",
+  "itens": [
+    {
+      "servico": "Atendimentos no dia 31 de março de 2026",
+      "quantidade": "24"
+    },
+    {
+      "servico": "Atendimentos no dia 01 de abril de 2026",
+      "quantidade": "15"
+    }
+  ],
+  "ressalvas": "O relatório não declara total geral; painel = 39 corresponde à soma dos dois dias com número (24+15). Para o dia 30 de março de 2026 o relatório descreve a atividade, mas não informa quantidade de atendimentos (remete a um relatório diário que não está no arquivo). A planilha do Na Hora (órgão 021) lista 28 atendimentos 'CODHAB' na unidade móvel; o arquivo da CODHAB não esclarece a relação entre os dois números."
+}

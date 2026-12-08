@@ -1,0 +1,56 @@
+{
+  "orgao": "024 - SEJUS",
+  "cod_ra": "P004",
+  "file_id": "1GABXqz-rb9AIY0GKySY_G2Wbo_8Ni8ks",
+  "arquivo": "PLANILHA DE ATENDIMENTO - samambaia 22.05.pdf",
+  "leitura": "ok",
+  "periodo": "18 a 22 de maio de 2026",
+  "local": "Samambaia",
+  "atuacao": "Planilha de atendimento por dia e por coluna (Autoatendimento, Detran, Sedes, DPDF, Neoenergia, SEEC, Procon, PCDF, DF Legal, DER, Caesb, RFB, Biometria, BRB Mobi).",
+  "total_declarado": 1947,
+  "total_trecho": "TOTAL ORGÃO ... 1947",
+  "itens": [
+    {
+      "servico": "PCDF",
+      "quantidade": "630"
+    },
+    {
+      "servico": "SEDES",
+      "quantidade": "516"
+    },
+    {
+      "servico": "DPDF",
+      "quantidade": "363"
+    },
+    {
+      "servico": "NEOENERGIA",
+      "quantidade": "112"
+    },
+    {
+      "servico": "DETRAN",
+      "quantidade": "89"
+    },
+    {
+      "servico": "SEEC",
+      "quantidade": "86"
+    },
+    {
+      "servico": "BIOMETRIA",
+      "quantidade": "37"
+    },
+    {
+      "servico": "DF LEGAL",
+      "quantidade": "35"
+    },
+    {
+      "servico": "CAESB",
+      "quantidade": "29"
+    },
+    {
+      "servico": "AUTOATENDIMENTO",
+      "quantidade": "17"
+    }
+  ],
+  "ressalvas": "ATENÇÃO: o arquivo listado para a SEJUS tem o mesmo título e o mesmo quadro do arquivo do órgão 021 - Na Hora (mesmos valores, total 1947), em outro file_id. Não há coluna nem linha \"SEJUS\" no quadro, e o arquivo não diz qual parcela caberia à SEJUS. O total declarado (1947) é o do quadro inteiro e já está publicado no painel para o Na Hora; lançá-lo também na SEJUS contaria os mesmos atendimentos duas vezes. Painel sem número para a SEJUS. Demais colunas: BRB MOBI 17, PROCON 9, RFB 5, DER 2.",
+  "conta": null
+}
