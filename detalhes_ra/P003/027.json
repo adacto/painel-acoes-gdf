@@ -1,0 +1,44 @@
+{
+  "orgao": "027 - Ouvidoria Geral",
+  "cod_ra": "P003",
+  "file_id": "1R1xT2u15KrQn0CTOO_OFwKHy4M1f76DP",
+  "arquivo": "Relatório da Ouvidoria RA RIACHO FUNDO II ",
+  "leitura": "ok",
+  "periodo": "04/05/2026 A 08/05/2026",
+  "local": null,
+  "atuacao": "Ouvidoria Seccional da Administração Regional do Riacho Fundo II: levantamento das reclamações e manifestações dos cidadãos no evento.",
+  "total_declarado": 52,
+  "total_trecho": "No período do evento foram formalizadas 52 (cinquenta e duas) manifestação, sendo 49 (quarenta e nove) reclamações e 03 (três) Elogios",
+  "itens": [
+    {
+      "servico": "Manifestações formalizadas",
+      "quantidade": "52"
+    },
+    {
+      "servico": "Reclamações",
+      "quantidade": "49"
+    },
+    {
+      "servico": "Elogios",
+      "quantidade": "03"
+    },
+    {
+      "servico": "Atendimento em Unidade Básica de Saúde (tipologia)",
+      "quantidade": "15"
+    },
+    {
+      "servico": "Falta de Médicos (tipologia)",
+      "quantidade": "9"
+    },
+    {
+      "servico": "Eventos do Governo de Brasília (tipologia)",
+      "quantidade": "3"
+    },
+    {
+      "servico": "Abrigo Ônibus (tipologia)",
+      "quantidade": "2"
+    }
+  ],
+  "conta": null,
+  "ressalvas": "DIVERGÊNCIA: painel = 120, mas o relatório declara 52 manifestações formalizadas (49 reclamações e 3 elogios); o número 120 não aparece neste arquivo. Registro factual, sem concluir origem: '120 manifestações registradas' é o número que consta no relatório do órgão 022 - IBRAM desta mesma RA. O relatório é da Ouvidoria Seccional da Administração Regional do Riacho Fundo II. A tabela de tipologias lista só as quatro mais recorrentes (29 das 52). O texto chama o evento de 'GDF NA MINHA PORTA'. Os gráficos do documento não vieram no texto extraído."
+}

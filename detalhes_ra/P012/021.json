@@ -1,0 +1,56 @@
+{
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P012",
+ "file_id": "1LA-GFJvB6e5pMCjgbg3rtVCWlcPTfCLc",
+ "arquivo": "PLANILHA DE ATENDIMENTO - SOBRADINHO 10 A 14 DE AGOSTO 2026.pdf",
+ "leitura": "ok",
+ "periodo": "10 a 14 de agosto de 2026",
+ "local": null,
+ "atuacao": "Planilha de atendimentos diários do posto, por órgão (autoatendimento, DETRAN, SEDES, DPDF, NEOENERGIA, SEEC, PCDF, CAESB, CODHAB e outros)",
+ "total_declarado": 1818,
+ "total_trecho": "TOTAL ORGÃO 20 90 260 200 113 83 3 789 7 6 12 7 69 157 2 0 1818",
+ "itens": [
+  {
+   "servico": "PCDF",
+   "quantidade": "789"
+  },
+  {
+   "servico": "SEDES",
+   "quantidade": "260"
+  },
+  {
+   "servico": "DPDF",
+   "quantidade": "200"
+  },
+  {
+   "servico": "CODHAB",
+   "quantidade": "157"
+  },
+  {
+   "servico": "NEOENERGIA",
+   "quantidade": "113"
+  },
+  {
+   "servico": "DETRAN",
+   "quantidade": "90"
+  },
+  {
+   "servico": "SEEC",
+   "quantidade": "83"
+  },
+  {
+   "servico": "CAESB",
+   "quantidade": "69"
+  },
+  {
+   "servico": "AUTOATENDIMENTO",
+   "quantidade": "20"
+  },
+  {
+   "servico": "BIOMETRIA",
+   "quantidade": "12"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1818); as somas por órgão e por dia (266+324+417+403+408) fecham em 1818. O total soma os guichês de TODOS os órgãos presentes no posto, inclusive órgãos que têm relatório próprio nesta edição (DETRAN, SEDES, DPDF, NEOENERGIA, CAESB, CODHAB, DF LEGAL), o que pode gerar dupla contagem com os números desses órgãos. Demais colunas: MTE 7, DER 7, DF LEGAL 6, PROCON 3, RECEITA FEDERAL 2, JUNTA C. 0. Local não informado; cita só 'SOBRADINHO'.",
+ "conta": "atendimentos no posto, somados os guichês de todos os órgãos"
+}

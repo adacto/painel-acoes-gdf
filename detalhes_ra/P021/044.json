@@ -6,9 +6,10 @@
   "leitura": "ok",
   "periodo": "19 a 23 de Outubro de 2026",
   "local": "Região Administrativa do Riacho Fundo I",
-  "atuacao": "Atendimento, orientação e acolhimento ao público pelos Programas Família Protegida e Família Resiliente.",
+  "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público",
   "total_declarado": 35,
   "total_trecho": "Atendimentos realizados: 35",
+  "conta": "atendimentos dos programas Família Protegida e Família Resiliente",
   "itens": [
     {
       "servico": "Atendimentos realizados",
@@ -17,15 +18,7 @@
     {
       "servico": "Orientação educacional realizada",
       "quantidade": "35"
-    },
-    {
-      "servico": "Divulgação do curso de gestão financeira (Programa Família Resiliente)",
-      "quantidade": null
-    },
-    {
-      "servico": "Orientações gerais sobre o Programa Família Protegida",
-      "quantidade": null
     }
   ],
-  "ressalvas": "Total declarado (35) confere com o painel (35). O relatório lista também 'Orientação educacional realizada: 35', mesmo número dos atendimentos; não deve ser somado. Não informa endereço nem quantitativo por dia; os anexos são registros fotográficos."
+  "ressalvas": null
 }

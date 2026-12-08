@@ -1,0 +1,28 @@
+{
+  "orgao": "013 - DFLEGAL",
+  "cod_ra": "P020",
+  "file_id": "1Q-P6ggjP1KrOD3_j719A9TjfAZ-DNPS4",
+  "arquivo": "NÚCLEO BANDEIRANTE.pdf",
+  "leitura": "parcial",
+  "periodo": null,
+  "local": "NÚCLEO BANDEIRANTE",
+  "atuacao": "Relatório operacional de ações fiscais realizadas, manifestações da ouvidoria e atendimentos ao cidadão.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "TOTAL DE AÇÕES REALIZADAS",
+      "quantidade": "0"
+    },
+    {
+      "servico": "MANIFESTAÇÕES DA OUVIDORIA",
+      "quantidade": "7"
+    },
+    {
+      "servico": "ATENDIMENTOS AO CIDADÃO",
+      "quantidade": "11"
+    }
+  ],
+  "ressalvas": "Leitura parcial: o PDF é um infográfico e o texto extraído separa rótulos e números. Estão legíveis \"TOTAL DE AÇÕES REALIZADAS: 0\" e \"MANIFESTAÇÕES DA OUVIDORIA: 7\"; o número 11 aparece logo após \"ATENDIMENTOS AO CIDADÃO\". No quadro \"ações fiscais por especialidade\" aparece um \"4\" junto de zeros (atividades econômicas, resíduos, obras, operações), sem ser possível dizer a qual rótulo pertence, e isso não bate com o total de ações igual a 0. Não há período nem total geral de atendimentos. Sem número no painel.",
+  "conta": null
+}

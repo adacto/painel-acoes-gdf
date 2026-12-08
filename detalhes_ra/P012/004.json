@@ -1,0 +1,56 @@
+{
+ "orgao": "004 - SEDES",
+ "cod_ra": "P012",
+ "file_id": "1cK2StZcff7XKiumIIIF7sHNq1HIODkSBxn92bFql1L0",
+ "arquivo": "sobradinho ",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimento a famílias: orientação, prontuário, agendamento, solicitações Prato Cheio, cestas emergenciais, consultas ao cadastro e PBF.",
+ "total_declarado": 301,
+ "total_trecho": "Total de Famílias atendidas | 58 | 63 | 59 | 59 | 62 | 301",
+ "itens": [
+  {
+   "servico": "Total de Famílias atendidas",
+   "quantidade": "301"
+  },
+  {
+   "servico": "Orientação",
+   "quantidade": "301"
+  },
+  {
+   "servico": "Abertura/atualização de Prontuário",
+   "quantidade": "268"
+  },
+  {
+   "servico": "Apresentação dos Serviços",
+   "quantidade": "235"
+  },
+  {
+   "servico": "Agendamento de atendimento",
+   "quantidade": "184"
+  },
+  {
+   "servico": "Solicitações Prato Cheio",
+   "quantidade": "177"
+  },
+  {
+   "servico": "Consulta situação cadastral ou do PBF",
+   "quantidade": "112"
+  },
+  {
+   "servico": "Consulta situação do benefício PBF (SIBEC)",
+   "quantidade": "39"
+  },
+  {
+   "servico": "Cestas emergenciais",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Entrega da Carteira do Idoso",
+   "quantidade": "9"
+  }
+ ],
+ "ressalvas": "Confere com o painel (301 = 'Total de Famílias atendidas'). ARQUIVO CITA OUTRA RA: o nome do arquivo é 'sobradinho', mas o cabeçalho da planilha diz 'Território: planaltina'. O campo 'Data:' está em branco; a planilha traz só dias da semana (Segunda a Sexta). A linha 'Total de pessoas atendidas' está em branco (total 0). Outros itens: Concessão de provimentos diversos 5; Emissão de declaração de inscrição no Cadastro Único/NIS 4. Não separa Sobradinho de Sobradinho II.",
+ "conta": "famílias atendidas"
+}

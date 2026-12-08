@@ -1,0 +1,62 @@
+{
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P012",
+ "file_id": [
+  "1DGNhEtiOQO0V7qTbHTvnrHI9GvK3APTO",
+  "1lSa1DXc5xFWDWfaEw5ksMOCJbjq1R5Zx"
+ ],
+ "arquivo": [
+  "Relatório Pré evento",
+  "Relatório Pré evento"
+ ],
+ "leitura": "ok",
+ "periodo": "Janeiro a julho de 2026 (período do infográfico; anterior ao evento)",
+ "local": null,
+ "atuacao": "Infográfico da Ouvidoria-Geral (CGDF) sobre manifestações de ouvidoria de Sobradinho, janeiro a julho de 2026",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Manifestações de ouvidoria – Sobradinho, jan–jul/2026",
+   "quantidade": "6.914"
+  },
+  {
+   "servico": "Reclamações",
+   "quantidade": "5.902"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "324"
+  },
+  {
+   "servico": "Não resolvidas",
+   "quantidade": "764"
+  },
+  {
+   "servico": "SES – demandas",
+   "quantidade": "2.576"
+  },
+  {
+   "servico": "SEE – demandas",
+   "quantidade": "754"
+  },
+  {
+   "servico": "SEMOB",
+   "quantidade": "632"
+  },
+  {
+   "servico": "DFLEGAL – demandas",
+   "quantidade": "629"
+  },
+  {
+   "servico": "Adm. Sobradinho – manifestações",
+   "quantidade": "242"
+  },
+  {
+   "servico": "Canal Participa-DF",
+   "quantidade": "3.672"
+  }
+ ],
+ "ressalvas": "O arquivo é um relatório PRÉ-EVENTO: estatística das manifestações de ouvidoria de Sobradinho de janeiro a julho de 2026, não de atendimentos realizados no GDF na Sua Porta (10 a 14/08/2026). Não há total de atendimentos do evento; painel sem número. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata). Inconsistências internas: o total é 6.914 manifestações, mas a 'Síntese Executiva' diz 7.875; SES aparece com 37.3% e 37.4%; elogios 4.7% e 4.8%; o texto fala em 'trimestre' num infográfico de janeiro a julho. O infográfico trata de Sobradinho (Adm. Sobradinho); não há dados de Sobradinho II.",
+ "conta": null
+}

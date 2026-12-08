@@ -1,0 +1,44 @@
+{
+  "orgao": "039 - SEAGRI",
+  "cod_ra": "P020",
+  "file_id": "1_0ADAuWhSmFwDpxrtIH4FQUrJiAGHBl_",
+  "arquivo": "Relatório de Atendimento GDF na Sua Porta N. Bandeirante.pdf",
+  "leitura": "ok",
+  "periodo": "13 a 17 de outubro de 2026",
+  "local": "Região Administrativa do Núcleo Bandeirante e Vila Cauhy",
+  "atuacao": "Orientações aos cidadãos sobre serviços da Secretaria, encaminhamento de solicitações e Programa Reflorestar com mudas e kits de sementes.",
+  "total_declarado": 171,
+  "total_trecho": "Foram realizados 171 atendimentos",
+  "itens": [
+    {
+      "servico": "Regularização Fundiária",
+      "quantidade": "04"
+    },
+    {
+      "servico": "Defesa Agropecuária",
+      "quantidade": "16"
+    },
+    {
+      "servico": "Apreensão de Animais",
+      "quantidade": "03"
+    },
+    {
+      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+      "quantidade": "148"
+    },
+    {
+      "servico": "Total de Atendimentos",
+      "quantidade": "171"
+    },
+    {
+      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+      "quantidade": "25"
+    },
+    {
+      "servico": "Kits de sementes distribuídos",
+      "quantidade": "100"
+    }
+  ],
+  "ressalvas": "Confere com o painel (171) e a soma fecha (4+16+3+148=171). Um parágrafo do relatório fala em \"atendimento direto à população do Sol Nascente\", outra RA, embora o cabeçalho, o local e o período sejam do Núcleo Bandeirante e Vila Cauhy. O arquivo traz nome e matrícula da servidora responsável (não copiados).",
+  "conta": "atendimentos da SEAGRI, maioria do Programa Reflorestar"
+}

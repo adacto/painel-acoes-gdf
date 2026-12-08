@@ -1,0 +1,38 @@
+{
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P012",
+ "file_id": [
+  "1oi3C-AfzLnWmIZt6dH3hli55ixRiR_ai",
+  "17OJC5g7TqQldzILSiP8muS8NR1Omw3h-"
+ ],
+ "arquivo": [
+  "SEI_211947668_Relatorio_99.pdf",
+  "SEI_211947668_Relatorio_99.pdf"
+ ],
+ "leitura": "ok",
+ "periodo": "12 a 14 de agosto de 2026",
+ "local": "St. Esportivo, Sobradinho, ao lado do Estádio Augustinho Lima",
+ "atuacao": "Atendimento jurídico gratuito com orientação e encaminhamentos (Núcleo de Assistência Jurídica Itinerante)",
+ "total_declarado": 193,
+ "total_trecho": "Foram realizados no total 193 (cento e noventa e três) atendimentos no evento",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 12/08",
+   "quantidade": "73"
+  },
+  {
+   "servico": "Atendimentos no dia 13/08",
+   "quantidade": "65"
+  },
+  {
+   "servico": "Atendimentos no dia 14/08",
+   "quantidade": "55"
+  },
+  {
+   "servico": "Total de atendimentos no evento",
+   "quantidade": "193"
+  }
+ ],
+ "ressalvas": "Confere com o painel (193) e a soma dos três dias fecha (73+65+55 = 193). Os dois arquivos são o mesmo documento (Relatório SEI nº 99/2026 - DPDF/NAJITI, de 20/08/2026), em duplicata; não contar duas vezes. O relatório cobre só 12 a 14/08 (3 dias), e trata conjuntamente da 12ª edição do GDF na Sua Porta e da 'Carreta da Inclusão – Etapa Sobradinho'. Traz relação nominal de 6 defensores(as) da equipe e do signatário, não copiada. Cita só Sobradinho. Para referência, a planilha do posto Na Hora (outro órgão) traz 200 na coluna DPDF (73, 64 e 63 nos mesmos dias).",
+ "conta": "atendimentos jurídicos"
+}

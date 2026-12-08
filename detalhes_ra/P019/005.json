@@ -1,0 +1,36 @@
+{
+  "orgao": "005 - SEDET",
+  "cod_ra": "P019",
+  "file_id": "1eailO1n2nPVUsSRRMWUDM1z9-5gtTeJg",
+  "arquivo": "RelatÃ³rio Programa GDF na Sua Porta Arniqueira.pdf",
+  "leitura": "ok",
+  "periodo": "28 de setembro a 02 de outubro de 2026",
+  "local": "Av. Brasília ADE Águas Claras Conjunto 2, em frente à Administração de Arniqueira",
+  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: vagas de emprego, Cesta do Trabalhador, orientações.",
+  "total_declarado": 758,
+  "total_trecho": "foram registrados 758 atendimentos",
+  "itens": [
+    {
+      "servico": "Atendimentos relacionados à Cesta do Trabalhador, com a efetiva entrega das cestas",
+      "quantidade": "216"
+    },
+    {
+      "servico": "Atendimentos para prestação de informações sobre os serviços e as políticas públicas",
+      "quantidade": "350"
+    },
+    {
+      "servico": "Atendimentos relacionados a vagas de emprego",
+      "quantidade": "38"
+    },
+    {
+      "servico": "Atendimentos de orientação jurídica",
+      "quantidade": "03"
+    },
+    {
+      "servico": "Atendimento relacionado ao seguro-desemprego",
+      "quantidade": "01"
+    }
+  ],
+  "ressalvas": "Confere com o painel (758). Os itens discriminados no texto ('destacam-se') somam 608 (216+350+38+3+1), não 758; o relatório não detalha os demais 150 atendimentos. Título do arquivo vem do Drive com acentuação corrompida ('RelatÃ³rio').",
+  "conta": "atendimentos registrados na carreta da Agência do Trabalhador Itinerante"
+}

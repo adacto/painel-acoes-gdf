@@ -1,0 +1,44 @@
+{
+  "orgao": "028 - CACI",
+  "cod_ra": "P003",
+  "file_id": "1VPhhOJghNhMmHrt824sKYpd9DxqlZL8T",
+  "arquivo": "Relatório_GDF NA SUA PORTA_Risacho Fundo II_CACI (1).pdf",
+  "leitura": "ok",
+  "periodo": "nos dias 4 e 5 de maio de 2026",
+  "local": null,
+  "atuacao": "Ações Integradas de Acolhimento à População em Situação de Rua, coordenadas pela Casa Civil, com vários órgãos.",
+  "total_declarado": 35,
+  "total_trecho": "foram visitados 14 pontos com presença de população em situação de rua, totalizando 35 atendimentos sociais",
+  "itens": [
+    {
+      "servico": "Atendimentos sociais realizados",
+      "quantidade": "35"
+    },
+    {
+      "servico": "Pontos visitados com presença de população em situação de rua",
+      "quantidade": "14"
+    },
+    {
+      "servico": "Orientações sobre programas e serviços sociais",
+      "quantidade": "13"
+    },
+    {
+      "servico": "Ofertas de acolhimento institucional",
+      "quantidade": "10"
+    },
+    {
+      "servico": "Cartas de encaminhamento para entrevistas de emprego ofertadas",
+      "quantidade": "oito"
+    },
+    {
+      "servico": "Caminhões de inservíveis retirados",
+      "quantidade": "quatro"
+    },
+    {
+      "servico": "Inscrições e atualizações cadastrais no programa da Codhab",
+      "quantidade": "três"
+    }
+  ],
+  "conta": "atendimentos sociais à população em situação de rua",
+  "ressalvas": "Total declarado (35) confere com o painel. O título do relatório diz 'Mais de 35 atendimentos', e o texto diz 'totalizando 35 atendimentos sociais'. A ação ocorreu em dois dias (4 e 5 de maio), não na semana inteira. É ação integrada de vários órgãos (Sedes, Sedet, Codhab, SLU e outros); o relatório não diz se esses atendimentos também constam dos relatórios próprios desses órgãos. Vacinação de animais e encaminhamentos de saúde são citados sem quantidade."
+}

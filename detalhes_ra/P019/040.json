@@ -1,0 +1,36 @@
+{
+  "orgao": "040 - CODHAB",
+  "cod_ra": "P019",
+  "file_id": "1kLTQsA52VsBciox316LkrW1Iqvz9RVEI",
+  "arquivo": "Relatório GDF NA SUA PORTA - ARNIQUEIRA.pdf",
+  "leitura": "ok",
+  "periodo": "28 de setembro a 02 de outubro de 2026",
+  "local": "Região Administrativa de Arniqueira (Carreta da Regularização)",
+  "atuacao": "Carreta da Regularização: esclarecimento de dúvidas sobre regularização fundiária, orientações ao público e consultas de processos.",
+  "total_declarado": 151,
+  "total_trecho": "totalizando 151 atendimentos nesse período",
+  "itens": [
+    {
+      "servico": "Atendimentos no dia 28/09",
+      "quantidade": "25"
+    },
+    {
+      "servico": "Atendimentos no dia 29/09",
+      "quantidade": "132"
+    },
+    {
+      "servico": "Atendimentos no dia 30/09",
+      "quantidade": "31"
+    },
+    {
+      "servico": "Atendimentos no dia 01/10",
+      "quantidade": "21"
+    },
+    {
+      "servico": "Atendimentos no dia 02/10",
+      "quantidade": "25"
+    }
+  ],
+  "ressalvas": "Confere com o painel (151), mas o TOTAL NÃO FECHA com os dias: os atendimentos diários escritos somam 234 (25+132+31+21+25), e a conclusão declara 151. A diferença (83) está concentrada no dia 29/09, que traz 132; o arquivo não explica. O título interno do PDF é 'Relatório de Atendimento - GDF Na Sua Porta - GAMA' (modelo de outra RA).",
+  "conta": "atendimentos na Carreta da Regularização (total da conclusão)"
+}

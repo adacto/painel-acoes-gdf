@@ -1,0 +1,15 @@
+{
+  "orgao": "008 - NOVACAP",
+  "cod_ra": "P003",
+  "file_id": "1crbp1jTwmIlMAA_mzfJEYHqI_InUU0Uo",
+  "arquivo": "GDF na sua Porta -RIACHO FUNDO 2 (8).pdf",
+  "leitura": "parcial",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Tabela de tickets (demandas) da RA Riacho Fundo 2, com status, data de abertura, data limite e endereço.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [],
+  "conta": null,
+  "ressalvas": "Leitura parcial: o texto extraído do PDF vem com colunas embaralhadas e caracteres trocados, o que impede contagem confiável por status. O arquivo é só uma tabela de tickets (cabeçalho 'Atualizado em 18/11/2026'), sem texto, sem totais e sem descrição do serviço de cada ticket. As datas de abertura vão de 04/07/2024 a 17/04/2026, isto é, não se restringem à semana da edição. Status que aparecem: Solicitado, Em Execução, Completo, Não recebido, Pendente, Aguardando Vistoria, Em Programação, Duplicado, Nada Atender, Reencaminhado. Painel sem número para o órgão. A tabela traz endereços de logradouros, não nomes de pessoas."
+}

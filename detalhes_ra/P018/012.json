@@ -1,0 +1,52 @@
+{
+  "orgao": "012 - CEB",
+  "cod_ra": "P018",
+  "file_id": "1-Xy40wNnSWhGOeVWDyRcXto1rlLr2eNM",
+  "arquivo": "P018 - Gama - GDF_NaSuaPorta_Atualizacao_CEB - 2026-10-22 (revisado 1).pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Dados de manutenção (atendimentos) e de obras de iluminação pública concluídas e em execução.",
+  "total_declarado": 19,
+  "total_trecho": "Dados de Manutenção Atendimentos: 19",
+  "itens": [
+    {
+      "servico": "Atendimentos (dados de manutenção)",
+      "quantidade": "19"
+    },
+    {
+      "servico": "Obra concluída - Nova Feira dos Goianos, ao lado da UPA - valor investido",
+      "quantidade": "R$ 47.961,52"
+    },
+    {
+      "servico": "Obra concluída - Nova Feira dos Goianos - população impactada",
+      "quantidade": "1.334"
+    },
+    {
+      "servico": "Obra concluída - Residencial Paraíso, Conjuntos S, R, Q e N - valor investido",
+      "quantidade": "R$ 100.663,32"
+    },
+    {
+      "servico": "Obra concluída - Residencial Paraíso - população impactada",
+      "quantidade": "2.760"
+    },
+    {
+      "servico": "Obra concluída - Setor Sul, Praça 04 - valor investido",
+      "quantidade": "R$ 144.116,43"
+    },
+    {
+      "servico": "Obra concluída - Setor Sul, Praça 04 - população impactada",
+      "quantidade": "987"
+    },
+    {
+      "servico": "Em execução - Quadra 2, Setor Norte – CAPS Gama - valor investido",
+      "quantidade": "R$ 100.828,62"
+    },
+    {
+      "servico": "Em execução - Quadra 2, Setor Norte – CAPS Gama - população impactada",
+      "quantidade": "3.923"
+    }
+  ],
+  "ressalvas": "O arquivo diz \"no período do evento\" sem informar as datas. Os atendimentos são solicitações registradas no Administração 24 Horas, nos sistemas da CEB-IPES, via aplicativo e na Central de Atendimento. \"População impactada\" das obras não entra no total de atendimentos.",
+  "conta": "atendimentos de manutenção (solicitações registradas)"
+}

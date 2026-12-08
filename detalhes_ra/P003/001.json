@@ -1,0 +1,56 @@
+{
+  "orgao": "001 - SES",
+  "cod_ra": "P003",
+  "file_id": "1y3x5Wx7Sqk5z_WQnLjNd1yQNIpWqsQ3x",
+  "arquivo": "Relatórios de Atendimentos - GDF Na sua porta - SES_DF- Riacho Fundo II.pdf",
+  "leitura": "ok",
+  "periodo": "04/05/2026 a 08/05/2026",
+  "local": null,
+  "atuacao": "Ofertas em saúde da SES/DF (SAIS, SUSAM e SVS): kits de higiene bucal, absorventes, vacinação, consultas, Implanon, saúde mental, vacinação antirrábica.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE - SAIS",
+      "quantidade": "5354"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE - SUSAM",
+      "quantidade": "364"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE - SVS",
+      "quantidade": "747"
+    },
+    {
+      "servico": "Entrega kit higiene bucal - kits entregues",
+      "quantidade": "1864"
+    },
+    {
+      "servico": "Entrega absorventes - unidades entregues",
+      "quantidade": "2140"
+    },
+    {
+      "servico": "Entrega absorventes - pessoas atendidas",
+      "quantidade": "428"
+    },
+    {
+      "servico": "Vacinação - TOTAL DE DOSES",
+      "quantidade": "566"
+    },
+    {
+      "servico": "Implanon - implanons inseridos",
+      "quantidade": "113"
+    },
+    {
+      "servico": "Consulta médica (família e comunidade) - consultas realizadas",
+      "quantidade": "55"
+    },
+    {
+      "servico": "Vacinação antirrábica - TOTAL DE ANIMAIS",
+      "quantidade": "340"
+    }
+  ],
+  "conta": "ofertas em saúde (soma dos totais diários de SAIS, SUSAM e SVS)",
+  "ressalvas": "O relatório não traz um total geral único: traz três quadros, cada um com 'TOTAL DE OFERTAS EM SAÚDE' (SAIS 5354, SUSAM 364, SVS 747; a soma dos três seria 6465). Painel = 6242 corresponde à soma dos totais diários dos três quadros (SAIS 593+1544+195+1487+1312 = 5131; SUSAM 364; SVS 747). A diferença de 223 são três linhas da SAIS lançadas só na coluna de total, sem valor por dia: orientação higiene bucal 147, Unidade de Odontologia Móvel 61 e Bolsa Família 15. O número conta 'ofertas' (itens entregues, doses, atendimentos), não pessoas: inclui 2140 unidades de absorventes e também as 428 pessoas atendidas na mesma entrega; o total da SVS inclui 340 animais vacinados (antirrábica). No quadro da SAIS, o dia 06/05 traz 'TOTAL DE DOSES' 80 sem doses por vacina lançadas nesse dia, e o total de doses da coluna final é 566 (Influenza 401 + COVID adulto 85 = 486)."
+}

@@ -5,11 +5,16 @@
   "arquivo": "Relatório da Ouvidora da RA RIACHO FUNDO I ",
   "leitura": "ok",
   "periodo": "19/10/2026 a 23/10/2026",
-  "local": "Riacho Fundo I - DF (Tenda da Ouvidoria)",
-  "atuacao": "Tenda da Ouvidoria: atendimento e entrevistas com cidadãos, registro de manifestações (reclamações, elogios e solicitações) e orientações.",
+  "local": "Tenda da Ouvidoria - Riacho Fundo I",
+  "atuacao": "Atendimento e entrevistas com cidadãos na Tenda da Ouvidoria e de forma proativa junto à comunidade",
   "total_declarado": 76,
   "total_trecho": "foram formalizadas 76 manifestações, sendo 36 reclamações, 16 elogios e 24 solicitações",
+  "conta": "manifestações formalizadas na Tenda da Ouvidoria",
   "itens": [
+    {
+      "servico": "Manifestações formalizadas",
+      "quantidade": "76"
+    },
     {
       "servico": "Reclamações",
       "quantidade": "36"
@@ -23,29 +28,13 @@
       "quantidade": "16"
     },
     {
-      "servico": "Assunto mais demandado: NA HORA",
-      "quantidade": "31,5%"
+      "servico": "Registros nos dois primeiros dias",
+      "quantidade": "31"
     },
     {
-      "servico": "Assunto mais demandado: SES",
-      "quantidade": "29,3%"
-    },
-    {
-      "servico": "Assunto mais demandado: Polícia Civil",
-      "quantidade": "19,3%"
-    },
-    {
-      "servico": "Assunto mais demandado: GDF na Sua Porta",
-      "quantidade": "11,6%"
-    },
-    {
-      "servico": "Assunto mais demandado: SEDET (Cesta Básica)",
-      "quantidade": "8,3%"
-    },
-    {
-      "servico": "Orientações realizadas (Na Hora, SEPAN, SEDET, CAESB e Neoenergia, Secretaria de Saúde, Defensoria Pública, Polícia Civil, castração de animais)",
-      "quantidade": null
+      "servico": "Média de manifestações por dia (como escrito)",
+      "quantidade": "14,40"
     }
   ],
-  "ressalvas": "Total declarado (76 manifestações) confere com o painel (76) e com a soma 36+24+16. O número é de manifestações de ouvidoria, não de pessoas. Inconsistências internas: o gráfico traz 52,2% / 31,9% / 15,9% e as considerações finais 50% / 30% / 20% (pela contagem seria 47,4% / 31,6% / 21,1%); a média declarada de '14,40 por dia' não corresponde a 76 em 5 dias (15,2). O título interno do PDF é 'ADMINISTRAÇÃO REGIONAL DO RIACHO FUNDO I - RA - RF1-2.pdf'. Os números das orientações (01 a 08) parecem numeração de itens, não quantidades."
+  "ressalvas": "36+16+24 = 76. Os percentuais do próprio relatório não batem entre si nem com essas quantidades: o gráfico traz Reclamação 52,2%, Solicitação 31,9% e Elogio 15,9%; as considerações finais dizem 50%, 30% e 20%. A média escrita é 14,40 por dia para 76 manifestações em 5 dias. O relatório também lista orientações por órgão, sem quantidade associada de forma legível."
 }

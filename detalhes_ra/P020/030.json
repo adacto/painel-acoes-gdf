@@ -1,0 +1,24 @@
+{
+  "orgao": "030 - Juventude",
+  "cod_ra": "P020",
+  "file_id": "1HSOtdV6F2IYkx8O8SEm199jJWX9sVWeT",
+  "arquivo": "GDF_na_Sua_Porta_NucleoBandeirante_Outubro2026.pdf",
+  "leitura": "ok",
+  "periodo": "13 a 17 de Outubro de 2026",
+  "local": "Núcleo Bandeirante — Vila Cauhy",
+  "atuacao": "SEJUVE: orientações aos jovens e informações sobre o ID Jovem, atendimento ao público e Oficina de Culinária.",
+  "total_declarado": 40,
+  "total_trecho": "40 JOVENS ATENDIDOS",
+  "itens": [
+    {
+      "servico": "Oficina de Culinária (sexta, 16/10) - jovens",
+      "quantidade": "17"
+    },
+    {
+      "servico": "Orientações aos jovens e ID Jovem (durante a semana) - jovens",
+      "quantidade": "23"
+    }
+  ],
+  "ressalvas": "Confere com o painel (40) e a soma fecha (17+23=40). O relatório ressalva que a quantidade diária das orientações não foi registrada separadamente (os 23 referem-se à semana toda) e que não há quebra por faixa etária.",
+  "conta": "jovens atendidos (oficina de culinária e orientações ID Jovem)"
+}

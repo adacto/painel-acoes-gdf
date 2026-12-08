@@ -1,0 +1,15 @@
+{
+  "orgao": "008 - NOVACAP",
+  "cod_ra": "P007",
+  "file_id": "1jBsspy0YfA3LqCcMkIT19kjvvgawtYOB",
+  "arquivo": "GDF na sua Porta -PLANALTINA (7).pdf",
+  "leitura": "parcial",
+  "periodo": null,
+  "local": "Diversos endereços de Planaltina (um por ticket)",
+  "atuacao": "Listagem de tickets de poda de árvore e corte (erradicação) em Planaltina, com status de cada solicitação.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": null,
+  "itens": [],
+  "ressalvas": "Arquivo é uma tabela de tickets (colunas TICKET, STATUS, RA, ORIGEM, EMPRESA, SERVIÇO, LOCAL, ENDEREÇO, PONTO REFERÊNCIA, Nº SEI), 'Atualizado em 18/11/2026', sem nenhum total nem contagem declarada e sem data da edição. Status que aparecem: Completo, Solicitado, Em Execução, Nada Atender, Duplicado, Pendente, Não recebido, Encerrado Administração. O texto extraído do PDF vem com linhas embaralhadas, por isso não contei os tickets por status. Painel sem número para este órgão. Algumas linhas trazem nome e telefone de solicitantes (não copiados)."
+}

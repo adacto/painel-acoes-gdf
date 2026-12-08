@@ -1,0 +1,44 @@
+{
+  "orgao": "002 - SEE",
+  "cod_ra": "P019",
+  "file_id": "1B6xfyLoEanYo4p2T90Lxj_aVsEolcI6W",
+  "arquivo": "GDF NA SUA PORTA - ARNIQUEIRA.pdf",
+  "leitura": "ok",
+  "periodo": "28 de setembro a 02 de outubro de 2026",
+  "local": "Arniqueira",
+  "atuacao": "Atendimentos à comunidade: orientações sobre Cartão Uniforme, inscrição para creche, matrículas na rede pública, encaminhamentos e registro de demandas.",
+  "total_declarado": 22,
+  "total_trecho": "Total de atendimentos registrados 22",
+  "itens": [
+    {
+      "servico": "Dúvidas sobre Cartão Uniforme/Cartão Material Escolar",
+      "quantidade": "00"
+    },
+    {
+      "servico": "Dúvidas sobre Contrato Temporário",
+      "quantidade": "02"
+    },
+    {
+      "servico": "Orientações para inscrição em creche",
+      "quantidade": "04"
+    },
+    {
+      "servico": "Orientações sobre Transporte Escolar",
+      "quantidade": "02"
+    },
+    {
+      "servico": "Orientações sobre matrículas na rede pública",
+      "quantidade": "05"
+    },
+    {
+      "servico": "Dúvidas sobre Escola Extinta",
+      "quantidade": "04"
+    },
+    {
+      "servico": "Dúvidas sobre EJA",
+      "quantidade": "05"
+    }
+  ],
+  "ressalvas": "Confere com o painel (22); a soma dos itens fecha (2+4+2+5+4+5=22). Atendimentos coletivos: tabela sem valores ('-').",
+  "conta": "atendimentos diretos registrados pela SEEDF"
+}

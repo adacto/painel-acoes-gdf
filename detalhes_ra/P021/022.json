@@ -6,30 +6,15 @@
   "leitura": "ok",
   "periodo": "19 a 22 de outubro de 2026",
   "local": "Riacho Fundo I",
-  "atuacao": "Atendimento presencial com orientações técnicas, registro de demandas de ouvidoria e ações de conscientização sobre preservação ambiental.",
-  "total_declarado": 76,
-  "total_trecho": "REGISTROS DE OUVIDORIA – 76 manifestações registradas",
+  "atuacao": "Atendimento presencial, orientações técnicas, registro de demandas de ouvidoria e ações de conscientização ambiental",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": null,
   "itens": [
     {
-      "servico": "Manifestações de ouvidoria registradas",
+      "servico": "Registros de Ouvidoria - manifestações registradas",
       "quantidade": "76"
-    },
-    {
-      "servico": "Atendimentos presenciais (orientações sobre serviços ambientais, recepção de solicitações e escuta cidadã)",
-      "quantidade": null
-    },
-    {
-      "servico": "Cartazes informativos (divulgação da Ouvidoria 162, prevenção do parcelamento irregular do solo e fiscalização)",
-      "quantidade": null
-    },
-    {
-      "servico": "Educação ambiental (recarga hídrica, resíduos sólidos, biodiversidade)",
-      "quantidade": null
-    },
-    {
-      "servico": "Orientação sobre licenciamento e fiscalização",
-      "quantidade": null
     }
   ],
-  "ressalvas": "DIVERGE DO PAINEL: o único número do relatório é 76 manifestações de ouvidoria registradas; painel = 200, número que não aparece no arquivo e cuja origem não foi localizada. O relatório não traz quantidade de atendimentos presenciais: a coluna 'Quantidade / Volume' traz só os textos 'Atendimento Direto' e 'Material Institucional'. O 76 é contagem de manifestações de ouvidoria, não total de atendimentos. O período informado é 19 a 22 de outubro de 2026 (4 dias), enquanto a edição foi de 19 a 23/10. Não informa endereço."
+  "ressalvas": "DIVERGÊNCIA: o painel traz 200 e esse número não aparece no arquivo. O único número do relatório é '76 manifestações registradas' (item 4, Registros de Ouvidoria); o relatório não declara total de atendimentos. No quadro 'Balanço de atendimentos', a coluna 'Quantidade / Volume' traz textos ('Atendimento Direto', 'Material Institucional') em vez de números. O período escrito é 19 a 22 de outubro (quatro dias), não 19 a 23. O mesmo número 76 consta, também como manifestações, no relatório da Ouvidoria Geral (órgão 027) desta RA."
 }

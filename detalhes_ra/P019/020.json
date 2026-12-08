@@ -1,0 +1,44 @@
+{
+  "orgao": "020 - Defensoria",
+  "cod_ra": "P019",
+  "file_id": "1m7B6gmG-otHBibI5qoNcCO15HWPiwRcC",
+  "arquivo": "SEI_216403154_Relatorio_124.pdf",
+  "leitura": "ok",
+  "periodo": "28 de setembro a 02 de outubro de 2026, das 9h às 16h",
+  "local": "Av. Brasília ADE Águas Claras Conjunto 2, em frente à Administração de Arniqueira",
+  "atuacao": "Núcleo de Assistência Jurídica Itinerante: atendimento jurídico gratuito com orientação, petições iniciais e encaminhamentos.",
+  "total_declarado": 157,
+  "total_trecho": "Foram realizados 157 (cento e cinquenta e sete) atendimentos no total do evento",
+  "itens": [
+    {
+      "servico": "Atendimentos no dia 28/09",
+      "quantidade": "27"
+    },
+    {
+      "servico": "Atendimentos no dia 29/09",
+      "quantidade": "24"
+    },
+    {
+      "servico": "Atendimentos no dia 30/09",
+      "quantidade": "39"
+    },
+    {
+      "servico": "Atendimentos no dia 01/10",
+      "quantidade": "29"
+    },
+    {
+      "servico": "Atendimentos no dia 02/10",
+      "quantidade": "38"
+    },
+    {
+      "servico": "Petições iniciais elaboradas na área de família",
+      "quantidade": "07"
+    },
+    {
+      "servico": "Encaminhamentos para a SEMED",
+      "quantidade": "02"
+    }
+  ],
+  "ressalvas": "Confere com o painel (157); soma dos dias fecha (27+24+39+29+38=157). O relatório lista nominalmente a equipe de defensores (não copiada).",
+  "conta": "atendimentos jurídicos da Defensoria no total do evento"
+}

@@ -6,9 +6,10 @@
   "leitura": "ok",
   "periodo": "19/10/2026 a 23/10/2026",
   "local": "Riacho Fundo",
-  "atuacao": "Atendimento GEATE: andamento de processos, formalização de doação, aquisição de imóveis/licitação, situação financeira, regularização e informação fundiária.",
+  "atuacao": "Atendimento GEATE: andamento de processos, formalização de doação, aquisição de imóveis/licitação, regularização de imóveis",
   "total_declarado": 23,
-  "total_trecho": "Total: 23 (linha \"Total\" da planilha; Atendimento GEATE: 23)",
+  "total_trecho": "Total,,23",
+  "conta": "atendimentos GEATE",
   "itens": [
     {
       "servico": "Atendimento GEATE",
@@ -43,5 +44,5 @@
       "quantidade": "1 atendimento"
     }
   ],
-  "ressalvas": "As linhas \"Termos e Contratos\", \"Certidões\" e \"Pró-DF\" estão em branco (sem quantidade). O detalhamento da coluna Observações soma 23, igual ao total."
+  "ressalvas": "DIVERGÊNCIA: o relatório declara total de 23 atendimentos e o painel está sem número para este órgão. O detalhamento (2+9+4+2+4+1+1) soma 23. As linhas 'Termos e Contratos', 'Certidões' e 'Pró-DF' estão sem quantidade."
 }

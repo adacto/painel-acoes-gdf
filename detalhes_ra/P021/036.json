@@ -3,12 +3,13 @@
   "cod_ra": "P021",
   "file_id": "1KUJo7GZ5zhpyWKzyTnS3U4i5O0lYo1r5",
   "arquivo": "Relatório Lista de inscritos Riacho Fundo PDF.pdf",
-  "leitura": "falhou: texto do PDF devolvido ilegível (caracteres embaralhados pela codificação da fonte); não foi possível ler cabeçalho, serviço, período nem totais",
+  "leitura": "falhou: texto extraído ilegível (PDF de 2 páginas com fontes codificadas; só símbolos)",
   "periodo": null,
   "local": null,
   "atuacao": null,
   "total_declarado": null,
   "total_trecho": null,
-  "itens": null,
-  "ressalvas": "Leitura ilegível: o conteúdo devolvido tem 2 páginas e aparenta ser uma lista nominal de pessoas com um código numérico por linha, mas o texto não pôde ser lido com segurança, por isso nenhum campo foi preenchido e nenhuma contagem é afirmada. Não foi possível verificar o número do painel (78) neste arquivo; recomenda-se conferência manual do PDF. Contém dados pessoais (não copiados)."
+  "conta": null,
+  "itens": [],
+  "ressalvas": "Não foi possível ler o conteúdo: a extração devolveu apenas símbolos sem sentido nas 2 páginas. Nenhum dado foi registrado e o número do painel (78) não pôde ser conferido."
 }

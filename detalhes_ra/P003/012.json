@@ -1,0 +1,15 @@
+{
+  "orgao": "012 - CEB",
+  "cod_ra": "P003",
+  "file_id": "1e6O15Yd7k9nL3KoBrM-NN6E2hMjz0B57",
+  "arquivo": "Riacho_Fundo_II_Portal_24h.pdf",
+  "leitura": "falhou: PDF sem texto extraível (só imagem); a leitura devolveu apenas 'CEB - Plano de Ação.pdf', '24h' e 'GDF'",
+  "periodo": null,
+  "local": null,
+  "atuacao": null,
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [],
+  "conta": null,
+  "ressalvas": "Conteúdo não lido; precisa de conferência visual do PDF. Painel sem número para o órgão."
+}

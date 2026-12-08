@@ -1,0 +1,56 @@
+{
+  "orgao": "001 - SES",
+  "cod_ra": "P007",
+  "file_id": "1I-vhr8vHeF-KFkuGOFiMYKPQ1aEPH4Fj",
+  "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - PLANALTINA.pdf",
+  "leitura": "ok",
+  "periodo": "15/06/2026 a 19/06/2026 (7ª Edição - Planaltina)",
+  "local": null,
+  "atuacao": "Ofertas em saúde por três subsecretarias (SAIS, SUSAM e SVS): odontologia, consultas, Implanon, vacinação, saúde mental, visitas domiciliares de vigilância.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "ofertas em saúde (SAIS, SUSAM e SVS)",
+  "itens": [
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE - SAIS",
+      "quantidade": "8871"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE - SUSAM",
+      "quantidade": "255"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE - SVS",
+      "quantidade": "13990"
+    },
+    {
+      "servico": "Depósitos inspecionados (visitas domiciliares)",
+      "quantidade": "8672"
+    },
+    {
+      "servico": "Entrega absorventes - unidades entregues",
+      "quantidade": "4.608"
+    },
+    {
+      "servico": "Imóveis inspecionados (visitas domiciliares)",
+      "quantidade": "2472"
+    },
+    {
+      "servico": "Entrega kit higiene bucal - kits entregues",
+      "quantidade": "1.175"
+    },
+    {
+      "servico": "Implanons inseridos",
+      "quantidade": "559"
+    },
+    {
+      "servico": "TOTAL DE DOSES (vacinação)",
+      "quantidade": "343"
+    },
+    {
+      "servico": "TOTAL DE ANIMAIS (vacinação antirrábica)",
+      "quantidade": "36"
+    }
+  ],
+  "ressalvas": "O relatório não traz um total geral único: traz três quadros, cada um com seu 'TOTAL DE OFERTAS EM SAÚDE' (SAIS 8871, SUSAM 255, SVS 13990). A soma desses três subtotais é 23116, e o painel publica 23146 (diferença de 30); não localizei no arquivo o número 23146. Os totais contam 'ofertas' (inclui kits e unidades de absorventes entregues, depósitos e imóveis inspecionados), não pessoas atendidas."
+}

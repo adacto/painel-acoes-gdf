@@ -5,31 +5,20 @@
   "arquivo": "RIACHO FUNDO.pdf",
   "leitura": "parcial",
   "periodo": null,
-  "local": "Região Administrativa: Riacho Fundo",
-  "atuacao": "Relatório operacional (painel) de ações fiscais realizadas, manifestações da ouvidoria e atendimentos ao cidadão.",
+  "local": null,
+  "atuacao": "Painel 'Relatório Operacional' de ações fiscais realizadas e manifestações da ouvidoria na RA Riacho Fundo",
   "total_declarado": null,
   "total_trecho": null,
+  "conta": null,
   "itens": [
     {
-      "servico": "Total de ações realizadas (ações fiscais)",
+      "servico": "Total de ações realizadas",
       "quantidade": "0"
     },
     {
       "servico": "Manifestações da ouvidoria",
       "quantidade": "6"
-    },
-    {
-      "servico": "Atendimentos ao cidadão",
-      "quantidade": "9 e 0 (dois valores junto ao rótulo; associação incerta)"
-    },
-    {
-      "servico": "Ações fiscais por especialidade fiscal (Atividades Econômicas, Resíduos, Obras, Operações)",
-      "quantidade": "valores 4, 9, 1, 0, 0 aparecem soltos; associação com os rótulos incerta"
-    },
-    {
-      "servico": "Tipo de ações fiscais (Vistorias, Autos de Notificação, Autos de Interdição)",
-      "quantidade": "0 (um único valor legível)"
     }
   ],
-  "ressalvas": "Leitura parcial: o PDF é uma tela de painel (dashboard) e o texto extraído separa rótulos e números; só \"TOTAL DE AÇÕES REALIZADAS: 0\" e \"MANIFESTAÇÕES DA OUVIDORIA: 6\" estão inequívocos. Os números 4, 9, 1, 0, 0 aparecem perto dos rótulos de especialidade fiscal e \"9\" e \"0\" perto de \"ATENDIMENTOS AO CIDADÃO\", sem que se possa afirmar a qual rótulo cada um pertence — por isso não preenchi total. Há aparente inconsistência entre total de ações = 0 e valores 9 e 1 por especialidade; conferir no PDF. O arquivo não informa período. Fonte citada: SISAF, informados pela SUTEC/DF-Legal."
+  "ressalvas": "Leitura parcial: o arquivo é a imagem de um painel e o texto extraído separa os números dos rótulos. Só duas quantidades vêm coladas ao rótulo: 'TOTAL DE AÇÕES REALIZADAS: 0' e 'MANIFESTAÇÕES DA OUVIDORIA: 6'. Aparecem ainda os números 9, 1, 0, 0, 0, 0 junto a 'RESIDUOS', 'OBRAS', 'OPERAÇÕES', 'VISTORIAS', 'AUTOS DE NOTIFICAÇÃO', 'AUTOS DE INTERDIÇÃO' e '9' e '0' junto a 'ATENDIMENTOS AO CIDADÃO', sem que se possa afirmar a qual rótulo cada número pertence. Sem datas. Painel sem número para este órgão."
 }

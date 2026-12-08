@@ -6,50 +6,10 @@
   "leitura": "parcial",
   "periodo": null,
   "local": null,
-  "atuacao": "Listagem de tickets de Poda de Árvore e Corte (erradicação), com status, data de abertura, data limite e endereço.",
+  "atuacao": "Listagem de tickets de Poda de Árvore e Corte (erradicação), com status, datas e endereços",
   "total_declarado": null,
   "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Tickets com status \"Em Execução\"",
-      "quantidade": "42 (contagem das linhas legíveis na extração de texto)"
-    },
-    {
-      "servico": "Tickets com status \"Aguardando Vistoria\"",
-      "quantidade": "13 (contagem das linhas legíveis na extração de texto)"
-    },
-    {
-      "servico": "Tickets com status \"Nada Atender\"",
-      "quantidade": "10 (contagem das linhas legíveis na extração de texto)"
-    },
-    {
-      "servico": "Tickets com status \"Duplicado\"",
-      "quantidade": "3 (contagem das linhas legíveis na extração de texto)"
-    },
-    {
-      "servico": "Tickets com status \"Não recebido\"",
-      "quantidade": "3 (contagem das linhas legíveis na extração de texto)"
-    },
-    {
-      "servico": "Tickets com status \"Solicitado\"",
-      "quantidade": "2 (contagem das linhas legíveis na extração de texto)"
-    },
-    {
-      "servico": "Tickets com status \"Em Programação\"",
-      "quantidade": "1 (contagem das linhas legíveis na extração de texto)"
-    },
-    {
-      "servico": "Tickets com status \"Reencaminhado\"",
-      "quantidade": "1 (contagem das linhas legíveis na extração de texto)"
-    },
-    {
-      "servico": "Serviço: Poda de Árvore",
-      "quantidade": null
-    },
-    {
-      "servico": "Serviço: Corte (erradicação)",
-      "quantidade": null
-    }
-  ],
-  "ressalvas": "Leitura parcial: o PDF é uma tabela cujo texto veio embaralhado (colunas misturadas), de modo que a contagem por tipo de serviço não é confiável e a contagem por status (75 tickets identificados) foi feita por mim sobre as linhas legíveis, podendo estar incompleta — convém conferir no PDF. O arquivo não traz total, nem texto descritivo, nem o período da ação; traz apenas \"Atualizado em 18/11/2026\". As datas de abertura dos tickets vão de 02/01/2026 a 17/03/2026, anteriores à edição. Nenhum ticket aparece com status de concluído/executado; os status são os listados em itens. Há ao menos um endereço que cita Paranoá e um que cita Riacho Fundo II."
+  "conta": null,
+  "itens": [],
+  "ressalvas": "Leitura parcial: o texto extraído da tabela veio embaralhado (colunas misturadas), o que impede contar os tickets com segurança. O arquivo é uma listagem ('Atualizado em 18/11/2026') de tickets abertos entre 02/01/2026 e 17/03/2026, portanto antes do período da edição; não traz total nem quantidade executada. Status que aparecem: Em Execução, Solicitado, Não recebido, Aguardando Vistoria, Nada Atender, Duplicado, Reencaminhado, Em Programação. Pelo menos um endereço cita Riacho Fundo II e outro cita Paranoá. Contém endereços residenciais de solicitantes (não copiados). Painel sem número para este órgão."
 }

@@ -1,0 +1,48 @@
+{
+  "orgao": "041 - TERRACAP",
+  "cod_ra": "P020",
+  "file_id": "1OA8ge4i_Xy5-WAWdn89mdB4_jGeRqBct",
+  "arquivo": "Dados - Terracap.xlsx",
+  "leitura": "ok",
+  "periodo": "13/10/2026 a 17/10/2026",
+  "local": "Nucleo Bandeirante",
+  "atuacao": "Atendimento GEATE: andamento de processos, doação, aquisição/licitação, consulta de imóveis, escritura, regularização, Igreja Legal.",
+  "total_declarado": 11,
+  "total_trecho": "Total,,11",
+  "itens": [
+    {
+      "servico": "Atendimento GEATE",
+      "quantidade": "11"
+    },
+    {
+      "servico": "Andamento de processos",
+      "quantidade": "1 atendimento"
+    },
+    {
+      "servico": "Formalização de doação",
+      "quantidade": "3 atendimentos"
+    },
+    {
+      "servico": "Aquisição de imóveis/Licitação",
+      "quantidade": "1 atendimentos"
+    },
+    {
+      "servico": "Consulta de imóveis e lotes",
+      "quantidade": "3 atendimentos"
+    },
+    {
+      "servico": "Escritura/Escrituração",
+      "quantidade": "1 atendimento"
+    },
+    {
+      "servico": "Regularização de imóveis",
+      "quantidade": "1 atendimentos"
+    },
+    {
+      "servico": "Igreja Legal",
+      "quantidade": "1 atendimentos"
+    }
+  ],
+  "ressalvas": "DIVERGE do painel: o relatório declara total de 11 atendimentos e o painel está sem número para este órgão. A soma do detalhamento fecha (1+3+1+3+1+1+1=11). As linhas \"Termos e Contratos\", \"Certidões\" e \"Pró-DF\" estão em branco.",
+  "conta": "atendimentos GEATE (Terracap)"
+}

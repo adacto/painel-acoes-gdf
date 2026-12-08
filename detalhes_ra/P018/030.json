@@ -1,0 +1,40 @@
+{
+  "orgao": "030 - Juventude",
+  "cod_ra": "P018",
+  "file_id": "19erKdkrtgn8HWRMBjFVAucmeBoAOsgjv",
+  "arquivo": "GDF_na_Sua_Porta_Gama_Setembro2026.pdf",
+  "leitura": "ok",
+  "periodo": "21 a 25 de Setembro de 2026",
+  "local": null,
+  "atuacao": "Oficinas (corte feminino, alongamento e mobilidade, dança, confeitaria, barbeiro), atendimento ao público e orientações sobre ID Jovem.",
+  "total_declarado": 119,
+  "total_trecho": "Total geral de 119 cadastros",
+  "itens": [
+    {
+      "servico": "Orientações aos Jovens (21/09) - cadastros",
+      "quantidade": "18"
+    },
+    {
+      "servico": "Corte Feminino (22/09) - cadastros",
+      "quantidade": "22"
+    },
+    {
+      "servico": "Alongamento e Mobilidade (23/09) - cadastros",
+      "quantidade": "13"
+    },
+    {
+      "servico": "Dança e Confeitaria (24/09) - cadastros",
+      "quantidade": "16"
+    },
+    {
+      "servico": "Barbeiro (25/09) - cadastros",
+      "quantidade": "25"
+    },
+    {
+      "servico": "Orientação sobre ID Jovem (ao longo da semana) - cadastros",
+      "quantidade": "25"
+    }
+  ],
+  "ressalvas": "O relatório avisa que os 119 cadastros (94 participantes das oficinas + 25 jovens orientados sobre o ID Jovem) têm \"possível participação em mais de uma atividade\", ou seja, não são necessariamente 119 pessoas distintas.",
+  "conta": "cadastros em oficinas e orientações sobre id jovem"
+}

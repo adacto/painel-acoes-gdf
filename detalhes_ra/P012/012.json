@@ -1,0 +1,42 @@
+{
+ "orgao": "012 - CEB",
+ "cod_ra": "P012",
+ "file_id": [
+  "1AeXZmdfjQBGQz79ElBHqkYzBejDsfy3k",
+  "1gEYVjv440kuyhFPzjcMSSQrH8TV5_a_w"
+ ],
+ "arquivo": [
+  "GDF_NaSuaPorta_Sobradinho_Atualizacao.pdf",
+  "GDF_NaSuaPorta_Sobradinho_Atualizacao.pdf"
+ ],
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Dados de manutenção de iluminação pública (solicitações registradas no período do evento) e dados de obras concluídas",
+ "total_declarado": 49,
+ "total_trecho": "Atendimentos: 49",
+ "itens": [
+  {
+   "servico": "Atendimentos (solicitações de manutenção registradas no período do evento)",
+   "quantidade": "49"
+  },
+  {
+   "servico": "Obra concluída – Rua 19, Lago Oeste: valor investido / população impactada",
+   "quantidade": "R$ 78.409,38 / 1.083"
+  },
+  {
+   "servico": "Obra concluída – Quadra 02, entre Conjuntos C e D: valor investido / população impactada",
+   "quantidade": "R$ 211.819,94 / 2.420"
+  },
+  {
+   "servico": "Obra concluída – Quadra de Esportes, QD 15 - Vale das Acácias: valor investido / população impactada",
+   "quantidade": "R$ 68.091,25 / 1.741"
+  },
+  {
+   "servico": "Obra concluída – Ruas Buriti, Sobradinho II: valor investido / população impactada",
+   "quantidade": "R$ 11.573,59 / 3.933"
+  }
+ ],
+ "ressalvas": "Confere com o painel (49). Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata; não contar duas vezes). O cabeçalho diz '12ª Edição · Sobradinho I e II': o número 49 é único para as duas regiões, sem separação. Segundo o próprio relatório, os atendimentos são solicitações registradas no Sistema Administração 24 Horas, nos sistemas da CEB-IPES, no aplicativo e na Central de Atendimento 'no período do evento' (o período não é informado em datas), não atendimentos presenciais. 'População impactada' das obras não é público atendido. Das obras, só 'Ruas Buriti' traz a região (Sobradinho II) no nome.",
+ "conta": "solicitações de manutenção registradas no período do evento"
+}

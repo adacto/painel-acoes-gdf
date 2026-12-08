@@ -1,0 +1,15 @@
+{
+  "orgao": "008 - NOVACAP",
+  "cod_ra": "P020",
+  "file_id": "16skEbdOyuHOHMGxCNg-NSiyLpYBGb8V0",
+  "arquivo": "GDF na sua Porta -NÚCLEO BANDEIRANTE.pdf",
+  "leitura": "parcial",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Lista de solicitações (tickets) de Poda de Árvore e Corte (erradicação) atribuídas à NOVACAP, com endereço e status.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [],
+  "ressalvas": "Leitura parcial: o PDF é uma tabela (ticket, status, início, órgão executor, local, endereço, nº SEI, serviço, ponto de referência) cujo texto veio com as colunas embaralhadas; não foi possível contar as linhas com segurança e o arquivo não traz total nem quantidade executada. Status que aparecem: Solicitado (maioria), Em Execução, Completo, Duplicado, Não recebido, Nada Atender. Datas de início em branco (\"/ /\") e nº SEI zerado. Consta \"Atualizado em 18/11/2026\". Não há período da edição no arquivo. Algumas linhas trazem endereços fora do Núcleo Bandeirante (Guará/SOF Sul, Park Way, Setor de Habitações Individuais Sul/aeroporto). Sem número no painel.",
+  "conta": null
+}

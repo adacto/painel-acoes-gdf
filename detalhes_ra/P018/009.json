@@ -1,0 +1,24 @@
+{
+  "orgao": "009 - SEMOB",
+  "cod_ra": "P018",
+  "file_id": "1ZnkusC1Ernzh7KHhLgL0wg6FpMp_yRTD",
+  "arquivo": "Relatório Semana 18",
+  "leitura": "ok",
+  "periodo": "21/09/2026 a 25/09/2026",
+  "local": "Região Administrativa do Gama",
+  "atuacao": "Atendimentos de demandas relativas à ouvidoria e aos Cartões (BRB).",
+  "total_declarado": 7,
+  "total_trecho": "Foram realizados um total de 7 atendimentos",
+  "itens": [
+    {
+      "servico": "Demanda relativa à ouvidoria",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Demandas relativas aos Cartões (BRB)",
+      "quantidade": "6"
+    }
+  ],
+  "ressalvas": "O arquivo traz lista nominal das 7 pessoas atendidas (nomes e protocolo de ouvidoria), não reproduzida aqui.",
+  "conta": "atendimentos de ouvidoria e cartões (BRB)"
+}

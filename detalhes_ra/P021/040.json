@@ -5,31 +5,36 @@
   "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - Riacho Fundo I.pdf",
   "leitura": "ok",
   "periodo": "19 a 23 de Outubro de 2026",
-  "local": "Região Administrativa do Riacho Fundo I - AC 03, Lote 06, Estacionamento ao lado do Conselho Tutelar do Riacho Fundo I",
-  "atuacao": "Carreta da Regularização: esclarecimento de dúvidas sobre regularização fundiária, orientações ao público e consultas de processos.",
+  "local": "AC 03, Lote 06, Riacho Fundo I, estacionamento ao lado do Conselho Tutelar",
+  "atuacao": "Carreta da Regularização: esclarecimentos sobre regularização fundiária, orientações ao público e consultas de processos",
   "total_declarado": 197,
   "total_trecho": "totalizando 197 atendimentos nesse período",
+  "conta": "atendimentos na Carreta da Regularização",
   "itens": [
     {
-      "servico": "Atendimentos no dia 19 de outubro de 2026",
+      "servico": "Atendimentos no dia 19 de outubro",
       "quantidade": "39"
     },
     {
-      "servico": "Atendimentos no dia 20 de outubro de 2026",
+      "servico": "Atendimentos no dia 20 de outubro",
       "quantidade": "26"
     },
     {
-      "servico": "Atendimentos no dia 21 de outubro de 2026",
+      "servico": "Atendimentos no dia 21 de outubro",
       "quantidade": "40"
     },
     {
-      "servico": "Atendimentos no dia 22 de outubro de 2026",
+      "servico": "Atendimentos no dia 22 de outubro",
       "quantidade": "31"
     },
     {
-      "servico": "Atendimentos no dia 23 de outubro de 2026",
+      "servico": "Atendimentos no dia 23 de outubro",
       "quantidade": "61"
+    },
+    {
+      "servico": "Atendimentos no período",
+      "quantidade": "197"
     }
   ],
-  "ressalvas": "Total declarado (197) confere com o painel (197) e com a soma dos cinco dias. O relatório afirma que todos os atendimentos se referem exclusivamente a dúvidas sobre regularização fundiária."
+  "ressalvas": "39+26+40+31+61 = 197. O relatório ressalva que todos os atendimentos se referem exclusivamente a dúvidas sobre regularização fundiária."
 }

@@ -6,22 +6,10 @@
   "leitura": "ok",
   "periodo": null,
   "local": null,
-  "atuacao": "Ação conjunta com DETRAN e PMDF sobre solicitações de veículos abandonados em logradouros públicos: notificação e recolhimento ao depósito.",
+  "atuacao": "Providências, em ação conjunta com DETRAN e PMDF, sobre veículos abandonados em logradouros públicos",
   "total_declarado": null,
   "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Providências quanto a solicitações de veículos abandonados em logradouros públicos (ação conjunta com DETRAN e PMDF)",
-      "quantidade": null
-    },
-    {
-      "servico": "Retirada voluntária de veículos pelos proprietários após notificação (\"parte dos proprietários\")",
-      "quantidade": null
-    },
-    {
-      "servico": "Veículos recolhidos ao depósito competente",
-      "quantidade": null
-    }
-  ],
-  "ressalvas": "Arquivo sem número algum: não informa quantidade de veículos, de notificações nem de endereços, e não traz datas. Diz apenas que as ações foram executadas nos endereços constantes do Plano de ações da região. O cabeçalho traz \"REGIÃO ADMINISTRATIVA DE RIACHO FUNDO R\" (grafia como está no arquivo)."
+  "conta": null,
+  "itens": [],
+  "ressalvas": "Arquivo sem número algum e sem datas: não informa quantos veículos foram notificados, retirados ou recolhidos. Painel sem número para este órgão."
 }

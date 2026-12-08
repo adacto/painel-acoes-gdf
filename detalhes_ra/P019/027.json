@@ -1,0 +1,40 @@
+{
+  "orgao": "027 - Ouvidoria Geral",
+  "cod_ra": "P019",
+  "file_id": "19hYvRNCeYRD5-Nn8S313g5h4mg-5IaDA",
+  "arquivo": "Relatório do ouvidor da RA Arniqueira ",
+  "leitura": "ok",
+  "periodo": "28/09/2026 a 02/10/2026",
+  "local": "Arniqueira - DF (Tenda da Ouvidoria)",
+  "atuacao": "Manifestações formalizadas na Tenda da Ouvidoria (reclamações, elogios, sugestão) e orientações aos cidadãos.",
+  "total_declarado": 14,
+  "total_trecho": "foram formalizadas 14 manifestações, sendo 11 reclamações, 02 elogios e 01 sugestão",
+  "itens": [
+    {
+      "servico": "Reclamações",
+      "quantidade": "11"
+    },
+    {
+      "servico": "Elogios",
+      "quantidade": "02"
+    },
+    {
+      "servico": "Sugestão",
+      "quantidade": "01"
+    },
+    {
+      "servico": "Assunto mais demandado – saúde e atendimento médico (ocorrências)",
+      "quantidade": "4"
+    },
+    {
+      "servico": "Feiras e comércio/ocupação de área pública (ocorrências)",
+      "quantidade": "3"
+    },
+    {
+      "servico": "Média de manifestações por dia",
+      "quantidade": "2,8"
+    }
+  ],
+  "ressalvas": "Confere com o painel (14); soma fecha (11+2+1=14). O cabeçalho interno do PDF traz o título 'Relatório do ouvidor pós evento Santa Maria 08 a 12-09.pdf' (resto de modelo de outra RA), mas o conteúdo cita Arniqueira, 19ª edição e 28/09 a 02/10/2026. A seção 'Orientações realizadas' traz numeração de 01 a 08 que parece ser a ordem dos tópicos, não quantidade (não registrada em itens).",
+  "conta": "manifestações de ouvidoria formalizadas no evento"
+}

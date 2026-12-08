@@ -4,36 +4,37 @@
   "file_id": "1UWJz4dj01ETRfCFFL3ZG2cb-GAzpPYi1",
   "arquivo": "pintura_meio_fio.xlsx",
   "leitura": "ok",
-  "periodo": "19/10/2026 a 23/10/2026 (datas de análise dos lançamentos)",
+  "periodo": "10/19/2026 a 10/23/2026 (datas das linhas, como estão na planilha)",
   "local": null,
-  "atuacao": "Frisagem e Pintura de Meio-fio, circuito 32001, com total de KM executado por dia.",
+  "atuacao": "Frisagem e Pintura de Meio-fio, em km executados por dia (circuito 32001)",
   "total_declarado": null,
   "total_trecho": null,
+  "conta": null,
   "itens": [
     {
-      "servico": "Frisagem e Pintura de Meio-fio — total de KM executado",
-      "quantidade": "34,90 km (soma dos lançamentos diários)"
+      "servico": "Frisagem e Pintura de Meio-fio - 10/19/2026 (km)",
+      "quantidade": "9.07"
     },
     {
-      "servico": "Frisagem e Pintura de Meio-fio — 19/10/2026",
-      "quantidade": "9,07 km"
+      "servico": "Frisagem e Pintura de Meio-fio - 10/20/2026 (km)",
+      "quantidade": "8.96"
     },
     {
-      "servico": "Frisagem e Pintura de Meio-fio — 20/10/2026",
-      "quantidade": "8,96 km"
+      "servico": "Frisagem e Pintura de Meio-fio - 10/21/2026 (km)",
+      "quantidade": "9.3"
     },
     {
-      "servico": "Frisagem e Pintura de Meio-fio — 21/10/2026",
-      "quantidade": "9,3 km"
+      "servico": "Frisagem e Pintura de Meio-fio - 10/22/2026 (km)",
+      "quantidade": "4.12"
     },
     {
-      "servico": "Frisagem e Pintura de Meio-fio — 22/10/2026",
-      "quantidade": "4,12 km"
+      "servico": "Frisagem e Pintura de Meio-fio - 10/23/2026 (km)",
+      "quantidade": "3.45"
     },
     {
-      "servico": "Frisagem e Pintura de Meio-fio — 23/10/2026",
-      "quantidade": "3,45 km"
+      "servico": "Total de KM executado",
+      "quantidade": "34.9 (soma dos lançamentos diários)"
     }
   ],
-  "ressalvas": "É um arquivo de um único serviço da SLU (pintura de meio-fio); não representa o conjunto das entregas do órgão. A linha \"Total de KM executado\" da planilha está com erro de fórmula (#REF!), então o total de 34,90 km foi somado por mim a partir dos cinco lançamentos diários. A planilha não cita a Região Administrativa nem endereços, apenas o código do circuito (32001). Não se trata de atendimento a pessoas."
+  "ressalvas": "A célula 'Total de KM executado' da planilha está com erro (#REF!); o total 34.9 km foi obtido somando os cinco lançamentos diários. A planilha não cita a Região Administrativa nem o programa: identifica apenas o 'Código do Circuito' 32001. São quilômetros de serviço, não atendimentos. Painel sem número para este órgão."
 }

@@ -4,40 +4,12 @@
   "file_id": "15rNs87z_Lacy8XTFq2uasEwMgdGVnULe",
   "arquivo": "RELATÓRIO - GDF NA SUA PORTA RIACHO FUNDO-DF.pdf",
   "leitura": "ok",
-  "periodo": "19/10/2026 à 23/10/2026",
-  "local": "RIACHO FUNDO I (horário: 9h às 16h)",
-  "atuacao": "Estande do Sistema Ambiental do DF com atendimento ambiental, educação ambiental, distribuição de sementes e coleta de resíduos eletroeletrônicos.",
+  "periodo": "19/10/2026 à 23/10/2026, 9h às 16h",
+  "local": "RIACHO FUNDO I",
+  "atuacao": "Estande do Sistema Ambiental: atendimento ambiental, educação ambiental, distribuição de sementes e materiais, coleta de resíduos eletroeletrônicos, SISDIA",
   "total_declarado": null,
   "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Pessoas atendidas",
-      "quantidade": "Centenas"
-    },
-    {
-      "servico": "Sementes de espécies nativas do Cerrado distribuídas",
-      "quantidade": null
-    },
-    {
-      "servico": "Resíduos eletroeletrônicos e têxteis coletados",
-      "quantidade": null
-    },
-    {
-      "servico": "Atividades educativas",
-      "quantidade": null
-    },
-    {
-      "servico": "Demandas registradas no SISDIA",
-      "quantidade": null
-    },
-    {
-      "servico": "Materiais distribuídos (materiais educativos)",
-      "quantidade": null
-    },
-    {
-      "servico": "Registros fotográficos",
-      "quantidade": null
-    }
-  ],
-  "ressalvas": "Arquivo sem número algum: a seção de indicadores lista os itens sem quantidade; a única indicação de volume é \"Centenas de Pessoas atendidas\" / \"centenas de atendimentos técnicos\". Parte do texto está no futuro ou como previsão (\"foram previstas ações\", \"Resultados esperados\"). O relatório cobre também instituições vinculadas (SLU, IBRAM, JBB, Zoológico, ADASA, CAESB), sem separar o que coube a cada uma. As considerações finais mencionam distribuição de mudas, que não consta da lista de indicadores."
+  "conta": null,
+  "itens": [],
+  "ressalvas": "Arquivo sem número algum de atendimento: os indicadores aparecem sem quantidade ('Centenas de Pessoas atendidas', sementes distribuídas, resíduos coletados, demandas no SISDIA, todos sem número). O texto fala em ações 'previstas' e 'resultados esperados'. Painel sem número para este órgão."
 }

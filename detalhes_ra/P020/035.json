@@ -1,0 +1,40 @@
+{
+  "orgao": "035 - SETUR (Turismo)",
+  "cod_ra": "P020",
+  "file_id": "1aJoG7VlL6Du0esObXINpRowN3ZtT20zi",
+  "arquivo": "GDF BATE-NUCLEO BANDEIRANTE.xlsx",
+  "leitura": "ok",
+  "periodo": "9/19/2026 a 9/23/2026 (datas como constam na planilha)",
+  "local": "NUCLEO BANDEIRANTE",
+  "atuacao": "Atendimento de carteiras de artesãos e manualistas, com atendimentos por data.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Atendimentos - 9/19/2026",
+      "quantidade": "16"
+    },
+    {
+      "servico": "Atendimentos - 9/20/2026",
+      "quantidade": "13"
+    },
+    {
+      "servico": "Atendimentos - 9/21/2026",
+      "quantidade": "14"
+    },
+    {
+      "servico": "Atendimentos - 9/22/2026",
+      "quantidade": "9"
+    },
+    {
+      "servico": "Atendimentos - 9/23/2026",
+      "quantidade": "6"
+    },
+    {
+      "servico": "Atendimentos no período",
+      "quantidade": "58 (soma dos lançamentos diários)"
+    }
+  ],
+  "ressalvas": "A planilha não traz linha de total; o painel (58) corresponde à soma dos cinco lançamentos diários (16+13+14+9+6). ATENÇÃO: as datas da planilha são 19 a 23/09/2026 (lidas como 9/19 a 9/23/2026), que não coincidem com a edição do Núcleo Bandeirante (13 a 17/10/2026). O cabeçalho diz \"PROGRAMA GDF BATE À SUA PORTA\".",
+  "conta": "atendimentos de carteiras de artesãos e manualistas"
+}

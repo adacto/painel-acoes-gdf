@@ -1,0 +1,40 @@
+{
+  "orgao": "005 - SEDET",
+  "cod_ra": "P007",
+  "file_id": "1bVwqCZ-slUBXCdvHe01huwVlm79rJKXh",
+  "arquivo": "RelatÃ³rio Programa GDF na Sua Porta Planaltina.docx.pdf",
+  "leitura": "ok",
+  "periodo": "15 a 19 de junho de 2026",
+  "local": "Estacionamento de Funções Múltiplas, ao lado da Administração Regional de Planaltina, Avenida Uberdan Cardoso, Setor Administrativo",
+  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: intermediação de emprego, Cesta do Trabalhador, CTPS Digital, orientações.",
+  "total_declarado": 190,
+  "total_trecho": "foram realizados 190 atendimentos",
+  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
+  "itens": [
+    {
+      "servico": "Cestas do Trabalhador entregues",
+      "quantidade": "61"
+    },
+    {
+      "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
+      "quantidade": "117"
+    },
+    {
+      "servico": "Cartas de encaminhamento para oportunidades de trabalho",
+      "quantidade": "09"
+    },
+    {
+      "servico": "Orientação e emissão da Carteira de Trabalho Digital (CTPS Digital)",
+      "quantidade": "01"
+    },
+    {
+      "servico": "Orientação jurídica",
+      "quantidade": "01"
+    },
+    {
+      "servico": "Orientação contábil",
+      "quantidade": "01"
+    }
+  ],
+  "ressalvas": "Confere com o painel (190); a soma dos itens fecha (61+117+9+1+1+1=190). Título do arquivo vem do Drive com acentuação corrompida ('RelatÃ³rio')."
+}

@@ -1,0 +1,56 @@
+{
+ "orgao": "001 - SES",
+ "cod_ra": "P012",
+ "file_id": "1LAn7OLASneyXj799bkMHq5mjRuf_j9Kj",
+ "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Sobradinho.pdf",
+ "leitura": "ok",
+ "periodo": "10/08/2026 a 14/08/2026",
+ "local": null,
+ "atuacao": "Ofertas em saúde em três quadros: odontologia, Implanon, absorventes e vacinação; saúde mental (SUSAM); vigilância (DIVAL, DIVISA, DISAT).",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "1º quadro (CATES, COASIS/COAPS, vacinação) – total de ofertas em saúde",
+   "quantidade": "27563"
+  },
+  {
+   "servico": "2º quadro (SUSAM) – total de ofertas em saúde",
+   "quantidade": "151"
+  },
+  {
+   "servico": "3º quadro (DIVAL, DIVEP, DIVISA, Ouvidorias, DISAT) – total de ofertas em saúde",
+   "quantidade": "3062"
+  },
+  {
+   "servico": "Absorventes – unidades entregues",
+   "quantidade": "21.664"
+  },
+  {
+   "servico": "Absorventes – pessoas atendidas",
+   "quantidade": "741"
+  },
+  {
+   "servico": "Kits de higiene bucal entregues",
+   "quantidade": "1.927"
+  },
+  {
+   "servico": "Implanons inseridos",
+   "quantidade": "414"
+  },
+  {
+   "servico": "Vacinação – total de doses",
+   "quantidade": "340"
+  },
+  {
+   "servico": "Visitas domiciliares – imóveis inspecionados",
+   "quantidade": "1318"
+  },
+  {
+   "servico": "Visitas domiciliares – depósitos inspecionados",
+   "quantidade": "1418"
+  }
+ ],
+ "ressalvas": "O relatório não traz total geral único: traz três quadros, cada um com sua linha 'TOTAL DE OFERTAS EM SAÚDE' (27563, 151 e 3062). Painel = 30776 corresponde à soma desses três totais (soma feita fora do relatório). São 'ofertas em saúde', não pessoas: incluem 21.664 unidades de absorventes (para 741 pessoas atendidas), kits de higiene bucal (1.927) junto com pessoas orientadas (1.927), triagens para Implanon (440) junto com Implanons inseridos (414), doses de vacina e, na vigilância, imóveis e depósitos inspecionados. Visitas domiciliares só têm lançamentos em 10, 11 e 12/08. Várias linhas zeradas (consultas, testes rápidos, drone, práticas integrativas exceto Ioga = 29). O cabeçalho diz apenas 'SOBRADINHO'; o arquivo não separa Sobradinho de Sobradinho II. Local não informado.",
+ "conta": "ofertas em saúde (soma dos três quadros)"
+}

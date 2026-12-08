@@ -1,0 +1,32 @@
+{
+  "orgao": "003 - SSP",
+  "cod_ra": "P007",
+  "file_id": "1tWLPMbes9Ggcc8k8wMAZoRPqgturiIzm",
+  "arquivo": "relatorio GDF NA SUA PORTA - PLANALTINA.pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "10 pontos em Planaltina (endereços listados no relatório)",
+  "atuacao": "Resolução de demandas de veículos abandonados em logradouros públicos: retirada de veículos e carcaças.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Veículos e carcaças de veículos retirados (ao todo)",
+      "quantidade": "28"
+    },
+    {
+      "servico": "Retirados voluntariamente por seus proprietários",
+      "quantidade": "27"
+    },
+    {
+      "servico": "Veículo autuado e levado ao depósito",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Pontos (endereços) onde as ações foram executadas",
+      "quantidade": "10"
+    }
+  ],
+  "ressalvas": "Relatório não traz total de atendimentos/pessoas; traz 'Ao todo foram retirados 28 veículos e carcaças de veículos'. Painel sem número para este órgão. O arquivo não informa datas. A soma das quantidades por ponto (5+1+6+10+1+1+1+1+1+1) dá 28. O arquivo traz endereços residenciais (não copiados)."
+}

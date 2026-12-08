@@ -1,0 +1,20 @@
+{
+  "orgao": "003 - SSP",
+  "cod_ra": "P003",
+  "file_id": "1tRwviQedv6_3dqsxUAq1bsfEYDI6TDjP",
+  "arquivo": "GDF NA SUA PORTA - Riacho Fundo II.pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Providências sobre solicitações de veículos abandonados (carcaças) em logradouros públicos, em articulação com o Detran.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Veículos no local - Ponto 1 (QN 33 conj. 02)",
+      "quantidade": "dois"
+    }
+  ],
+  "conta": null,
+  "ressalvas": "Relatório sem total de atendimentos e sem data; painel sem número para o órgão. Lista quatro endereços (Ponto 1 a Ponto 4); no Ponto 3 informa que não foi encontrado veículo abandonado. Não informa quantos veículos foram retirados pelos proprietários nem quantos foram recolhidos ao depósito."
+}

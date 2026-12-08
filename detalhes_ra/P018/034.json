@@ -1,0 +1,44 @@
+{
+  "orgao": "034 - Atendimento a Comunidade",
+  "cod_ra": "P018",
+  "file_id": "1qu6aiQboO89MslQ2ZDzJLpjXfIQIPi9k",
+  "arquivo": "GDF NA SUA PORTA - GAMA - SEAC",
+  "leitura": "ok",
+  "periodo": "21/09/2026 a 25/09/2026",
+  "local": null,
+  "atuacao": "Projeto Atendimento em Movimento: demandas e CPF por dia.",
+  "total_declarado": 195,
+  "total_trecho": "TOTAL 195 97",
+  "itens": [
+    {
+      "servico": "Demandas - total",
+      "quantidade": "195"
+    },
+    {
+      "servico": "CPF - total",
+      "quantidade": "97"
+    },
+    {
+      "servico": "Demandas 21/09/2026",
+      "quantidade": "24"
+    },
+    {
+      "servico": "Demandas 22/09/2026",
+      "quantidade": "38"
+    },
+    {
+      "servico": "Demandas 23/09/2026",
+      "quantidade": "32"
+    },
+    {
+      "servico": "Demandas 24/09/2026",
+      "quantidade": "43"
+    },
+    {
+      "servico": "Demandas 25/09/2026",
+      "quantidade": "58"
+    }
+  ],
+  "ressalvas": "O relatório traz dois totais: 195 demandas e 97 na coluna \"CPF\" (o arquivo não explica a coluna). O painel = 195 corresponde ao total de demandas, não à coluna CPF.",
+  "conta": "demandas do projeto atendimento em movimento"
+}

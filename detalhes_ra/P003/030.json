@@ -1,0 +1,52 @@
+{
+  "orgao": "030 - Juventude",
+  "cod_ra": "P003",
+  "file_id": "1c61nmQtnRbVdVx0PydS54rrp0ZMxtek4",
+  "arquivo": "Relatorio_SEJUVE_RiachoFundoII_GDFnaSuaPorta.pdf",
+  "leitura": "ok",
+  "periodo": "04 a 08 de Maio de 2026",
+  "local": null,
+  "atuacao": "Oficinas para jovens (Barbeiro, IA, Confeitaria, Maquiagem, DJ, Fitdance), informações sobre o ID Jovem e distribuição do Estatuto da Juventude.",
+  "total_declarado": 152,
+  "total_trecho": "152 jovens atendidos · 5 dias · 10 sessões · 6 modalidades de oficinas",
+  "itens": [
+    {
+      "servico": "Jovens atendidos (total)",
+      "quantidade": "152"
+    },
+    {
+      "servico": "Oficina de Barbeiro",
+      "quantidade": "52"
+    },
+    {
+      "servico": "Inteligência Artificial (IA)",
+      "quantidade": "40"
+    },
+    {
+      "servico": "Oficina de Confeitaria",
+      "quantidade": "18"
+    },
+    {
+      "servico": "Oficina de Maquiagem",
+      "quantidade": "18"
+    },
+    {
+      "servico": "Oficina de DJ",
+      "quantidade": "12"
+    },
+    {
+      "servico": "Fitdance",
+      "quantidade": "12"
+    },
+    {
+      "servico": "Sessões realizadas",
+      "quantidade": "10"
+    },
+    {
+      "servico": "Dias de atividades",
+      "quantidade": "5"
+    }
+  ],
+  "conta": "jovens atendidos nas oficinas (jovens inscritos por sessão)",
+  "ressalvas": "Total declarado (152) confere com o painel, com a soma por dia (38+28+32+30+24) e com a soma por oficina. O total é a soma dos 'jovens inscritos' em 10 sessões; o relatório não diz se um mesmo jovem participou de mais de uma sessão. Pintura de rosto e distribuição de pipoca são citadas sem quantidade."
+}

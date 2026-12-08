@@ -1,0 +1,40 @@
+{
+  "orgao": "010 - DETRAN",
+  "cod_ra": "P020",
+  "file_id": "1WMqWFR-hVmeXmBsCn4q47CWzw5t_yJOk",
+  "arquivo": "Planilha GDF NA SUA PORTA - 20ª EDIÇÃO - NÚCLEO BANDEIRANTE - 2026 - EDUCAÇÃO DE TRÂNSITO .xlsx",
+  "leitura": "ok",
+  "periodo": "13/10 a 17/10 (terça a sábado)",
+  "local": null,
+  "atuacao": "Planilha de educação de trânsito com o público atendido por dia.",
+  "total_declarado": 602,
+  "total_trecho": "Público Atendido,172,120,100,120,90,602",
+  "itens": [
+    {
+      "servico": "Público Atendido - Terça 13/10",
+      "quantidade": "172"
+    },
+    {
+      "servico": "Público Atendido - Quarta 14/10",
+      "quantidade": "120"
+    },
+    {
+      "servico": "Público Atendido - Quinta 15/10",
+      "quantidade": "100"
+    },
+    {
+      "servico": "Público Atendido - Sexta 16/10",
+      "quantidade": "120"
+    },
+    {
+      "servico": "Público Atendido - Sábado 17/10",
+      "quantidade": "90"
+    },
+    {
+      "servico": "Público Atendido - TOTAL",
+      "quantidade": "602"
+    }
+  ],
+  "ressalvas": "Confere com o painel (602) e a soma diária fecha. A planilha só traz uma linha (\"Público Atendido\"), sem descrever a atividade; \"educação de trânsito\" consta apenas no título do arquivo. O ano (2026) aparece só no título.",
+  "conta": "público atendido (educação de trânsito)"
+}

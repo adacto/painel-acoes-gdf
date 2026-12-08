@@ -1,0 +1,40 @@
+{
+  "orgao": "014 - SEPAN",
+  "cod_ra": "P003",
+  "file_id": "10RmWJaXBvcr7LTKoNmn_x0AnUKWvZK63",
+  "arquivo": "Programa GDF Na Sua Porta – Riacho Fundo II_DF (1).pdf",
+  "leitura": "ok",
+  "periodo": "Nos dias 4 e 8 de maio de 2026",
+  "local": null,
+  "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
+  "total_declarado": 555,
+  "total_trecho": "foram distribuídas ao público 555 vagas de castração",
+  "itens": [
+    {
+      "servico": "Vagas de castração distribuídas (total)",
+      "quantidade": "555"
+    },
+    {
+      "servico": "Dia 04/05/2026 - vagas",
+      "quantidade": "86"
+    },
+    {
+      "servico": "Dia 05/05/2026 - vagas",
+      "quantidade": "136"
+    },
+    {
+      "servico": "Dia 06/05/2026 - vagas",
+      "quantidade": "120"
+    },
+    {
+      "servico": "Dia 07/05/2026 - vagas",
+      "quantidade": "96"
+    },
+    {
+      "servico": "Dia 08/05/2026 - vagas",
+      "quantidade": "118"
+    }
+  ],
+  "conta": "vagas de castração distribuídas",
+  "ressalvas": "Total declarado (555) confere com o painel. Porém a soma das vagas por dia escritas no relatório (86+136+120+96+118) dá 556: no dia 05/05 o relatório diz 136 vagas, mas o detalhamento desse dia (18 cachorros, 56 cadelas, 47 gatas e 14 gatos) soma 135; com 135, o total fecha em 555. O texto diz 'nos dias 4 e 8 de maio', mas detalha os cinco dias de 04 a 08/05. O número conta vagas distribuídas, não castrações realizadas."
+}

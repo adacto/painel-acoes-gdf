@@ -4,11 +4,12 @@
   "file_id": "1eY2GMSQe0N4gZzvC4gHo-ctJMuDECvXm",
   "arquivo": "Planilha GDF NA SUA PORTA - 21ª EDIÇÃO - RIACHO FUNDO I - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx",
   "leitura": "ok",
-  "periodo": "Segunda 19/10 a Sexta 23/10",
+  "periodo": "19/10 a 23/10 (Segunda a Sexta)",
   "local": null,
-  "atuacao": "Planilha registra apenas 'Público Atendido' por dia no evento GDF na sua Porta - edição Riacho Fundo I.",
+  "atuacao": "Planilha de público atendido por dia no evento GDF na Sua Porta - edição Riacho Fundo I",
   "total_declarado": 1215,
-  "total_trecho": "TOTAL Público Atendido ... 1215",
+  "total_trecho": "Público Atendido,330,255,240,180,210,1215",
+  "conta": "público atendido",
   "itens": [
     {
       "servico": "Público atendido - Segunda 19/10",
@@ -29,7 +30,11 @@
     {
       "servico": "Público atendido - Sexta 23/10",
       "quantidade": "210"
+    },
+    {
+      "servico": "Público atendido - TOTAL",
+      "quantidade": "1215"
     }
   ],
-  "ressalvas": "A planilha só traz o público atendido por dia; não descreve quais serviços foram prestados nem o local ('Educação de Trânsito' consta apenas no título do arquivo). O ano não aparece no conteúdo, só no título. Soma dos dias fecha com o total (1215)."
+  "ressalvas": "A planilha traz uma única linha ('Público Atendido'), sem descrever o serviço; a expressão 'Educação de Trânsito' consta apenas no título do arquivo. O ano não aparece nas células (só no título)."
 }

@@ -1,0 +1,56 @@
+{
+  "orgao": "021 - Na Hora",
+  "cod_ra": "P018",
+  "file_id": "1aDFL2FMeMPxuH35ev3xbRrN7pk8-zxip",
+  "arquivo": "PLANILHA DE ATENDIMENTO - GAMA 21 A 25.09.2026.pdf",
+  "leitura": "ok",
+  "periodo": "21 a 25 de setembro 2026",
+  "local": null,
+  "atuacao": "Planilha de atendimentos por dia e por órgão/serviço na unidade do Na Hora.",
+  "total_declarado": 1668,
+  "total_trecho": "TOTAL ORGÃO ... 1668",
+  "itens": [
+    {
+      "servico": "PCDF",
+      "quantidade": "519"
+    },
+    {
+      "servico": "DPDF",
+      "quantidade": "374"
+    },
+    {
+      "servico": "SEDES",
+      "quantidade": "287"
+    },
+    {
+      "servico": "CODHAB",
+      "quantidade": "190"
+    },
+    {
+      "servico": "NEOENERGIA",
+      "quantidade": "101"
+    },
+    {
+      "servico": "CAESB",
+      "quantidade": "57"
+    },
+    {
+      "servico": "AUTOATENDIMENTO",
+      "quantidade": "43"
+    },
+    {
+      "servico": "SEEC",
+      "quantidade": "39"
+    },
+    {
+      "servico": "DETRAN",
+      "quantidade": "37"
+    },
+    {
+      "servico": "BIOMETRIA",
+      "quantidade": "13"
+    }
+  ],
+  "ressalvas": "Itens são os totais por órgão da linha \"TOTAL ORGÃO\"; a planilha traz ainda DF LEGAL 4, DER 0, PROCURADORIA DO DF 3 e JUCIS 0. O total inclui atendimentos de outros órgãos (PCDF, DPDF, SEDES, CODHAB, Neoenergia, CAESB, DETRAN etc.) feitos na estrutura do Na Hora, que podem também constar nos relatórios próprios desses órgãos; o arquivo não esclarece.",
+  "conta": "atendimentos na unidade do na hora, por órgão"
+}

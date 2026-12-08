@@ -5,10 +5,11 @@
   "arquivo": "SEI_218133185_Relatorio_128.pdf",
   "leitura": "ok",
   "periodo": "19 de outubro de 2026 a 23 de outubro, das 9h às 17h",
-  "local": "AC 03, Lote 06, Riacho Fundo I, estacionamento ao lado do Conselho Tutelar (próximo à Administração Regional)",
-  "atuacao": "Núcleo de Assistência Jurídica Itinerante: atendimento jurídico gratuito com orientação e encaminhamentos, em unidade móvel.",
+  "local": "AC 03, Lote 06, Riacho Fundo I, estacionamento ao lado do Conselho Tutelar",
+  "atuacao": "Núcleo de Assistência Jurídica Itinerante: atendimento jurídico gratuito com orientação aos moradores",
   "total_declarado": 232,
   "total_trecho": "Foram realizados 232 (duzentos e trinta e dois) atendimentos no total do evento",
+  "conta": "atendimentos jurídicos da unidade itinerante da Defensoria",
   "itens": [
     {
       "servico": "Atendimentos no dia 19/10",
@@ -31,17 +32,17 @@
       "quantidade": "41"
     },
     {
+      "servico": "Atendimentos no total do evento",
+      "quantidade": "232"
+    },
+    {
       "servico": "Petição inicial elaborada na área de família",
       "quantidade": "01"
     },
     {
       "servico": "Encaminhamento para a SEMED",
       "quantidade": "01"
-    },
-    {
-      "servico": "Orientações sobre CRCJud, ação de alimentos, guarda, consulta processual e encaminhamentos",
-      "quantidade": null
     }
   ],
-  "ressalvas": "Confere com o painel (232) e a soma dos dias fecha (54+41+55+41+41=232). Relatório SEI nº 128/2026 - DPDF/NAJITI, datado de 26/10/2026. Traz relação nominal da equipe de atendimento (10 defensores; não copiada); não há dados de cidadãos."
+  "ressalvas": "A soma dos dias (54+41+55+41+41) é 232. O relatório traz relação nominal de 10 defensores públicos (nomes não copiados), um deles registrado como ausente."
 }

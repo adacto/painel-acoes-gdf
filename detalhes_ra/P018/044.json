@@ -1,0 +1,24 @@
+{
+  "orgao": "044 - Família",
+  "cod_ra": "P018",
+  "file_id": "1rl2z2QTl2PRm47MbXYqJ8KhTt5ybQBbR",
+  "arquivo": "RELATÓRIO GAMA.pdf",
+  "leitura": "ok",
+  "periodo": "21 a 25 de Setembro de 2026",
+  "local": "Região Administrativa do Gama",
+  "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público.",
+  "total_declarado": 23,
+  "total_trecho": "Atendimentos realizados: 23",
+  "itens": [
+    {
+      "servico": "Atendimentos realizados",
+      "quantidade": "23"
+    },
+    {
+      "servico": "Orientação educacional realizada",
+      "quantidade": "23"
+    }
+  ],
+  "ressalvas": "O relatório traz \"Atendimentos realizados: 23\" e \"Orientação educacional realizada: 23\"; não esclarece se são os mesmos 23.",
+  "conta": "atendimentos realizados"
+}

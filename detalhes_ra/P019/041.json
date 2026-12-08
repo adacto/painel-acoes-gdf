@@ -1,0 +1,32 @@
+{
+  "orgao": "041 - TERRACAP",
+  "cod_ra": "P019",
+  "file_id": "1kox2u5dxvwWTaMcqBaK85IF4VoR6wH2A",
+  "arquivo": "Dados - Terracap.xlsx",
+  "leitura": "ok",
+  "periodo": "28/09/2026 a 02/10/2026",
+  "local": "Arniqueira",
+  "atuacao": "Atendimento GEATE: informações fundiárias e URBs de Arniqueira, demandas da CODHAB e boletos, com orientação e encaminhamento.",
+  "total_declarado": 47,
+  "total_trecho": "Total ... 47",
+  "itens": [
+    {
+      "servico": "Atendimento GEATE",
+      "quantidade": "47"
+    },
+    {
+      "servico": "Informações fundiárias e URBs de Arniqueira",
+      "quantidade": "aproximadamente 38"
+    },
+    {
+      "servico": "Demandas da CODHAB",
+      "quantidade": "cerca de 6"
+    },
+    {
+      "servico": "Demandas relacionadas a boletos",
+      "quantidade": "3"
+    }
+  ],
+  "ressalvas": "DIVERGE do painel: o relatório declara total de 47 atendimentos e o painel está sem número para este órgão. A decomposição é aproximada ('aproximadamente 38', 'cerca de 6'), mas soma 47 (38+6+3). Linhas 'Termos e Contratos', 'Certidões' e 'Pró-DF' estão em branco.",
+  "conta": null
+}

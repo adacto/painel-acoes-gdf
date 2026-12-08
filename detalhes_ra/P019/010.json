@@ -1,0 +1,36 @@
+{
+  "orgao": "010 - DETRAN",
+  "cod_ra": "P019",
+  "file_id": "1kHPBLeTUiNsC1QmGZPxOp4MMQHDONiYA",
+  "arquivo": "Planilha GDF NA SUA PORTA - 19ª EDIÇÃO - ARNIQUEIRA - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx",
+  "leitura": "ok",
+  "periodo": "28/09 a 02/10 (segunda a sexta)",
+  "local": null,
+  "atuacao": "Educação de trânsito: público atendido por dia no evento.",
+  "total_declarado": 445,
+  "total_trecho": "TOTAL Público Atendido ... 445",
+  "itens": [
+    {
+      "servico": "Público atendido – Segunda 28/09",
+      "quantidade": "100"
+    },
+    {
+      "servico": "Público atendido – Terça 29/09",
+      "quantidade": "90"
+    },
+    {
+      "servico": "Público atendido – Quarta 30/09",
+      "quantidade": "80"
+    },
+    {
+      "servico": "Público atendido – Quinta 01/10",
+      "quantidade": "65"
+    },
+    {
+      "servico": "Público atendido – Sexta 02/10",
+      "quantidade": "110"
+    }
+  ],
+  "ressalvas": "Confere com o painel (445); soma dos dias fecha (100+90+80+65+110=445). A planilha só traz a linha 'Público Atendido'; 'educação de trânsito' consta apenas no título do arquivo. Local não informado.",
+  "conta": "público atendido (planilha de educação de trânsito)"
+}

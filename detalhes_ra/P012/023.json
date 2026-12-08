@@ -1,0 +1,40 @@
+{
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P012",
+ "file_id": "1sX0HoI8DwLZ8-rXHpdq91I2KWl5PNH14fIeFv8l5_Lw",
+ "arquivo": "relatorio_atendimentos_neoenergia_separado",
+ "leitura": "ok",
+ "periodo": "ago-26",
+ "local": null,
+ "atuacao": "Atendimentos comerciais, orientação sobre TSEE e troca de lâmpadas",
+ "total_declarado": 123,
+ "total_trecho": "TOTAL DE ATENDIMENTOS / AÇÕES | 123",
+ "itens": [
+  {
+   "servico": "Atendimentos Comerciais",
+   "quantidade": "119"
+  },
+  {
+   "servico": "Orientados TSEE",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Clientes Atendidos em Troca de Lâmpadas",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Cadastrados TSEE",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Lâmpadas Trocadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Podas de Árvores",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "Confere com o painel (123) e a soma das linhas fecha (3+0+1+0+119+0 = 123). O período é só 'ago-26', sem dias. A aba lida chama-se 'Sobradinho' (o arquivo é 'separado'); não há dado identificado como Sobradinho II no conteúdo devolvido. Consta 1 cliente atendido em troca de lâmpadas e 0 lâmpadas trocadas. Para referência, a planilha do posto Na Hora (outro órgão) traz 113 na coluna NEOENERGIA.",
+ "conta": "atendimentos e ações (quase todos atendimentos comerciais)"
+}

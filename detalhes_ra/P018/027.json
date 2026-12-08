@@ -1,0 +1,56 @@
+{
+  "orgao": "027 - Ouvidoria Geral",
+  "cod_ra": "P018",
+  "file_id": "12Lo5-eHpLMPHsjqhYBNEXeFntwG6ur6I",
+  "arquivo": "Relatorio do Ouvidor da RA Gama/ Ponte Alta",
+  "leitura": "ok",
+  "periodo": "21 a 25 de setembro de 2026",
+  "local": null,
+  "atuacao": "Manifestações de Ouvidoria formalizadas no evento e orientações sem protocolo prestadas pelas equipes.",
+  "total_declarado": 32,
+  "total_trecho": "foram formalizadas 32 manifestações de Ouvidoria",
+  "itens": [
+    {
+      "servico": "Reclamações",
+      "quantidade": "22 registros - 68,8%"
+    },
+    {
+      "servico": "Elogios",
+      "quantidade": "5 registros - 15,6%"
+    },
+    {
+      "servico": "Solicitações / Sugestão",
+      "quantidade": "5 registros - 15,6%"
+    },
+    {
+      "servico": "Assunto: DF Legal / Fiscalização",
+      "quantidade": "11 ocorrência(s)"
+    },
+    {
+      "servico": "Assunto: Saúde",
+      "quantidade": "7 ocorrência(s)"
+    },
+    {
+      "servico": "Assunto: sem assunto informado",
+      "quantidade": "5 ocorrência(s)"
+    },
+    {
+      "servico": "Orientações sem protocolo OUV - Administração 24 Horas",
+      "quantidade": "32"
+    },
+    {
+      "servico": "Orientações sem protocolo OUV - Na Hora (SEJUS)",
+      "quantidade": "17"
+    },
+    {
+      "servico": "Orientações sem protocolo OUV - Saúde (SES-DF)",
+      "quantidade": "16"
+    },
+    {
+      "servico": "Orientações sem protocolo OUV - Benefícios / assistência social (SEDES / CRAS)",
+      "quantidade": "12"
+    }
+  ],
+  "ressalvas": "O total declarado (32 manifestações de Ouvidoria) é diferente do painel (33); o número 33 não aparece no arquivo. Total por dia no relatório: 4 | 6 | 3 | 14 | 5 (= 32). O relatório traz, à parte, orientações sem protocolo OUV por órgão (32, 17, 16, 11, 09, 09, 12, 07, 06, 03, 01 e 04), sem total declarado para elas; os 32 atendimentos do Administração 24 Horas são contados como orientações, não como manifestações. O título do arquivo cita \"Gama/ Ponte Alta\".",
+  "conta": "manifestações de ouvidoria formalizadas"
+}

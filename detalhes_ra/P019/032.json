@@ -1,0 +1,28 @@
+{
+  "orgao": "032 - Ciências e Tecnologia",
+  "cod_ra": "P019",
+  "file_id": "11mQh5oa96DJhqrZxZhO3MwmgNbhdroTU",
+  "arquivo": "GDF Arniqueira.xlsx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "GDF Arniqueira (coluna 'Local de atendimento')",
+  "atuacao": "Planilha com lista nominal por trilha: Inteligência Artificial, Audiovisual e Informática.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Aba Inteligência Artificial – linhas (pessoas listadas)",
+      "quantidade": "78 (contagem das linhas da aba)"
+    },
+    {
+      "servico": "Aba Audiovisual – linhas (pessoas listadas)",
+      "quantidade": "78 (contagem das linhas da aba)"
+    },
+    {
+      "servico": "Aba Informática – linhas (pessoas listadas)",
+      "quantidade": "78 (contagem das linhas da aba)"
+    }
+  ],
+  "ressalvas": "O arquivo não declara total nem período. É uma lista nominal com nome e CPF (dados pessoais NÃO copiados) em três abas. Contagem das linhas: 78 em cada aba, e as três abas trazem as mesmas 78 pessoas. Painel = 234 corresponde a 78 x 3, ou seja, conta inscrições por trilha e não pessoas distintas (78). O arquivo não diz se são inscrições, matrículas ou atendimentos, nem a data.",
+  "conta": "linhas da lista nominal nas três trilhas (78 pessoas x 3)"
+}

@@ -1,0 +1,24 @@
+{
+  "orgao": "038 - Deficiência",
+  "cod_ra": "P020",
+  "file_id": "1P45hIdpAdbjCu2XD79mxAmaKBhY-gx0C",
+  "arquivo": "Relatório de Atividade da Região Administrativa do Núcleo Bandeirante Vila Cauhy.pdf",
+  "leitura": "ok",
+  "periodo": "13 a 16 de outubro de 2026 e 17 de outubro de 2026, de 9h às 16h",
+  "local": "região administrativa do Núcleo Bandeirante/ Vila Cauhy",
+  "atuacao": "Cadastro da Pessoa com Deficiência (CADPCD), consulta de cadastros e orientações de benefícios do INSS (BPC).",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Realização do Cadastro da Pessoa com Deficiência e consulta ao status do processo do CADPCD",
+      "quantidade": "1 atendimentos"
+    },
+    {
+      "servico": "Entrada e orientações de benefícios do INSS - Benefício de Prestação Continuada (BPC)",
+      "quantidade": "1 atendimentos"
+    }
+  ],
+  "ressalvas": "O relatório não declara total; o painel (2) corresponde à soma dos dois itens (1+1).",
+  "conta": "atendimentos de cadastro CADPCD e orientação de BPC"
+}

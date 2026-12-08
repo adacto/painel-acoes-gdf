@@ -4,18 +4,23 @@
   "file_id": "1xwllcQGmG3X7JMXfRnvQhyL2aoONmF3g",
   "arquivo": "Riacho I out UNIDADE MÓVEL SMDF.docx",
   "leitura": "ok",
-  "periodo": "19 a 23/10/2026",
-  "local": "Estacionamento da Administração, Riacho Fundo I",
-  "atuacao": "Unidade Móvel SMDF/SUBATPP prestou informação sobre ferramentas de proteção às mulheres e entregou folders informativos.",
+  "periodo": "19 a 23/10/2026, 9h até 15 horas",
+  "local": "RIACHO FUNDO I - ESTACIONAMENTO DA ADMINISTRAÇÃO",
+  "atuacao": "Unidade Móvel SMDF/SUBATPP: informação sobre ferramentas de proteção às mulheres e entrega de folders informativos",
   "total_declarado": 407,
   "total_trecho": "Nossa unidade abordou (407)",
+  "conta": null,
   "itens": [
     {
-      "servico": "Pessoas abordadas diretamente (ouvindo e explicando sobre a secretaria)",
+      "servico": "Pessoas abordadas pela unidade",
+      "quantidade": "407"
+    },
+    {
+      "servico": "Abordagens diretas (ouvindo e explicando sobre a secretaria)",
       "quantidade": "160"
     },
     {
-      "servico": "Pessoas abordadas de forma indireta (apenas entregando o material)",
+      "servico": "Abordagens de forma indireta (apenas entregando o material)",
       "quantidade": "247"
     },
     {
@@ -33,7 +38,11 @@
     {
       "servico": "Outubro Rosa",
       "quantidade": "109 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Público presente estimado nos cinco dias ('Acreditamos que')",
+      "quantidade": "2500mil"
     }
   ],
-  "ressalvas": "DIVERGE DO PAINEL: relatório declara 407 abordagens (160 diretas + 247 indiretas; a linha de totais diários de material 95+82+80+80+70 também soma 407); painel = 977, número que não aparece no arquivo e cuja origem não foi localizada. O arquivo traz ainda estimativa do público do evento inteiro ('2500mil', grafia do original), que não é atendimento do órgão. O arquivo diz 'Dia da Semana: terça a sábado' para 19 a 23/10/2026. Traz lista nominal de 5 servidores (não copiada)."
+  "ressalvas": "DIVERGÊNCIA: o relatório declara 407 abordagens (160 diretas + 247 indiretas) e o painel traz 977; o número 977 não aparece no arquivo e não foi possível localizar sua origem. Os totais diários de material entregue (95, 82, 80, 80, 70) somam 407. O público geral do evento é uma estimativa ('Acreditamos que'), escrita como '2500mil'. O relatório diz 'Dia da Semana: terça a sábado' para as datas 19 a 23/10/2026. Traz lista nominal de 5 servidores (nomes não copiados)."
 }

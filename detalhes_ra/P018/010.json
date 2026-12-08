@@ -1,0 +1,36 @@
+{
+  "orgao": "010 - DETRAN",
+  "cod_ra": "P018",
+  "file_id": "1hRE5OASFtzYkX9g5rF_HcKjrpJ9nT2Z-",
+  "arquivo": "Planilha GDF NA SUA PORTA - 18ª EDIÇÃO - GAMA - 2026 - EDUCAÇÃO DE TRÂNSITO .xlsx",
+  "leitura": "ok",
+  "periodo": "21/09 a 25/09",
+  "local": null,
+  "atuacao": "Educação de trânsito: público atendido por dia no evento.",
+  "total_declarado": 846,
+  "total_trecho": "TOTAL Público Atendido ... 846",
+  "itens": [
+    {
+      "servico": "Público atendido - Segunda 21/09",
+      "quantidade": "160"
+    },
+    {
+      "servico": "Público atendido - Terça 22/09",
+      "quantidade": "150"
+    },
+    {
+      "servico": "Público atendido - Quarta 23/09",
+      "quantidade": "180"
+    },
+    {
+      "servico": "Público atendido - Quinta 24/09",
+      "quantidade": "186"
+    },
+    {
+      "servico": "Público atendido - Sexta 25/09",
+      "quantidade": "170"
+    }
+  ],
+  "ressalvas": "A planilha não descreve a atividade; \"educação de trânsito\" consta apenas no título do arquivo. O ano não aparece no conteúdo, só no título.",
+  "conta": "público atendido"
+}

@@ -1,0 +1,56 @@
+{
+  "orgao": "004 - SEDES",
+  "cod_ra": "P007",
+  "file_id": "1SQgyP_u1T1CMsnvfWMRiOd1xwVkMOz0vdLKzcwRodbs",
+  "arquivo": "Planilha sem título",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "Território: planaltina",
+  "atuacao": "Atendimento a famílias: orientação, abertura/atualização de prontuário, solicitações Prato Cheio, consultas ao Cadastro Único/PBF, agendamentos.",
+  "total_declarado": 378,
+  "total_trecho": "Total de Famílias atendidas | 94 | 60 | 88 | 66 | 70 | 378",
+  "conta": "famílias atendidas",
+  "itens": [
+    {
+      "servico": "Total de Famílias atendidas",
+      "quantidade": "378"
+    },
+    {
+      "servico": "Orientação",
+      "quantidade": "347"
+    },
+    {
+      "servico": "Apresentação dos Serviços",
+      "quantidade": "255"
+    },
+    {
+      "servico": "Abertura/atualização de Prontuário",
+      "quantidade": "243"
+    },
+    {
+      "servico": "Solicitações Prato Cheio",
+      "quantidade": "216"
+    },
+    {
+      "servico": "Consulta situação cadastral ou do PBF",
+      "quantidade": "128"
+    },
+    {
+      "servico": "Agendamento de atendimento",
+      "quantidade": "124"
+    },
+    {
+      "servico": "Consulta situação do benefício PBF (SIBEC)",
+      "quantidade": "42"
+    },
+    {
+      "servico": "Entrega da Carteira do Idoso",
+      "quantidade": "6"
+    },
+    {
+      "servico": "Cestas emergenciais",
+      "quantidade": "1"
+    }
+  ],
+  "ressalvas": "Confere com o painel (378 = Total de Famílias atendidas). O campo 'Data:' da planilha está em branco (colunas só 'Segunda' a 'Sexta'); a planilha não cita a edição. A linha 'Total de pessoas atendidas' está vazia (total 0). Outras linhas com número não listadas em itens: Concessão de provimentos diversos 5; Emissão de declaração de inscrição no Cadastro Único/NIS 6."
+}

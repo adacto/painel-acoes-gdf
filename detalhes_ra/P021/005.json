@@ -6,16 +6,17 @@
   "leitura": "ok",
   "periodo": "19/10 a 23/10/2026, das 9h às 17h",
   "local": "AC 03, Lote 06, estacionamento ao lado do Conselho Tutelar, próximo à Administração Regional do Riacho Fundo I",
-  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: intermediação de emprego, Cesta do Trabalhador, CTPS Digital, orientações.",
+  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante",
   "total_declarado": 874,
   "total_trecho": "foram realizados 874 atendimentos",
+  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
   "itens": [
     {
       "servico": "Cestas do Trabalhador entregues",
       "quantidade": "178"
     },
     {
-      "servico": "Solicitações indeferidas (requerentes já recebendo benefícios incompatíveis)",
+      "servico": "Solicitações indeferidas (Cesta do Trabalhador)",
       "quantidade": "327"
     },
     {
@@ -31,17 +32,13 @@
       "quantidade": "06"
     },
     {
-      "servico": "Orientação e emissão de Carteira de Trabalho Digital (CTPS Digital)",
+      "servico": "Orientação e emissão de CTPS Digital",
       "quantidade": "01"
     },
     {
       "servico": "Orientação sobre o Programa Prospera",
       "quantidade": "01"
-    },
-    {
-      "servico": "Atendimentos de Seguro-Desemprego e orientações jurídicas",
-      "quantidade": "Não houve registro"
     }
   ],
-  "ressalvas": "Confere com o painel (874) e a soma dos itens fecha (178+327+314+47+6+1+1=874). O total de 874 atendimentos inclui 327 solicitações indeferidas de Cesta do Trabalhador. Título do arquivo vem do Drive com acentuação corrompida ('RelatÃ³rio')."
+  "ressalvas": "A soma dos itens listados (178+327+01+314+47+01+06) é 874, igual ao total declarado; o total inclui 327 solicitações indeferidas. O relatório registra que não houve atendimentos de Seguro-Desemprego nem orientações jurídicas."
 }
