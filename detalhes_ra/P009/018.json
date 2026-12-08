@@ -1,0 +1,20 @@
+{
+  "orgao": "018 - SLU",
+  "cod_ra": "P009",
+  "file_id": "1Psy7qvXQyhZdbeMtQjEsKTJrKu_yyEDX",
+  "arquivo": "coleta_convenvional.xlsx",
+  "leitura": "ok",
+  "periodo": "30/06/2026 a 03/07/2026",
+  "local": null,
+  "atuacao": "Coleta convencional: lista de circuitos de coleta com endereços e frequência, e coleta total do período",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Coleta total do período (30/06/2026 a 03/07/2026)",
+      "quantidade": "331,06 Toneladas"
+    }
+  ],
+  "ressalvas": "O relatório não traz total de atendimentos; o único número de resultado é a coleta total em toneladas. A planilha lista 15 códigos de circuito (contagem feita na extração) com endereços e frequência (diário, segunda/quarta/sexta ou terça/quinta/sábado); a região não é nomeada no arquivo, só os bairros. Período vai até 03/07. Painel sem número.",
+  "conta": null
+}

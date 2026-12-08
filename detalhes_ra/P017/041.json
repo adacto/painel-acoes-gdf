@@ -1,0 +1,36 @@
+{
+  "orgao": "041 - TERRACAP",
+  "cod_ra": "P017",
+  "file_id": "1smTXBxny3MfawNs0BVLmzRZ8YyMsAsGj-GoMXQqCNJw",
+  "arquivo": "Dados - Terracap",
+  "leitura": "ok",
+  "periodo": "14/09 a 18/09",
+  "local": "Brazlândia",
+  "atuacao": "Atendimento GEATE: formalização de doação, informações fundiárias, participação em licitação e outros assuntos.",
+  "total_declarado": 33,
+  "total_trecho": "Total 33",
+  "itens": [
+    {
+      "servico": "Atendimento GEATE",
+      "quantidade": "33"
+    },
+    {
+      "servico": "Formalização de doação e localização da CODHAB",
+      "quantidade": "14 atendimentos"
+    },
+    {
+      "servico": "Informações fundiárias",
+      "quantidade": "04 atendimentos e 01 de área rural"
+    },
+    {
+      "servico": "Participar de Licitação",
+      "quantidade": "02 atendimentos"
+    },
+    {
+      "servico": "Outros assuntos",
+      "quantidade": "10 atendimento"
+    }
+  ],
+  "ressalvas": "DIVERGE do painel: o relatório declara total de 33 atendimentos e o painel está sem número para este órgão. O detalhamento na coluna de observações soma 31 (14+4+1+2+10), 2 a menos que o total de 33. As linhas 'Termos e Contratos', 'Certidões' e 'Pró-DF' estão em branco. O arquivo não escreve o ano.",
+  "conta": "atendimentos GEATE (Terracap)"
+}

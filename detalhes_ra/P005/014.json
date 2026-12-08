@@ -1,0 +1,28 @@
+{
+  "orgao": "014 - SEPAN",
+  "cod_ra": "P005",
+  "file_id": "1whrCXoPEb1bjL0jsJfHZkmnQQewwlzvg",
+  "arquivo": "Programa GDF Na Sua Porta – 26 de Setembro_DF.pdf",
+  "leitura": "ok",
+  "periodo": "25 a 29 de maio de 2026",
+  "local": null,
+  "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
+  "conta": "vagas de castração distribuídas ao público",
+  "total_declarado": 444,
+  "total_trecho": "foram distribuídas ao público 444 vagas de castração",
+  "itens": [
+    {
+      "servico": "Vidas que Salvam Pets: Paranoá - vagas",
+      "quantidade": "53"
+    },
+    {
+      "servico": "Dr. Juzo: Samambaia - vagas",
+      "quantidade": "229"
+    },
+    {
+      "servico": "Coração Peludinho: Gama - vagas",
+      "quantidade": "162"
+    }
+  ],
+  "ressalvas": "Confere com o painel (444) e a soma por clínica fecha (53+229+162=444). O número conta vagas distribuídas, não castrações realizadas. ATENÇÃO: no detalhamento da clínica do Gama os números por espécie não fecham com as 162 vagas declaradas (32 cachorros + 81 cadelas + 69 gatas + 30 gatos = 212); nas outras duas clínicas o detalhamento fecha (Paranoá 5+31+10+7=53; Samambaia 76+86+37+30=229). As clínicas ficam em outras RAs (Paranoá, Samambaia, Gama)."
+}

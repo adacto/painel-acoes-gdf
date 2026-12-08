@@ -1,0 +1,20 @@
+{
+  "orgao": "038 - Deficiência",
+  "cod_ra": "P011",
+  "file_id": "1zu9AcszjgHnF3jWNbNiBUtaRuIJyvrbA",
+  "arquivo": "Relatório de Atividade da Região Administrativa da Estrutural.pdf",
+  "leitura": "ok",
+  "periodo": "27 a 31 de julho de 2026, de 9h às 16h",
+  "local": "região administrativa da Estrutural",
+  "atuacao": "Realização do Cadastro da Pessoa com Deficiência e consulta ao status do processo do CADPCD.",
+  "total_declarado": 4,
+  "total_trecho": "(4 atendimentos)",
+  "conta": "atendimentos de cadastro da pessoa com deficiência e consulta ao CADPCD",
+  "itens": [
+    {
+      "servico": "Realização do Cadastro da Pessoa com Deficiência e consulta ao status do processo do CADPCD",
+      "quantidade": "4 atendimentos"
+    }
+  ],
+  "ressalvas": "Confere com o painel (4). O relatório traz um único item de atendimento, sem separar cadastros de consultas. Endereço não informado."
+}

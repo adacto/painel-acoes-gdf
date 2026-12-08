@@ -1,0 +1,36 @@
+{
+  "orgao": "002 - SEE",
+  "cod_ra": "P017",
+  "file_id": "1MbDNBMOWDBKgME5fird1h8Abr12-I_AH",
+  "arquivo": "GDF NA SUA PORTA - BRAZLÂNDIA.pdf",
+  "leitura": "ok",
+  "periodo": "14 a 18 de Setembro de 2026",
+  "local": "Brazlândia",
+  "atuacao": "Orientações sobre Cartão Uniforme, Cartão Material Escolar, inscrição em creche e matrículas na rede pública de ensino.",
+  "total_declarado": 55,
+  "total_trecho": "Total de atendimentos registrados 55",
+  "itens": [
+    {
+      "servico": "Dúvidas sobre Cartão Uniforme",
+      "quantidade": "10"
+    },
+    {
+      "servico": "Dúvidas sobre Cartão Material Escolar",
+      "quantidade": "15"
+    },
+    {
+      "servico": "Orientações para inscrição em creche",
+      "quantidade": "20"
+    },
+    {
+      "servico": "Inscrição em creche",
+      "quantidade": "0"
+    },
+    {
+      "servico": "Orientações sobre matrículas na rede pública",
+      "quantidade": "10"
+    }
+  ],
+  "ressalvas": "Confere com o painel (55) e a soma dos itens fecha (10+15+20+0+10=55). Quadro de atendimentos coletivos vem sem número ('-'). Inscrição em creche = 0 (houve só orientações).",
+  "conta": "atendimentos diretos registrados pela SEEDF"
+}

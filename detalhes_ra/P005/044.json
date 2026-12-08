@@ -1,0 +1,28 @@
+{
+  "orgao": "044 - Família",
+  "cod_ra": "P005",
+  "file_id": "154PKlykYyDyzDIdtcDgneqXCdRTQKMD1",
+  "arquivo": "RELATÓRIO 26 DE SETEMBRO.pdf",
+  "leitura": "ok",
+  "periodo": "25 a 29 de maio de 2026",
+  "local": "26 de Setembro/DF vinculada a Região Administrativa de Vicente Pires",
+  "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria.",
+  "conta": "atendimentos realizados pela Secretaria da Família (número aproximado)",
+  "total_declarado": 23,
+  "total_trecho": "Atendimentos realizados: aproximadamente 23",
+  "itens": [
+    {
+      "servico": "Atendimentos realizados",
+      "quantidade": "aproximadamente 23"
+    },
+    {
+      "servico": "Encaminhamentos de material educacional realizados",
+      "quantidade": "14"
+    },
+    {
+      "servico": "Ouvidoria Coletada",
+      "quantidade": "01"
+    }
+  ],
+  "ressalvas": "Confere com o painel (23), mas o número é APROXIMADO no relatório ('aproximadamente 23'). O próprio relatório registra que o alcance foi 'inferior ao estimado' e que houve redução da procura nos dois últimos dias."
+}

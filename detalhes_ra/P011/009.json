@@ -1,0 +1,28 @@
+{
+  "orgao": "009 - SEMOB",
+  "cod_ra": "P011",
+  "file_id": "140QUrNrWOEAGfT9Xr9dfAURjLz4PhfOU",
+  "arquivo": "Relatório - Semana 11",
+  "leitura": "ok",
+  "periodo": "27/07/2026 a 31/07/2026",
+  "local": "Região Administrativa da Estrutural",
+  "atuacao": "Atendimentos de demandas relativas à ouvidoria, aos Cartões (BRB) e aos motoristas de aplicativo.",
+  "total_declarado": 6,
+  "total_trecho": "Foram realizados um total de 6 atendimentos",
+  "conta": "atendimentos (ouvidoria, cartões BRB e motorista de aplicativo)",
+  "itens": [
+    {
+      "servico": "Demandas relativas à ouvidoria",
+      "quantidade": "3"
+    },
+    {
+      "servico": "Demandas relativas aos Cartões (BRB)",
+      "quantidade": "2"
+    },
+    {
+      "servico": "Demanda relativa aos motoristas de aplicativo",
+      "quantidade": "1"
+    }
+  ],
+  "ressalvas": "Confere com o painel (6) e com a soma dos itens (3+2+1); a tabela repete 'TOTAL DE ATENDIMENTOS : 06'. O arquivo contém lista nominal de cidadãos (nomes e protocolos de ouvidoria), não copiados aqui: 3 registros de ouvidoria (situação 'REGISTRADA'), 2 de cartão (PCD e Mobilidade, 'INFORMAÇÃO') e 1 de motorista de aplicativo (emissão de QR code). O título é 'Relatório de Ação de Zeladoria', embora o conteúdo seja de atendimentos. Endereço não informado."
+}

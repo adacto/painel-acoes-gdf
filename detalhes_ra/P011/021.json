@@ -1,0 +1,80 @@
+{
+  "orgao": "021 - Na Hora",
+  "cod_ra": "P011",
+  "file_id": "1KH7Weoz8Qf2oT38dcPEGWM6rhtxuSKaT",
+  "arquivo": "PLANILHA DE ATENDIMENTO - ESTRUTURAL 27 A 31 DE JULHO.pdf",
+  "leitura": "ok",
+  "periodo": "27 de julho a 31 de julho de 2026",
+  "local": null,
+  "atuacao": "Planilha de atendimento do posto, por dia, com autoatendimento e mais 14 colunas de órgãos/serviços.",
+  "total_declarado": 2287,
+  "total_trecho": "TOTAL ORGÃO ... 2287 (coluna TOTAL)",
+  "conta": "atendimentos no posto, somadas as colunas de todos os órgãos",
+  "itens": [
+    {
+      "servico": "AUTOATENDIMENTO",
+      "quantidade": "10"
+    },
+    {
+      "servico": "DETRAN",
+      "quantidade": "50"
+    },
+    {
+      "servico": "SEDES",
+      "quantidade": "364"
+    },
+    {
+      "servico": "DPDF",
+      "quantidade": "371"
+    },
+    {
+      "servico": "NEOENERGIA",
+      "quantidade": "110"
+    },
+    {
+      "servico": "SEEC",
+      "quantidade": "110"
+    },
+    {
+      "servico": "PROCON",
+      "quantidade": "8"
+    },
+    {
+      "servico": "PCDF",
+      "quantidade": "890"
+    },
+    {
+      "servico": "MTE",
+      "quantidade": "4"
+    },
+    {
+      "servico": "DF LEGAL",
+      "quantidade": "7"
+    },
+    {
+      "servico": "BIOMETRIA",
+      "quantidade": "29"
+    },
+    {
+      "servico": "DER",
+      "quantidade": "12"
+    },
+    {
+      "servico": "CAESB",
+      "quantidade": "171"
+    },
+    {
+      "servico": "CODHAB",
+      "quantidade": "154"
+    },
+    {
+      "servico": "JUNTA C.",
+      "quantidade": "3"
+    },
+    {
+      "servico": "TOTAL",
+      "quantidade": "2287"
+    }
+  ],
+  "ressalvas": "Confere com o painel (2287 = coluna TOTAL, que é a soma dos totais diários declarados 389+444+509+518+427). Porém os totais não fecham com a soma das colunas: a soma dos 'TOTAL ORGÃO' das 15 colunas dá 2293 (6 a mais); nas linhas, 29/07 soma 510 (declarado 509) e 30/07 soma 523 (declarado 518); 27, 28 e 31/07 fecham. O total inclui colunas de órgãos que têm relatório próprio nesta edição (DETRAN 50, SEDES 364, DPDF 371, NEOENERGIA 110, CAESB 171, CODHAB 154, JUNTA C. 3), com números diferentes dos relatórios próprios, salvo JUNTA C. 3; o arquivo não diz se há sobreposição. Itens listam as 15 colunas mais o total (acima do limite de 10 linhas, para não omitir órgão). A planilha não descreve os serviços prestados, só quantidades. Endereço não informado."
+}

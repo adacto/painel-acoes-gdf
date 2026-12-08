@@ -1,0 +1,40 @@
+{
+  "orgao": "023 - NEOENERGIA",
+  "cod_ra": "P009",
+  "file_id": "1XObnjPSVp7QLXLumsf2_b9RcMOAtDzmPhl1D5evh78M",
+  "arquivo": "NeoEnergia GDF_na_Sua_Porta_Resultados_2026_São Sebastião",
+  "leitura": "ok",
+  "periodo": "jul.-26",
+  "local": "São Sebastião",
+  "atuacao": "Orientação e cadastro na TSEE, troca de lâmpadas e atendimentos comerciais",
+  "total_declarado": 651,
+  "total_trecho": "Subtotal 651 / Total detalhado 651",
+  "itens": [
+    {
+      "servico": "Orientados TSEE",
+      "quantidade": "50"
+    },
+    {
+      "servico": "Cadastrados TSEE",
+      "quantidade": "8"
+    },
+    {
+      "servico": "Clientes atendidos em troca de lâmpadas",
+      "quantidade": "102"
+    },
+    {
+      "servico": "Lâmpadas trocadas",
+      "quantidade": "423"
+    },
+    {
+      "servico": "Atendimentos comerciais",
+      "quantidade": "68"
+    },
+    {
+      "servico": "Podas",
+      "quantidade": "0"
+    }
+  ],
+  "ressalvas": "O subtotal 651 soma grandezas diferentes: pessoas (orientados 50, cadastrados 8, clientes 102, atendimentos comerciais 68) e lâmpadas trocadas (423). Sem as lâmpadas, a soma das demais colunas é 228 (cálculo da extração, não escrito no arquivo). A planilha só indica o mês ('jul.-26'), sem dias. A planilha do Na Hora (órgão 021) registra 92 na coluna NEOENERGIA. Total confere com o painel (651).",
+  "conta": "soma de orientados, cadastrados, clientes, lâmpadas trocadas e atendimentos comerciais"
+}

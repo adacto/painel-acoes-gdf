@@ -1,0 +1,40 @@
+{
+  "orgao": "027 - Ouvidoria Geral",
+  "cod_ra": "P011",
+  "file_id": "1oWSMlhh05L51V2U5Okx6n5tvt-_Cwt58",
+  "arquivo": "Relatório do Ouvidora da RA ESTRUTURAL ",
+  "leitura": "ok",
+  "periodo": "27 - 31 de julho de 2026",
+  "local": null,
+  "atuacao": "Ouvidoria Itinerante da Administração Regional do SCIA e Estrutural: registro de manifestações por busca ativa e orientações.",
+  "total_declarado": 6,
+  "total_trecho": "foram formalizadas 6 manifestações, sendo 4 reclamações, 1 elogio e 1 sugestão",
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Manifestações formalizadas",
+      "quantidade": "6"
+    },
+    {
+      "servico": "Reclamações",
+      "quantidade": "4"
+    },
+    {
+      "servico": "Elogio",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Sugestão",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Média de manifestações por dia",
+      "quantidade": "1,2"
+    },
+    {
+      "servico": "Registros no último dia",
+      "quantidade": "2"
+    }
+  ],
+  "ressalvas": "DIVERGÊNCIA: o relatório declara 6 manifestações no período; painel = 94 NÃO aparece neste arquivo. O número 94 aparece no relatório do IBRAM desta edição (órgão 022: '94 manifestações registradas'). Segundo o texto, todas as 6 demandas decorreram de pesquisa de campo (entrevistas de busca ativa), dado o 'baixo fluxo espontâneo de atendimento'. Cada um dos 6 assuntos teve 1 demanda (16,7%). As 'orientações realizadas' são listadas por assunto (vacinação, castração de pets, atendimento a mulheres, serviços do evento, Neoenergia, benefícios/CRAS, identidade), sem quantidade. Texto dos gráficos extraído embaralhado. Os 6 são manifestações de ouvidoria, não total de pessoas atendidas. O título devolvido pelo Drive é 'Relatório do Ouvidora da RA ESTRUTURAL'."
+}

@@ -1,0 +1,20 @@
+{
+  "orgao": "052 - JUCIS",
+  "cod_ra": "P009",
+  "file_id": "1j72QC_Z7oLFnlwEP7wfK0olAvTW1I6wk",
+  "arquivo": "São Sebastião.docx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "SÃO SEBASTIÃO",
+  "atuacao": "Atendimentos JUCIS/DF sobre dúvidas acerca de exigências inseridas em processo",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Dúvidas acerca de exigências inseridas em processo",
+      "quantidade": "2"
+    }
+  ],
+  "ressalvas": "Tabela de uma única linha (quantidade 2), sem linha de total e sem datas. Painel = 2 corresponde a essa única linha. A planilha do Na Hora (órgão 021) registra 0 na coluna 'JUNTA M.'.",
+  "conta": "atendimentos JUCIS (dúvidas sobre exigências em processo)"
+}

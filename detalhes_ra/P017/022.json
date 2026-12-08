@@ -1,0 +1,20 @@
+{
+  "orgao": "022 - IBRAM",
+  "cod_ra": "P017",
+  "file_id": "1Cv_HWeBc5I014-4dnfq_3VR84hNnE3Su",
+  "arquivo": "Brazlândia.pdf",
+  "leitura": "ok",
+  "periodo": "14 a 18 de setembro de 2026",
+  "local": "Brazlândia",
+  "atuacao": "Atendimento presencial com orientações sobre serviços ambientais, registro de demandas de ouvidoria e cartazes informativos.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Registros de ouvidoria - manifestações registradas",
+      "quantidade": "36"
+    }
+  ],
+  "ressalvas": "DIVERGE do painel: o painel traz 220 e esse número não aparece no arquivo. O único número do relatório é '36 manifestações registradas' na Ouvidoria. A linha 'Atendimentos Presenciais' traz na coluna de quantidade apenas 'Atendimento Direto', sem número; por isso total_declarado ficou nulo. O relatório diz que parte das manifestações trata de matérias de outros órgãos. Para registro: 36 é também o total de manifestações do relatório da Ouvidoria-Geral (órgão 027).",
+  "conta": null
+}

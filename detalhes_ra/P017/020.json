@@ -1,0 +1,15 @@
+{
+  "orgao": "020 - Defensoria",
+  "cod_ra": "P017",
+  "file_id": "11b73NbQdfNHQei9A-_Tps77V8BFeqWnp",
+  "arquivo": "Relatório Brazlândia.pdf",
+  "leitura": "falhou: PDF sem texto extraível (imagem); só saem cabeçalho 'DEFENSORIA PÚBLICA DO DISTRITO FEDERAL', marca do SEI e o número de página",
+  "periodo": null,
+  "local": null,
+  "atuacao": null,
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [],
+  "ressalvas": "Leitura falhou: o conteúdo do relatório não é legível por texto (documento SEI digitalizado como imagem). Nenhum número pôde ser conferido; o painel traz 262, não verificado. Para registro: a planilha do Na Hora (órgão 021) traz uma coluna DPDF com total 241, que é número de outro arquivo e não confirma o 262. Conferir o PDF visualmente.",
+  "conta": null
+}

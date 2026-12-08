@@ -1,0 +1,40 @@
+{
+  "orgao": "005 - SEDET",
+  "cod_ra": "P005",
+  "file_id": "1Z8-D684QK9FvBX9e2LZufHIQA-ZNRwCs",
+  "arquivo": "RelatÃ³rio Programa GDF na Sua Porta 26 de Setembro.pdf",
+  "leitura": "ok",
+  "periodo": "25 a 29 de maio de 2026",
+  "local": "Região Administrativa de Vicente Pires, Rua 1, Entrada 2, Colônia Agrícola 26 de Setembro",
+  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: intermediação de emprego, Cesta do Trabalhador, CTPS Digital, orientações.",
+  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
+  "total_declarado": 642,
+  "total_trecho": "foram realizados 642 atendimentos",
+  "itens": [
+    {
+      "servico": "Cestas do Trabalhador entregues",
+      "quantidade": "230"
+    },
+    {
+      "servico": "Solicitações indeferidas (requerentes já recebendo benefícios incompatíveis)",
+      "quantidade": "81"
+    },
+    {
+      "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
+      "quantidade": "282"
+    },
+    {
+      "servico": "Cartas de encaminhamento para oportunidades de emprego",
+      "quantidade": "32"
+    },
+    {
+      "servico": "Orientações e emissões de Carteira de Trabalho Digital (CTPS Digital)",
+      "quantidade": "12"
+    },
+    {
+      "servico": "Orientações contábeis",
+      "quantidade": "05"
+    }
+  ],
+  "ressalvas": "Confere com o painel (642) e a soma dos itens fecha (230+81+282+32+12+5=642). O total inclui 81 solicitações indeferidas de Cesta do Trabalhador. O relatório registra que não houve demanda por orientações do Programa Prospera nem por orientação jurídica. Título do arquivo vem do Drive com acentuação corrompida ('RelatÃ³rio')."
+}

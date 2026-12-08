@@ -1,0 +1,40 @@
+{
+  "orgao": "030 - Juventude",
+  "cod_ra": "P005",
+  "file_id": "1gbplAknm1QzbiMjLzVjtPI0v1m_1gXD5",
+  "arquivo": "Relatorio_SEJUVE_26Setembro_Maio2026.pdf",
+  "leitura": "ok",
+  "periodo": "25 a 29 de Maio de 2026 (oficinas de 26/05 a 29/05)",
+  "local": null,
+  "atuacao": "Oficinas para jovens: Inteligência Artificial, Pintura de Rosto, Confeitaria e Barbeiro; informações sobre ID Jovem e Estatuto da Juventude.",
+  "conta": "jovens atendidos nas oficinas",
+  "total_declarado": 80,
+  "total_trecho": "80 jovens atendidos no total",
+  "itens": [
+    {
+      "servico": "Oficina Inteligência Artificial (IA) - 26/05 - participantes",
+      "quantidade": "22"
+    },
+    {
+      "servico": "Pintura de Rosto - 27/05 - participantes",
+      "quantidade": "18"
+    },
+    {
+      "servico": "Oficina de Confeitaria - 28/05 - participantes",
+      "quantidade": "22"
+    },
+    {
+      "servico": "Oficina de Barbeiro - 29/05 - participantes",
+      "quantidade": "18"
+    },
+    {
+      "servico": "Dias de atividades",
+      "quantidade": "4"
+    },
+    {
+      "servico": "Modalidades de oficina",
+      "quantidade": "4"
+    }
+  ],
+  "ressalvas": "Confere com o painel (80) e a soma fecha (22+18+22+18). O cabeçalho cita 25–29 de maio, mas o relatório registra 4 dias de atividades (26 a 29/05), sem oficina em 25/05. Pintura de rosto e distribuição de pipoca para a comunidade são citadas sem quantidade. O relatório afirma que os 80 jovens receberam informações sobre o ID Jovem e um exemplar do Estatuto da Juventude."
+}

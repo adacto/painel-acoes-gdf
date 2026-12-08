@@ -1,0 +1,36 @@
+{
+  "orgao": "040 - CODHAB",
+  "cod_ra": "P009",
+  "file_id": "1v99rwJfMT809YOHzhJU9SneiYyHMIj6s",
+  "arquivo": "Relatório atividades GDF na sua porta São Sebastião.pdf",
+  "leitura": "ok",
+  "periodo": "30 de junho a 04 de julho de 2026",
+  "local": "Praça da Administração Regional de São Sebastião - Av. Comercial, 1511A",
+  "atuacao": "Carreta da Regularização: esclarecimentos sobre regularização fundiária, orientações ao público e consultas de processos",
+  "total_declarado": 437,
+  "total_trecho": "totalizando 437 atendimentos nesse período",
+  "itens": [
+    {
+      "servico": "Atendimentos no dia 30 de junho de 2026",
+      "quantidade": "82"
+    },
+    {
+      "servico": "Atendimentos no dia 01 de julho de 2026",
+      "quantidade": "70"
+    },
+    {
+      "servico": "Atendimentos no dia 02 de julho de 2026",
+      "quantidade": "118"
+    },
+    {
+      "servico": "Atendimentos no dia 03 de julho de 2026",
+      "quantidade": "80"
+    },
+    {
+      "servico": "Atendimentos no dia 04 de julho de 2026",
+      "quantidade": "87"
+    }
+  ],
+  "ressalvas": "O relatório ressalta que todos os atendimentos referem-se exclusivamente a dúvidas sobre regularização fundiária (orientações e consultas de processos). A planilha do Na Hora (órgão 021) registra 105 na coluna CODHAB, número diferente. Total confere com o painel (437) e com a soma dos dias.",
+  "conta": "atendimentos na Carreta da Regularização"
+}

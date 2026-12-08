@@ -1,0 +1,40 @@
+{
+  "orgao": "035 - SETUR (Turismo)",
+  "cod_ra": "P009",
+  "file_id": "15ZkXL9KlkpkHZLiasTjhSHUyznWrRvmG",
+  "arquivo": "CARTEIRAS DE SÃO SEBASTIÃO.xls",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "SÃO SEBASTIÃO",
+  "atuacao": "Atendimento carteiras de artesãos e manualistas",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Atendimentos carteiras de artesãos e manualistas",
+      "quantidade": "17 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Atendimentos na data 29/06/2026",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Atendimentos na data 30/09/2026",
+      "quantidade": "3"
+    },
+    {
+      "servico": "Atendimentos na data 01/07/2026",
+      "quantidade": "4"
+    },
+    {
+      "servico": "Atendimentos na data 02/07/2026",
+      "quantidade": "9"
+    },
+    {
+      "servico": "Atendimentos na data 03/07/2026",
+      "quantidade": "0"
+    }
+  ],
+  "ressalvas": "Arquivo .xls lido por download (planilha de 9 linhas). Não traz linha de total; painel = 17 corresponde à soma dos cinco lançamentos diários (1+3+4+9+0). As datas gravadas na planilha são 29/06/2026, 30/09/2026, 01/07/2026, 02/07/2026 e 03/07/2026: a segunda está em setembro e todas diferem do período da edição informado por outros órgãos (30/06 a 04/07/2026). O cabeçalho chama o programa de 'PROGRAMA GDF BATE À SUA PORTA'.",
+  "conta": "atendimentos de carteiras de artesãos e manualistas"
+}

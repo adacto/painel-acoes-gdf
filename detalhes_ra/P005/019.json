@@ -1,0 +1,24 @@
+{
+  "orgao": "019 - SEC Mulher",
+  "cod_ra": "P005",
+  "file_id": "1GmFRETnkNGILiKrMYFTj6JGlSj7CYUQ7",
+  "arquivo": "26 de setmbro UNIDADE MÓVEL SMDF.pdf",
+  "leitura": "parcial",
+  "periodo": "25 a 29 de maio, 9h até 16h",
+  "local": "Col. Agrícola 26 de Setembro, Rua 1, Entrada 2",
+  "atuacao": "Unidade móvel prestando informação sobre ferramentas de proteção às mulheres, com entrega de folders informativos, viseiras e leques.",
+  "conta": "pessoas abordadas pela unidade móvel (direta e indiretamente)",
+  "total_declarado": 1087,
+  "total_trecho": "Nossa unidade abordou (1087)",
+  "itens": [
+    {
+      "servico": "Abordagens diretas (ouvindo e explicando sobre a secretaria)",
+      "quantidade": "739"
+    },
+    {
+      "servico": "Abordagens de forma indireta (apenas entregando o material)",
+      "quantidade": "348"
+    }
+  ],
+  "ressalvas": "Confere com o painel (1087) e fecha com 739 + 348. O número conta abordagens (348 delas 'de forma indireta apenas entregando o material'), não atendimentos individuais. Leitura parcial: a tabela diária de materiais distribuídos (cartilhas, folders, leques, viseiras, kit dignidade) veio embaralhada na extração e não foi possível associar quantidades aos materiais; o número 168 aparece logo após 'Materiais informativos assim distribuídos', com associação incerta — conferir no PDF. O relatório também traz uma estimativa de público do evento ('cinco mil'), escrita como crença ('Acreditamos'). Os cabeçalhos diários citam 'Quarta 20/05/2026' e 'Quinta 21/05/2026', datas fora do período declarado. Há nomes da equipe da unidade móvel (não copiados)."
+}

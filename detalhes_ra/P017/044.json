@@ -1,0 +1,24 @@
+{
+  "orgao": "044 - Família",
+  "cod_ra": "P017",
+  "file_id": "1g_HmwqhQnlCoDzyzn3m83E8Xd_kVIQyv",
+  "arquivo": "RELATÓRIO brazlandia.pdf",
+  "leitura": "ok",
+  "periodo": "14 a 18 de Setembro de 2026",
+  "local": "Região Administrativa de Brazlândia",
+  "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com material educacional.",
+  "total_declarado": 23,
+  "total_trecho": "Atendimentos realizados: aproximadamente 23",
+  "itens": [
+    {
+      "servico": "Atendimentos realizados",
+      "quantidade": "aproximadamente 23"
+    },
+    {
+      "servico": "Encaminhamentos de material educacional realizados",
+      "quantidade": "aproximadamente 23"
+    }
+  ],
+  "ressalvas": "Número aproximado ('aproximadamente 23'). Coincide com o painel (23). Os 23 encaminhamentos de material educacional são linha à parte, com o mesmo número, e não entram no painel.",
+  "conta": "atendimentos dos programas Família Protegida e Família Resiliente"
+}

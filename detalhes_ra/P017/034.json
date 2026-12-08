@@ -1,0 +1,44 @@
+{
+  "orgao": "034 - Atendimento a Comunidade",
+  "cod_ra": "P017",
+  "file_id": "14ihFMFnOqwSg0zSMZoLvhpcLMObFs-0v",
+  "arquivo": "GDF NA SUA PORTA - BRAZLANDIA - SEAC.pdf",
+  "leitura": "ok",
+  "periodo": "14/09/2026 a 18/09/2026",
+  "local": "BRAZLÂNDIA",
+  "atuacao": "Projeto Atendimento em Movimento: registro de demandas por dia.",
+  "total_declarado": 85,
+  "total_trecho": "TOTAL 85 44",
+  "itens": [
+    {
+      "servico": "Demandas (total)",
+      "quantidade": "85"
+    },
+    {
+      "servico": "CPF (total)",
+      "quantidade": "44"
+    },
+    {
+      "servico": "Demandas 14/09/2026",
+      "quantidade": "22"
+    },
+    {
+      "servico": "Demandas 15/09/2026",
+      "quantidade": "15"
+    },
+    {
+      "servico": "Demandas 16/09/2026",
+      "quantidade": "22"
+    },
+    {
+      "servico": "Demandas 17/09/2026",
+      "quantidade": "12"
+    },
+    {
+      "servico": "Demandas 18/09/2026",
+      "quantidade": "14"
+    }
+  ],
+  "ressalvas": "Confere com o painel (85), que corresponde ao total da coluna DEMANDAS; a soma diária fecha (22+15+22+12+14=85). O relatório traz também a coluna CPF com total 44 (10+7+11+9+7), menor que o de demandas; o arquivo não explica a coluna, e nada mais é descrito sobre o teor das demandas.",
+  "conta": "demandas registradas no Projeto Atendimento em Movimento"
+}

@@ -1,0 +1,56 @@
+{
+  "orgao": "021 - Na Hora",
+  "cod_ra": "P017",
+  "file_id": "10A31_NGypL5QeAhKRjxO_XhZbcrpai61",
+  "arquivo": "PLANILHA DE ATENDIMENTO - BRAZLANDIA 14 A 18 DE SETEMBRO.pdf",
+  "leitura": "ok",
+  "periodo": "14 A 18 DE SETEMBRO 2026",
+  "local": "BRAZLANDIA",
+  "atuacao": "Planilha de atendimentos diários do Na Hora por órgão (PCDF, SEDES, DPDF, CODHAB, Neoenergia, DETRAN, BRB Mobilidade, autoatendimento e outros).",
+  "total_declarado": 1534,
+  "total_trecho": "TOTAL ORGÃO ... 1534",
+  "itens": [
+    {
+      "servico": "PCDF",
+      "quantidade": "469"
+    },
+    {
+      "servico": "SEDES",
+      "quantidade": "344"
+    },
+    {
+      "servico": "DPDF",
+      "quantidade": "241"
+    },
+    {
+      "servico": "CODHAB",
+      "quantidade": "148"
+    },
+    {
+      "servico": "NEOENERGIA",
+      "quantidade": "68"
+    },
+    {
+      "servico": "DETRAN",
+      "quantidade": "55"
+    },
+    {
+      "servico": "BRB MOBILIDADE",
+      "quantidade": "50"
+    },
+    {
+      "servico": "AUTOATENDIMENTO",
+      "quantidade": "49"
+    },
+    {
+      "servico": "CAESB",
+      "quantidade": "37"
+    },
+    {
+      "servico": "SEEC",
+      "quantidade": "28"
+    }
+  ],
+  "ressalvas": "Confere com o painel (1534) e os totais diários fecham (250+328+295+331+330=1534). A associação número-órgão foi feita pela ordem das colunas no texto extraído (16 rótulos, 16 valores); conferir no PDF. Demais colunas: BIOMETRIA 24, DF LEGAL 14, DER 3, PROCON 1, PROCURADORIA DO DF 0, JUCIS 0. Conferência aritmética minha: os totais por órgão somam 1531, 3 a menos que 1534; a diferença está na coluna DER, cujos valores diários (3, 0, 1, 1, 1) somam 6 e o total escrito é 3. O total inclui atendimentos de órgãos que também entregaram relatório próprio (DPDF, CODHAB, Neoenergia, DETRAN, CAESB, DF Legal, JUCIS): pode haver dupla contagem entre órgãos no painel.",
+  "conta": "atendimentos no Na Hora, somados todos os órgãos"
+}

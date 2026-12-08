@@ -1,0 +1,56 @@
+{
+  "orgao": "004 - SEDES",
+  "cod_ra": "P009",
+  "file_id": "1zEVkRGjl3ShXonUkw05TGJDk4lckaIUJkRp3OoqWM_o",
+  "arquivo": "Planilha sem título",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "Território: São sebastião",
+  "atuacao": "Atendimento a famílias: prontuário, agendamento, orientação, consultas cadastrais, solicitações Prato Cheio, cestas emergenciais",
+  "total_declarado": 385,
+  "total_trecho": "Total de Famílias atendidas | ... | Total 385",
+  "itens": [
+    {
+      "servico": "Total de Famílias atendidas",
+      "quantidade": "385"
+    },
+    {
+      "servico": "Solicitações Prato Cheio",
+      "quantidade": "251"
+    },
+    {
+      "servico": "Agendamento de atendimento",
+      "quantidade": "208"
+    },
+    {
+      "servico": "Orientação",
+      "quantidade": "363 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Abertura/atualização de Prontuário",
+      "quantidade": "368 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Apresentação dos Serviços",
+      "quantidade": "275 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Consulta situação cadastral ou do PBF",
+      "quantidade": "141 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Consulta situação do benefício PBF (SIBEC)",
+      "quantidade": "23 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Cestas emergenciais",
+      "quantidade": "19 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Entrega da Carteira do Idoso",
+      "quantidade": "14 (soma dos lançamentos diários)"
+    }
+  ],
+  "ressalvas": "Planilha sem título e com o campo 'Data:' em branco; só indica os dias da semana (terça a sábado). A coluna Total só está preenchida em três linhas (385, 251, 208); nas demais os valores são somas dos lançamentos diários feitas na extração. Leitura cobriu o intervalo A1:G20 devolvido pelo Drive. Total confere com o painel (385).",
+  "conta": "famílias atendidas"
+}

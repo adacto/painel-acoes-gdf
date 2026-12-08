@@ -1,0 +1,20 @@
+{
+  "orgao": "022 - IBRAM",
+  "cod_ra": "P011",
+  "file_id": "1DyF6PvVKRBqN3AkcAeRQqJCAAlOKZIlk",
+  "arquivo": "Cidade Estrutural.pdf",
+  "leitura": "ok",
+  "periodo": "28 e 29 de julho de 2026",
+  "local": "Cidade Estrutural",
+  "atuacao": "Atendimento presencial à comunidade, orientações técnicas, registro de demandas de ouvidoria e ações de conscientização ambiental.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Registros de ouvidoria – manifestações registradas",
+      "quantidade": "94"
+    }
+  ],
+  "ressalvas": "DIVERGÊNCIA: painel = 200 não aparece neste arquivo e sua origem não é localizável aqui. O relatório não declara total de atendimentos: na tabela, 'Atendimentos Presenciais' e 'Cartazes Informativos' têm na coluna de quantidade apenas os textos 'Atendimento Direto' e 'Material Institucional', sem número. O único número é '94 manifestações registradas' em 'Registros de Ouvidoria'; o texto diz que parte delas trata de matérias de outros órgãos, recebidas para encaminhamento. O 'Período Oficial' informado é de dois dias (28 e 29/07/2026), não a semana inteira. Os dígitos '1 62' no texto são o canal de Ouvidoria (162), não quantidade. O valor 94 coincide com o número publicado no painel para a Ouvidoria Geral (órgão 027) nesta RA. Registros fotográficos sem texto."
+}

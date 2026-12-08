@@ -1,0 +1,44 @@
+{
+  "orgao": "005 - SEDET",
+  "cod_ra": "P017",
+  "file_id": "1x0CLZ_8hbjBoWJpqQvIQ0_-Kr_P4w6Vd",
+  "arquivo": "RelatÃ³rio do Programa GDF na Sua Porta BrazlÃ¢ndia.pdf",
+  "leitura": "ok",
+  "periodo": "14 a 18 de setembro de 2026",
+  "local": "Vila São José - Q 36 - Quadradão ao lado do Restaurante Comunitário de Brazlândia-DF",
+  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: intermediação de emprego, Cesta do Trabalhador, orientações.",
+  "total_declarado": 660,
+  "total_trecho": "foram realizados 660 atendimentos",
+  "itens": [
+    {
+      "servico": "Cestas do Trabalhador entregues",
+      "quantidade": "198"
+    },
+    {
+      "servico": "Solicitações indeferidas (requerentes já recebendo benefícios incompatíveis)",
+      "quantidade": "129"
+    },
+    {
+      "servico": "Atendimentos de informações sobre Cesta do Trabalhador, QualificaDF e Programa Prospera",
+      "quantidade": "303"
+    },
+    {
+      "servico": "Atendimentos relacionados ao RenovaDF",
+      "quantidade": "02"
+    },
+    {
+      "servico": "Encaminhamentos para oportunidades de emprego",
+      "quantidade": "16"
+    },
+    {
+      "servico": "Orientações jurídicas",
+      "quantidade": "02"
+    },
+    {
+      "servico": "Orientações contábeis",
+      "quantidade": "10"
+    }
+  ],
+  "ressalvas": "Confere com o painel (660) e a soma dos itens fecha (198+129+303+2+16+2+10=660). O total de 660 atendimentos inclui 129 solicitações indeferidas de Cesta do Trabalhador. Título do arquivo vem do Drive com acentuação corrompida.",
+  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante"
+}

@@ -1,0 +1,44 @@
+{
+  "orgao": "041 - TERRACAP",
+  "cod_ra": "P011",
+  "file_id": "1-C0WJ-Lumm4v7_dnp5A2GtVsswB7QePvZE54y1MFeqo",
+  "arquivo": "Dados - Terracap",
+  "leitura": "ok",
+  "periodo": "27/07 a 31/07",
+  "local": null,
+  "atuacao": "Atendimento GEATE: andamento de processos, formalização de doação, regularização de imóveis, IPTU e outros assuntos.",
+  "total_declarado": 25,
+  "total_trecho": "Total ... 25",
+  "conta": null,
+  "itens": [
+    {
+      "servico": "Atendimento GEATE",
+      "quantidade": "25"
+    },
+    {
+      "servico": "Andamento de processos",
+      "quantidade": "4 atendimentos"
+    },
+    {
+      "servico": "Formalização de doação",
+      "quantidade": "12 atendimentos"
+    },
+    {
+      "servico": "Regularização de imóveis",
+      "quantidade": "3 atendimentos"
+    },
+    {
+      "servico": "IPTU",
+      "quantidade": "4 atendimentos"
+    },
+    {
+      "servico": "Outros assuntos: Concessão de uso",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Outros assuntos: Boleto Mensal",
+      "quantidade": "01"
+    }
+  ],
+  "ressalvas": "DIVERGÊNCIA: o relatório declara Total 25 (Atendimento GEATE), mas o painel não tem número para este órgão nesta RA. O detalhamento na coluna Observações fecha com o total (4+12+3+4+1+1 = 25). Linhas 'Termos e Contratos', 'Certidões' e 'Pró-DF' sem quantidade. Ano não informado; endereço não informado."
+}

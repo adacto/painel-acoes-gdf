@@ -1,0 +1,32 @@
+{
+  "orgao": "014 - SEPAN",
+  "cod_ra": "P017",
+  "file_id": "1sARIVvJNM-nM-5ESixaC-QqRjmeT5r4L",
+  "arquivo": "GDF na Sua Porta BRAZLANDIA.pdf",
+  "leitura": "ok",
+  "periodo": "Entre os dias 14 e 18 de setembro",
+  "local": "BRAZLÂNDIA/DF",
+  "atuacao": "Vagas de castração distribuídas ao público nas clínicas credenciadas para o Programa de Castração.",
+  "total_declarado": 484,
+  "total_trecho": "foram distribuídas ao público 484 vagas de castração",
+  "itens": [
+    {
+      "servico": "Vagas de castração - cachorros",
+      "quantidade": "96"
+    },
+    {
+      "servico": "Vagas de castração - cadelas",
+      "quantidade": "167"
+    },
+    {
+      "servico": "Vagas de castração - gatas",
+      "quantidade": "135"
+    },
+    {
+      "servico": "Vagas de castração - gatos",
+      "quantidade": "86"
+    }
+  ],
+  "ressalvas": "Confere com o painel (484) e a soma fecha (96+167+135+86=484). O número é de vagas distribuídas, não de castrações realizadas. O arquivo não escreve o ano.",
+  "conta": "vagas de castração distribuídas ao público"
+}

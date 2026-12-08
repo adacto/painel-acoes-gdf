@@ -1,0 +1,36 @@
+{
+  "orgao": "010 - DETRAN",
+  "cod_ra": "P009",
+  "file_id": "1cuaQfSoLldOL7f0y0CXNOLRRGE87H4--",
+  "arquivo": "Planilha GDF NA SUA PORTA - 9ª EDIÇÃO - SÃO SEBASTIÃO - 2026 - EDUCAÇÃO DE TRÂNSITO .xlsx",
+  "leitura": "ok",
+  "periodo": "30/06 a 04/07 (terça a sábado)",
+  "local": "EDIÇÃO SÃO SEBASTIÃO",
+  "atuacao": "Educação de trânsito (conforme título do arquivo); planilha registra público atendido por dia",
+  "total_declarado": 1250,
+  "total_trecho": "TOTAL Público Atendido ... 1250",
+  "itens": [
+    {
+      "servico": "Público atendido - Terça 30/06",
+      "quantidade": "240"
+    },
+    {
+      "servico": "Público atendido - Quarta 01/07",
+      "quantidade": "260"
+    },
+    {
+      "servico": "Público atendido - Quinta 02/07",
+      "quantidade": "250"
+    },
+    {
+      "servico": "Público atendido - Sexta 03/07",
+      "quantidade": "200"
+    },
+    {
+      "servico": "Público atendido - Sábado 04/07",
+      "quantidade": "300"
+    }
+  ],
+  "ressalvas": "A planilha só traz o público atendido por dia, sem descrever a atividade; 'educação de trânsito' aparece apenas no título do arquivo. Todos os valores diários são números redondos. Total confere com o painel (1250) e com a soma dos dias.",
+  "conta": "público atendido (educação de trânsito)"
+}

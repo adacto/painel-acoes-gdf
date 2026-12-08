@@ -1,0 +1,28 @@
+{
+  "orgao": "041 - TERRACAP",
+  "cod_ra": "P009",
+  "file_id": "1L66fIW1LPZxxux3im9j9ktzvnEYxf0KojQ6I6-yoMjM",
+  "arquivo": "Dados - Terracap",
+  "leitura": "ok",
+  "periodo": "30/06 até 04/07",
+  "local": "São Sebastião",
+  "atuacao": "Termos e contratos, escrituras do Pró-DF e atendimento GEATE",
+  "total_declarado": 38,
+  "total_trecho": "Total | 38",
+  "itens": [
+    {
+      "servico": "Termos e Contratos (Termo de Cessão de Uso e Contratos de CDU)",
+      "quantidade": "5"
+    },
+    {
+      "servico": "Pró-DF (Escrituras Públicas de Compra e Venda)",
+      "quantidade": "5"
+    },
+    {
+      "servico": "Atendimento GEATE",
+      "quantidade": "28"
+    }
+  ],
+  "ressalvas": "Painel sem número para este órgão, embora a planilha declare Total 38 (5+5+28). A linha 'Certidões' está em branco. O total soma documentos (termos, contratos, escrituras) e atendimentos. Observação da planilha: atendimentos concentraram-se principalmente na Regularização do Morro Azul.",
+  "conta": "termos, contratos, escrituras e atendimentos GEATE"
+}

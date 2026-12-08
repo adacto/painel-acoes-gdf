@@ -1,0 +1,28 @@
+{
+  "orgao": "032 - Ciências e Tecnologia",
+  "cod_ra": "P011",
+  "file_id": "1Jk4YheEBp1bSC6PM1Sq6-WIZSq9AQk89",
+  "arquivo": "GDF Estrutural.xlsx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "GDF Estrutural (coluna \"Local de atendimento\")",
+  "atuacao": "Listas nominais por trilha: Inteligência Artificial, Audiovisual e Informática.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "conta": "inscrições nas trilhas (66 nomes em cada uma das 3 abas)",
+  "itens": [
+    {
+      "servico": "Aba Inteligência Artificial – linhas nominais",
+      "quantidade": "66 (contagem das linhas; a planilha não traz total)"
+    },
+    {
+      "servico": "Aba Audiovisual – linhas nominais",
+      "quantidade": "66 (contagem das linhas; a planilha não traz total)"
+    },
+    {
+      "servico": "Aba Informática – linhas nominais",
+      "quantidade": "66 (contagem das linhas; a planilha não traz total)"
+    }
+  ],
+  "ressalvas": "O arquivo NÃO declara total: é só lista nominal com nome e CPF (dados pessoais NÃO copiados), em três abas (Inteligência Artificial, Audiovisual, Informática), colunas Nome, CPF, Região, Local de atendimento, Trilha. Painel = 198 corresponde a 3 × 66 linhas (contagem feita aqui, fora do arquivo). As três abas aparentam trazer a mesma lista de 66 pessoas, na mesma ordem; se for assim, 198 conta inscrições por trilha, não pessoas distintas (seriam 66). O arquivo não traz datas, não cita o programa nem descreve a atividade."
+}

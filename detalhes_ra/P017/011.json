@@ -1,0 +1,20 @@
+{
+  "orgao": "011 - CAESB",
+  "cod_ra": "P017",
+  "file_id": "1NBIBB4wav5q0gBP4iRcbi1qCUah54-ic",
+  "arquivo": "Relatório GDF na Sua Porta - Brazlândia.pdf",
+  "leitura": "ok",
+  "periodo": "14 a 18 de setembro de 2026",
+  "local": "Região Administrativa de Brazlândia",
+  "atuacao": "Unidade móvel para fornecimento de água potável, atendimento comercial (Carreta Na Hora) e atendimento de Ouvidoria.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Capacidade da unidade móvel de água potável",
+      "quantidade": "até 500 litros de água por dia"
+    }
+  ],
+  "ressalvas": "O relatório não traz nenhum número de atendimentos. O único número é a capacidade da unidade móvel ('até 500 litros de água por dia'), que é capacidade, não volume distribuído. O número do painel (36) não aparece neste arquivo; não foi possível localizar sua origem aqui. Para registro: a planilha do Na Hora (órgão 021) traz uma coluna CAESB com total 37.",
+  "conta": null
+}

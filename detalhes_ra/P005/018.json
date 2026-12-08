@@ -1,0 +1,20 @@
+{
+  "orgao": "018 - SLU",
+  "cod_ra": "P005",
+  "file_id": "18Vr2s0Y4AjQ9x8MwOT8RvzSbdxPUdwHIVZoaf78kWT0",
+  "arquivo": "remocao_entulho",
+  "leitura": "ok",
+  "periodo": "25/05/2026 a 29/05/2026",
+  "local": null,
+  "atuacao": "Remoção de entulho.",
+  "conta": null,
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Remoção de Entulho",
+      "quantidade": "45 toneladas"
+    }
+  ],
+  "ressalvas": "A planilha tem uma única linha de serviço (remoção de entulho, 45 toneladas) e não traz número de atendimentos nem cita a RA. Painel sem número para este órgão."
+}

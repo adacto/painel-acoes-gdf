@@ -1,0 +1,48 @@
+{
+  "orgao": "038 - Deficiência",
+  "cod_ra": "P009",
+  "file_id": "1doSlXgmrSbOvMDmNyGG52CrJgfhl97N9",
+  "arquivo": "Relatório de Atividade da Região Administrativa de São Sebastião.pdf",
+  "leitura": "ok",
+  "periodo": "30 de junho de 2026 a 03 de julho de 2026, de 9h às 16h",
+  "local": "região administrativa de São Sebastião",
+  "atuacao": "Cadastro da Pessoa com Deficiência e orientações sobre direitos e benefícios (BPC, passe livre, gov.br)",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Realização do Cadastro da Pessoa com Deficiência",
+      "quantidade": "29 atendimentos"
+    },
+    {
+      "servico": "Orientações de benefícios do INSS, principalmente BPC",
+      "quantidade": "4 atendimentos"
+    },
+    {
+      "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
+      "quantidade": "3 atendimentos"
+    },
+    {
+      "servico": "Passe livre Interestadual",
+      "quantidade": "9 atendimentos"
+    },
+    {
+      "servico": "Passe livre do Distrito Federal",
+      "quantidade": "3 atendimentos"
+    },
+    {
+      "servico": "Recuperação da senha do gov.br",
+      "quantidade": "2 atendimentos"
+    },
+    {
+      "servico": "Assessoria habitacional",
+      "quantidade": "2 atendimentos"
+    },
+    {
+      "servico": "Carteira do Idoso",
+      "quantidade": "1 atendimento"
+    }
+  ],
+  "ressalvas": "O relatório não declara um total; painel = 53 corresponde à soma dos oito itens listados (29+4+3+9+3+2+2+1), soma não escrita no arquivo. Período declarado vai até 03/07 (quatro dias).",
+  "conta": "atendimentos da Secretaria da Pessoa com Deficiência (soma dos itens)"
+}

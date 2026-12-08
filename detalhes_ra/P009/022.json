@@ -1,0 +1,20 @@
+{
+  "orgao": "022 - IBRAM",
+  "cod_ra": "P009",
+  "file_id": "1LsgZrz1zHAt4DZ5PgZkpUdh5-k1oFLaR",
+  "arquivo": "sao sebastiao.pdf",
+  "leitura": "ok",
+  "periodo": "01/07/2026 a 03/07/2026",
+  "local": "São Sebastião",
+  "atuacao": "Atendimento presencial com orientações técnicas, registro de demandas de ouvidoria e ações de conscientização ambiental",
+  "total_declarado": 70,
+  "total_trecho": "REGISTROS DE OUVIDORIA - 70 manifestações registradas",
+  "itens": [
+    {
+      "servico": "Manifestações de ouvidoria registradas",
+      "quantidade": "70"
+    }
+  ],
+  "ressalvas": "O único número do relatório é o de manifestações de ouvidoria (70); 'Atendimentos Presenciais' e 'Cartazes Informativos' aparecem sem quantidade ('Atendimento Direto', 'Material Institucional'). O relatório diz que parte das manifestações trata de matérias de outros órgãos. O relatório da Ouvidoria-Geral (órgão 027) também declara 70 manifestações na mesma edição; os arquivos não dizem se são as mesmas. Período declarado é de 3 dias (01 a 03/07). Painel sem número para este órgão, embora o relatório declare 70.",
+  "conta": "manifestações de ouvidoria registradas"
+}

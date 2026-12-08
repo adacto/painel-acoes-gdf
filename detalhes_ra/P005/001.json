@@ -1,0 +1,56 @@
+{
+  "orgao": "001 - SES",
+  "cod_ra": "P005",
+  "file_id": "1t3DwJ85IdRjB_hVb2NlzzGGmswt4wbbH",
+  "arquivo": "Relatórios de Atendimentos - GDF Na sua porta - SES_DF - 26 de Setembro.pdf",
+  "leitura": "ok",
+  "periodo": "25/05/2026 a 29/05/2026",
+  "local": "5ª EDIÇÃO - 26 DE SETEMBRO - VICENTE PIRES",
+  "atuacao": "Planilha de ofertas em saúde por dia: kits de higiene bucal, odontologia móvel, Implanon, vacinação, testes rápidos, saúde mental, vigilância.",
+  "conta": null,
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE - SAIS (Atenção Integral à Saúde)",
+      "quantidade": "4266"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE - SUSAM (Saúde Mental)",
+      "quantidade": "326"
+    },
+    {
+      "servico": "TOTAL DE OFERTAS EM SAÚDE - SVS (Vigilância em Saúde)",
+      "quantidade": "663"
+    },
+    {
+      "servico": "Entrega kit higiene bucal - kits entregues",
+      "quantidade": "1647"
+    },
+    {
+      "servico": "Entrega absorventes - unidades entregues",
+      "quantidade": "597"
+    },
+    {
+      "servico": "Implanon - implanons inseridos",
+      "quantidade": "500"
+    },
+    {
+      "servico": "Vacinação - TOTAL DE DOSES",
+      "quantidade": "294"
+    },
+    {
+      "servico": "Atendimento Básico - Unidade de Odontologia Móvel - pessoas atendidas",
+      "quantidade": "212"
+    },
+    {
+      "servico": "Vacinação antirrábica - TOTAL DE ANIMAIS",
+      "quantidade": "183"
+    },
+    {
+      "servico": "TOTAL DE TESTES RÁPIDOS",
+      "quantidade": "136"
+    }
+  ],
+  "ressalvas": "O relatório não traz um total geral: traz três totais de 'ofertas em saúde', um por subsecretaria (SAIS 4266, SUSAM 326, SVS 663), cuja soma, feita por mim, é 5255. O número do painel (6600) NÃO aparece no arquivo e não foi possível localizar sua origem. Os totais contam 'ofertas' (kits, unidades de absorvente, doses, triagens, animais vacinados), não pessoas; triagem e inserção de Implanon são contadas em linhas separadas (500 + 500). As somas internas de cada bloco fecham com os totais declarados."
+}

@@ -1,0 +1,40 @@
+{
+  "orgao": "023 - NEOENERGIA",
+  "cod_ra": "P017",
+  "file_id": "1847b7QjCwuLMvBkkuWpsftK6tzNCjrNcMqKtq9tp0JY",
+  "arquivo": "relatorio_atendimentos_neoenergia_separado",
+  "leitura": "ok",
+  "periodo": "set-26",
+  "local": "Brazlândia - Vila São José",
+  "atuacao": "Orientação e cadastro na TSEE e atendimentos comerciais.",
+  "total_declarado": 93,
+  "total_trecho": "TOTAL DE ATENDIMENTOS / AÇÕES 93",
+  "itens": [
+    {
+      "servico": "Orientados TSEE",
+      "quantidade": "21"
+    },
+    {
+      "servico": "Cadastrados TSEE",
+      "quantidade": "1"
+    },
+    {
+      "servico": "Clientes Atendidos em Troca de Lâmpadas",
+      "quantidade": "0"
+    },
+    {
+      "servico": "Lâmpadas Trocadas",
+      "quantidade": "0"
+    },
+    {
+      "servico": "Atendimentos Comerciais",
+      "quantidade": "71"
+    },
+    {
+      "servico": "Podas de Árvores",
+      "quantidade": "0"
+    }
+  ],
+  "ressalvas": "Confere com o painel (93) e a soma fecha (21+1+0+0+71+0=93). O período vem só como 'set-26', sem os dias. A sigla TSEE não é explicada no arquivo. Só foi lida a aba 'Brazlândia'; o nome do arquivo ('separado') sugere abas de outras RAs, não devolvidas na leitura.",
+  "conta": "atendimentos / ações (TSEE e atendimentos comerciais)"
+}

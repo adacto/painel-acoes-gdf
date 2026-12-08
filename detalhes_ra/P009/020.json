@@ -1,0 +1,36 @@
+{
+  "orgao": "020 - Defensoria",
+  "cod_ra": "P009",
+  "file_id": "1DZnl2gmxj5GG6aDj3I4NHd4Qx9HWpkUj",
+  "arquivo": "SEI_207719495_Relatorio_86.pdf",
+  "leitura": "ok",
+  "periodo": "30 de junho de 2026 a 03 de julho de 2026, das 9h às 16h, e 04/07/2026, das 9 às 13 horas",
+  "local": "Praça da Administração Regional de São Sebastião - Av. Comercial, 1511A",
+  "atuacao": "Atendimento jurídico gratuito, com orientação à comunidade, pelo Núcleo de Assistência Jurídica Itinerante",
+  "total_declarado": 316,
+  "total_trecho": "Foram realizados no total 316 (trezentos e dezesseis) atendimentos no evento",
+  "itens": [
+    {
+      "servico": "Atendimentos no dia 30/06",
+      "quantidade": "83"
+    },
+    {
+      "servico": "Atendimentos no dia 01/07",
+      "quantidade": "83"
+    },
+    {
+      "servico": "Atendimentos no dia 02/07",
+      "quantidade": "42"
+    },
+    {
+      "servico": "Atendimentos no dia 03/07",
+      "quantidade": "73"
+    },
+    {
+      "servico": "Atendimentos no dia 04/07",
+      "quantidade": "35"
+    }
+  ],
+  "ressalvas": "Relatório SEI nº 86/2026 - DPDF/NAJITI. Traz nomes de defensores públicos e do signatário (agentes públicos; não copiados). A planilha do Na Hora (órgão 021) registra 308 na coluna DPDF, número diferente deste. Total confere com o painel (316) e com a soma dos dias.",
+  "conta": "atendimentos jurídicos da unidade itinerante"
+}

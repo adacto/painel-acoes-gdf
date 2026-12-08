@@ -1,0 +1,48 @@
+{
+  "orgao": "008 - NOVACAP",
+  "cod_ra": "P005",
+  "file_id": "1a3uqz_WFz8J6s1cbALG6RBzPqGKqNIDJ",
+  "arquivo": "Resumo DEP 26 Setembro 22.09.pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Quadro de obras com valor, órgão executor (NOVACAP), se iniciada, % executado e observação.",
+  "conta": null,
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Equipamentos de Parquinho na DF 001 - Entrada da Avenida Principal",
+      "quantidade": "R$ 28.000,00; 99% executado"
+    },
+    {
+      "servico": "Equipamentos de Parquinho na DF 001 - Entrada da Avenida 002 (área de Evento)",
+      "quantidade": "R$ 28.000,00; 99% executado"
+    },
+    {
+      "servico": "Equipamentos de Parquinho na Avenida Principal - Perto da Feira do Produtor",
+      "quantidade": "R$ 28.000,00; 99% executado"
+    },
+    {
+      "servico": "Base de Parquinho na DF 001 - Entrada da Avenida Principal",
+      "quantidade": "R$ 223.512,78; 100,00% executado"
+    },
+    {
+      "servico": "Base de Parquinho na DF 001 - Entrada da Avenida 002 (área de Evento)",
+      "quantidade": "R$ 223.512,78; 100,00% executado"
+    },
+    {
+      "servico": "Base de Parquinho na Avenida Principal - Perto da Feira do Produtor",
+      "quantidade": "R$ 247.609,61; 100,00% executado"
+    },
+    {
+      "servico": "Base de PEC na Marginal à DF 001",
+      "quantidade": "R$ 142.010,17; 95% executado"
+    },
+    {
+      "servico": "Execução da UBS",
+      "quantidade": "R$ 1.000.000,00; 0,00% executado"
+    }
+  ],
+  "ressalvas": "O arquivo é um quadro de 8 obras, sem número de atendimentos, sem total e sem período (o título do arquivo traz '22.09'). Situação escrita: três bases de parquinho 'CONCLUIDO / Finalizada'; três equipamentos de parquinho a 99% ('FALTA RECEBIMENTO'); base de PEC a 95% ('Faltam lixeiras e bancos'); UBS não iniciada, 0,00% ('TERRACAP RESOLVENDO PENDENCIAS EM RELAÇÃO SESSÃO DO LOTE'). O arquivo não soma os valores. Painel sem número para este órgão."
+}
