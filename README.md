@@ -11,6 +11,24 @@ Autoria: Adacto Artur Dornas de Oliveira — SEGOV.
 
 Cada painel tem um botão no cabeçalho para o outro.
 
+## Relatórios consolidados por RA
+
+Um PDF por Região Administrativa, na pasta `relatorios/` — só das RAs que tiveram
+atendimento (edições só de obras ficam fora) e só com os órgãos que participaram de cada uma.
+Cada relatório traz o total da região, os atendimentos por órgão do maior para o menor, o
+quadro da SLU e os demais órgãos com relatório entregue na edição.
+
+```bash
+pip install pypdf                     # só na 1ª vez; precisa também de Chrome/Chromium
+python3 gerar_relatorios_ra.py        # todas as RAs com atendimento
+python3 gerar_relatorios_ra.py P011   # só uma
+```
+
+O gerador não lê a planilha: usa os retratos já embutidos em `index.html` e `cobertura.html`,
+então os números batem com o painel publicado. Rode depois dos dois geradores dos painéis.
+O modelo visual é o `template_relatorio_ra.html` (Manual da Marca GDF 2026, mesmo padrão dos
+painéis). **Não entra na atualização automática**: os PDFs só mudam quando o gerador é rodado.
+
 ## De onde vêm os dados
 
 Da planilha **Monitoramento GDF na Sua Porta**, nas abas que o **Apps Script mantém vivas** varrendo o Google Drive:
@@ -47,6 +65,7 @@ ressalvas estão em `P011_ENTREGAS_CIDADE_ESTRUTURAL.md`.
 - `template_social.html` / `template.html` — moldes dos geradores (não publicar sozinhos).
 - `gerar_painel_social.py` — regrava o `index.html` (Ações Sociais).
 - `gerar_painel_acoes.py` — regrava o `cobertura.html` (Cobertura).
+- `gerar_relatorios_ra.py` / `template_relatorio_ra.html` — gerador e modelo dos relatórios por RA (`relatorios/*.pdf`).
 - `ACOES_SOCIAIS_modelo.xlsx` — matriz de atendimentos (fallback, se a aba sumir).
 - `ACOES_SOCIAIS_extra.csv` — ponte temporária para edição apurada mas ainda sem coluna na aba.
 - `vercel.json` — configuração de publicação (`cleanUrls`, então `/cobertura` funciona).
