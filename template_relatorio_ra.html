@@ -6,129 +6,162 @@
 <title>__TITULO__</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300;600;800&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* MODELO DO RELATÓRIO DE GESTÃO POR RA — GDF na sua Porta
-   Segue o Relatório de Gestão do Itapoã (01/06/2026): capa ilustrada, cabeçalho
-   corrido com o nome da RA e a marca do programa, títulos em Unbounded leve azul,
-   texto em Garamond, tabelas com cabeçalho roxo e linha de total lilás.
+   Estrutura do Relatório de Gestão (capa, apresentação, panorama, quadro-resumo,
+   uma seção por órgão) no visual dos painéis: Unbounded nos títulos, Inter no
+   texto, azul e roxo do Manual da Marca GDF 2026.
    Quem preenche os campos __ASSIM__ é o gerar_relatorios_ra.py. */
-:root{--az:#0098d9;--az-esc:#0141a2;--marinho:#0b1f5e;--rx:#7a2380;--lilas:#d9c7e6;--lilas-cl:#f3ecf7;--txt:#1a1a1a;--mut:#666;--lin:#bdbdbd}
-@page{size:A4;margin:33mm 20mm 24mm 29mm;
-  @top-left{content:"__RA_CSS__";font-family:'Unbounded',sans-serif;font-weight:300;font-size:9.5pt;letter-spacing:.04em;color:#0098d9;vertical-align:bottom;padding-bottom:2.2mm;border-bottom:.25mm solid #0098d9;margin-bottom:6mm}
-  @top-center{content:"";border-bottom:.25mm solid #0098d9;margin-bottom:6mm}
-  @top-right{content:url("__LOGO_CABECALHO__");vertical-align:bottom;text-align:right;padding-bottom:1.6mm;border-bottom:.25mm solid #0098d9;margin-bottom:6mm}
-  @bottom-left{content:"";border-top:.25mm solid #0098d9;margin-top:6mm}
-  @bottom-center{content:"";border-top:.25mm solid #0098d9;margin-top:6mm}
-  @bottom-right{content:counter(page);font-family:'Unbounded',sans-serif;font-weight:200;font-size:9.5pt;color:#0098d9;vertical-align:top;padding-top:2.5mm;border-top:.25mm solid #0098d9;margin-top:6mm}
+:root{--az:#0071bb;--az-md:#0098d9;--az-cl:#2fb4e9;--az-pl:#e6f1f9;--mg:#7a2380;--rx:#512178;--am:#f4a100;--am-tx:#7a4b00;--txt:#0e1b27;--mut:#53687a;--line:#dbe6ef;--bg:#f4f8fb}
+@page{size:A4;margin:24mm 17mm 19mm 17mm;
+  @top-left{content:"Relatório de Gestão  ·  __RA_CSS__";font-family:'Unbounded',sans-serif;font-weight:600;font-size:6.6pt;letter-spacing:.09em;color:#0071bb;vertical-align:bottom;padding-bottom:2.6mm;border-bottom:.3mm solid #dbe6ef;margin-bottom:6mm}
+  @top-center{content:"";border-bottom:.3mm solid #dbe6ef;margin-bottom:6mm}
+  @top-right{content:url("__LOGO_CABECALHO__");vertical-align:bottom;text-align:right;padding-bottom:1.6mm;border-bottom:.3mm solid #dbe6ef;margin-bottom:6mm}
+  @bottom-left{content:"GDF na sua Porta  ·  dados de __ATUALIZADO__";font-family:'Inter',sans-serif;font-size:6.8pt;color:#53687a;vertical-align:top;padding-top:5mm}
+  @bottom-right{content:counter(page);font-family:'Unbounded',sans-serif;font-weight:600;font-size:8pt;color:#0071bb;vertical-align:top;padding-top:4.6mm}
 }
 @page:first{margin:0;
   @top-left{content:none;border:none}@top-center{content:none;border:none}@top-right{content:none;border:none}
-  @bottom-left{content:none;border:none}@bottom-center{content:none;border:none}@bottom-right{content:none;border:none}}
+  @bottom-left{content:none}@bottom-right{content:none}}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{font-family:'EB Garamond','Garamond','Times New Roman',serif;color:var(--txt);font-size:11pt;line-height:1.28;background:#fff}
+body{font-family:'Inter','Segoe UI',Arial,sans-serif;color:var(--txt);font-size:9.4pt;line-height:1.45;background:#fff}
 
-/* capa: a arte do modelo, com o nome da RA e a data por cima */
-.capa{position:relative;width:210mm;height:297mm;overflow:hidden;break-after:page}
-.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.capa .ra{position:absolute;left:11mm;top:115.5mm;min-width:62mm;max-width:108mm;height:12.5mm;padding:0 6mm;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:3mm;box-shadow:0 .3mm 1.2mm rgba(1,65,162,.18);
-  font-family:'Unbounded',sans-serif;font-weight:800;font-size:15pt;color:var(--az-esc);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
-.capa .ra.longo{font-size:9pt}
-.capa .data{position:absolute;right:26mm;bottom:11.6mm;font-family:'Unbounded',sans-serif;font-weight:300;font-size:8pt;color:#fff}
+/* capa */
+.capa{position:relative;width:210mm;height:297mm;overflow:hidden;break-after:page;background:#fff;display:flex;flex-direction:column}
+.capa .topo{height:38mm;padding:0 17mm;display:flex;align-items:center;justify-content:space-between}
+.capa .topo img{height:13mm}
+.capa .topo span{font-family:'Unbounded',sans-serif;font-weight:600;font-size:7pt;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+.capa .faixa{flex:1;position:relative;padding:26mm 17mm 0;color:#fff;background:linear-gradient(135deg,#0071bb 0%,#0a5fb0 38%,#512178 100%)}
+.capa .faixa::after{content:"";position:absolute;right:-45mm;top:-45mm;width:150mm;height:150mm;border-radius:50%;border:16mm solid rgba(255,255,255,.07)}
+.capa .faixa::before{content:"";position:absolute;right:20mm;bottom:58mm;width:52mm;height:52mm;border-radius:50%;background:rgba(47,180,233,.16)}
+.capa .kick{font-family:'Unbounded',sans-serif;font-weight:600;font-size:9pt;letter-spacing:.16em;text-transform:uppercase;color:#bfe6f8}
+.capa .kick b{display:inline-block;background:var(--am);color:#3a2400;border-radius:1.2mm;padding:.6mm 2.6mm;margin-left:3mm;font-weight:700;letter-spacing:.08em}
+.capa h1{font-family:'Unbounded',sans-serif;font-weight:800;font-size:40pt;line-height:1.04;letter-spacing:-.01em;margin:9mm 0 0;max-width:165mm;position:relative;z-index:1}
+.capa h1.longo{font-size:27pt}
+.capa .sub{font-size:12pt;font-weight:500;margin-top:7mm;color:#e3f2fb;max-width:140mm;line-height:1.4}
+.capa .meta{margin-top:11mm;font-size:9.6pt;line-height:1.6;color:#d5e9f6;max-width:140mm}
+.capa .meta b{color:#fff;font-weight:700}
+.capa .kpis{position:absolute;left:17mm;right:17mm;bottom:17mm;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:4mm;z-index:1}
+.capa .kpis div{background:#fff;border-radius:3mm;padding:5mm 5mm 4.4mm;color:var(--txt)}
+.capa .kpis b{display:block;font-family:'Unbounded',sans-serif;font-weight:800;font-size:22pt;line-height:1;color:var(--az)}
+.capa .kpis div:first-child b{color:var(--rx);font-size:26pt}
+.capa .kpis span{display:block;margin-top:2.2mm;font-size:8pt;font-weight:600;color:var(--mut);line-height:1.3}
+.capa .pe{height:25mm;padding:0 17mm;display:flex;align-items:center;justify-content:space-between;background:var(--rx);color:#fff;font-size:8.4pt}
+.capa .pe img{height:10mm}
 
-h2{font-family:'Unbounded',sans-serif;font-weight:200;font-size:12.5pt;color:var(--az);letter-spacing:.01em;margin:0 0 6mm;break-after:avoid}
-h3{font-family:'EB Garamond',serif;font-weight:700;font-size:12pt;color:var(--az);margin:7mm 0 2.5mm;break-after:avoid}
-p.txt{text-align:justify;text-indent:20mm;margin-bottom:3.2mm}
-p.local{text-align:center;margin:9mm 0 10mm}
-.nota{font-size:8.6pt;font-style:italic;color:var(--mut);margin-top:1.5mm;text-align:justify}
+h2{font-family:'Unbounded',sans-serif;font-weight:700;font-size:13pt;color:var(--az);letter-spacing:-.005em;margin:0 0 5mm;break-after:avoid}
+h2.s::before{content:"";display:block;width:14mm;height:1.4mm;border-radius:1mm;background:linear-gradient(90deg,var(--az-md),var(--mg));margin-bottom:3mm}
+h3{font-family:'Unbounded',sans-serif;font-weight:700;font-size:9pt;letter-spacing:.1em;text-transform:uppercase;color:var(--rx);margin:9mm 0 3.5mm;break-after:avoid}
+p.txt{margin-bottom:3mm;max-width:168mm}
+p.local{display:none}
+.nota{font-size:7.6pt;color:var(--mut);margin-top:2.4mm;line-height:1.45}
 
-/* panorama geral */
-.pan{display:grid;grid-template-columns:repeat(3,1fr);border:.3mm solid var(--rx);margin-bottom:4mm;break-inside:avoid}
-.pan div{text-align:center;padding:3mm 2mm 3.2mm;background:var(--marinho);color:#fff;border-right:.3mm solid #fff}
-.pan div:nth-child(3n){border-right:none}
-.pan.claro div{background:var(--lilas-cl);color:var(--rx);border-right:.3mm solid var(--rx)}
-.pan.claro div:nth-child(n+4){border-top:.3mm solid var(--rx)}
-.pan.claro div:nth-child(3n){border-right:none}
-.pan b{display:block;font-size:15pt;font-weight:700;line-height:1.15}
-.pan span{display:block;font-size:8.6pt;line-height:1.2}
-.pan.claro span{color:#555}
+/* panorama */
+.pan{display:grid;grid-template-columns:repeat(3,1fr);gap:3.2mm;margin-bottom:3.2mm;break-inside:avoid}
+.pan div{border-radius:2.6mm;padding:4.4mm 4.6mm 4mm;background:var(--az);color:#fff}
+.pan div:nth-child(3){background:var(--rx)}
+.pan b{display:block;font-family:'Unbounded',sans-serif;font-weight:800;font-size:17pt;line-height:1.05}
+.pan span{display:block;font-size:7.8pt;font-weight:500;margin-top:1.8mm;line-height:1.3;opacity:.95}
+.pan.claro div{background:var(--bg);color:var(--txt);border:.3mm solid var(--line);border-top:1mm solid var(--az-md)}
+.pan.claro div:nth-child(3){background:var(--bg)}
+.pan.claro b{font-size:13.5pt;color:var(--az)}
+.pan.claro span{color:var(--mut);opacity:1}
 
 /* tabelas */
-table{width:100%;border-collapse:collapse;font-size:9.4pt;margin-bottom:2mm}
+table{width:100%;border-collapse:collapse;font-size:8.5pt;margin-bottom:2mm}
 thead{display:table-header-group}
 tr{break-inside:avoid}
-th{background:var(--rx);color:#fff;font-weight:700;text-align:center;padding:1.6mm 2mm;border:.2mm solid var(--rx);font-size:9pt}
-td{padding:1.4mm 2mm;border:.2mm solid var(--lin);vertical-align:middle}
-td.n{text-align:right;font-weight:700;width:34mm}
-td.c{text-align:center;width:9mm}
-td.u{color:#444;font-size:8.8pt}
-tr.tot td{background:var(--lilas);font-weight:700;border-color:var(--lilas)}
-tr.tot td.rot{text-align:center;letter-spacing:.03em}
-table.res td.n{width:22mm;white-space:nowrap}
-table.res td.o{font-weight:600;width:52mm}
+th{background:var(--az-pl);color:var(--az);font-family:'Unbounded',sans-serif;font-weight:600;font-size:6.3pt;letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:2.1mm 2.6mm;border-bottom:.4mm solid var(--az-md)}
+th:last-child{text-align:right}
+td{padding:1.75mm 2.6mm;border-bottom:.25mm solid var(--line);vertical-align:middle}
+td.n{text-align:right;font-weight:700;width:36mm;font-variant-numeric:tabular-nums}
+td.c{width:9mm;color:var(--mut);font-weight:600;font-size:7.6pt}
+td.u{color:var(--mut);font-size:8pt}
+tr.tot td{background:var(--rx);color:#fff;font-weight:700;border-bottom:none}
+tr.tot td.rot{font-family:'Unbounded',sans-serif;font-size:6.6pt;letter-spacing:.1em}
+table.res th:first-child{width:9mm}
+table.res td.n{width:24mm;white-space:nowrap;color:var(--az);font-size:9pt}
+table.res tr.tot td.n{color:#fff}
+table.res td.o{font-weight:600;width:62mm}
 
 /* seção de cada órgão */
-.org{margin-top:8.5mm}
-.org h2{border-bottom:.25mm solid var(--az);padding:0 0 1.6mm 9mm;text-indent:-9mm;margin-bottom:3.2mm;line-height:1.35}
-.org .num{font-size:10.4pt;margin-bottom:2.2mm}
-.org .num b{color:var(--rx)}
-.org p.at{text-align:justify;margin-bottom:2.5mm}
-.org .obs{font-size:9.6pt;text-align:justify;margin-top:1.5mm}
-.org .fonte{font-size:8.6pt;color:var(--mut);margin-top:1.2mm}
-.topo{break-inside:avoid}
+.org{margin-top:9mm}
+.org:first-of-type{margin-top:0}
+.org .cab{display:flex;align-items:flex-start;gap:3.2mm;padding-bottom:2.8mm;border-bottom:.4mm solid var(--az-md);margin-bottom:3mm}
+.org .k{flex:none;min-width:8.6mm;height:8.6mm;padding:0 1.6mm;border-radius:2mm;background:var(--az);color:#fff;font-family:'Unbounded',sans-serif;font-weight:700;font-size:8.4pt;display:flex;align-items:center;justify-content:center}
+.org h2{flex:1;margin:0;font-size:10.6pt;line-height:1.3;padding-top:1.3mm;color:var(--txt)}
+.org .q{flex:none;text-align:right;line-height:1.1}
+.org .q b{display:block;font-family:'Unbounded',sans-serif;font-weight:800;font-size:13.5pt;color:var(--rx);white-space:nowrap}
+.org .q span{font-size:6.8pt;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.07em}
+.org .q.fora b{font-size:7pt;font-weight:600;color:var(--mut);letter-spacing:.06em;text-transform:uppercase;border:.3mm solid var(--line);border-radius:1.4mm;padding:1.3mm 2mm;margin-top:1mm}
+.org .num{font-size:8.8pt;color:var(--mut);margin-bottom:1.8mm}
+.org .num b{color:var(--txt)}
+.org p.at{margin-bottom:2.8mm}
+.org .obs{font-size:8.2pt;margin-top:2.4mm;padding:2.2mm 3mm;background:#fff7e6;border-left:1mm solid var(--am);border-radius:0 1.4mm 1.4mm 0;color:#4a3200;break-inside:avoid}
+.org .obs b{color:var(--am-tx)}
+.org .fonte{font-size:7.2pt;color:var(--mut);margin-top:1.6mm}
+.topo-s{break-inside:avoid}
 
-.fim{break-before:page;text-align:center;padding-top:30mm}
-.fim img{width:95mm;height:auto}
-.fim h4{font-size:10.5pt;font-variant:small-caps;font-weight:700;color:var(--az-esc);letter-spacing:.04em;text-align:left;margin:34mm 0 5mm}
-.fim p{text-align:left;font-size:10pt;padding-left:8mm;line-height:1.5}
-.fim p b{font-variant:small-caps;color:var(--rx);letter-spacing:.03em}
+.fecho{margin-top:10mm;padding:5mm 5.5mm;background:var(--bg);border:.3mm solid var(--line);border-radius:2.6mm;break-inside:avoid}
+.fecho h2{font-size:9pt;letter-spacing:.1em;text-transform:uppercase;color:var(--rx);margin-bottom:2.6mm}
+.fecho p{font-size:8.4pt;margin-bottom:2mm}
+.fecho .ass{display:flex;align-items:center;justify-content:space-between;margin-top:4mm;padding-top:3.4mm;border-top:.3mm solid var(--line);font-size:8.2pt;color:var(--mut)}
+.fecho .ass b{color:var(--txt)}
+.fecho .ass img{height:8mm}
 </style>
 </head>
 <body>
 
 <div class="capa">
-  <img src="__CAPA__" alt="">
-  <div class="ra __RA_CLASSE__">__RA__</div>
-  <div class="data">__DATA_EXTENSO__</div>
+  <div class="topo"><img src="__LOGO_PROGRAMA__" alt="GDF na sua Porta"><span>Prestação de contas</span></div>
+  <div class="faixa">
+    <div class="kick">Relatório de Gestão<b>__EDICAO__ª edição</b></div>
+    <h1 class="__RA_CLASSE__">__RA__</h1>
+    <div class="sub">Atendimentos e entregas do programa GDF na sua Porta na região, órgão por órgão.</div>
+    <div class="meta">__META__</div>
+    <div class="kpis">
+      <div><b>__TOTAL__</b><span>atendimentos e entregas informados pelos órgãos</span></div>
+      <div><b>__N_PARTICIPANTES__</b><span>órgãos e entidades com relatório entregue</span></div>
+      <div><b>__N_COM_NUMERO__</b><span>órgãos com número no total da região</span></div>
+    </div>
+  </div>
+  <div class="pe"><img src="__LOGO_GDF_BRANCA__" alt="Governo do Distrito Federal"><span>Brasília – DF, __DATA_EXTENSO__</span></div>
 </div>
 
-<h2>Apresentação</h2>
+<h2 class="s">Apresentação</h2>
 __APRESENTACAO__
-<p class="local">Brasília – DF, __DATA_EXTENSO__.</p>
 
-<h3>Panorama Geral</h3>
+<h3>Panorama geral</h3>
 <div class="pan">
   <div><b>__N_PARTICIPANTES__</b><span>órgãos com relatório entregue</span></div>
   <div><b>__N_COM_NUMERO__</b><span>órgãos com número no total</span></div>
   <div><b>__TOTAL__</b><span>atendimentos e entregas</span></div>
 </div>
+<h3>Os seis maiores números</h3>
 <div class="pan claro">
 __PANORAMA_FRENTES__
 </div>
 <p class="nota">Números informados pelos órgãos nos relatórios depositados na pasta oficial de prestação de contas, sem auditoria. O que cada número conta está no quadro-resumo e na seção de cada órgão.</p>
 
-<h2 style="break-before:page">Quadro-resumo por órgão</h2>
+<h2 class="s" style="break-before:page">Quadro-resumo por órgão</h2>
 <table class="res">
-  <thead><tr><th>#</th><th>Órgão</th><th>O que o número conta</th><th>Quantidade</th></tr></thead>
+  <thead><tr><th>Seção</th><th>Órgão</th><th>O que o número conta</th><th>Quantidade</th></tr></thead>
   <tbody>
 __LINHAS_RESUMO__
   </tbody>
 </table>
-<p class="nota">O total soma um número por órgão: atendimentos a pessoas e entregas de itens. Serviços medidos em unidade física (limpeza urbana, fiscalização, obras, segurança) estão descritos nas seções dos órgãos e não entram na soma. O número remete à seção do órgão neste relatório.</p>
+<p class="nota">O total soma um número por órgão: atendimentos a pessoas e entregas de itens. Serviços medidos em unidade física (limpeza urbana, fiscalização, obras, segurança) estão descritos nas seções dos órgãos e não entram na soma.</p>
 
-<div style="break-before:page"></div>
+<h2 class="s" style="break-before:page;margin-bottom:7mm">O que cada órgão fez</h2>
 __SECOES_ORGAOS__
 
-<div class="org topo">
-  <h2 style="padding-left:0;text-indent:0">Fontes e critérios</h2>
-  <p class="at">Os números deste relatório vêm da planilha de monitoramento do programa (abas ATENDIMENTOS, ACOES_SOCIAIS e SLU), alimentada a partir dos relatórios que cada órgão depositou na pasta oficial “Prestação de Contas”. Registra-se um número por órgão, conforme o próprio relatório, e não houve auditoria do conteúdo. As observações de cada seção apontam onde o relatório traz valor aproximado, unidade diferente de pessoa atendida ou informação a confirmar. Retrato dos dados de __ATUALIZADO__.</p>
-</div>
-
-<div class="fim">
-  <img src="__LOGO_PROGRAMA__" alt="GDF na sua Porta">
-  <h4>Equipe responsável</h4>
-  <p><b>Consolidação (SEGOV)</b><br>Adacto Artur Dornas de Oliveira</p>
+<div class="fecho">
+  <h2>Fontes e critérios</h2>
+  <p>Os números vêm da planilha de monitoramento do programa (abas ATENDIMENTOS, ACOES_SOCIAIS e SLU), alimentada a partir dos relatórios que cada órgão depositou na pasta oficial “Prestação de Contas”. Registra-se um número por órgão, conforme o próprio relatório, sem auditoria do conteúdo.</p>
+  <p>As observações de cada seção apontam onde o relatório traz valor aproximado, unidade diferente de pessoa atendida ou informação a confirmar. Retrato dos dados de __ATUALIZADO__.</p>
+  <div class="ass"><span>Consolidação (SEGOV): <b>Adacto Artur Dornas de Oliveira</b></span><img src="__LOGO_GDF__" alt="GDF"></div>
 </div>
 
 </body>

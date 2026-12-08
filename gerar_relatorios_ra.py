@@ -112,12 +112,13 @@ def secao_orgao(i, n, nome, v, d, entrega, slu, e):
     """Seção numerada de um órgão, no formato do modelo: título, número, texto,
     tabela Ações/Serviços x Total, observação e fonte."""
     d = d or {}
-    h = [f'<h2>{i}. {e(nome)}</h2>']
     if v:
-        h.append(f'<p class="num">No total da região: <b>{milhar(v)}</b>'
-                 + (f' — {e(d["conta"])}' if d.get("conta") else "") + ".</p>")
+        q = f'<div class="q"><b>{milhar(v)}</b><span>no total da região</span></div>'
     else:
-        h.append('<p class="num">Não entra no total de atendimentos e entregas.</p>')
+        q = '<div class="q fora"><b>fora do total</b></div>'
+    h = [f'<div class="cab"><span class="k">{i}</span><h2>{e(nome)}</h2>{q}</div>']
+    if v and d.get("conta"):
+        h.append(f'<p class="num">O número conta: <b>{e(d["conta"])}</b>.</p>')
     if d.get("atuacao"):
         at = d["atuacao"].rstrip(". ") + "."
         h.append(f'<p class="at">{e(at)}</p>')
@@ -142,7 +143,7 @@ def secao_orgao(i, n, nome, v, d, entrega, slu, e):
         fonte.append("quadro da SLU na planilha de monitoramento")
     if fonte:
         fim += f'<p class="fonte">Fonte: {", ".join(fonte)}.</p>'
-    return f'<div class="org"><div class="topo">{topo}</div>{tab}{fim}</div>'
+    return f'<div class="org"><div class="topo-s">{topo}</div>{tab}{fim}</div>'
 
 
 def montar(ra, social, cobertura, tpl, logos, nomes):
@@ -201,9 +202,14 @@ def montar(ra, social, cobertura, tpl, logos, nomes):
     ]
     apres_html = "\n".join(f'<p class="txt">{p}</p>' for p in apres)
 
+    meta = "<br>".join(x for x in [
+        f'<b>Período:</b> {e(edicao["periodo"])}' if edicao.get("periodo") else "",
+        f'<b>Local:</b> {e(edicao["local"])}' if edicao.get("local") else ""] if x)
     campos = {
         "__TITULO__": f'Relatório de Gestão — {ra["ra"]} — GDF na sua Porta',
-        "__CAPA__": logos["capa"], "__LOGO_PROGRAMA__": logos["programa"], "__LOGO_CABECALHO__": logos["cabecalho"],
+        "__LOGO_PROGRAMA__": logos["programa"], "__LOGO_CABECALHO__": logos["cabecalho"],
+        "__EDICAO__": str(ra["ed"]), "__META__": meta,
+        "__LOGO_GDF__": logos["gdf"], "__LOGO_GDF_BRANCA__": logos["gdf_branca"],
         "__RA_CLASSE__": "longo" if len(ra["ra"]) > 18 else "",
         "__RA__": e(ra["ra"]), "__DATA_EXTENSO__": data_extenso(social["atualizado"]),
         "__APRESENTACAO__": apres_html,
@@ -211,7 +217,7 @@ def montar(ra, social, cobertura, tpl, logos, nomes):
         "__PANORAMA_FRENTES__": frentes, "__LINHAS_RESUMO__": "\n".join(linhas),
         "__SECOES_ORGAOS__": "\n".join(secoes),
         "__ATUALIZADO__": e(social["atualizado"]),
-        "__RA_CSS__": ra["ra"].upper().replace("\\", "").replace('"', ""),
+        "__RA_CSS__": ra["ra"].replace("\\", "").replace('"', ""),
     }
     out = tpl
     for k, v in campos.items():
@@ -232,7 +238,8 @@ def main():
            f'<image width="113" height="27" xlink:href="{prog}"/></svg>')
     logos = {"programa": prog,
              "cabecalho": "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode(),
-             "capa": data_uri("assets/capa-relatorio-gestao.jpg").replace("image/png", "image/jpeg")}
+             "gdf": data_uri("assets/gdf-horizontal-cor.png"),
+             "gdf_branca": data_uri("assets/gdf-horizontal-branca.png")}
     nomes = json.load(open(os.path.join(HERE, "orgaos_nomes.json"), encoding="utf-8"))
 
     ras = [r for r in social["ras"] if r["atend"] > 0 and (not pedidas or r["cod"] in pedidas)]

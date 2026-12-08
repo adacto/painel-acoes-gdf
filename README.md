@@ -15,7 +15,7 @@ Cada painel tem um botão no cabeçalho para o outro.
 
 Um PDF por Região Administrativa, na pasta `relatorios/` — só das RAs que tiveram
 atendimento (edições só de obras ficam fora) e só com os órgãos que participaram de cada uma.
-O modelo segue o Relatório de Gestão do Itapoã: capa, apresentação com panorama geral,
+O modelo tem a estrutura do Relatório de Gestão, no visual dos painéis: capa com os números, apresentação com panorama geral,
 quadro-resumo por órgão e uma seção por órgão com o que foi feito.
 
 O detalhamento de cada órgão (serviços, quantidades, observações) não vem do painel: foi lido
