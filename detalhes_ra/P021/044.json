@@ -1,0 +1,31 @@
+{
+  "orgao": "044 - Família",
+  "cod_ra": "P021",
+  "file_id": "1uziI2uXiv5HncDbzZFzcQ4aH55Ao3DdL",
+  "arquivo": "RELATÓRIO Riacho fundo 1.pdf",
+  "leitura": "ok",
+  "periodo": "19 a 23 de Outubro de 2026",
+  "local": "Região Administrativa do Riacho Fundo I",
+  "atuacao": "Atendimento, orientação e acolhimento ao público pelos Programas Família Protegida e Família Resiliente.",
+  "total_declarado": 35,
+  "total_trecho": "Atendimentos realizados: 35",
+  "itens": [
+    {
+      "servico": "Atendimentos realizados",
+      "quantidade": "35"
+    },
+    {
+      "servico": "Orientação educacional realizada",
+      "quantidade": "35"
+    },
+    {
+      "servico": "Divulgação do curso de gestão financeira (Programa Família Resiliente)",
+      "quantidade": null
+    },
+    {
+      "servico": "Orientações gerais sobre o Programa Família Protegida",
+      "quantidade": null
+    }
+  ],
+  "ressalvas": "Total declarado (35) confere com o painel (35). O relatório lista também 'Orientação educacional realizada: 35', mesmo número dos atendimentos; não deve ser somado. Não informa endereço nem quantitativo por dia; os anexos são registros fotográficos."
+}

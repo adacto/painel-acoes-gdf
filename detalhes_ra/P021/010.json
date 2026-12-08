@@ -1,0 +1,35 @@
+{
+  "orgao": "010 - DETRAN",
+  "cod_ra": "P021",
+  "file_id": "1eY2GMSQe0N4gZzvC4gHo-ctJMuDECvXm",
+  "arquivo": "Planilha GDF NA SUA PORTA - 21ª EDIÇÃO - RIACHO FUNDO I - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx",
+  "leitura": "ok",
+  "periodo": "Segunda 19/10 a Sexta 23/10",
+  "local": null,
+  "atuacao": "Planilha registra apenas 'Público Atendido' por dia no evento GDF na sua Porta - edição Riacho Fundo I.",
+  "total_declarado": 1215,
+  "total_trecho": "TOTAL Público Atendido ... 1215",
+  "itens": [
+    {
+      "servico": "Público atendido - Segunda 19/10",
+      "quantidade": "330"
+    },
+    {
+      "servico": "Público atendido - Terça 20/10",
+      "quantidade": "255"
+    },
+    {
+      "servico": "Público atendido - Quarta 21/10",
+      "quantidade": "240"
+    },
+    {
+      "servico": "Público atendido - Quinta 22/10",
+      "quantidade": "180"
+    },
+    {
+      "servico": "Público atendido - Sexta 23/10",
+      "quantidade": "210"
+    }
+  ],
+  "ressalvas": "A planilha só traz o público atendido por dia; não descreve quais serviços foram prestados nem o local ('Educação de Trânsito' consta apenas no título do arquivo). O ano não aparece no conteúdo, só no título. Soma dos dias fecha com o total (1215)."
+}

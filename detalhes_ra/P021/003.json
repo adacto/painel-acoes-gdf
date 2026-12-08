@@ -1,0 +1,27 @@
+{
+  "orgao": "003 - SSP",
+  "cod_ra": "P021",
+  "file_id": "1haOlkUL5jCrQEIn2nW0qrViTYsd4hubc",
+  "arquivo": "relatorio GDF NA SUA PORTA - RIACHO FUNDO.pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Ação conjunta com DETRAN e PMDF sobre solicitações de veículos abandonados em logradouros públicos: notificação e recolhimento ao depósito.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Providências quanto a solicitações de veículos abandonados em logradouros públicos (ação conjunta com DETRAN e PMDF)",
+      "quantidade": null
+    },
+    {
+      "servico": "Retirada voluntária de veículos pelos proprietários após notificação (\"parte dos proprietários\")",
+      "quantidade": null
+    },
+    {
+      "servico": "Veículos recolhidos ao depósito competente",
+      "quantidade": null
+    }
+  ],
+  "ressalvas": "Arquivo sem número algum: não informa quantidade de veículos, de notificações nem de endereços, e não traz datas. Diz apenas que as ações foram executadas nos endereços constantes do Plano de ações da região. O cabeçalho traz \"REGIÃO ADMINISTRATIVA DE RIACHO FUNDO R\" (grafia como está no arquivo)."
+}

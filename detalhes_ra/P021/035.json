@@ -1,0 +1,39 @@
+{
+  "orgao": "035 - SETUR (Turismo)",
+  "cod_ra": "P021",
+  "file_id": "10wTAwd82UDQZq7ohNMq6t9NOUO44gah6",
+  "arquivo": "RIACHO FUNDO I.xlsx",
+  "leitura": "ok",
+  "periodo": "19/10/2026 a 23/10/2026 (datas das linhas da planilha)",
+  "local": "Riacho Fundo I",
+  "atuacao": "Atendimento de carteira de artesãos e manualistas.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Atendimentos de carteira de artesãos e manualistas",
+      "quantidade": "57 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Atendimentos em 19/10/2026",
+      "quantidade": "10"
+    },
+    {
+      "servico": "Atendimentos em 20/10/2026",
+      "quantidade": "15"
+    },
+    {
+      "servico": "Atendimentos em 21/10/2026",
+      "quantidade": "12"
+    },
+    {
+      "servico": "Atendimentos em 22/10/2026",
+      "quantidade": "11"
+    },
+    {
+      "servico": "Atendimentos em 23/10/2026",
+      "quantidade": "9"
+    }
+  ],
+  "ressalvas": "A planilha não traz linha de total, só valores diários; painel = 57 corresponde à soma dos cinco lançamentos diários (10+15+12+11+9). Datas aparecem na leitura em formato mês/dia/ano (10/19/2026 etc.). Não há endereço nem descrição além do título."
+}

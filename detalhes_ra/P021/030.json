@@ -1,0 +1,31 @@
+{
+  "orgao": "030 - Juventude",
+  "cod_ra": "P021",
+  "file_id": "1OIVjPR1HZN2s-HmTS_55kaM41I7BejnO",
+  "arquivo": "GDF_na_Sua_Porta_RiachoFundo_Outubro2026.pdf",
+  "leitura": "ok",
+  "periodo": "19 a 23 de Outubro de 2026",
+  "local": "Riacho Fundo — Sucupira e Kanegae",
+  "atuacao": "Orientações aos jovens e informações sobre o ID Jovem e o Estatuto da Juventude; Oficina de Barbeiro na sexta-feira.",
+  "total_declarado": 52,
+  "total_trecho": "Total de 52 jovens atendidos = 8 participantes da Oficina de Barbeiro (sexta-feira) + 44 outros jovens atendidos",
+  "itens": [
+    {
+      "servico": "Oficina de Barbeiro (sexta, 23/10) – participantes",
+      "quantidade": "8"
+    },
+    {
+      "servico": "Orientações aos jovens e ID Jovem (durante a semana)",
+      "quantidade": "44"
+    },
+    {
+      "servico": "Dias de atividade",
+      "quantidade": "5"
+    },
+    {
+      "servico": "Faixa etária atendida",
+      "quantidade": "15–29"
+    }
+  ],
+  "ressalvas": "Total declarado (52 jovens) confere com o painel (52) e com a soma 8+44. O próprio relatório informa que os atendimentos de orientação não foram registrados por dia (44 refere-se a toda a semana) e que não há quebra por faixa etária. O local citado ('Sucupira e Kanegae') difere do endereço informado por outros órgãos (AC 03, Lote 06)."
+}

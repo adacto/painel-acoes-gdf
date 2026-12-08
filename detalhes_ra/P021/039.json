@@ -1,0 +1,39 @@
+{
+  "orgao": "039 - SEAGRI",
+  "cod_ra": "P021",
+  "file_id": "1O5APr_3Fysj17WnyKmVbKmqr-ogmNvhM",
+  "arquivo": "Relatório de Atendimento GDF na Sua Porta Riacho Fundo.pdf",
+  "leitura": "ok",
+  "periodo": "19 a 23 de outubro de 2026",
+  "local": "Região Administrativa do Riacho Fundo",
+  "atuacao": "Orientações aos cidadãos sobre serviços da Secretaria, principalmente a produtores rurais; distribuição de mudas e kits de sementes do Programa Reflorestar.",
+  "total_declarado": 182,
+  "total_trecho": "Foram realizados 182 atendimentos, distribuídos conforme a tabela abaixo",
+  "itens": [
+    {
+      "servico": "Regularização Fundiária",
+      "quantidade": "04"
+    },
+    {
+      "servico": "Defesa Agropecuária",
+      "quantidade": "18"
+    },
+    {
+      "servico": "Apreensão de Animais",
+      "quantidade": "03"
+    },
+    {
+      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+      "quantidade": "157"
+    },
+    {
+      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+      "quantidade": "25"
+    },
+    {
+      "servico": "Kits de sementes distribuídos",
+      "quantidade": "30"
+    }
+  ],
+  "ressalvas": "Total declarado (182) confere com o painel (182) e com a soma da tabela. O parágrafo final cita 'atendimento direto à população do Sol Nascente' (outra RA), embora título, local e período sejam do Riacho Fundo. A linha do Programa Reflorestar traz 157 atendimentos, mas o texto informa apenas 25 mudas e 30 kits distribuídos. O arquivo traz nome e matrícula da servidora responsável (não copiados)."
+}

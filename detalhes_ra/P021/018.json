@@ -1,0 +1,39 @@
+{
+  "orgao": "018 - SLU",
+  "cod_ra": "P021",
+  "file_id": "1UWJz4dj01ETRfCFFL3ZG2cb-GAzpPYi1",
+  "arquivo": "pintura_meio_fio.xlsx",
+  "leitura": "ok",
+  "periodo": "19/10/2026 a 23/10/2026 (datas de análise dos lançamentos)",
+  "local": null,
+  "atuacao": "Frisagem e Pintura de Meio-fio, circuito 32001, com total de KM executado por dia.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Frisagem e Pintura de Meio-fio — total de KM executado",
+      "quantidade": "34,90 km (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Frisagem e Pintura de Meio-fio — 19/10/2026",
+      "quantidade": "9,07 km"
+    },
+    {
+      "servico": "Frisagem e Pintura de Meio-fio — 20/10/2026",
+      "quantidade": "8,96 km"
+    },
+    {
+      "servico": "Frisagem e Pintura de Meio-fio — 21/10/2026",
+      "quantidade": "9,3 km"
+    },
+    {
+      "servico": "Frisagem e Pintura de Meio-fio — 22/10/2026",
+      "quantidade": "4,12 km"
+    },
+    {
+      "servico": "Frisagem e Pintura de Meio-fio — 23/10/2026",
+      "quantidade": "3,45 km"
+    }
+  ],
+  "ressalvas": "É um arquivo de um único serviço da SLU (pintura de meio-fio); não representa o conjunto das entregas do órgão. A linha \"Total de KM executado\" da planilha está com erro de fórmula (#REF!), então o total de 34,90 km foi somado por mim a partir dos cinco lançamentos diários. A planilha não cita a Região Administrativa nem endereços, apenas o código do circuito (32001). Não se trata de atendimento a pessoas."
+}

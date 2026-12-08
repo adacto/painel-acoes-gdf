@@ -1,0 +1,55 @@
+{
+  "orgao": "004 - SEDES",
+  "cod_ra": "P021",
+  "file_id": "1OjZBsBWOfLqSaeehiU4C9X7uaAOohs5d",
+  "arquivo": "Cópia de Relatório GDF na sua porta_SUBSAS_SEDES.xlsx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Planilha de atendimento socioassistencial (SUBSAS) com famílias e pessoas atendidas; só a coluna de segunda-feira está preenchida.",
+  "total_declarado": 49,
+  "total_trecho": "Total de pessoas atendidas,49 (coluna Segunda)",
+  "itens": [
+    {
+      "servico": "Total de Famílias atendidas (Segunda)",
+      "quantidade": "49"
+    },
+    {
+      "servico": "Total de pessoas atendidas (Segunda)",
+      "quantidade": "49"
+    },
+    {
+      "servico": "Linha sem rótulo, abaixo de 'Total de pessoas atendidas' (Segunda)",
+      "quantidade": "27"
+    },
+    {
+      "servico": "Cestas emergenciais",
+      "quantidade": null
+    },
+    {
+      "servico": "Solicitações Prato Cheio",
+      "quantidade": null
+    },
+    {
+      "servico": "Abertura/atualização de Prontuário",
+      "quantidade": null
+    },
+    {
+      "servico": "Consulta situação cadastral ou do PBF",
+      "quantidade": null
+    },
+    {
+      "servico": "Emissão de declaração para comprovar inscrição no Cadastro Único ou número de NIS",
+      "quantidade": null
+    },
+    {
+      "servico": "Entrega da Carteira do Idoso",
+      "quantidade": null
+    },
+    {
+      "servico": "Orientação",
+      "quantidade": null
+    }
+  ],
+  "ressalvas": "Painel = 49 corresponde às linhas 'Total de Famílias atendidas' e 'Total de pessoas atendidas', preenchidas apenas na coluna Segunda; terça a sexta estão em branco e não há coluna de total da semana. A planilha NÃO cita a RA (Riacho Fundo), datas nem local: a vinculação à edição vem só da pasta em que foi depositada. Há um valor 27 em linha sem rótulo, de significado não identificável. Todas as linhas de serviços (cestas, Prato Cheio, prontuário, orientação etc.) e o bloco 'GDF na sua porta (Subsan)' estão sem quantidade. O nome do arquivo começa com 'Cópia de'."
+}

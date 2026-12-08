@@ -1,0 +1,35 @@
+{
+  "orgao": "040 - CODHAB",
+  "cod_ra": "P021",
+  "file_id": "1xThzF5foW6_nisyUXttpZ-2qmxZAHhDD",
+  "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - Riacho Fundo I.pdf",
+  "leitura": "ok",
+  "periodo": "19 a 23 de Outubro de 2026",
+  "local": "Região Administrativa do Riacho Fundo I - AC 03, Lote 06, Estacionamento ao lado do Conselho Tutelar do Riacho Fundo I",
+  "atuacao": "Carreta da Regularização: esclarecimento de dúvidas sobre regularização fundiária, orientações ao público e consultas de processos.",
+  "total_declarado": 197,
+  "total_trecho": "totalizando 197 atendimentos nesse período",
+  "itens": [
+    {
+      "servico": "Atendimentos no dia 19 de outubro de 2026",
+      "quantidade": "39"
+    },
+    {
+      "servico": "Atendimentos no dia 20 de outubro de 2026",
+      "quantidade": "26"
+    },
+    {
+      "servico": "Atendimentos no dia 21 de outubro de 2026",
+      "quantidade": "40"
+    },
+    {
+      "servico": "Atendimentos no dia 22 de outubro de 2026",
+      "quantidade": "31"
+    },
+    {
+      "servico": "Atendimentos no dia 23 de outubro de 2026",
+      "quantidade": "61"
+    }
+  ],
+  "ressalvas": "Total declarado (197) confere com o painel (197) e com a soma dos cinco dias. O relatório afirma que todos os atendimentos se referem exclusivamente a dúvidas sobre regularização fundiária."
+}

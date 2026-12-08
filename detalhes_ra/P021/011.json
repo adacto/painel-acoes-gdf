@@ -1,0 +1,19 @@
+{
+  "orgao": "011 - CAESB",
+  "cod_ra": "P021",
+  "file_id": "1GDR0q_W83iV_6jFz1BzlO66Fs4v6apCi",
+  "arquivo": "Atendimentos Ouvidoria da Caesb.pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Atendimentos da Ouvidoria: registros de protocolos de ouvidoria, abertura de ordens de serviços da Caesb e orientações diversas.",
+  "total_declarado": 38,
+  "total_trecho": "RIACHO FUNDO 38",
+  "itens": [
+    {
+      "servico": "Atendimentos realizados pela Ouvidoria – localidade RIACHO FUNDO",
+      "quantidade": "38"
+    }
+  ],
+  "ressalvas": "O arquivo é uma tabela única com 18 localidades do programa (TOTAL 1175); registrada aqui somente a linha 'RIACHO FUNDO' = 38, que confere com o painel (38). Há linha separada 'RIACHO FUNDO II' = 42, não incluída. O arquivo não informa período nem local, nem separa protocolos, ordens de serviço e orientações."
+}

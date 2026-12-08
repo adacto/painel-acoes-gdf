@@ -1,0 +1,31 @@
+{
+  "orgao": "048 - SERINTER",
+  "cod_ra": "P021",
+  "file_id": "1H9bsI322pG21f8F2zP5P_eI9eW2X3kYH",
+  "arquivo": "GDF - Riacho Fundo I.docx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Embaixadas da Coreia do Sul e do Japão distribuíram materiais impressos turísticos e históricos; Coreia do Sul distribuiu biscoitos da sorte.",
+  "total_declarado": 290,
+  "total_trecho": "registrou-se a participação de 26 Embaixadas, com aproximadamente 290 atendimentos à população",
+  "itens": [
+    {
+      "servico": "Atendimentos à população",
+      "quantidade": "aproximadamente 290"
+    },
+    {
+      "servico": "Embaixadas participantes (relação de 26 países)",
+      "quantidade": "26"
+    },
+    {
+      "servico": "Distribuição de materiais impressos turísticos e históricos (Coreia do Sul e Japão, no Riacho Fundo)",
+      "quantidade": null
+    },
+    {
+      "servico": "Distribuição de biscoitos da sorte (Embaixada da Coreia do Sul)",
+      "quantidade": null
+    }
+  ],
+  "ressalvas": "Número aproximado ('aproximadamente 290'). O texto não deixa claro que os 290 atendimentos e as 26 Embaixadas se referem só ao Riacho Fundo: a frase trata da participação de Embaixadas no Programa como um todo ('nas Regiões Administrativas', 'nas edições do Programa') e, para o Riacho Fundo, o relatório destaca apenas Coreia do Sul e Japão, sem número próprio. Arquivo não traz data nem local da ação. Painel = 290 corresponde a esse número aproximado."
+}

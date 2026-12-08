@@ -1,0 +1,43 @@
+{
+  "orgao": "002 - SEE",
+  "cod_ra": "P021",
+  "file_id": "1jWdTQAub1AsP7aAFNsVTFI1HLSGICzui",
+  "arquivo": "GDF NA SUA PORTA - RIACHO FUNDO I.pdf",
+  "leitura": "ok",
+  "periodo": "19 A 23 DE OUTUBRO DE 2026",
+  "local": "Riacho Fundo I",
+  "atuacao": "Oferta de orientações sobre o Cartão Uniforme, inscrição para creche, matrículas na rede pública, encaminhamentos e registro de demandas.",
+  "total_declarado": 0,
+  "total_trecho": "Durante a ação, não foram registrados atendimentos",
+  "itens": [
+    {
+      "servico": "Dúvidas sobre Cartão Uniforme",
+      "quantidade": "-"
+    },
+    {
+      "servico": "Dúvidas sobre Cartão Material Escolar",
+      "quantidade": "-"
+    },
+    {
+      "servico": "Orientações para inscrição em creche",
+      "quantidade": "-"
+    },
+    {
+      "servico": "Inscrição em creche",
+      "quantidade": "-"
+    },
+    {
+      "servico": "Orientações sobre matrículas na rede pública",
+      "quantidade": "-"
+    },
+    {
+      "servico": "Total de atendimentos registrados",
+      "quantidade": "-"
+    },
+    {
+      "servico": "Total de participantes nas ações coletivas",
+      "quantidade": "-"
+    }
+  ],
+  "ressalvas": "O relatório declara expressamente que não foram registrados atendimentos; todas as linhas das tabelas de resultados (atendimentos diretos e coletivos) trazem apenas \"-\". O total 0 vem dessa frase, não de um número escrito na tabela. O texto afirma também que foram prestados esclarecimentos e orientações diversas, sem quantificar."
+}

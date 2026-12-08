@@ -1,0 +1,35 @@
+{
+  "orgao": "022 - IBRAM",
+  "cod_ra": "P021",
+  "file_id": "1cx8UjMLp4qWABNms0DfKdUrjjkd1DPoZ",
+  "arquivo": "riacho Fundo 1.pdf",
+  "leitura": "ok",
+  "periodo": "19 a 22 de outubro de 2026",
+  "local": "Riacho Fundo I",
+  "atuacao": "Atendimento presencial com orientações técnicas, registro de demandas de ouvidoria e ações de conscientização sobre preservação ambiental.",
+  "total_declarado": 76,
+  "total_trecho": "REGISTROS DE OUVIDORIA – 76 manifestações registradas",
+  "itens": [
+    {
+      "servico": "Manifestações de ouvidoria registradas",
+      "quantidade": "76"
+    },
+    {
+      "servico": "Atendimentos presenciais (orientações sobre serviços ambientais, recepção de solicitações e escuta cidadã)",
+      "quantidade": null
+    },
+    {
+      "servico": "Cartazes informativos (divulgação da Ouvidoria 162, prevenção do parcelamento irregular do solo e fiscalização)",
+      "quantidade": null
+    },
+    {
+      "servico": "Educação ambiental (recarga hídrica, resíduos sólidos, biodiversidade)",
+      "quantidade": null
+    },
+    {
+      "servico": "Orientação sobre licenciamento e fiscalização",
+      "quantidade": null
+    }
+  ],
+  "ressalvas": "DIVERGE DO PAINEL: o único número do relatório é 76 manifestações de ouvidoria registradas; painel = 200, número que não aparece no arquivo e cuja origem não foi localizada. O relatório não traz quantidade de atendimentos presenciais: a coluna 'Quantidade / Volume' traz só os textos 'Atendimento Direto' e 'Material Institucional'. O 76 é contagem de manifestações de ouvidoria, não total de atendimentos. O período informado é 19 a 22 de outubro de 2026 (4 dias), enquanto a edição foi de 19 a 23/10. Não informa endereço."
+}

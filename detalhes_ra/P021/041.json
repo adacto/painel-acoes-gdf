@@ -1,0 +1,47 @@
+{
+  "orgao": "041 - TERRACAP",
+  "cod_ra": "P021",
+  "file_id": "1TW2an-U2_UGDcILjlQ5FSgq24fcjhrlp",
+  "arquivo": "Dados - Terracap.xlsx",
+  "leitura": "ok",
+  "periodo": "19/10/2026 a 23/10/2026",
+  "local": "Riacho Fundo",
+  "atuacao": "Atendimento GEATE: andamento de processos, formalização de doação, aquisição de imóveis/licitação, situação financeira, regularização e informação fundiária.",
+  "total_declarado": 23,
+  "total_trecho": "Total: 23 (linha \"Total\" da planilha; Atendimento GEATE: 23)",
+  "itens": [
+    {
+      "servico": "Atendimento GEATE",
+      "quantidade": "23"
+    },
+    {
+      "servico": "Formalização de doação",
+      "quantidade": "9 atendimentos"
+    },
+    {
+      "servico": "Aquisição de imóveis/Licitação",
+      "quantidade": "4 atendimentos"
+    },
+    {
+      "servico": "Regularização de imóveis",
+      "quantidade": "4 atendimentos"
+    },
+    {
+      "servico": "Andamento de processos",
+      "quantidade": "2 atendimentos"
+    },
+    {
+      "servico": "Situação Financeira",
+      "quantidade": "2 atendimentos"
+    },
+    {
+      "servico": "Informação Fundiária",
+      "quantidade": "1 atendimento"
+    },
+    {
+      "servico": "Igreja Legal",
+      "quantidade": "1 atendimento"
+    }
+  ],
+  "ressalvas": "As linhas \"Termos e Contratos\", \"Certidões\" e \"Pró-DF\" estão em branco (sem quantidade). O detalhamento da coluna Observações soma 23, igual ao total."
+}

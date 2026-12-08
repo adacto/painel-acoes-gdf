@@ -100,6 +100,36 @@ table.org tr.total .num{font-size:9.5pt;color:var(--az)}
 
 .rodape{margin-top:9mm;padding-top:3mm;border-top:1px solid var(--line);font-size:7pt;color:var(--mut);line-height:1.5;break-inside:avoid}
 .rodape b{color:var(--txt)}
+
+/* capa-resumo e detalhamento por órgão */
+.quebra{break-before:page}
+.sec.primeira{margin-top:0}
+.capa{padding:13mm 14mm 13mm}
+.capa h1{font-size:30pt;margin:4mm 0 5mm}
+.capa h1.longo{font-size:21pt}
+.frentes{display:grid;grid-template-columns:1fr 1fr;gap:0 7mm}
+.frentes div{display:flex;justify-content:space-between;align-items:baseline;gap:3mm;padding:1.7mm 0;border-bottom:1px solid var(--line)}
+.frentes .n{font-weight:700;font-size:8.6pt}
+.frentes .c{display:block;font-weight:500;font-size:7.2pt;color:var(--mut)}
+.frentes .q{font-family:'Unbounded',sans-serif;font-weight:700;font-size:8.4pt;color:var(--rx);white-space:nowrap}
+.ler{list-style:none;font-size:8.2pt;line-height:1.5;color:var(--txt)}
+.ler li{padding:1.4mm 0 1.4mm 4mm;border-left:.6mm solid var(--az-pl);margin-bottom:1.2mm}
+.capa-rod{margin-top:6mm}
+table.org .conta{font-size:7.6pt;color:var(--mut);line-height:1.3}
+table.org .nome{width:50mm}
+.det{break-inside:avoid;border:1px solid var(--line);border-left:1.2mm solid var(--az-md);border-radius:2.5mm;padding:3.5mm 4.5mm 3.2mm;margin-top:3.2mm}
+.det-h{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
+.det-h .n{font-family:'Unbounded',sans-serif;font-weight:700;font-size:8.6pt;color:var(--az)}
+.det-h .q{font-family:'Unbounded',sans-serif;font-weight:700;font-size:9pt;color:var(--rx);white-space:nowrap}
+.det-h .q small{font-family:'Inter',sans-serif;font-weight:600;font-size:6.8pt;color:var(--mut)}
+.det .at{font-size:8.4pt;margin:1.4mm 0 1.6mm;line-height:1.4}
+.det ul{list-style:none;columns:2;column-gap:7mm}
+.det li{display:flex;justify-content:space-between;gap:3mm;font-size:7.8pt;padding:.9mm 0;border-bottom:1px dotted var(--line);break-inside:avoid}
+.det li b{font-weight:700;white-space:nowrap;color:var(--txt)}
+.det .res{font-size:7.3pt;color:#5a3d00;background:#fff6dd;border-radius:1.5mm;padding:1.4mm 2.2mm;margin-top:1.8mm;line-height:1.4}
+.det .fonte{font-size:6.8pt;color:var(--mut);margin-top:1.6mm}
+.det.fora{border-left-color:var(--mg)}
+.det.fora .det-h .n{color:var(--mg)}
 </style>
 </head>
 <body>
@@ -117,32 +147,53 @@ table.org tr.total .num{font-size:9.5pt;color:var(--az)}
 <div class="capa">
   <div class="tipo">Relatório consolidado de atendimentos</div>
   <h1 class="__H1_CLASSE__">__RA__</h1>
-  <div class="meta"><span class="pill">__EDICAO__ª edição</span><span>Programa GDF na sua Porta&nbsp;·&nbsp;código __COD__</span></div>
+  <div class="meta"><span class="pill">__EDICAO__ª edição</span><span>__META__</span></div>
 </div>
 
 <div class="pad">
   <p class="lead">__LEAD__</p>
 
   <div class="kpis">
-    <div class="kpi hero"><div class="l">Total de atendimentos</div><div class="v">__TOTAL__</div><div class="s">serviços entregues à população na região</div></div>
+    <div class="kpi hero"><div class="l">Total de atendimentos e entregas</div><div class="v">__TOTAL__</div><div class="s">soma dos números informados pelos órgãos na região</div></div>
     <div class="kpi"><div class="l">Órgãos participantes</div><div class="v">__N_PARTICIPANTES__</div><div class="s">__PARTICIPANTES_SUB__</div></div>
     <div class="kpi"><div class="l">Maior volume</div><div class="v">__TOP_PCT__</div><div class="s">__TOP_SUB__</div></div>
   </div>
 
-  <div class="sec">Atendimentos por órgão</div>
-  <p class="sec-sub">Do maior para o menor. Constam apenas os órgãos com atendimento registrado nesta região.</p>
+__BLOCO_FRENTES__
+
+  <div class="sec">Como ler este relatório</div>
+  <ul class="ler">
+    <li><b>Origem dos números.</b> Cada número foi informado pelo próprio órgão, no relatório que ele depositou na pasta oficial “Prestação de Contas” do programa. Não houve auditoria do conteúdo.</li>
+    <li><b>O que entra no total.</b> Um número por órgão: atendimentos a pessoas e entregas de itens (livros, mudas, vagas de castração, materiais). A coluna “O que o número conta” diz a unidade de cada um.</li>
+    <li><b>O que fica fora do total.</b> Serviços medidos em unidade física (limpeza urbana, fiscalização, obras, segurança) aparecem descritos, sem somar.</li>
+    <li><b>Data do retrato.</b> Dados de __ATUALIZADO__.</li>
+  </ul>
+
+  <div class="rodape capa-rod">
+    <b>Elaboração:</b> Adacto Artur Dornas de Oliveira · Secretaria de Estado de Governo — SEGOV.
+  </div>
+</div>
+
+<div class="pad quebra">
+  <div class="sec primeira">Atendimentos e entregas por órgão</div>
+  <p class="sec-sub">Do maior para o menor. Constam apenas os órgãos com número registrado nesta região.</p>
   <table class="org">
-    <thead><tr><th>#</th><th>Órgão</th><th></th><th class="num">Atendimentos</th><th class="pct">% da RA</th></tr></thead>
+    <thead><tr><th>#</th><th>Órgão</th><th>O que o número conta</th><th class="num">Quantidade</th><th class="pct">% da RA</th></tr></thead>
     <tbody>
 __LINHAS_ORGAOS__
     </tbody>
   </table>
+</div>
 
+__BLOCO_DETALHE__
+
+<div class="pad">
 __BLOCO_SLU__
 __BLOCO_OUTROS__
+__BLOCO_RESSALVAS__
 
   <div class="rodape">
-    <b>Fonte:</b> planilha de monitoramento do programa (aba ACOES_SOCIAIS), a partir dos relatórios depositados por cada órgão na pasta oficial “Prestação de Contas”. Números conforme informado pelos órgãos, sem auditoria. Retrato dos dados de <b>__ATUALIZADO__</b>.<br>
+    <b>Fonte:</b> planilha de monitoramento do programa (abas ATENDIMENTOS e ACOES_SOCIAIS) e relatórios depositados por cada órgão na pasta oficial “Prestação de Contas”. Números conforme informado pelos órgãos, sem auditoria. Retrato dos dados de <b>__ATUALIZADO__</b>.<br>
     <b>Elaboração:</b> Adacto Artur Dornas de Oliveira · Secretaria de Estado de Governo — SEGOV.
   </div>
 </div>

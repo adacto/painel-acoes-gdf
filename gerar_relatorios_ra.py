@@ -25,6 +25,7 @@ import base64, glob, html, json, os, re, shutil, subprocess, sys, tempfile, unic
 HERE = os.path.dirname(os.path.abspath(__file__))
 TEMPLATE = os.path.join(HERE, "template_relatorio_ra.html")
 SAIDA = os.path.join(HERE, "relatorios")
+DETALHES = os.path.join(HERE, "detalhes_ra")
 AUTOR = "Adacto Artur Dornas de Oliveira"
 
 
@@ -80,10 +81,49 @@ def sigla(nome):
     return re.sub(r"^\d+\s*-\s*", "", nome)
 
 
+def ler_detalhes(cod):
+    """Detalhamento por órgão, extraído dos relatórios e revisado à mão.
+    Um JSON por órgão em detalhes_ra/<cod>/NNN.json; _edicao.json traz período e local."""
+    pasta = os.path.join(DETALHES, cod)
+    det, edicao = {}, {}
+    if os.path.isdir(pasta):
+        for arq in sorted(glob.glob(os.path.join(pasta, "*.json"))):
+            d = json.load(open(arq, encoding="utf-8"))
+            if os.path.basename(arq) == "_edicao.json":
+                edicao = d
+            elif d.get("orgao"):
+                det[d["orgao"]] = d
+    return det, edicao
+
+
+def bloco_detalhe(o, d, entrega, e, fora=False):
+    """Cartão 'o que o órgão fez'. Só entra o que está no JSON revisado."""
+    if not d or not (d.get("atuacao") or d.get("itens")):
+        return ""
+    qtd = ""
+    if not fora:
+        qtd = f'<span class="q">{milhar(o["v"])} <small>{e(d.get("conta") or "atendimentos")}</small></span>'
+    itens = "".join(
+        f'<li><span>{e(i["servico"])}</span>' + (f'<b>{e(str(i["quantidade"]))}</b>' if i.get("quantidade") else "") + "</li>"
+        for i in d.get("itens") or [])
+    fonte = []
+    if entrega.get("arq"):
+        fonte.append(f'arquivo “{e(entrega["arq"])}”')
+    if entrega.get("data"):
+        fonte.append(f'depositado em {e(entrega["data"])}')
+    return (f'<div class="det{" fora" if fora else ""}"><div class="det-h"><span class="n">{e(o["n"])}</span>{qtd}</div>'
+            + (f'<p class="at">{e(d["atuacao"])}</p>' if d.get("atuacao") else "")
+            + (f"<ul>{itens}</ul>" if itens else "")
+            + (f'<p class="res"><b>Ressalva:</b> {e(d["ressalva_publica"])}</p>' if d.get("ressalva_publica") else "")
+            + (f'<p class="fonte">Fonte: {", ".join(fonte)}.</p>' if fonte else "")
+            + "</div>")
+
+
 def montar(ra, social, cobertura, tpl, logos):
     cod, e = ra["cod"], html.escape
+    det, edicao = ler_detalhes(cod)
 
-    # órgãos com atendimento nesta RA, do maior para o menor
+    # órgãos com número nesta RA, do maior para o menor
     orgs = []
     for o in social["orgaos"]:
         for it in o["itens"]:
@@ -94,27 +134,39 @@ def montar(ra, social, cobertura, tpl, logos):
     if total != ra["atend"]:
         sys.exit(f"{cod}: soma dos órgãos ({total}) difere do total da RA ({ra['atend']}).")
 
-    # quando o 1º passa do dobro do 2º (caso da SES), ele sai da escala e as
-    # barras se medem pelo 2º — senão todas as outras viram um risco
-    fora = len(orgs) > 1 and orgs[0]["v"] > 2 * orgs[1]["v"]
-    base = orgs[1]["v"] if fora else orgs[0]["v"]
+    ed = next((x for x in cobertura["editions"] if x["cod"] == cod), None)
+    entregas = {o["n"]: o for o in (ed["orgaos"] if ed else [])}
+
+    def conta(n):
+        return (det.get(n) or {}).get("conta") or ""
+
     linhas = []
     for i, o in enumerate(orgs):
-        if i == 0 and fora:
-            barra = '<span class="fora">maior volume · fora da escala das barras</span>'
-        else:
-            barra = f'<span class="trk"><i style="width:{max(1.5, 100 * o["v"] / base):.1f}%"></i></span>'
         nome = e(o["n"])
         if o["url"]:
             nome = f'<a href="{e(o["url"])}">{nome}</a>'
         linhas.append(
             f'      <tr{" class=\"top\"" if i == 0 else ""}><td class="pos">{i + 1}º</td>'
-            f'<td class="nome">{nome}</td>'
-            f'<td class="barra">{barra}</td>'
+            f'<td class="nome">{nome}</td><td class="conta">{e(conta(o["n"]))}</td>'
             f'<td class="num">{milhar(o["v"])}</td><td class="pct">{pct(o["v"], total)}</td></tr>')
     linhas.append(
         f'      <tr class="total"><td></td><td class="rot" colspan="2">Total da região</td>'
         f'<td class="num">{milhar(total)}</td><td class="pct">100%</td></tr>')
+
+    # capa: as maiores frentes
+    frentes = "".join(
+        f'<div><span class="n">{e(o["n"])}<span class="c">{e(conta(o["n"]))}</span></span>'
+        f'<span class="q">{milhar(o["v"])}</span></div>' for o in orgs[:6])
+    frentes_html = f'  <div class="sec">Maiores frentes</div>\n  <div class="frentes">{frentes}</div>'
+
+    # o que cada órgão fez
+    cartoes = [bloco_detalhe(o, det.get(o["n"]), entregas.get(o["n"], {}), e) for o in orgs]
+    cartoes = [c for c in cartoes if c]
+    detalhe_html = ""
+    if cartoes:
+        detalhe_html = ('<div class="pad quebra">\n  <div class="sec primeira">O que cada órgão fez</div>\n'
+                        '  <p class="sec-sub">Serviços e quantidades como constam no relatório de cada órgão. '
+                        'Na mesma ordem da tabela.</p>\n  ' + "\n  ".join(cartoes) + "\n</div>")
 
     # SLU: zeladoria, em unidade física — fora do total
     blocos_slu = [b for b in social.get("slu_ras", []) if b["ed"] == ra["ed"]]
@@ -127,50 +179,63 @@ def montar(ra, social, cobertura, tpl, logos):
                             for s in b["servicos"])
             partes.append(f'<div class="slu-bloco">{titulo}<div class="slu">{itens}</div></div>')
         slu_html = ('  <div class="sec">Zeladoria e limpeza urbana — SLU</div>\n'
-                    '  <p class="sec-sub">Serviços medidos em unidade física (toneladas, km, m²). Não entram no total de atendimentos.</p>\n  '
+                    '  <p class="sec-sub">Serviços medidos em unidade física (toneladas, km, m²). Não entram no total.</p>\n  '
                     + "\n  ".join(partes))
 
-    # demais órgãos com relatório entregue nesta edição, sem atendimento no total
-    ed = next((x for x in cobertura["editions"] if x["cod"] == cod), None)
+    # demais órgãos com relatório entregue nesta edição, fora do total
     com_numero = {o["n"] for o in orgs}
     area = {x["orgao"]: x["area"] for x in social.get("especial", [])}
-    outros = []
-    if ed:
-        vistos = set()
-        for o in sorted(ed["orgaos"], key=lambda x: ordem_orgao(x["n"])):
-            n = o["n"]
-            if n in com_numero or n in vistos or (blocos_slu and sigla(n).upper() == "SLU"):
-                continue
-            vistos.add(n)
-            outros.append((n, area.get(n, "")))
+    outros, vistos = [], set()
+    for n in sorted(entregas, key=ordem_orgao):
+        if n in com_numero or n in vistos or (blocos_slu and sigla(n).upper() == "SLU"):
+            continue
+        vistos.add(n)
+        outros.append(n)
     outros_html = ""
     if outros:
-        itens = "".join(f'<div><span class="n">{e(n)}</span><span class="a">{e(a)}</span></div>' for n, a in outros)
-        outros_html = ('  <div class="sec">Também participaram</div>\n'
-                       '  <p class="sec-sub">Órgãos com relatório entregue nesta edição, sem número no total de atendimentos '
-                       '— em geral por terem entregas de outra natureza (fiscalização, segurança, obras).</p>\n'
-                       f'  <div class="outros">{itens}</div>')
+        com_det = [bloco_detalhe({"n": n}, det.get(n), entregas[n], e, fora=True) for n in outros]
+        lista = [n for n, c in zip(outros, com_det) if not c]
+        partes = [c for c in com_det if c]
+        if lista:
+            itens = "".join(f'<div><span class="n">{e(n)}</span><span class="a">{e(area.get(n, ""))}</span></div>' for n in lista)
+            partes.append(f'<div class="outros" style="margin-top:3mm">{itens}</div>')
+        outros_html = ('  <div class="sec">Também participaram — fora do total</div>\n'
+                       '  <p class="sec-sub">Órgãos com relatório entregue nesta edição, sem número somado ao total: '
+                       'entregas de outra natureza ou relatório sem atendimento registrado.</p>\n  ' + "\n  ".join(partes))
 
     n_part = len(orgs) + len(outros) + (1 if blocos_slu else 0)
     n_fora = n_part - len(orgs)
-    sub_part = f"{len(orgs)} com atendimentos medidos"
+    sub_part = f"{len(orgs)} com número no total"
     if n_fora:
         sub_part += f" · {n_fora} com relatório entregue, fora do total"
     top = orgs[0]
-    lead = (f'{e(ra["ra"])} recebeu <b>{milhar(total)} atendimentos</b> de <b>{len(orgs)} órgãos</b> '
-            f'na {ra["ed"]}ª edição do GDF na sua Porta.')
+    quando = f', de {e(edicao["periodo"])}' if edicao.get("periodo") else ""
+    lead = (f'A {ra["ed"]}ª edição do GDF na sua Porta{quando}, registrou em {e(ra["ra"])} '
+            f'<b>{milhar(total)} atendimentos e entregas</b>, informados por <b>{len(orgs)} órgãos</b>.')
+    meta = "Programa GDF na sua Porta"
+    if edicao.get("periodo"):
+        meta += f'&nbsp;·&nbsp;{e(edicao["periodo"])}'
+    if edicao.get("local"):
+        meta += f'&nbsp;·&nbsp;{e(edicao["local"])}'
+
+    ress = edicao.get("ressalvas_gerais") or []
+    ress_html = ""
+    if ress:
+        ress_html = ('  <div class="sec">Ressalvas desta edição</div>\n  <ul class="ler">'
+                     + "".join(f"<li>{e(r)}</li>" for r in ress) + "</ul>")
 
     campos = {
         "__TITULO__": f'Relatório consolidado de atendimentos — {ra["ra"]} — GDF na sua Porta',
         "__LOGO_PROGRAMA__": logos["programa"], "__LOGO_GDF__": logos["gdf"],
         "__H1_CLASSE__": "longo" if len(ra["ra"]) > 20 else "",
-        "__RA__": e(ra["ra"]), "__EDICAO__": str(ra["ed"]), "__COD__": cod,
+        "__RA__": e(ra["ra"]), "__EDICAO__": str(ra["ed"]), "__COD__": cod, "__META__": meta,
         "__LEAD__": lead, "__TOTAL__": milhar(total),
         "__N_PARTICIPANTES__": str(n_part), "__PARTICIPANTES_SUB__": sub_part,
         "__TOP_PCT__": pct(top["v"], total),
-        "__TOP_SUB__": f'{e(top["n"])} · {milhar(top["v"])} atendimentos',
-        "__LINHAS_ORGAOS__": "\n".join(linhas),
-        "__BLOCO_SLU__": slu_html, "__BLOCO_OUTROS__": outros_html,
+        "__TOP_SUB__": f'{e(top["n"])} · {milhar(top["v"])}',
+        "__BLOCO_FRENTES__": frentes_html,
+        "__LINHAS_ORGAOS__": "\n".join(linhas), "__BLOCO_DETALHE__": detalhe_html,
+        "__BLOCO_SLU__": slu_html, "__BLOCO_OUTROS__": outros_html, "__BLOCO_RESSALVAS__": ress_html,
         "__ATUALIZADO__": e(social["atualizado"]),
         "__RA_CSS__": ra["ra"].replace("\\", "").replace('"', ""),
     }

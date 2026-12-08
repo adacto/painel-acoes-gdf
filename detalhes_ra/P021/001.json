@@ -1,0 +1,55 @@
+{
+  "orgao": "001 - SES",
+  "cod_ra": "P021",
+  "file_id": "1lainLGeZ0MBqJLuQ0ahzMq_e1LUcEyFI",
+  "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Riacho Fundo I.pdf",
+  "leitura": "ok",
+  "periodo": "19/10/2026 a 23/10/2026",
+  "local": null,
+  "atuacao": "Ofertas em saúde: Implanon, consulta médica, odontologia móvel, testes rápidos, saúde mental, vacinação antirrábica, visitas domiciliares, vigilância sanitária.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Implanons inseridos",
+      "quantidade": "308"
+    },
+    {
+      "servico": "Kits de higiene bucal entregues",
+      "quantidade": "400"
+    },
+    {
+      "servico": "Consulta médica (família e comunidade) - consultas realizadas",
+      "quantidade": "66"
+    },
+    {
+      "servico": "Atendimento Básico - Unidade de Odontologia Móvel - pessoas atendidas",
+      "quantidade": "49"
+    },
+    {
+      "servico": "Bolsa Família - atendimentos",
+      "quantidade": "52"
+    },
+    {
+      "servico": "Total de testes rápidos (HIV, Sífilis, Hepatite C)",
+      "quantidade": "135"
+    },
+    {
+      "servico": "Educação em Saúde Mental e prevenção da violência - participantes",
+      "quantidade": "158"
+    },
+    {
+      "servico": "Vacinação antirrábica - total de animais",
+      "quantidade": "94"
+    },
+    {
+      "servico": "Visitas domiciliares - imóveis inspecionados",
+      "quantidade": "743"
+    },
+    {
+      "servico": "Educação em saúde do trabalhador (DISAT) - atendimentos",
+      "quantidade": "111"
+    }
+  ],
+  "ressalvas": "O relatório não traz total geral único: traz três quadros, cada um com sua linha 'TOTAL DE OFERTAS EM SAÚDE' (1390, 316 e 1610). Painel = 3316 corresponde à soma desses três totais (1390+316+1610), soma que não está escrita no arquivo. São 'ofertas em saúde', não pessoas: os totais contam triagem e procedimento da mesma pessoa (ex.: Implanon 308 + triagem para Implanon 308; consulta médica 66 + triagem 66; saúde mental 158 + triagem SAMIA 158) e, no quadro de 1610, incluem imóveis fechados (37), recusados (1), depósitos inspecionados (362), tratados (54), eliminados (55) e amostras (2). Todas as vacinas humanas aparecem com 0 doses. Arquivo não informa local."
+}

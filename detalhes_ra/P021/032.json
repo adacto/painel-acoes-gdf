@@ -1,0 +1,27 @@
+{
+  "orgao": "032 - Ciências e Tecnologia",
+  "cod_ra": "P021",
+  "file_id": "19xAD4w9oaVUVFe9B7WGtfvKd1K4LJ9VA",
+  "arquivo": "GDF Riacho Fundo.xlsx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": "GDF Riacho Fundo (coluna 'Local de atendimento')",
+  "atuacao": "Lista nominal de inscritos por trilha: Desenvolvimento de Jogos, Informática e Design.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Trilha Desenvolvimento de Jogos (linhas nominais)",
+      "quantidade": "25 (contagem das linhas da lista)"
+    },
+    {
+      "servico": "Trilha Informática (linhas nominais)",
+      "quantidade": "25 (contagem das linhas da lista)"
+    },
+    {
+      "servico": "Trilha Design (linhas nominais)",
+      "quantidade": "25 (contagem das linhas da lista)"
+    }
+  ],
+  "ressalvas": "A planilha não declara total nem período: é só lista nominal (nome, CPF, região, local, trilha) em 3 abas; dados pessoais não copiados. Painel = 75 corresponde à soma das linhas das 3 abas (25+25+25), porém as 3 abas trazem as MESMAS 25 pessoas: são 75 inscrições em trilhas, e 25 pessoas distintas. 8 das 25 linhas estão sem CPF. A planilha não descreve qual serviço foi prestado nem data."
+}
