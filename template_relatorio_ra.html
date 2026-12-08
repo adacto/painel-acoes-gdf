@@ -104,12 +104,14 @@ table.res td.o{font-weight:600;width:62mm}
 .org .fonte{font-size:7.2pt;color:var(--mut);margin-top:1.6mm}
 .topo-s{break-inside:avoid}
 
-.fecho{margin-top:10mm;padding:5mm 5.5mm;background:var(--bg);border:.3mm solid var(--line);border-radius:2.6mm;break-inside:avoid}
-.fecho h2{font-size:9pt;letter-spacing:.1em;text-transform:uppercase;color:var(--rx);margin-bottom:2.6mm}
-.fecho p{font-size:8.4pt;margin-bottom:2mm}
-.fecho .ass{display:flex;align-items:center;justify-content:space-between;margin-top:4mm;padding-top:3.4mm;border-top:.3mm solid var(--line);font-size:8.2pt;color:var(--mut)}
-.fecho .ass b{color:var(--txt)}
-.fecho .ass img{height:8mm}
+.conc{margin-top:11mm;break-inside:avoid}
+.conc p{margin-bottom:3mm;max-width:168mm}
+.fim{break-before:page;padding-top:42mm;text-align:center}
+.fim img{width:92mm;height:auto}
+.fim h3{margin:38mm 0 5mm;text-align:left;padding-bottom:2.4mm;border-bottom:.4mm solid var(--az-md)}
+.fim p{text-align:left;font-size:10pt}
+.fim p b{display:block;font-size:7.4pt;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:.8mm}
+.fim img.g{display:block;width:34mm;margin:46mm auto 0}
 </style>
 </head>
 <body>
@@ -143,7 +145,6 @@ __APRESENTACAO__
 <div class="pan claro">
 __PANORAMA_FRENTES__
 </div>
-<p class="nota">Números informados pelos órgãos nos relatórios depositados na pasta oficial de prestação de contas, sem auditoria. O que cada número conta está no quadro-resumo e na seção de cada órgão.</p>
 
 <h2 class="s" style="break-before:page">Quadro-resumo por órgão</h2>
 <table class="res">
@@ -157,11 +158,16 @@ __LINHAS_RESUMO__
 <h2 class="s" style="break-before:page;margin-bottom:7mm">O que cada órgão fez</h2>
 __SECOES_ORGAOS__
 
-<div class="fecho">
-  <h2>Fontes e critérios</h2>
-  <p>Os números vêm da planilha de monitoramento do programa (abas ATENDIMENTOS, ACOES_SOCIAIS e SLU), alimentada a partir dos relatórios que cada órgão depositou na pasta oficial “Prestação de Contas”. Registra-se um número por órgão, conforme o próprio relatório, sem auditoria do conteúdo.</p>
-  <p>As observações de cada seção apontam onde o relatório traz valor aproximado, unidade diferente de pessoa atendida ou informação a confirmar. Retrato dos dados de __ATUALIZADO__.</p>
-  <div class="ass"><span>Consolidação (SEGOV): <b>Adacto Artur Dornas de Oliveira</b></span><img src="__LOGO_GDF__" alt="GDF"></div>
+<div class="conc">
+  <h2 class="s">Conclusão</h2>
+__CONCLUSAO__
+</div>
+
+<div class="fim">
+  <img src="__LOGO_PROGRAMA__" alt="GDF na sua Porta">
+  <h3>Equipe responsável</h3>
+  <p><b>Consolidação (SEGOV)</b>Adacto Artur Dornas de Oliveira</p>
+  <img class="g" src="__LOGO_GDF__" alt="Governo do Distrito Federal">
 </div>
 
 </body>

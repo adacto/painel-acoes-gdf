@@ -134,15 +134,6 @@ def secao_orgao(i, n, nome, v, d, entrega, slu, e):
     fim = ""
     if d.get("observacao"):
         fim += f'<p class="obs"><b>Observação:</b> {e(d["observacao"])}</p>'
-    fonte = []
-    if entrega.get("arq"):
-        fonte.append(f'relatório “{e(entrega["arq"])}”')
-    if entrega.get("data"):
-        fonte.append(f'depositado em {e(entrega["data"])}')
-    if slu:
-        fonte.append("quadro da SLU na planilha de monitoramento")
-    if fonte:
-        fim += f'<p class="fonte">Fonte: {", ".join(fonte)}.</p>'
     return f'<div class="org"><div class="topo-s">{topo}</div>{tab}{fim}</div>'
 
 
@@ -200,6 +191,16 @@ def montar(ra, social, cobertura, tpl, logos, nomes):
         'Os números são os informados pelos órgãos e não foram auditados. Onde o relatório traz valor aproximado, '
         'unidade diferente de pessoa atendida ou informação a confirmar, a seção do órgão registra uma observação.',
     ]
+    top3 = "; ".join(f'{e(nome(n).split(" – ")[-1])}, com {milhar(com[n])}' for n in rank[:3])
+    conc = [
+        f'Na {ra["ed"]}ª edição do programa, em {e(ra["ra"])}, {len(todos)} órgãos e entidades entregaram relatório '
+        f'e {len(com)} informaram quantidade, num total de <b>{milhar(total)} atendimentos e entregas</b>. '
+        f'Os três maiores números são: {top3}.',
+        'O total reúne unidades diferentes — pessoas atendidas, itens entregues, vagas e cadastros — conforme cada '
+        'órgão informou. A leitura de cada número deve considerar o que ele conta e as observações registradas '
+        'na seção do órgão.',
+    ]
+    conc_html = "\n".join(f'<p>{p}</p>' for p in conc)
     apres_html = "\n".join(f'<p class="txt">{p}</p>' for p in apres)
 
     meta = "<br>".join(x for x in [
@@ -212,7 +213,7 @@ def montar(ra, social, cobertura, tpl, logos, nomes):
         "__LOGO_GDF__": logos["gdf"], "__LOGO_GDF_BRANCA__": logos["gdf_branca"],
         "__RA_CLASSE__": "longo" if len(ra["ra"]) > 18 else "",
         "__RA__": e(ra["ra"]), "__DATA_EXTENSO__": data_extenso(social["atualizado"]),
-        "__APRESENTACAO__": apres_html,
+        "__APRESENTACAO__": apres_html, "__CONCLUSAO__": conc_html,
         "__TOTAL__": milhar(total), "__N_PARTICIPANTES__": str(len(todos)), "__N_COM_NUMERO__": str(len(com)),
         "__PANORAMA_FRENTES__": frentes, "__LINHAS_RESUMO__": "\n".join(linhas),
         "__SECOES_ORGAOS__": "\n".join(secoes),
