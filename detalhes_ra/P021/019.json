@@ -10,40 +10,7 @@
  "total_declarado": 407,
  "total_trecho": "Nossa unidade abordou (407)",
  "conta": null,
- "itens": [
-  {
-   "servico": "Pessoas abordadas pela unidade",
-   "quantidade": "407"
-  },
-  {
-   "servico": "Abordagens diretas (ouvindo e explicando sobre a secretaria)",
-   "quantidade": "160"
-  },
-  {
-   "servico": "Abordagens de forma indireta (apenas entregando o material)",
-   "quantidade": "247"
-  },
-  {
-   "servico": "Folder A força da mulher",
-   "quantidade": "226"
-  },
-  {
-   "servico": "Folder Envelhecer com sabedoria",
-   "quantidade": "55"
-  },
-  {
-   "servico": "Leque morango",
-   "quantidade": "17"
-  },
-  {
-   "servico": "Outubro Rosa",
-   "quantidade": "109"
-  },
-  {
-   "servico": "Público presente estimado nos cinco dias ('Acreditamos que')",
-   "quantidade": "2500mil"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGÊNCIA: o relatório declara 407 abordagens (160 diretas + 247 indiretas) e o painel traz 977; o número 977 não aparece no arquivo e não foi possível localizar sua origem. Os totais diários de material entregue (95, 82, 80, 80, 70) somam 407. O público geral do evento é uma estimativa ('Acreditamos que'), escrita como '2500mil'. O relatório diz 'Dia da Semana: terça a sábado' para as datas 19 a 23/10/2026. Traz lista nominal de 5 servidores (nomes não copiados).",
  "observacao": "",
  "omitir": false

@@ -45,10 +45,6 @@
   {
    "servico": "Pavimentação do acesso Escola Classe Natureza (m²) (Abril / Maio)",
    "quantidade": "21,6T / 74,88T"
-  },
-  {
-   "servico": "Total R$ (última linha da planilha)",
-   "quantidade": "R$ 2,707,000"
   }
  ],
  "ressalvas": "O relatório não traz total de atendimentos e o painel não publica número. A planilha é organizada por mês (Março, Abril, Maio), não pelos dias da edição: os serviços não estão limitados à semana do evento. As atividades da Escola Vivencial de Trânsito (crianças e adultos) e várias linhas (instalação de placas da Superintendência de Operações, sinalização horizontal da ciclovia DF 250 e DF 001, recuperação de meios-fios, baias de ônibus DF-005, Núcleo Rural Cachoeira do Bálsamo) estão sem quantidade. A linha de pavimentação tem unidade 'm²' no nome e valores em 'T'. A coluna 'Total R$' traz valores em reais por serviço.",

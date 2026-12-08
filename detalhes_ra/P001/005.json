@@ -10,32 +10,7 @@
  "total_declarado": null,
  "total_trecho": null,
  "conta": null,
- "itens": [
-  {
-   "servico": "Alunos envolvidos na atuação",
-   "quantidade": "400"
-  },
-  {
-   "servico": "Turmas no período matutino",
-   "quantidade": "03"
-  },
-  {
-   "servico": "Turmas no vespertino",
-   "quantidade": "03"
-  },
-  {
-   "servico": "Turmas no período noturno",
-   "quantidade": "05"
-  },
-  {
-   "servico": "Paradas de ônibus revitalizadas na Avenida Murão",
-   "quantidade": "4"
-  },
-  {
-   "servico": "Equipamentos revitalizados (número consta só no título do arquivo)",
-   "quantidade": "8"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE DO PAINEL: este arquivo trata só do RenovaDF e não declara atendimentos; traz 400 alunos envolvidos, 4 paradas de ônibus e, no título, 8 equipamentos revitalizados. Painel = 821 não aparece neste arquivo; o número 821 consta como TOTAL da SEDET na 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) (cestas do trabalhador, CTPS, cartas de encaminhamento etc.), sem relatório próprio da SEDET nesta lista que o sustente. O arquivo não informa datas.",
  "observacao": "",
  "omitir": false

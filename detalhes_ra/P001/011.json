@@ -10,12 +10,7 @@
  "total_declarado": null,
  "total_trecho": null,
  "conta": null,
- "itens": [
-  {
-   "servico": "Itens numerados na tabela de serviços de manutenção corretiva (numeração de 1 a 12)",
-   "quantidade": "12"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE DO PAINEL: o arquivo é uma tabela de demandas numeradas de 1 a 12, sem total; painel = 42, número que não aparece no arquivo e cuja origem não foi localizada. Leitura parcial: o texto extraído embaralha as colunas (endereço, ordem de serviço, descrição, status), então não é possível afirmar com segurança o desfecho de cada item; há itens com 'EXECUTADO EM' 01/04, 08/04, 09/04 e 22/04/2026, itens em que não foi localizada demanda de responsabilidade da CAESB e itens executados pela equipe da NOVACAP. O arquivo contém nome e telefone de um contato (não copiados).",
  "observacao": "",
  "omitir": false

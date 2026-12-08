@@ -9,48 +9,7 @@
  "atuacao": "Ofertas em saúde: odontologia, consultas, Implanon, testes rápidos, vacinação, saúde mental, vacinação antirrábica e visitas domiciliares.",
  "total_declarado": null,
  "total_trecho": null,
- "itens": [
-  {
-   "servico": "TOTAL DE OFERTAS EM SAÚDE (1º quadro: CATES, COASIS/COAPS)",
-   "quantidade": "6309"
-  },
-  {
-   "servico": "TOTAL DE OFERTAS EM SAÚDE (2º quadro: SUSAM)",
-   "quantidade": "272"
-  },
-  {
-   "servico": "TOTAL DE OFERTAS EM SAÚDE (3º quadro: DIVAL, DIVEP, DIVISA, DISAT)",
-   "quantidade": "2146"
-  },
-  {
-   "servico": "Entrega kit higiene bucal - kits entregues",
-   "quantidade": "1.096"
-  },
-  {
-   "servico": "Orientação higiene bucal - pessoas orientadas",
-   "quantidade": "1.096"
-  },
-  {
-   "servico": "Implanon - Implanons inseridos",
-   "quantidade": "466"
-  },
-  {
-   "servico": "TOTAL DE TESTES RÁPIDOS",
-   "quantidade": "120"
-  },
-  {
-   "servico": "TOTAL DE DOSES (vacinação)",
-   "quantidade": "139"
-  },
-  {
-   "servico": "Educação em Saúde Mental e prevenção da violência - participantes",
-   "quantidade": "136"
-  },
-  {
-   "servico": "TOTAL DE ANIMAIS (vacinação antirrábica)",
-   "quantidade": "71"
-  }
- ],
+ "itens": [],
  "ressalvas": "Leitura parcial: o PDF é uma planilha em três quadros e o texto extraído veio com a coluna de totais por linha embaralhada; só foram registrados valores legíveis sem ambiguidade. O relatório não traz um total geral único, e sim três linhas \"TOTAL DE OFERTAS EM SAÚDE\" (6309, 272 e 2146); a soma aritmética das três é 8.727, diferente do painel (8.828; diferença de 101). Não foi localizado no arquivo o número 8.828. O indicador é \"ofertas em saúde\" (inclui kits, absorventes, imóveis e depósitos inspecionados), não pessoas atendidas.",
  "conta": "ofertas em saúde",
  "observacao": "",

@@ -11,36 +11,8 @@
  "total_trecho": "TOTAL DE ATENDIMENTOS REALIZADOS 34",
  "itens": [
   {
-   "servico": "Demandas (total dos 5 dias)",
-   "quantidade": "353"
-  },
-  {
-   "servico": "CPF (total dos 5 dias)",
-   "quantidade": "171"
-  },
-  {
-   "servico": "Serviços - atendimentos lúdicos",
-   "quantidade": "68"
-  },
-  {
    "servico": "Total de atendimentos realizados",
    "quantidade": "34"
-  },
-  {
-   "servico": "Total de serviços realizados",
-   "quantidade": "68"
-  },
-  {
-   "servico": "Demandas em 30/06/2026",
-   "quantidade": "94"
-  },
-  {
-   "servico": "Demandas em 01/07/2026",
-   "quantidade": "110"
-  },
-  {
-   "servico": "Demandas em 02/07/2026",
-   "quantidade": "101"
   },
   {
    "servico": "Demandas em 03/07/2026",

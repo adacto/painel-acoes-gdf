@@ -18,10 +18,6 @@
   {
    "servico": "Total de pessoas atendidas (coluna Segunda)",
    "quantidade": "49"
-  },
-  {
-   "servico": "Linha sem rótulo, logo abaixo de 'Total de pessoas atendidas' (coluna Segunda)",
-   "quantidade": "27"
   }
  ],
  "ressalvas": "A planilha não informa datas nem a Região Administrativa. Só a coluna 'Segunda' está preenchida; terça a sexta em branco. Há um valor 27 em linha sem rótulo. Todas as linhas de serviços (cestas emergenciais, Prato Cheio, prontuário, orientação etc.) e o bloco 'GDF na sua porta (Subsan)' estão sem quantidade.",

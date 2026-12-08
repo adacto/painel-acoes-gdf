@@ -10,12 +10,7 @@
  "total_declarado": null,
  "total_trecho": null,
  "conta": null,
- "itens": [
-  {
-   "servico": "Oficina de Audiovisual com Inteligência Artificial – capacidade de atendimento por formação",
-   "quantidade": "até 80 alunos"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE DO PAINEL: este arquivo não traz nenhum número de atendimentos nem de participantes; o único número é a capacidade de 'até 80 alunos por formação' da oficina de audiovisual, que é capacidade, não realizado. Painel = 890 não aparece neste arquivo; o número consta na 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) ('com 890 atendimentos', em vários programas da SECTI), sem detalhamento. O relatório informa que a ação é realizada pelo Instituto Bombeiros de Responsabilidade Social – IBRES em parceria com a SECTI-DF. Não informa datas.",
  "observacao": "",
  "omitir": false

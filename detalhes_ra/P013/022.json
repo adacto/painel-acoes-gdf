@@ -10,12 +10,7 @@
  "total_declarado": null,
  "total_trecho": null,
  "conta": null,
- "itens": [
-  {
-   "servico": "Registros de Ouvidoria – manifestações registradas",
-   "quantidade": "23"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: o número do painel (120) NÃO aparece no arquivo e sua origem não é localizável aqui. O relatório não declara total de atendimentos: na tabela, 'Atendimentos Presenciais' e 'Cartazes Informativos' vêm sem quantidade ('Atendimento Direto', 'Material Institucional'). O único número de resultado é '23 manifestações registradas' na Ouvidoria. O '162' que aparece no texto é o canal telefônico da Ouvidoria, não quantidade. O arquivo cita 'GDF na Sua Porta / GDF na Sua Casa'.",
  "observacao": "",
  "omitir": false

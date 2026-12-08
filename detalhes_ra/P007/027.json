@@ -10,40 +10,7 @@
  "total_declarado": 36,
  "total_trecho": "a Ouvidoria da Administração Regional de Planaltina registrou 36 manifestações",
  "conta": null,
- "itens": [
-  {
-   "servico": "Manifestações registradas",
-   "quantidade": "36"
-  },
-  {
-   "servico": "Elogios",
-   "quantidade": "25"
-  },
-  {
-   "servico": "Reclamações",
-   "quantidade": "08"
-  },
-  {
-   "servico": "Solicitações",
-   "quantidade": "03"
-  },
-  {
-   "servico": "Maior volume em um dia (quarto dia)",
-   "quantidade": "13 registros"
-  },
-  {
-   "servico": "Órgão mais acionado - SEJUS",
-   "quantidade": "13"
-  },
-  {
-   "servico": "Atendimento na Hora (assunto mais demandado)",
-   "quantidade": "11 elogios"
-  },
-  {
-   "servico": "Servidor Público",
-   "quantidade": "5 elogios"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: relatório declara 36 manifestações (8 reclamações + 25 elogios + 3 solicitações); painel publica 92. O número 92 não aparece no texto extraído. Leitura parcial: os gráficos (manifestações por dia e 'Orientações realizadas durante a execução do programa', com 8 assuntos) vieram com números embaralhados/ilegíveis; é possível que quantidades de orientações estejam só nos gráficos e expliquem a diferença, mas isso não pôde ser verificado — conferir no PDF original. O título interno do documento é 'Relatório RA-VI - GDF Na Sua Porta'; o emissor é a Administração Regional de Planaltina.",
  "observacao": "",
  "omitir": false

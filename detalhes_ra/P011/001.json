@@ -10,48 +10,7 @@
  "total_declarado": null,
  "total_trecho": null,
  "conta": "ofertas em saúde",
- "itens": [
-  {
-   "servico": "TOTAL DE OFERTAS EM SAÚDE – 1º bloco (CATES, COASIS/COAPS, testes rápidos, vacinação)",
-   "quantidade": "9473"
-  },
-  {
-   "servico": "TOTAL DE OFERTAS EM SAÚDE – bloco SUSAM",
-   "quantidade": "148"
-  },
-  {
-   "servico": "TOTAL DE OFERTAS EM SAÚDE – bloco DIVAL/DIVEP/DIVISA/Ouvidorias/DISAT",
-   "quantidade": "19307"
-  },
-  {
-   "servico": "Entrega kit higiene bucal – kits entregues",
-   "quantidade": "3.233"
-  },
-  {
-   "servico": "Implanon – implanons inseridos",
-   "quantidade": "425"
-  },
-  {
-   "servico": "Consulta médica (família e comunidade) – consultas realizadas",
-   "quantidade": "74"
-  },
-  {
-   "servico": "TOTAL DE TESTES RÁPIDOS",
-   "quantidade": "288"
-  },
-  {
-   "servico": "TOTAL DE DOSES (vacinação)",
-   "quantidade": "279"
-  },
-  {
-   "servico": "Vacinação antirrábica – TOTAL DE ANIMAIS",
-   "quantidade": "279"
-  },
-  {
-   "servico": "Visitas domiciliares – imóveis inspecionados",
-   "quantidade": "4021"
-  }
- ],
+ "itens": [],
  "ressalvas": "O relatório não traz um total geral único: traz três totais de bloco 'TOTAL DE OFERTAS EM SAÚDE' (9473, 148 e 19307). Painel = 28928 corresponde à soma desses três blocos (soma feita fora do relatório). Os totais são de 'ofertas em saúde', não de pessoas: somam kits entregues e pessoas orientadas no mesmo serviço (kit bucal 3.233 e orientação 3.233), unidades de absorventes (900) e pessoas atendidas (338), triagens junto com o procedimento (Implanon 425 e triagem 453; consulta médica 74 e triagem 174) e, no terceiro bloco, imóveis inspecionados (4021), fechados (391), recusados (14), depósitos inspecionados (14206), tratados e eliminados, amostras e animais vacinados (279). Várias linhas com 0 (consulta em nefrologia, práticas integrativas, drone etc.). Os nomes dos blocos SAIS/SVS não aparecem no texto; local não informado.",
  "observacao": "",
  "omitir": false

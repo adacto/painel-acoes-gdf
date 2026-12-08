@@ -9,42 +9,9 @@
  "atuacao": "Unidade Móvel SMDF/SUBATPP prestando informação sobre ferramentas de proteção às mulheres e entregando folders informativos",
  "total_declarado": 1790,
  "total_trecho": "Nossa unidade abordou (1790)",
- "itens": [
-  {
-   "servico": "Abordagens diretas (ouvindo e explicando sobre a secretaria)",
-   "quantidade": "890"
-  },
-  {
-   "servico": "Abordagens indiretas (apenas entregando o material)",
-   "quantidade": "900"
-  },
-  {
-   "servico": "Abordagens da unidade (total)",
-   "quantidade": "1790"
-  },
-  {
-   "servico": "Card 'O amanhã de uma Mulher' distribuídos",
-   "quantidade": "280"
-  },
-  {
-   "servico": "Folder 'A força da mulher' distribuídos",
-   "quantidade": "280"
-  },
-  {
-   "servico": "Folder 'O amanhã de uma Mulher' distribuídos",
-   "quantidade": "330"
-  },
-  {
-   "servico": "Material distribuído – totais diários (200, 300, 150, 150, 90)",
-   "quantidade": "890"
-  },
-  {
-   "servico": "Público presente estimado nos cinco dias de evento",
-   "quantidade": "3000mil (como está escrito)"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE DO PAINEL: relatório declara 1790 abordagens (890 diretas + 900 indiretas); painel = 1000, número que não aparece no arquivo e cuja origem não foi localizada. Datas inconsistentes no próprio arquivo: o cabeçalho diz '10 a 14/08/2026', mas a tabela de material traz os dias '17 18 19 20 21'; 'Dia da Semana: terça-feira' para um evento de cinco dias. A soma dos totais diários de material (200+300+150+150+90) dá 890, igual às abordagens diretas. O público do evento é estimativa ('Acreditamos que...') grafada '3000mil'. Traz relação nominal de 9 integrantes da equipe (um nome repetido), não copiada. Cita só Sobradinho.",
- "conta": "abordagens da unidade móvel (diretas e indiretas)",
+ "conta": null,
  "observacao": "",
  "omitir": false
 }

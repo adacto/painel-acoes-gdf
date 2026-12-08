@@ -14,14 +14,6 @@
   {
    "servico": "Atendimentos (coluna 'ATENDIMENTOS', 17 a 21/08)",
    "quantidade": "57"
-  },
-  {
-   "servico": "Segunda coluna de valores, sem título (17 a 21/08)",
-   "quantidade": "63"
-  },
-  {
-   "servico": "Célula isolada sem rótulo (C18)",
-   "quantidade": "14"
   }
  ],
  "ressalvas": "O arquivo NÃO declara total (não há linha de total nem fórmula). Painel = 57 corresponde à soma, feita fora do relatório, dos lançamentos diários da coluna 'ATENDIMENTOS' (12+9+10+14+12). Há uma segunda coluna de valores SEM TÍTULO ao lado (12, 10, 11, 14, 16 = 63) e uma célula isolada com '14' sem rótulo; o arquivo não explica o que são. O cabeçalho da planilha diz 'PROGRAMA GDF BATE À SUA PORTA'.",

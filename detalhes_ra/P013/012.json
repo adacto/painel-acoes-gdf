@@ -14,30 +14,6 @@
   {
    "servico": "Atendimentos (dados de manutenção)",
    "quantidade": "18"
-  },
-  {
-   "servico": "Obra em execução – Chácara N° 190",
-   "quantidade": "R$ 134.274,78; população impactada 10.665"
-  },
-  {
-   "servico": "Obra em execução – Área - AC3",
-   "quantidade": "R$ 65.465,11; população impactada 5.109"
-  },
-  {
-   "servico": "Obra em execução – Área - AC2",
-   "quantidade": "R$ 44.322,45; população impactada 3.655"
-  },
-  {
-   "servico": "Obra em execução – QD 400",
-   "quantidade": "R$ 10.220,50; população impactada 824"
-  },
-  {
-   "servico": "Obra em execução – Cond. Gênesis Trecho III",
-   "quantidade": "R$ 134.099,63; população impactada 3.324"
-  },
-  {
-   "servico": "Obra em execução – Chácara 203, Conjunto B",
-   "quantidade": "R$ 51.102,50; população impactada 4.121"
   }
  ],
  "ressalvas": "Confere com o painel (18). Os 18 atendimentos são 'solicitações registradas no Sistema Administração 24 Horas, nos Sistemas de Registro da CEB-IPES, as registradas via Aplicativo e na Central de Atendimento, no período do evento' (o arquivo não informa as datas). As seis obras constam como 'Em Execução'; o próprio arquivo ressalva que nenhum projeto consta como concluído e que os valores são 'mantidos conforme briefing/Ofício nº 1863/2026', a atualizar para valores As Built. 'População impactada' é dado do relatório, não atendimento.",

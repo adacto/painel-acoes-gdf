@@ -10,12 +10,7 @@
  "total_declarado": 1,
  "total_trecho": "Total de registros: 1",
  "conta": null,
- "itens": [
-  {
-   "servico": "Tickets de Rede de Esgoto – Desentupimento",
-   "quantidade": "1"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: painel = 74; o arquivo declara \"Total de registros: 1\" e não contém o número 74 em lugar nenhum. O relatório foi gerado em 08/07/2026, antes da semana do evento (13 a 17/07/2026), com filtro de 01/01/2025 a 08/07/2026; o único ticket foi aberto em 14/06/2026 e tem execução em 16/06/2026. Não é relatório de atendimentos do evento. Origem do 74 não localizada neste arquivo.",
  "observacao": "",
  "omitir": false

@@ -45,10 +45,6 @@
   {
    "servico": "Ordem de Serviço – implementação de abrigos",
    "quantidade": "33"
-  },
-  {
-   "servico": "Ordem de Serviço – revitalização de abrigos",
-   "quantidade": "204"
   }
  ],
  "ressalvas": "Confere com o painel (53). Porém a soma dos itens do texto não fecha: 20+27+2+1+1 = 51, não 53. O anexo 'ATENDIMENTOS NO LOCAL' traz lista nominal com 21 registros de ouvidoria e 28 de cartões (mais 2 de aplicativo, 1 SUFISA e 1 SUTER = 53), ou seja, a lista fecha em 53 e os subtotais do texto estão 1 abaixo em cada categoria. O arquivo contém LISTA NOMINAL de cidadãos com protocolos de ouvidoria (53 linhas; há nomes repetidos) — nomes e protocolos não foram copiados. As 'demais entregas' (miniônibus, viagens, abrigos) não são atendimentos e não entram nos 53; 'implementação de 33 abrigos / revitalização de 204' consta como Ordem de Serviço, sem dizer quanto foi executado.",

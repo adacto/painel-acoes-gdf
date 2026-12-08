@@ -10,32 +10,7 @@
  "total_declarado": 1410,
  "total_trecho": "TOTAL Público Atendido,290,190,210,400,320,1410",
  "conta": "público atendido (educação de trânsito)",
- "itens": [
-  {
-   "servico": "Público Atendido - Segunda 15/06",
-   "quantidade": "290"
-  },
-  {
-   "servico": "Público Atendido - Terça 16/06",
-   "quantidade": "190"
-  },
-  {
-   "servico": "Público Atendido - Quarta 17/06",
-   "quantidade": "210"
-  },
-  {
-   "servico": "Público Atendido - Quinta 18/06",
-   "quantidade": "400"
-  },
-  {
-   "servico": "Público Atendido - Sexta 19/06",
-   "quantidade": "320"
-  },
-  {
-   "servico": "TOTAL Público Atendido",
-   "quantidade": "1410"
-  }
- ],
+ "itens": [],
  "ressalvas": "Confere com o painel (1410); a soma dos dias fecha. A planilha só traz a linha 'Público Atendido' por dia; 'Educação de Trânsito' consta apenas no título do arquivo, não no conteúdo. Todos os valores diários são números redondos. O ano não consta no conteúdo (só no título).",
  "observacao": "",
  "omitir": false

@@ -37,6 +37,25 @@ def num(orgao):
     return int(m.group(1)) if m else 0
 
 
+def valor(q):
+    """Primeiro número da quantidade, como inteiro/float; None se não houver."""
+    m = re.search(r"\d[\d\.]*(?:,\d+)?", str(q))
+    if not m:
+        return None
+    t = m.group(0)
+    if re.fullmatch(r"\d{1,3}(\.\d{3})+", t):
+        return int(t.replace(".", ""))
+    try:
+        return float(t.replace(",", "."))
+    except ValueError:
+        return None
+
+
+RUIDO = re.compile(r"sem r[oó]tulo|localidades|estimad|capacidade|acreditamos|percentual|m[eé]dia|"
+                   r"conting|valor investido|popula[cç][aã]o impactada|R\$", re.I)
+SEM_RESPALDO = re.compile(r"n[aã]o (aparece|consta|est[aá] no arquivo|localizad|foi localizad)", re.I)
+
+
 def periodo_votos(textos):
     """Vota no intervalo (dia, mês) – (dia, mês) mais citado pelos relatórios."""
     votos = collections.Counter()
@@ -87,7 +106,21 @@ def curar(cod, painel, tem_slu, ano="2026"):
             d["itens"] = []          # os arquivos da SEPE não trazem dado da edição
         elif n == 3 and d["itens"] and d.get("atuacao") and ADM24 not in d["atuacao"]:
             d["atuacao"] = d["atuacao"].rstrip(". ") + ". " + ADM24
-        tem_numero = bool(painel.get(org))
+        # O painel é o balizador (decisão de 08/12/2026): a tabela não pode contradizer o número
+        # publicado. Sai a tabela inteira quando o relatório declara outro total ou quando o
+        # número do painel não está no arquivo; saem as linhas maiores que o número do órgão.
+        pn = painel.get(org)
+        if pn:
+            td = d.get("total_declarado")
+            outro = isinstance(td, (int, float)) and int(td) != pn
+            if outro or SEM_RESPALDO.search(str(d.get("ressalvas") or "")):
+                d["itens"] = []
+                if outro:
+                    d["conta"] = None
+            else:
+                d["itens"] = [x for x in d["itens"] if (valor(x["quantidade"]) or 0) <= pn]
+        d["itens"] = [x for x in d["itens"] if not RUIDO.search(x["servico"] + " " + x["quantidade"])]
+        tem_numero = bool(pn)
         d["omitir"] = not (tem_numero or d["itens"] or n in (8, 24) or (n == 18 and tem_slu))
         if d["omitir"]:
             fora.append(org)

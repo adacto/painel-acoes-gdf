@@ -9,36 +9,7 @@
  "atuacao": "Stand do Comitê de Proteção à Mulher: busca ativa e entrega de materiais (pockets e cartilhas informativas).",
  "total_declarado": null,
  "total_trecho": null,
- "itens": [
-  {
-   "servico": "Materiais distribuídos nos dias do evento",
-   "quantidade": "866"
-  },
-  {
-   "servico": "Cartilhas",
-   "quantidade": "72"
-  },
-  {
-   "servico": "Pockets do Comitê",
-   "quantidade": "49"
-  },
-  {
-   "servico": "Pockets da rede",
-   "quantidade": "125"
-  },
-  {
-   "servico": "Mulheres com quem a equipe conversou de maneira direta",
-   "quantidade": "aproximadamente 100"
-  },
-  {
-   "servico": "Encaminhamentos ao Comitê de Proteção à Mulher da Santa Maria",
-   "quantidade": "4"
-  },
-  {
-   "servico": "Público estimado presente no evento",
-   "quantidade": "aproximadamente 200 pessoas por dia"
-  }
- ],
+ "itens": [],
  "ressalvas": "O relatório não declara um total de atendimentos. Painel = 966 NÃO aparece escrito no arquivo; corresponde à soma de 866 materiais distribuídos + aproximadamente 100 mulheres com quem a equipe conversou (soma feita fora do relatório). Essa soma mistura itens de material com pessoas e contém sobreposição declarada: o relatório diz que as cerca de 100 mulheres também receberam material. O detalhamento dos materiais (72 + 49 + 125 = 246) não fecha com os 866 declarados. Números de pessoas são aproximados ('aproximadamente'). O arquivo indica data '07/09 À 11/09', diferente do período 08 a 12/09 dos demais órgãos; ano não escrito. O título do arquivo e o texto dizem 'GDF em Sua Porta'.",
  "conta": "materiais distribuídos somados a mulheres abordadas",
  "observacao": "",

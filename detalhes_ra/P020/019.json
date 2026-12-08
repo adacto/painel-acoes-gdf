@@ -9,32 +9,7 @@
  "atuacao": "Unidade Móvel SMDF/SUBATPP: informação sobre ferramentas de proteção às mulheres e entrega de folders informativos.",
  "total_declarado": 680,
  "total_trecho": "Nossa unidade abordou (680)",
- "itens": [
-  {
-   "servico": "Folder A força da mulher (por dia, 13 a 17)",
-   "quantidade": "100 / 100 / 50 / 50 / 50"
-  },
-  {
-   "servico": "Folder O amanhã de uma Mulher (por dia, 13 a 17)",
-   "quantidade": "100 / 100 / 50 / 50 / 30"
-  },
-  {
-   "servico": "Total de folders por dia (13 a 17)",
-   "quantidade": "200 / 200 / 100 / 100 / 80"
-  },
-  {
-   "servico": "Pessoas abordadas diretamente (ouvindo e explicando sobre a secretaria)",
-   "quantidade": "200"
-  },
-  {
-   "servico": "Pessoas abordadas de forma indireta (apenas entregando o material)",
-   "quantidade": "480"
-  },
-  {
-   "servico": "Público presente nos cinco dias de evento (estimativa do órgão)",
-   "quantidade": "2000mil"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: o relatório declara 680 pessoas abordadas (200 diretamente + 480 de forma indireta), número igual à soma dos folders entregues (200+200+100+100+80). O painel traz 1470, número que NÃO aparece no arquivo; não foi possível localizar sua origem. O relatório traz ainda estimativa de público geral do evento escrita como \"( 2000mil)\", precedida de \"Acreditamos que\". O arquivo lista 4 servidores pelo nome (não copiados).",
  "conta": null,
  "observacao": "",

@@ -15,14 +15,9 @@
  "atuacao": "Carreta Tecnológica do projeto Gamifica (IBRES em parceria com a SECTI-DF): oficinas de informática básica, inteligência artificial e audiovisual com IA",
  "total_declarado": null,
  "total_trecho": null,
- "itens": [
-  {
-   "servico": "Capacidade da Oficina de Audiovisual com IA (consta nos dois arquivos, Sobradinho I e Sobradinho II)",
-   "quantidade": "até 80 alunos por formação"
-  }
- ],
+ "itens": [],
  "ressalvas": "Os dois arquivos são um por região (um 'Região Administrativa Sobradinho I', outro 'Sobradinho II'), com texto idêntico, mesmo local (Estacionamento do Estádio Augustinho Lima) e diferença só no campo 'Tipo de Atividade': Sobradinho I = 'Oficina de Informática Básica e Oficina de Inteligência Artificial'; Sobradinho II = 'Oficina de Audiovisual com Inteligência Artificial'. Nenhum traz número de atendidos, datas ou total; o único número ('até 80 alunos por formação') é capacidade, não público atendido. Sem total declarado; painel sem número. A ação é realizada pelo Instituto Bombeiros de Responsabilidade Social – IBRES em parceria com a SECTI-DF.",
  "conta": null,
  "observacao": "",
- "omitir": false
+ "omitir": true
 }

@@ -10,12 +10,7 @@
  "total_declarado": 1130,
  "total_trecho": "Público Atendido ... TOTAL 1130",
  "conta": "público atendido (planilha de educação de trânsito)",
- "itens": [
-  {
-   "servico": "Público Atendido – total",
-   "quantidade": "1130"
-  }
- ],
+ "itens": [],
  "ressalvas": "Confere com o painel (1130); a soma dos dias fecha (250+240+200+240+200=1130). A planilha tem uma única linha ('Público Atendido') e não descreve a atividade; 'Educação de Trânsito' consta apenas no nome do arquivo. Os valores diários são todos números redondos. O ano não aparece nas células (só no nome do arquivo).",
  "observacao": "",
  "omitir": false

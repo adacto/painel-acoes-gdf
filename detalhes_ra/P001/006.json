@@ -20,10 +20,6 @@
    "quantidade": "111"
   },
   {
-   "servico": "Sinalização Horizontal da ciclovia DF 250 e DF 001",
-   "quantidade": "1000 metros"
-  },
-  {
    "servico": "Limpeza de placas",
    "quantidade": "8"
   },
@@ -36,16 +32,8 @@
    "quantidade": "150 metros"
   },
   {
-   "servico": "Pavimentação acesso NR Capão da Erva",
-   "quantidade": "850 m²"
-  },
-  {
    "servico": "Operação tapa-buracos",
    "quantidade": "6 toneladas massa"
-  },
-  {
-   "servico": "Roçada manual",
-   "quantidade": "9.000 m²"
   },
   {
    "servico": "Instalação de balizadores",

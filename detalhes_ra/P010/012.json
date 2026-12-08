@@ -14,42 +14,6 @@
   {
    "servico": "Atendimentos (dados de manutenção)",
    "quantidade": "50"
-  },
-  {
-   "servico": "Obra concluída – Av. ligando a Qd. 802 ao Fort Atacadista",
-   "quantidade": "R$ 432.868,51; população impactada 3.327"
-  },
-  {
-   "servico": "Obra concluída – Estac. do CEI 304 e ciclovia do Monjolo",
-   "quantidade": "R$ 364.966,76; população impactada 4.277"
-  },
-  {
-   "servico": "Obra concluída – Av. Recanto Qd. 301, Igreja Rei de Jesus",
-   "quantidade": "R$ 98.247,72; população impactada 3.283"
-  },
-  {
-   "servico": "Obra concluída – Balão da Quadra 201, Av. Recanto das Emas",
-   "quantidade": "R$ 77.807,32; população impactada 4.895"
-  },
-  {
-   "servico": "Obra concluída – Estac. do Núcleo de Inspeção (Qd. 104)",
-   "quantidade": "R$ 67.963,41; população impactada 3.543"
-  },
-  {
-   "servico": "Obra concluída – Quadra sintética, Qd. 805 Conj. 03",
-   "quantidade": "R$ 65.007,71; população impactada 4.671"
-  },
-  {
-   "servico": "Obra concluída – Qd. 511, atrás do terminal de ônibus",
-   "quantidade": "R$ 59.494,13; população impactada 1.668"
-  },
-  {
-   "servico": "Obra concluída – Quadra sintética, Qd. 310 Conj. 8A",
-   "quantidade": "R$ 44.023,66; população impactada 2.814"
-  },
-  {
-   "servico": "Obra concluída – Estac. da Igreja do Monte, Av. Monjolo",
-   "quantidade": "R$ 24.899,82; população impactada 4.646"
   }
  ],
  "ressalvas": "Confere com o painel (50). Os 50 atendimentos são solicitações registradas (Sistema Administração 24 Horas, sistemas da CEB-IPES, aplicativo e Central de Atendimento) \"no período do evento\"; o arquivo não escreve as datas. O relatório lista 9 obras concluídas com valor investido e população impactada, sem data de conclusão e sem total; esses números não entram nos 50. O nome do arquivo traz a data 2026-10-22.",

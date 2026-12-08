@@ -10,36 +10,7 @@
  "total_declarado": null,
  "total_trecho": null,
  "conta": null,
- "itens": [
-  {
-   "servico": "Materiais distribuídos",
-   "quantidade": "866"
-  },
-  {
-   "servico": "Cartilhas",
-   "quantidade": "247"
-  },
-  {
-   "servico": "Pockets Comitês",
-   "quantidade": "247"
-  },
-  {
-   "servico": "Pockets da Rede",
-   "quantidade": "148"
-  },
-  {
-   "servico": "Mulheres com quem conversaram de maneira direta",
-   "quantidade": "aproximadamente 200"
-  },
-  {
-   "servico": "Encaminhamentos ao Comitê de Proteção à Mulher da Ceilândia",
-   "quantidade": "3"
-  },
-  {
-   "servico": "Stand do Comitê de Proteção à Mulher",
-   "quantidade": "1"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: o número do painel (1990) NÃO aparece no arquivo e sua origem não é localizável aqui. O relatório não declara total de atendimentos; os números que traz são 866 materiais distribuídos, 'aproximadamente 200 mulheres' com conversa direta (número aproximado) e 3 encaminhamentos. Totais não fecham: o detalhamento dos materiais soma 642 (247+247+148), não 866. O ano não aparece no arquivo (só '17/08 À 21/08'). Evento chamado 'GDF em Sua Porta'.",
  "observacao": "",
  "omitir": false

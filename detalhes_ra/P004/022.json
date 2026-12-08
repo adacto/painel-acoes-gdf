@@ -9,12 +9,7 @@
  "atuacao": "Atendimento presencial com orientações técnicas, registro de demandas de ouvidoria e conscientização ambiental; cartazes informativos.",
  "total_declarado": 74,
  "total_trecho": "REGISTROS DE OUVIDORIA – 74 manifestações",
- "itens": [
-  {
-   "servico": "Registros de Ouvidoria - manifestações",
-   "quantidade": "74"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: o único número do relatório é 74 manifestações de ouvidoria; painel = 130 não aparece no arquivo. Na tabela de balanço, \"Atendimentos Presenciais\" e \"Cartazes Informativos\" vêm sem número (a coluna quantidade traz \"Atendimento Direto\" e \"Material Institucional\"). Observação factual sobre esta lista: 74 é também o total do relatório da Ouvidoria-Geral (órgão 027) e 130 é o total do relatório da Juventude (órgão 030). O rodapé indica 3 páginas; o texto extraído termina na seção 4.",
  "conta": null,
  "observacao": "",

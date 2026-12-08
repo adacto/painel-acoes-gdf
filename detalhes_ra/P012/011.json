@@ -15,40 +15,7 @@
  "atuacao": "Unidade móvel de água potável, atendimento comercial (Carreta Na Hora) e atendimento de Ouvidoria; informações de obras de saneamento.",
  "total_declarado": null,
  "total_trecho": null,
- "itens": [
-  {
-   "servico": "Capacidade da unidade móvel de água potável",
-   "quantidade": "até 500 litros de água por dia"
-  },
-  {
-   "servico": "Obras em Sobradinho – investimentos (concluídas e em fase final)",
-   "quantidade": "mais de R$ 41,8 milhões"
-  },
-  {
-   "servico": "Reservatório de Água Tratada Sobradinho com Booster e Adutoras (inaugurado em junho de 2026)",
-   "quantidade": "R$ 22,4 milhões"
-  },
-  {
-   "servico": "Reservatório Apoiado Região dos Lagos e Adutora Condomínio RK – investimento",
-   "quantidade": "R$ 19,36 milhões"
-  },
-  {
-   "servico": "Reservatório Região dos Lagos/Adutora RK – execução física",
-   "quantidade": "91%"
-  },
-  {
-   "servico": "Sistema de Abastecimento Nova Colina e Dorothy Stang (entregue no fim de 2025)",
-   "quantidade": "R$ 12,25 milhões"
-  },
-  {
-   "servico": "Redes de abastecimento de água implantadas (Nova Colina/Dorothy Stang)",
-   "quantidade": "aproximadamente 44 quilômetros"
-  },
-  {
-   "servico": "Ligações domiciliares executadas (1.087 Nova Colina e 757 Dorothy Stang)",
-   "quantidade": "1.844"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE/NÃO LOCALIZADO: painel = 84 NÃO aparece em nenhum dos dois arquivos. Relação entre os arquivos: um é o relatório da participação no evento (10 a 14/08/2026), sem número de atendimentos (só a capacidade 'até 500 litros de água por dia'); o outro ('Obras de Saneamento Sobradinho – CAESB 08/2026') é um informe de obras, com valores de investimento e obras de períodos anteriores (2025 e junho/2026) ou ainda em execução (conclusão prevista para o final de setembro de 2026), não de atendimentos do evento. 'Aproximadamente 355 mil habitantes' é a população beneficiada declarada para a obra, não público atendido. Para referência, a planilha do posto Na Hora desta edição (arquivo de outro órgão) traz 69 na coluna CAESB. Os arquivos citam Sobradinho, sem separar Sobradinho II. O informe de obras traz nomes de dirigentes e do elaborador, não copiados.",
  "conta": null,
  "observacao": "",

@@ -9,36 +9,7 @@
  "atuacao": "Unidade móvel prestando informação sobre ferramentas de proteção às mulheres e entregando folders informativos.",
  "total_declarado": 740,
  "total_trecho": "Nossa unidade abordou (740)",
- "itens": [
-  {
-   "servico": "Abordagem direta (ouvindo e explicando sobre a secretaria)",
-   "quantidade": "200"
-  },
-  {
-   "servico": "Abordagem indireta (apenas entregando o material)",
-   "quantidade": "540"
-  },
-  {
-   "servico": "Card O amanhã de uma Mulher",
-   "quantidade": "190"
-  },
-  {
-   "servico": "Folder A força da mulher",
-   "quantidade": "205"
-  },
-  {
-   "servico": "Folder O amanhã de uma Mulher",
-   "quantidade": "205"
-  },
-  {
-   "servico": "Evelhecer com sabedoria",
-   "quantidade": "140"
-  },
-  {
-   "servico": "Público presente estimado pelo órgão nos cinco dias",
-   "quantidade": "3000mil"
-  }
- ],
+ "itens": [],
  "ressalvas": "O total declarado (740) é diferente do painel (1.185); o número 1.185 não aparece no arquivo. O arquivo informa a data \"08 a 12/09/2026\", que não coincide com o período informado pelos demais órgãos para a edição do Gama (21 a 25/09/2026). A tabela de material entregue por dia soma 200, 150, 150, 150 e 90 (= 740). \"3000mil\" é estimativa do órgão (\"Acreditamos que o público presente...\"), escrita assim no arquivo. O arquivo lista nomes de servidores, não reproduzidos.",
  "conta": null,
  "observacao": "",

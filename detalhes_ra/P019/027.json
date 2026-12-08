@@ -29,10 +29,6 @@
   {
    "servico": "Feiras e comércio/ocupação de área pública (ocorrências)",
    "quantidade": "3"
-  },
-  {
-   "servico": "Média de manifestações por dia",
-   "quantidade": "2,8"
   }
  ],
  "ressalvas": "Confere com o painel (14); soma fecha (11+2+1=14). O cabeçalho interno do PDF traz o título 'Relatório do ouvidor pós evento Santa Maria 08 a 12-09.pdf' (resto de modelo de outra RA), mas o conteúdo cita Arniqueira, 19ª edição e 28/09 a 02/10/2026. A seção 'Orientações realizadas' traz numeração de 01 a 08 que parece ser a ordem dos tópicos, não quantidade (não registrada em itens).",

@@ -10,12 +10,7 @@
  "total_declarado": null,
  "total_trecho": null,
  "conta": null,
- "itens": [
-  {
-   "servico": "Capacidade da unidade móvel de fornecimento de água potável",
-   "quantidade": "até 500 litros de água por dia"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: o relatório não traz total nem qualquer contagem de atendimentos; o número do painel (64) não aparece no arquivo e sua origem não é localizável aqui. O único número é capacidade ('até 500 litros de água por dia'), não quantidade realizada. ARQUIVO CITA OUTRA RA: o título fala em Sol Nascente, 17 a 21 de agosto de 2026, mas o corpo diz que a Caesb participou 'na Região Administrativa de Sobradinho'.",
  "observacao": "",
  "omitir": false

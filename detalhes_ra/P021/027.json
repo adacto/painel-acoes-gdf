@@ -30,10 +30,6 @@
   {
    "servico": "Registros nos dois primeiros dias",
    "quantidade": "31"
-  },
-  {
-   "servico": "Média de manifestações por dia (como escrito)",
-   "quantidade": "14,40"
   }
  ],
  "ressalvas": "36+16+24 = 76. Os percentuais do próprio relatório não batem entre si nem com essas quantidades: o gráfico traz Reclamação 52,2%, Solicitação 31,9% e Elogio 15,9%; as considerações finais dizem 50%, 30% e 20%. A média escrita é 14,40 por dia para 76 manifestações em 5 dias. O relatório também lista orientações por órgão, sem quantidade associada de forma legível.",

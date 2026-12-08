@@ -9,32 +9,7 @@
  "atuacao": "Comitê de Proteção à Mulher com 2 stands: busca ativa, orientações às mulheres e entrega de pockets, cartilhas e lembrancinhas.",
  "total_declarado": null,
  "total_trecho": null,
- "itens": [
-  {
-   "servico": "Materiais distribuídos",
-   "quantidade": "1.016"
-  },
-  {
-   "servico": "Pocket",
-   "quantidade": "850"
-  },
-  {
-   "servico": "Cartilha",
-   "quantidade": "130"
-  },
-  {
-   "servico": "Lembrancinha",
-   "quantidade": "36"
-  },
-  {
-   "servico": "Stands do Comitê de Proteção à Mulher",
-   "quantidade": "2"
-  },
-  {
-   "servico": "Público estimado presente no evento",
-   "quantidade": "aproximadamente 500 pessoas por dia"
-  }
- ],
+ "itens": [],
  "conta": null,
  "ressalvas": "DIVERGÊNCIA: painel = 1000, mas o relatório não declara total de atendimentos e o número 1000 não aparece no arquivo. Os números do relatório são 1.016 materiais distribuídos (850 pockets + 130 cartilhas + 36 lembrancinhas) e 'público estimado presente no evento' de 'aproximadamente 500 pessoas por dia' — estimativa do público do evento, não de pessoas atendidas pela Secretaria. Não foi possível dizer de onde vem o 1000. O relatório não informa quantas mulheres receberam orientação.",
  "observacao": "",

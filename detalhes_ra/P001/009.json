@@ -26,10 +26,6 @@
   {
    "servico": "Implantação de abrigos de passageiros no Itapoã Parque",
    "quantidade": "4 (quatro)"
-  },
-  {
-   "servico": "Ordem de serviço assinada para implantação/substituição de mais abrigos de passageiros na região",
-   "quantidade": "20 (vinte)"
   }
  ],
  "ressalvas": "O relatório não declara total; painel = 13 corresponde à soma das três linhas com 'atendimentos' (5+7+1). Os 20 abrigos são ordem de serviço assinada, não execução. O arquivo traz ainda uma tabela de pontos de parada/abrigos do Itapoã numerada até 36 (endereço, coordenadas, tipo) e duas linhas de ônibus (764.1 e 765.3), sem dizer o que foi feito em cada ponto. Título do arquivo no Drive: 'Relatório - Semana 01'.",

@@ -10,32 +10,7 @@
  "total_declarado": null,
  "total_trecho": null,
  "conta": null,
- "itens": [
-  {
-   "servico": "Atendimentos em 7/13/2026",
-   "quantidade": "5"
-  },
-  {
-   "servico": "Atendimentos em 7/14/2026",
-   "quantidade": "8"
-  },
-  {
-   "servico": "Atendimentos em 7/15/2026",
-   "quantidade": "10"
-  },
-  {
-   "servico": "Atendimentos em 7/16/2026",
-   "quantidade": "12"
-  },
-  {
-   "servico": "Atendimentos em 7/17/2026",
-   "quantidade": "4"
-  },
-  {
-   "servico": "Atendimentos na semana",
-   "quantidade": "39"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: painel = 2; a planilha não traz total, mas os lançamentos diários somam 39 (5+8+10+12+4) e o número 2 não aparece no arquivo. O conteúdo só diz \"ATENDIMENTOS\" por data; \"carteiras de artesanato\" consta apenas no nome do arquivo. O cabeçalho chama o programa de \"GDF BATE À SUA PORTA\".",
  "observacao": "",
  "omitir": false

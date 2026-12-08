@@ -9,32 +9,7 @@
  "atuacao": "Unidade Móvel SMDF/SUBATPP prestando informação sobre ferramentas de proteção às mulheres e entregando folders informativos.",
  "total_declarado": 550,
  "total_trecho": "Nossa unidade abordou (550)",
- "itens": [
-  {
-   "servico": "Pessoas abordadas diretamente (ouvindo e explicando sobre a secretaria)",
-   "quantidade": "160"
-  },
-  {
-   "servico": "Pessoas abordadas de forma indireta (apenas entrega de material)",
-   "quantidade": "390"
-  },
-  {
-   "servico": "Card O amanhã de uma Mulher",
-   "quantidade": "160"
-  },
-  {
-   "servico": "Folder A força da mulher",
-   "quantidade": "160"
-  },
-  {
-   "servico": "Folder O amanhã de uma Mulher",
-   "quantidade": "230"
-  },
-  {
-   "servico": "Público presente nos cinco dias de evento (estimativa da unidade)",
-   "quantidade": "( 3000mil)"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: o relatório declara 550 abordagens (160 diretas + 390 indiretas) e o painel traz 1090; o número 1090 não aparece no arquivo e não foi possível localizar sua origem. A tabela de material traz totais diários 200, 90, 75, 75 e 110 (soma 550, igual ao total de abordagens). O cabeçalho da tabela traz as datas 08, 09, 10, 11 e 12, que não correspondem ao período declarado do evento (14 a 18/09/2026). O público de '( 3000mil)' é crença da equipe ('Acreditamos que...'), escrito assim no arquivo.",
  "conta": null,
  "observacao": "",

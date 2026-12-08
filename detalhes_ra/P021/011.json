@@ -14,10 +14,6 @@
   {
    "servico": "Atendimentos realizados - RIACHO FUNDO",
    "quantidade": "38"
-  },
-  {
-   "servico": "Atendimentos realizados - TOTAL (18 localidades)",
-   "quantidade": "1175"
   }
  ],
  "ressalvas": "O arquivo é um quadro único com 18 localidades do programa (total 1175), sem datas; a linha 'RIACHO FUNDO' traz 38. Há linha separada 'RIACHO FUNDO II' (42).",

@@ -9,12 +9,7 @@
  "atuacao": "Unidade móvel para fornecimento de água potável, atendimento comercial (Carreta Na Hora) e atendimento de Ouvidoria.",
  "total_declarado": null,
  "total_trecho": null,
- "itens": [
-  {
-   "servico": "Capacidade da unidade móvel de água potável",
-   "quantidade": "até 500 litros de água por dia"
-  }
- ],
+ "itens": [],
  "ressalvas": "Relatório não traz total de atendimentos nem qualquer contagem de pessoas; painel = 75 NÃO aparece neste arquivo e sua origem não é localizável aqui. O único número ('até 500 litros de água por dia') é capacidade de distribuição, não volume distribuído.",
  "conta": null,
  "observacao": "",

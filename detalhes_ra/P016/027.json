@@ -9,34 +9,9 @@
  "atuacao": "Atendimento e entrevistas com cidadãos na Tenda da Ouvidoria e de forma proativa junto à comunidade; manifestações formalizadas e orientações.",
  "total_declarado": 18,
  "total_trecho": "foram formalizadas 18 manifestações, sendo 11 reclamações, 03 elogios e 04 solicitações",
- "itens": [
-  {
-   "servico": "Manifestações formalizadas",
-   "quantidade": "18"
-  },
-  {
-   "servico": "Reclamações",
-   "quantidade": "11"
-  },
-  {
-   "servico": "Solicitações",
-   "quantidade": "04"
-  },
-  {
-   "servico": "Elogios",
-   "quantidade": "03"
-  },
-  {
-   "servico": "Assunto 'Meio ambiente, limpeza urbana e animais'",
-   "quantidade": "4 ocorrências"
-  },
-  {
-   "servico": "Assunto 'Feiras e comércio/ocupação de área pública'",
-   "quantidade": "3"
-  }
- ],
+ "itens": [],
  "ressalvas": "DIVERGE do painel: o relatório declara 18 manifestações (duas vezes no texto) e o painel traz 19; o número 19 não aparece no arquivo. O total é de manifestações formalizadas, não de pessoas atendidas. Os percentuais por assunto (33,3% para 4 ocorrências; 25% para 3) têm base 12, não 18; o relatório não explica. O quadro 'Orientações realizadas' traz numeração de 01 a 08 (temas), sem quantidade de orientações. O relatório é assinado pela Administração Regional de Santa Maria - RA XIII; o título interno do PDF cita '16 de Setembro'.",
- "conta": "manifestações de ouvidoria formalizadas",
+ "conta": null,
  "observacao": "",
  "omitir": false
 }
