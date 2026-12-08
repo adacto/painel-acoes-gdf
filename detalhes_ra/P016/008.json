@@ -6,10 +6,12 @@
  "leitura": "parcial",
  "periodo": null,
  "local": null,
- "atuacao": "Tabela de tickets (endereço, data de abertura, data limite, órgão, status) atribuídos à NOVACAP.",
+ "atuacao": "Atuou na manutenção e conservação conforme plano de ação, além de atuar na implementação das obras conforme Ordens de Serviço expedidas",
  "total_declarado": null,
  "total_trecho": null,
  "itens": [],
  "ressalvas": "Tabela de tickets extraída embaralhada (colunas fora de ordem, linhas incompletas); o arquivo não traz total nem resumo, e as linhas não foram contadas. Não há texto que relacione os tickets à edição do programa nem ao período do evento: as datas de abertura vão de 30/01/2025 a 01/09/2026, as datas-limite chegam a 02/2027, e consta 'Atualizado em 5/11/2026'. Os status que aparecem são 'Completo', 'Nada Atender', 'Duplicado', 'Em Execução', 'Pendente', 'Não recebido', 'Reencaminhado' e 'Aguardando Vistoria'. Há endereços que citam outras localidades (Octogonal - Sudoeste/Octogonal; 'Cidade Nova'). O arquivo não descreve os serviços executados. Painel sem número para este órgão.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

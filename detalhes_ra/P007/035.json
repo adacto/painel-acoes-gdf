@@ -1,40 +1,42 @@
 {
-  "orgao": "035 - SETUR (Turismo)",
-  "cod_ra": "P007",
-  "file_id": "1NcOvCxTuRjWCaGjJwcRCARKAS_OPmWnX",
-  "arquivo": "ATENDIMENTO PLANALTINA.xls",
-  "leitura": "ok",
-  "periodo": "15/06/2026 a 19/06/2026",
-  "local": "Planaltina",
-  "atuacao": "Atendimento de carteiras de artesãos e manualistas.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "atendimentos de carteiras de artesãos e manualistas",
-  "itens": [
-    {
-      "servico": "Atendimentos em 15/06/2026",
-      "quantidade": "1"
-    },
-    {
-      "servico": "Atendimentos em 16/06/2026",
-      "quantidade": "3"
-    },
-    {
-      "servico": "Atendimentos em 17/06/2026",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Atendimentos em 18/06/2026",
-      "quantidade": "2"
-    },
-    {
-      "servico": "Atendimentos em 19/06/2026",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Atendimentos de carteiras de artesãos e manualistas - 5 dias",
-      "quantidade": "6 (soma dos lançamentos diários)"
-    }
-  ],
-  "ressalvas": "A planilha não traz linha de total; só valores diários (1, 3, 0, 2, 0), cuja soma é 6 — igual ao painel (6). Lida por download (.xls não suportado pela leitura direta). A aba se chama 'SAMAMBAIA', mas o conteúdo diz 'PLANALTINA' e as datas são 15 a 19/06/2026. O cabeçalho escreve 'PROGRAMA GDF BATE À SUA PORTA'."
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P007",
+ "file_id": "1NcOvCxTuRjWCaGjJwcRCARKAS_OPmWnX",
+ "arquivo": "ATENDIMENTO PLANALTINA.xls",
+ "leitura": "ok",
+ "periodo": "15/06/2026 a 19/06/2026",
+ "local": "Planaltina",
+ "atuacao": "Atendimento de carteiras de artesãos e manualistas.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "atendimentos de carteiras de artesãos e manualistas",
+ "itens": [
+  {
+   "servico": "Atendimentos em 15/06/2026",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Atendimentos em 16/06/2026",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Atendimentos em 17/06/2026",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Atendimentos em 18/06/2026",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Atendimentos em 19/06/2026",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Atendimentos de carteiras de artesãos e manualistas - 5 dias",
+   "quantidade": "6"
+  }
+ ],
+ "ressalvas": "A planilha não traz linha de total; só valores diários (1, 3, 0, 2, 0), cuja soma é 6 — igual ao painel (6). Lida por download (.xls não suportado pela leitura direta). A aba se chama 'SAMAMBAIA', mas o conteúdo diz 'PLANALTINA' e as datas são 15 a 19/06/2026. O cabeçalho escreve 'PROGRAMA GDF BATE À SUA PORTA'.",
+ "observacao": "",
+ "omitir": false
 }

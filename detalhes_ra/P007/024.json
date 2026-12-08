@@ -1,56 +1,17 @@
 {
-  "orgao": "024 - SEJUS",
-  "cod_ra": "P007",
-  "file_id": "1M674MnG_zYi9rvLECKGY9Nw80ZIJy1zv",
-  "arquivo": "PLANILHA DE ATENDIMENTO - PLANALTINA 19.06.pdf",
-  "leitura": "ok",
-  "periodo": "15 a 19 de junho de 2026",
-  "local": "Planaltina",
-  "atuacao": "Planilha de atendimento por dia e por órgão (autoatendimento, DETRAN, SEDES, DPDF, Neoenergia, PCDF, CAESB, CODHAB e outros).",
-  "total_declarado": 2062,
-  "total_trecho": "TOTAL ORGÃO ... 2062",
-  "conta": null,
-  "itens": [
-    {
-      "servico": "PCDF",
-      "quantidade": "845"
-    },
-    {
-      "servico": "SEDES",
-      "quantidade": "381"
-    },
-    {
-      "servico": "DPDF",
-      "quantidade": "261"
-    },
-    {
-      "servico": "CODHAB",
-      "quantidade": "136"
-    },
-    {
-      "servico": "NEOENERGIA",
-      "quantidade": "95"
-    },
-    {
-      "servico": "CAESB",
-      "quantidade": "95"
-    },
-    {
-      "servico": "DETRAN",
-      "quantidade": "73"
-    },
-    {
-      "servico": "DF LEGAL",
-      "quantidade": "51"
-    },
-    {
-      "servico": "SEEC",
-      "quantidade": "41"
-    },
-    {
-      "servico": "AUTOATENDIMENTO",
-      "quantidade": "21"
-    }
-  ],
-  "ressalvas": "ATENÇÃO — NÃO SOMAR: o arquivo depositado para a SEJUS tem conteúdo idêntico ao do órgão 021 - Na Hora (mesmo título e mesmos números; file_id diferente). O total 2062 é o da planilha de atendimento por órgão e já está publicado no painel sob 021 - Na Hora; o painel não tem número para a SEJUS. A planilha não tem coluna nem menção à 'SEJUS', portanto o arquivo não permite dizer qual parcela, se alguma, é da SEJUS."
+ "orgao": "024 - SEJUS",
+ "cod_ra": "P007",
+ "file_id": "1M674MnG_zYi9rvLECKGY9Nw80ZIJy1zv",
+ "arquivo": "PLANILHA DE ATENDIMENTO - PLANALTINA 19.06.pdf",
+ "leitura": "ok",
+ "periodo": "15 a 19 de junho de 2026",
+ "local": "Planaltina",
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
+ "total_declarado": 2062,
+ "total_trecho": "TOTAL ORGÃO ... 2062",
+ "conta": null,
+ "itens": [],
+ "ressalvas": "ATENÇÃO — NÃO SOMAR: o arquivo depositado para a SEJUS tem conteúdo idêntico ao do órgão 021 - Na Hora (mesmo título e mesmos números; file_id diferente). O total 2062 é o da planilha de atendimento por órgão e já está publicado no painel sob 021 - Na Hora; o painel não tem número para a SEJUS. A planilha não tem coluna nem menção à 'SEJUS', portanto o arquivo não permite dizer qual parcela, se alguma, é da SEJUS.",
+ "observacao": "",
+ "omitir": false
 }

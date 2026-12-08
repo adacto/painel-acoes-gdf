@@ -6,51 +6,12 @@
  "leitura": "ok",
  "periodo": "08 A 12 DE SETEMBRO 2026",
  "local": "SANTA MARIA",
- "atuacao": "Planilha de atendimento do posto, por dia e por guichê de órgão (mesmo título do arquivo do órgão 021 - Na Hora).",
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
  "total_declarado": null,
  "total_trecho": null,
- "itens": [
-  {
-   "servico": "TOTAL (coluna TOTAL, todos os guichês, 08 a 12/09)",
-   "quantidade": "1795"
-  },
-  {
-   "servico": "Total do dia 12/09/2026",
-   "quantidade": "248"
-  },
-  {
-   "servico": "PCDF",
-   "quantidade": "569"
-  },
-  {
-   "servico": "DPDF",
-   "quantidade": "288"
-  },
-  {
-   "servico": "SEDES",
-   "quantidade": "236"
-  },
-  {
-   "servico": "CODHAB",
-   "quantidade": "169"
-  },
-  {
-   "servico": "NEOENERGIA",
-   "quantidade": "139"
-  },
-  {
-   "servico": "AUTOATENDIMENTO",
-   "quantidade": "106"
-  },
-  {
-   "servico": "CAESB",
-   "quantidade": "78"
-  },
-  {
-   "servico": "DETRAN",
-   "quantidade": "64"
-  }
- ],
+ "itens": [],
  "ressalvas": "O conteúdo é a planilha consolidada de atendimentos diários do posto, por órgão (colunas: AUTOATENDIMENTO, BRB MOBILIDADE, DETRAN, SEDES, DPDF, NEOENERGIA, SEEC, PROCON, PCDF, BIOMETRIA, DF LEGAL, DER, CAESB, CODHAB, PROCURADORIA DO DF, JUCIS). Não há coluna nem linha com o nome SEJUS; por isso 'total_declarado' ficou nulo. O total geral escrito é 1795. Esta versão traz a linha de 12/09/2026 preenchida (248); a versão depositada na pasta do órgão 021 - Na Hora tem essa linha em branco e total 1547 (1547 + 248 = 1795). Demais colunas: BRB MOBILIDADE 59, SEEC 35, PROCURADORIA DO DF 22, BIOMETRIA 22, PROCON 4, DF LEGAL 4, DER 0, JUCIS 0. Painel sem número para este órgão.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

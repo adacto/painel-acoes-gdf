@@ -1,32 +1,34 @@
 {
-  "orgao": "030 - Juventude",
-  "cod_ra": "P019",
-  "file_id": "1pM8u8ibrvZFN6eDFzzmdb_r2BVjYbV1j",
-  "arquivo": "GDF_na_Sua_Porta_Arniqueira_Setembro_Outubro2026.pdf",
-  "leitura": "ok",
-  "periodo": "28 de setembro a 02 de outubro de 2026",
-  "local": "Arniqueira (espaço SEJUVE)",
-  "atuacao": "Cadastros de jovens em oficinas (Orientações, IA, Currículo) e orientações sobre ID Jovem e Estatuto da Juventude.",
-  "total_declarado": 63,
-  "total_trecho": "TOTAL 5 dias 63 / Total geral de 63 cadastros",
-  "itens": [
-    {
-      "servico": "Orientações aos Jovens – 28/09 (cadastros)",
-      "quantidade": "13"
-    },
-    {
-      "servico": "Oficina de IA – 01/10 (cadastros)",
-      "quantidade": "7"
-    },
-    {
-      "servico": "Oficina de Currículo – 02/10 (cadastros)",
-      "quantidade": "8"
-    },
-    {
-      "servico": "Orientação sobre ID Jovem – ao longo da semana",
-      "quantidade": "35"
-    }
-  ],
-  "ressalvas": "Confere com o painel (63); soma fecha (13+7+8+35=63). O próprio relatório avisa que os 63 cadastros = 28 participantes das oficinas + 35 jovens orientados sobre ID Jovem, 'com possível participação em mais de uma atividade' (não são necessariamente 63 pessoas distintas). Terça e quarta sem cadastros ('—').",
-  "conta": "cadastros de jovens (oficinas + orientação ID Jovem)"
+ "orgao": "030 - Juventude",
+ "cod_ra": "P019",
+ "file_id": "1pM8u8ibrvZFN6eDFzzmdb_r2BVjYbV1j",
+ "arquivo": "GDF_na_Sua_Porta_Arniqueira_Setembro_Outubro2026.pdf",
+ "leitura": "ok",
+ "periodo": "28 de setembro a 02 de outubro de 2026",
+ "local": "Arniqueira (espaço SEJUVE)",
+ "atuacao": "Cadastros de jovens em oficinas (Orientações, IA, Currículo) e orientações sobre ID Jovem e Estatuto da Juventude.",
+ "total_declarado": 63,
+ "total_trecho": "TOTAL 5 dias 63 / Total geral de 63 cadastros",
+ "itens": [
+  {
+   "servico": "Orientações aos Jovens – 28/09 (cadastros)",
+   "quantidade": "13"
+  },
+  {
+   "servico": "Oficina de IA – 01/10 (cadastros)",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Oficina de Currículo – 02/10 (cadastros)",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Orientação sobre ID Jovem – ao longo da semana",
+   "quantidade": "35"
+  }
+ ],
+ "ressalvas": "Confere com o painel (63); soma fecha (13+7+8+35=63). O próprio relatório avisa que os 63 cadastros = 28 participantes das oficinas + 35 jovens orientados sobre ID Jovem, 'com possível participação em mais de uma atividade' (não são necessariamente 63 pessoas distintas). Terça e quarta sem cadastros ('—').",
+ "conta": "cadastros de jovens (oficinas + orientação ID Jovem)",
+ "observacao": "",
+ "omitir": false
 }

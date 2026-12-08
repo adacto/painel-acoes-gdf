@@ -11,5 +11,7 @@
  "total_trecho": null,
  "itens": [],
  "ressalvas": "Arquivo sem número algum: não informa quantidade de veículos notificados, retirados ou recolhidos, nem total de atendimentos. Não informa datas. Painel sem número para este órgão.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": true
 }

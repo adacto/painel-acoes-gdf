@@ -1,48 +1,50 @@
 {
-  "orgao": "019 - SEC Mulher",
-  "cod_ra": "P007",
-  "file_id": "1OGTKPgF-a3jQK3-T4pb0CZMPalc29NNh",
-  "arquivo": "gdf PlanaltinaUNIDADE MÓVEL SMDF.pdf",
-  "leitura": "ok",
-  "periodo": "15 a 19 de junho, 9h até 16h",
-  "local": "Praça da administração, Planaltina - DF",
-  "atuacao": "Unidade Móvel SMDF/SUBATPP: informação sobre ferramentas de proteção às mulheres e entrega de folders informativos, viseiras e leques.",
-  "total_declarado": 1899,
-  "total_trecho": "Nossa unidade abordou (1899)",
-  "conta": "pessoas abordadas pela unidade móvel (direta e indiretamente)",
-  "itens": [
-    {
-      "servico": "Abordados diretamente (ouvindo e explicando sobre a secretaria)",
-      "quantidade": "745"
-    },
-    {
-      "servico": "Abordados de forma indireta (apenas entregando o material)",
-      "quantidade": "1154"
-    },
-    {
-      "servico": "Materiais distribuídos - dia 15",
-      "quantidade": "582"
-    },
-    {
-      "servico": "Materiais distribuídos - dia 16",
-      "quantidade": "67"
-    },
-    {
-      "servico": "Materiais distribuídos - dia 17",
-      "quantidade": "337"
-    },
-    {
-      "servico": "Materiais distribuídos - dia 18",
-      "quantidade": "537"
-    },
-    {
-      "servico": "Materiais distribuídos - dia 19",
-      "quantidade": "376"
-    },
-    {
-      "servico": "Público presente nos cinco dias de evento (estimativa do relatório)",
-      "quantidade": "3mil"
-    }
-  ],
-  "ressalvas": "Confere com o painel (1899 = 745 abordagens diretas + 1154 indiretas). Das 1899, 1154 foram 'de forma indireta apenas entregando o material'. Os totais diários de materiais distribuídos (582+67+337+537+376) também somam 1899, ou seja, o número coincide com a quantidade de materiais entregues. Pelo texto extraído, as colunas dos dias 15 e 18 somam 583 e 538, e o relatório registra 582 e 537 (diferença de 1 em cada). '3mil' é estimativa ('Acreditamos'). O relatório chama o evento de '7ª Edição Do GDF Bate em sua porta' e não informa o ano. Traz nomes da equipe (não copiados)."
+ "orgao": "019 - SEC Mulher",
+ "cod_ra": "P007",
+ "file_id": "1OGTKPgF-a3jQK3-T4pb0CZMPalc29NNh",
+ "arquivo": "gdf PlanaltinaUNIDADE MÓVEL SMDF.pdf",
+ "leitura": "ok",
+ "periodo": "15 a 19 de junho, 9h até 16h",
+ "local": "Praça da administração, Planaltina - DF",
+ "atuacao": "Unidade Móvel SMDF/SUBATPP: informação sobre ferramentas de proteção às mulheres e entrega de folders informativos, viseiras e leques.",
+ "total_declarado": 1899,
+ "total_trecho": "Nossa unidade abordou (1899)",
+ "conta": "pessoas abordadas pela unidade móvel (direta e indiretamente)",
+ "itens": [
+  {
+   "servico": "Abordados diretamente (ouvindo e explicando sobre a secretaria)",
+   "quantidade": "745"
+  },
+  {
+   "servico": "Abordados de forma indireta (apenas entregando o material)",
+   "quantidade": "1154"
+  },
+  {
+   "servico": "Materiais distribuídos - dia 15",
+   "quantidade": "582"
+  },
+  {
+   "servico": "Materiais distribuídos - dia 16",
+   "quantidade": "67"
+  },
+  {
+   "servico": "Materiais distribuídos - dia 17",
+   "quantidade": "337"
+  },
+  {
+   "servico": "Materiais distribuídos - dia 18",
+   "quantidade": "537"
+  },
+  {
+   "servico": "Materiais distribuídos - dia 19",
+   "quantidade": "376"
+  },
+  {
+   "servico": "Público presente nos cinco dias de evento (estimativa do relatório)",
+   "quantidade": "3mil"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1899 = 745 abordagens diretas + 1154 indiretas). Das 1899, 1154 foram 'de forma indireta apenas entregando o material'. Os totais diários de materiais distribuídos (582+67+337+537+376) também somam 1899, ou seja, o número coincide com a quantidade de materiais entregues. Pelo texto extraído, as colunas dos dias 15 e 18 somam 583 e 538, e o relatório registra 582 e 537 (diferença de 1 em cada). '3mil' é estimativa ('Acreditamos'). O relatório chama o evento de '7ª Edição Do GDF Bate em sua porta' e não informa o ano. Traz nomes da equipe (não copiados).",
+ "observacao": "",
+ "omitir": false
 }

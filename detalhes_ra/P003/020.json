@@ -1,40 +1,42 @@
 {
-  "orgao": "020 - Defensoria",
-  "cod_ra": "P003",
-  "file_id": "1L6Xqqu6Oh4sL8TWJUz8zfj3aCMe9wvoD",
-  "arquivo": "SEI_204528810_Relatorio_69.pdf",
-  "leitura": "ok",
-  "periodo": "nos dias 04/05 e 08/05 das 09h às 16h",
-  "local": "Quadradão Cultural - Riacho Fundo II - 1A Etapa, ao lado do Restaurante Comunitário",
-  "atuacao": "Atendimento jurídico e psicossocial gratuito, com orientação à comunidade, pelo Núcleo de Assistência Jurídica Itinerante.",
-  "total_declarado": 278,
-  "total_trecho": "Foram realizados no total 278 (duzentos e setenta e oito) atendimentos no evento",
-  "itens": [
-    {
-      "servico": "Atendimentos no dia 04/05",
-      "quantidade": "54"
-    },
-    {
-      "servico": "Atendimentos no dia 05/05",
-      "quantidade": "56"
-    },
-    {
-      "servico": "Atendimentos no dia 06/05",
-      "quantidade": "37"
-    },
-    {
-      "servico": "Atendimentos no dia 07/05",
-      "quantidade": "66"
-    },
-    {
-      "servico": "Atendimentos no dia 08/05",
-      "quantidade": "65"
-    },
-    {
-      "servico": "Total de atendimentos no evento",
-      "quantidade": "278"
-    }
-  ],
-  "conta": "atendimentos jurídicos e psicossociais da Defensoria Pública",
-  "ressalvas": "Total declarado (278) confere com o painel e com a soma dos cinco dias. O relatório chama o evento de '3ª EDIÇÃO' no título e de '4ª EDIÇÃO' no texto, e escreve 'GDF NA SUA PORTA - RIACHO FUNDO' (sem 'II') no título, embora o local descrito seja o Riacho Fundo II. Diz 'nos dias 04/05 e 08/05', mas detalha os dias 04 a 08/05. Traz a relação nominal da equipe (defensores públicos); nomes não copiados."
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P003",
+ "file_id": "1L6Xqqu6Oh4sL8TWJUz8zfj3aCMe9wvoD",
+ "arquivo": "SEI_204528810_Relatorio_69.pdf",
+ "leitura": "ok",
+ "periodo": "nos dias 04/05 e 08/05 das 09h às 16h",
+ "local": "Quadradão Cultural - Riacho Fundo II - 1A Etapa, ao lado do Restaurante Comunitário",
+ "atuacao": "Atendimento jurídico e psicossocial gratuito, com orientação à comunidade, pelo Núcleo de Assistência Jurídica Itinerante.",
+ "total_declarado": 278,
+ "total_trecho": "Foram realizados no total 278 (duzentos e setenta e oito) atendimentos no evento",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 04/05",
+   "quantidade": "54"
+  },
+  {
+   "servico": "Atendimentos no dia 05/05",
+   "quantidade": "56"
+  },
+  {
+   "servico": "Atendimentos no dia 06/05",
+   "quantidade": "37"
+  },
+  {
+   "servico": "Atendimentos no dia 07/05",
+   "quantidade": "66"
+  },
+  {
+   "servico": "Atendimentos no dia 08/05",
+   "quantidade": "65"
+  },
+  {
+   "servico": "Total de atendimentos no evento",
+   "quantidade": "278"
+  }
+ ],
+ "conta": "atendimentos jurídicos e psicossociais da Defensoria Pública",
+ "ressalvas": "Total declarado (278) confere com o painel e com a soma dos cinco dias. O relatório chama o evento de '3ª EDIÇÃO' no título e de '4ª EDIÇÃO' no texto, e escreve 'GDF NA SUA PORTA - RIACHO FUNDO' (sem 'II') no título, embora o local descrito seja o Riacho Fundo II. Diz 'nos dias 04/05 e 08/05', mas detalha os dias 04 a 08/05. Traz a relação nominal da equipe (defensores públicos); nomes não copiados.",
+ "observacao": "",
+ "omitir": false
 }

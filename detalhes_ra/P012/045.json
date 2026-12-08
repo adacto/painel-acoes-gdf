@@ -17,5 +17,7 @@
  "total_trecho": null,
  "itens": [],
  "ressalvas": "Os dois arquivos são um por região (Sobradinho I e Sobradinho II), com texto praticamente idêntico, mudando só o nome da região. Nenhum traz número relativo à edição: não informam datas do evento, quantidade de visitas, de praças, de atendimentos ou de adoções. Os únicos números do texto são do programa em todo o DF desde 2019 ('mais de 229 áreas públicas' recuperadas e 'mais de R$ 72 milhões em investimentos privados'), que não são resultado desta edição e por isso não foram lançados em itens. Sem total declarado; painel sem número. No arquivo de Sobradinho I a numeração das seções pula de 2 para 4.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": true
 }

@@ -1,56 +1,58 @@
 {
-  "orgao": "004 - SEDES",
-  "cod_ra": "P003",
-  "file_id": "1Uab3BmI-Z6HBXlrNYUND_iOS-g0Z1bZi",
-  "arquivo": "Relatório GDF na sua porta- Riacho Fundo.xlsx",
-  "leitura": "ok",
-  "periodo": "13/04 a 17/04",
-  "local": "Território: Paranoá",
-  "atuacao": "Atendimento a famílias: cestas emergenciais, solicitações Prato Cheio, prontuário, agendamento, consultas cadastrais/PBF, Carteira do Idoso, orientação.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Total de Famílias atendidas",
-      "quantidade": "341 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Orientação",
-      "quantidade": "294 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Abertura/atualização de Prontuário",
-      "quantidade": "258 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Apresentação dos Serviços",
-      "quantidade": "187 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Solicitações Prato Cheio",
-      "quantidade": "183 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Agendamento de atendimento",
-      "quantidade": "173 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Consulta situação cadastral ou do PBF",
-      "quantidade": "159 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Consulta situação do benefício PBF (SIBEC)",
-      "quantidade": "91 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Cestas emergenciais",
-      "quantidade": "31 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Entrega da Carteira do Idoso",
-      "quantidade": "22 (soma dos lançamentos diários)"
-    }
-  ],
-  "conta": "famílias atendidas (soma dos lançamentos diários)",
-  "ressalvas": "ATENÇÃO: o arquivo está na pasta do Riacho Fundo II e tem 'Riacho Fundo' no nome, mas o cabeçalho da planilha diz 'Território: Paranoá' e 'Data: 13/04 a 17/04' (a edição do Riacho Fundo II, segundo os demais relatórios, foi de 04 a 08/05/2026). A planilha tem uma só aba e não cita Riacho Fundo II em nenhuma célula. Não há coluna de total: só valores por dia (segunda a sexta). Painel = 341 corresponde à soma da linha 'Total de Famílias atendidas' (40+68+80+79+74). A linha 'Total de pessoas atendidas' está em branco. Outras somas: Emissão de declaração CadÚnico/NIS 20; Concessão de provimentos diversos 21."
+ "orgao": "004 - SEDES",
+ "cod_ra": "P003",
+ "file_id": "1Uab3BmI-Z6HBXlrNYUND_iOS-g0Z1bZi",
+ "arquivo": "Relatório GDF na sua porta- Riacho Fundo.xlsx",
+ "leitura": "ok",
+ "periodo": "13/04 a 17/04",
+ "local": "Território: Paranoá",
+ "atuacao": "Atendimento a famílias: cestas emergenciais, solicitações Prato Cheio, prontuário, agendamento, consultas cadastrais/PBF, Carteira do Idoso, orientação.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Total de Famílias atendidas",
+   "quantidade": "341"
+  },
+  {
+   "servico": "Orientação",
+   "quantidade": "294"
+  },
+  {
+   "servico": "Abertura/atualização de Prontuário",
+   "quantidade": "258"
+  },
+  {
+   "servico": "Apresentação dos Serviços",
+   "quantidade": "187"
+  },
+  {
+   "servico": "Solicitações Prato Cheio",
+   "quantidade": "183"
+  },
+  {
+   "servico": "Agendamento de atendimento",
+   "quantidade": "173"
+  },
+  {
+   "servico": "Consulta situação cadastral ou do PBF",
+   "quantidade": "159"
+  },
+  {
+   "servico": "Consulta situação do benefício PBF (SIBEC)",
+   "quantidade": "91"
+  },
+  {
+   "servico": "Cestas emergenciais",
+   "quantidade": "31"
+  },
+  {
+   "servico": "Entrega da Carteira do Idoso",
+   "quantidade": "22"
+  }
+ ],
+ "conta": "famílias atendidas",
+ "ressalvas": "ATENÇÃO: o arquivo está na pasta do Riacho Fundo II e tem 'Riacho Fundo' no nome, mas o cabeçalho da planilha diz 'Território: Paranoá' e 'Data: 13/04 a 17/04' (a edição do Riacho Fundo II, segundo os demais relatórios, foi de 04 a 08/05/2026). A planilha tem uma só aba e não cita Riacho Fundo II em nenhuma célula. Não há coluna de total: só valores por dia (segunda a sexta). Painel = 341 corresponde à soma da linha 'Total de Famílias atendidas' (40+68+80+79+74). A linha 'Total de pessoas atendidas' está em branco. Outras somas: Emissão de declaração CadÚnico/NIS 20; Concessão de provimentos diversos 21.",
+ "observacao": "",
+ "omitir": false
 }

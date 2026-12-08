@@ -22,5 +22,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (67). Relatório de uma única linha: não informa datas, local nem tipo de serviço prestado. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata; não contar duas vezes). Cita 'Edição Sobradinho', sem separar as duas regiões. Nome do responsável pela informação não copiado.",
- "conta": "pessoas atendidas"
+ "conta": "pessoas atendidas",
+ "observacao": "",
+ "omitir": false
 }

@@ -32,5 +32,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (468) e a soma por espécie fecha (98+183+119+68 = 468). O número é de VAGAS de castração distribuídas, não de castrações realizadas nem de pessoas atendidas. Local não informado; cita só 'Sobradinho/DF'.",
- "conta": "vagas de castração distribuídas"
+ "conta": "vagas de castração distribuídas",
+ "observacao": "",
+ "omitir": false
 }

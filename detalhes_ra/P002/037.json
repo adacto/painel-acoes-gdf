@@ -1,20 +1,22 @@
 {
-  "orgao": "037 - CULTURA",
-  "cod_ra": "P002",
-  "file_id": "1eRe-vznoD3Uhlg4LF-OwPuNTxcg3yikp",
-  "arquivo": "Paranoá.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": "Região Administrativa do Paranoá",
-  "atuacao": "Apresentação da iniciativa Mala do Livro, orientação ao público e distribuição de livros.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Livros distribuídos (Mala do Livro)",
-      "quantidade": "aproximadamente 300"
-    }
-  ],
-  "ressalvas": "O relatório NÃO declara total de atendimentos nem de pessoas. O painel (300) parece vir de 'foram distribuídos aproximadamente 300 livros': é quantidade de livros, e APROXIMADA, não atendimentos. O arquivo não informa datas nem endereço.",
-  "conta": "livros distribuídos (Mala do Livro)"
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P002",
+ "file_id": "1eRe-vznoD3Uhlg4LF-OwPuNTxcg3yikp",
+ "arquivo": "Paranoá.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Região Administrativa do Paranoá",
+ "atuacao": "Apresentação da iniciativa Mala do Livro, orientação ao público e distribuição de livros.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Livros distribuídos (Mala do Livro)",
+   "quantidade": "aproximadamente 300"
+  }
+ ],
+ "ressalvas": "O relatório NÃO declara total de atendimentos nem de pessoas. O painel (300) parece vir de 'foram distribuídos aproximadamente 300 livros': é quantidade de livros, e APROXIMADA, não atendimentos. O arquivo não informa datas nem endereço.",
+ "conta": "livros distribuídos (Mala do Livro)",
+ "observacao": "",
+ "omitir": false
 }

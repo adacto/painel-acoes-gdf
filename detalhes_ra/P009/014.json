@@ -1,36 +1,38 @@
 {
-  "orgao": "014 - SEPAN",
-  "cod_ra": "P009",
-  "file_id": "1tuNZzD9m2OU0KBkYQImSCsgbQuB1bydv",
-  "arquivo": "Programa GDF Na Sua Porta – São Sebatsião (30_06_2026 - 04_07_2026).pdf",
-  "leitura": "ok",
-  "periodo": "30/06/2026 a 04/07/2026",
-  "local": "São Sebastião",
-  "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas do Programa de Castração",
-  "total_declarado": 545,
-  "total_trecho": "foram distribuídas ao público 545 vagas de castração",
-  "itens": [
-    {
-      "servico": "Vagas de castração - dia 30/06/2026",
-      "quantidade": "103"
-    },
-    {
-      "servico": "Vagas de castração - dia 01/07/2026",
-      "quantidade": "117"
-    },
-    {
-      "servico": "Vagas de castração - dia 02/07/2026",
-      "quantidade": "104"
-    },
-    {
-      "servico": "Vagas de castração - dia 03/07/2026",
-      "quantidade": "121"
-    },
-    {
-      "servico": "Vagas de castração - dia 04/07/2026",
-      "quantidade": "100"
-    }
-  ],
-  "ressalvas": "O número conta vagas de castração distribuídas, não castrações realizadas nem pessoas atendidas. O título interno do arquivo traz '(30/06/2026 - 04/06/2026)'; o texto diz 30/06/2026 a 04/07/2026. Cada dia é detalhado por cachorros, cadelas, gatas e gatos. Total confere com o painel (545) e com a soma dos dias.",
-  "conta": "vagas de castração distribuídas"
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P009",
+ "file_id": "1tuNZzD9m2OU0KBkYQImSCsgbQuB1bydv",
+ "arquivo": "Programa GDF Na Sua Porta – São Sebatsião (30_06_2026 - 04_07_2026).pdf",
+ "leitura": "ok",
+ "periodo": "30/06/2026 a 04/07/2026",
+ "local": "São Sebastião",
+ "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas do Programa de Castração",
+ "total_declarado": 545,
+ "total_trecho": "foram distribuídas ao público 545 vagas de castração",
+ "itens": [
+  {
+   "servico": "Vagas de castração - dia 30/06/2026",
+   "quantidade": "103"
+  },
+  {
+   "servico": "Vagas de castração - dia 01/07/2026",
+   "quantidade": "117"
+  },
+  {
+   "servico": "Vagas de castração - dia 02/07/2026",
+   "quantidade": "104"
+  },
+  {
+   "servico": "Vagas de castração - dia 03/07/2026",
+   "quantidade": "121"
+  },
+  {
+   "servico": "Vagas de castração - dia 04/07/2026",
+   "quantidade": "100"
+  }
+ ],
+ "ressalvas": "O número conta vagas de castração distribuídas, não castrações realizadas nem pessoas atendidas. O título interno do arquivo traz '(30/06/2026 - 04/06/2026)'; o texto diz 30/06/2026 a 04/07/2026. Cada dia é detalhado por cachorros, cadelas, gatas e gatos. Total confere com o painel (545) e com a soma dos dias.",
+ "conta": "vagas de castração distribuídas",
+ "observacao": "",
+ "omitir": false
 }

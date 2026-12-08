@@ -1,56 +1,58 @@
 {
-  "orgao": "004 - SEDES",
-  "cod_ra": "P005",
-  "file_id": "13mj3UPC4eh8pPw74BaR0HCVor6Lj_22s",
-  "arquivo": "Relatório GDF na sua porta (4).xlsx",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Planilha por dia da semana: famílias e pessoas atendidas, solicitações Prato Cheio, prontuário, agendamento, consultas PBF, declarações, Carteira do Idoso.",
-  "conta": "famílias/pessoas atendidas (soma de segunda a sexta)",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Total de Famílias atendidas",
-      "quantidade": "381 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Total de pessoas atendidas",
-      "quantidade": "381 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Solicitações Prato Cheio",
-      "quantidade": "194 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Abertura/atualização de Prontuário",
-      "quantidade": "381 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Agendamento de atendimento",
-      "quantidade": "195 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Consulta situação cadastral ou do PBF",
-      "quantidade": "381 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Consulta situação do benefício PBF (SIBEC)",
-      "quantidade": "381 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Emissão de declaração para comprovar inscrição no Cadastro Único ou número de NIS",
-      "quantidade": "79 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Entrega da Carteira do Idoso",
-      "quantidade": "20 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Orientação",
-      "quantidade": "381 (soma dos lançamentos diários)"
-    }
-  ],
-  "ressalvas": "A planilha não declara total da semana: só traz valores por dia (Segunda 72, Terça 86, Quarta 76, Quinta 80, Sexta 67). O painel (381) corresponde à soma, feita por mim, da linha 'Total de Famílias atendidas' (idêntica à linha 'Total de pessoas atendidas'). Os campos 'Data:' e 'Território:' estão em branco: o arquivo não cita datas nem a RA. As linhas 'Cestas emergenciais' e 'Concessão de provimentos diversos' estão sem valor. Várias linhas repetem os mesmos valores diários das famílias atendidas. Conferido também no .xlsx baixado (uma única aba)."
+ "orgao": "004 - SEDES",
+ "cod_ra": "P005",
+ "file_id": "13mj3UPC4eh8pPw74BaR0HCVor6Lj_22s",
+ "arquivo": "Relatório GDF na sua porta (4).xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Planilha por dia da semana: famílias e pessoas atendidas, solicitações Prato Cheio, prontuário, agendamento, consultas PBF, declarações, Carteira do Idoso.",
+ "conta": "famílias/pessoas atendidas",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Total de Famílias atendidas",
+   "quantidade": "381"
+  },
+  {
+   "servico": "Total de pessoas atendidas",
+   "quantidade": "381"
+  },
+  {
+   "servico": "Solicitações Prato Cheio",
+   "quantidade": "194"
+  },
+  {
+   "servico": "Abertura/atualização de Prontuário",
+   "quantidade": "381"
+  },
+  {
+   "servico": "Agendamento de atendimento",
+   "quantidade": "195"
+  },
+  {
+   "servico": "Consulta situação cadastral ou do PBF",
+   "quantidade": "381"
+  },
+  {
+   "servico": "Consulta situação do benefício PBF (SIBEC)",
+   "quantidade": "381"
+  },
+  {
+   "servico": "Emissão de declaração para comprovar inscrição no Cadastro Único ou número de NIS",
+   "quantidade": "79"
+  },
+  {
+   "servico": "Entrega da Carteira do Idoso",
+   "quantidade": "20"
+  },
+  {
+   "servico": "Orientação",
+   "quantidade": "381"
+  }
+ ],
+ "ressalvas": "A planilha não declara total da semana: só traz valores por dia (Segunda 72, Terça 86, Quarta 76, Quinta 80, Sexta 67). O painel (381) corresponde à soma, feita por mim, da linha 'Total de Famílias atendidas' (idêntica à linha 'Total de pessoas atendidas'). Os campos 'Data:' e 'Território:' estão em branco: o arquivo não cita datas nem a RA. As linhas 'Cestas emergenciais' e 'Concessão de provimentos diversos' estão sem valor. Várias linhas repetem os mesmos valores diários das famílias atendidas. Conferido também no .xlsx baixado (uma única aba).",
+ "observacao": "",
+ "omitir": false
 }

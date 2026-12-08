@@ -1,20 +1,22 @@
 {
-  "orgao": "050 - Emater",
-  "cod_ra": "P018",
-  "file_id": "18UODcDp0JLWfzTgH7Tu4mExJ3qjgExt3",
-  "arquivo": "Edição Gama.docx",
-  "leitura": "ok",
-  "periodo": "ao longo de toda a semana (sem datas)",
-  "local": null,
-  "atuacao": "Atendimentos realizados pela Emater-DF na edição Gama.",
-  "total_declarado": 11,
-  "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 11 pessoas",
-  "itens": [
-    {
-      "servico": "Pessoas atendidas",
-      "quantidade": "11 pessoas"
-    }
-  ],
-  "ressalvas": "O arquivo tem uma única informação (11 pessoas atendidas); não informa datas nem serviços prestados.",
-  "conta": "pessoas atendidas pela emater-df"
+ "orgao": "050 - Emater",
+ "cod_ra": "P018",
+ "file_id": "18UODcDp0JLWfzTgH7Tu4mExJ3qjgExt3",
+ "arquivo": "Edição Gama.docx",
+ "leitura": "ok",
+ "periodo": "ao longo de toda a semana (sem datas)",
+ "local": null,
+ "atuacao": "Atendimentos realizados pela Emater-DF na edição Gama.",
+ "total_declarado": 11,
+ "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 11 pessoas",
+ "itens": [
+  {
+   "servico": "Pessoas atendidas",
+   "quantidade": "11 pessoas"
+  }
+ ],
+ "ressalvas": "O arquivo tem uma única informação (11 pessoas atendidas); não informa datas nem serviços prestados.",
+ "conta": "pessoas atendidas pela emater-df",
+ "observacao": "",
+ "omitir": false
 }

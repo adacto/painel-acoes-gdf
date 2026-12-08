@@ -1,56 +1,17 @@
 {
-  "orgao": "024 - SEJUS",
-  "cod_ra": "P013",
-  "file_id": "1SwG0ZQS5LI4RkrdWRSnLrQgp4rkI1oyU",
-  "arquivo": "PLANILHA DE ATENDIMENTO - SOL NASCENTE 17 A 21 DE AGOSTO.pdf",
-  "leitura": "ok",
-  "periodo": "17 de agosto a 21 de agosto de 2026",
-  "local": "SOL NASCENTE",
-  "atuacao": "Planilha de atendimentos por dia e por órgão/serviço presente (PCDF, SEDES, DPDF, CODHAB, Neoenergia e outros).",
-  "total_declarado": 1885,
-  "total_trecho": "TOTAL ORGÃO ... 1885",
-  "conta": null,
-  "itens": [
-    {
-      "servico": "PCDF",
-      "quantidade": "637"
-    },
-    {
-      "servico": "SEDES",
-      "quantidade": "351"
-    },
-    {
-      "servico": "DPDF",
-      "quantidade": "278"
-    },
-    {
-      "servico": "CODHAB",
-      "quantidade": "147"
-    },
-    {
-      "servico": "NEOENERGIA",
-      "quantidade": "135"
-    },
-    {
-      "servico": "SEEC",
-      "quantidade": "110"
-    },
-    {
-      "servico": "CAESB",
-      "quantidade": "81"
-    },
-    {
-      "servico": "DETRAN",
-      "quantidade": "60"
-    },
-    {
-      "servico": "AUTOATENDIMENTO",
-      "quantidade": "38"
-    },
-    {
-      "servico": "BIOMETRIA",
-      "quantidade": "19"
-    }
-  ],
-  "ressalvas": "DIVERGE do painel e ATENÇÃO A CONTAGEM EM DOBRO: o arquivo depositado na pasta da SEJUS tem o MESMO CONTEÚDO (mesmo título, mesmos números) da planilha depositada pelo Na Hora (órgão 021), com outro file_id. O total 1885 é o da planilha inteira, já publicado no painel na linha do Na Hora; o painel não tem número para a SEJUS. A planilha não tem coluna 'SEJUS' nem menciona a SEJUS: não é possível extrair deste arquivo um número próprio do órgão. Demais colunas: PROCON 4, DF LEGAL 3, DER 3, RECEITA FEDERAL 10, PROCURADORIA 9."
+ "orgao": "024 - SEJUS",
+ "cod_ra": "P013",
+ "file_id": "1SwG0ZQS5LI4RkrdWRSnLrQgp4rkI1oyU",
+ "arquivo": "PLANILHA DE ATENDIMENTO - SOL NASCENTE 17 A 21 DE AGOSTO.pdf",
+ "leitura": "ok",
+ "periodo": "17 de agosto a 21 de agosto de 2026",
+ "local": "SOL NASCENTE",
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
+ "total_declarado": 1885,
+ "total_trecho": "TOTAL ORGÃO ... 1885",
+ "conta": null,
+ "itens": [],
+ "ressalvas": "DIVERGE do painel e ATENÇÃO A CONTAGEM EM DOBRO: o arquivo depositado na pasta da SEJUS tem o MESMO CONTEÚDO (mesmo título, mesmos números) da planilha depositada pelo Na Hora (órgão 021), com outro file_id. O total 1885 é o da planilha inteira, já publicado no painel na linha do Na Hora; o painel não tem número para a SEJUS. A planilha não tem coluna 'SEJUS' nem menciona a SEJUS: não é possível extrair deste arquivo um número próprio do órgão. Demais colunas: PROCON 4, DF LEGAL 3, DER 3, RECEITA FEDERAL 10, PROCURADORIA 9.",
+ "observacao": "",
+ "omitir": false
 }

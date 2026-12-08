@@ -38,5 +38,7 @@
   }
  ],
  "ressalvas": "Arquivo é só uma tabela (quantidade x assunto), sem linha de total, sem datas e sem local. Painel = 5 corresponde à soma das 5 linhas (1+1+1+1+1 = 5), soma feita fora do relatório. O cabeçalho diz 'Sobradinho e Sobradinho II': os atendimentos são das duas regiões em conjunto, sem separação. Uma das linhas é 'Retorno' de atendimento anterior sobre abertura de MEI. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata; não contar duas vezes).",
- "conta": "atendimentos"
+ "conta": "atendimentos",
+ "observacao": "",
+ "omitir": false
 }

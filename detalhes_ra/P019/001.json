@@ -1,56 +1,58 @@
 {
-  "orgao": "001 - SES",
-  "cod_ra": "P019",
-  "file_id": "1ATQIMPjTKvNIizSdu0bkv4MNS04kpeE6",
-  "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Arniqueira.pdf",
-  "leitura": "ok",
-  "periodo": "28/09/2026 a 02/10/2026 (colunas diárias)",
-  "local": null,
-  "atuacao": "Ofertas em saúde: odontologia móvel, consultas, Implanon, absorventes, testes rápidos, vacinação, saúde mental, vacinação antirrábica, visitas domiciliares, vigilância sanitária.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco CATES/COASIS/COAPS, testes rápidos e vacinação)",
-      "quantidade": "5059"
-    },
-    {
-      "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco SUSAM)",
-      "quantidade": "212"
-    },
-    {
-      "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco DIVAL/DIVEP/DIVISA/DISAT)",
-      "quantidade": "2646"
-    },
-    {
-      "servico": "Entrega kit higiene bucal – kits entregues",
-      "quantidade": "687"
-    },
-    {
-      "servico": "Implanon – Implanons inseridos",
-      "quantidade": "317"
-    },
-    {
-      "servico": "Entrega absorventes – unidades entregues (pacotes)",
-      "quantidade": "1.571"
-    },
-    {
-      "servico": "TOTAL DE TESTES RÁPIDOS",
-      "quantidade": "392"
-    },
-    {
-      "servico": "Vacinação – TOTAL DE DOSES",
-      "quantidade": "244"
-    },
-    {
-      "servico": "Vacinação antirrábica – TOTAL DE ANIMAIS",
-      "quantidade": "93"
-    },
-    {
-      "servico": "Visitas domiciliares – imóveis inspecionados",
-      "quantidade": "947"
-    }
-  ],
-  "ressalvas": "O relatório não traz um total geral único: traz três linhas 'TOTAL DE OFERTAS EM SAÚDE', uma por bloco (5059, 212 e 2646). Painel = 7917 corresponde à soma dessas três linhas (5059+212+2646). O número conta 'ofertas em saúde', não pessoas: inclui kits, pacotes de absorventes, testes, doses, triagens, animais vacinados, imóveis e depósitos inspecionados. Local não informado no arquivo.",
-  "conta": "ofertas em saúde (soma dos três blocos do relatório)"
+ "orgao": "001 - SES",
+ "cod_ra": "P019",
+ "file_id": "1ATQIMPjTKvNIizSdu0bkv4MNS04kpeE6",
+ "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Arniqueira.pdf",
+ "leitura": "ok",
+ "periodo": "28/09/2026 a 02/10/2026 (colunas diárias)",
+ "local": null,
+ "atuacao": "Ofertas em saúde: odontologia móvel, consultas, Implanon, absorventes, testes rápidos, vacinação, saúde mental, vacinação antirrábica, visitas domiciliares, vigilância sanitária.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco CATES/COASIS/COAPS, testes rápidos e vacinação)",
+   "quantidade": "5059"
+  },
+  {
+   "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco SUSAM)",
+   "quantidade": "212"
+  },
+  {
+   "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco DIVAL/DIVEP/DIVISA/DISAT)",
+   "quantidade": "2646"
+  },
+  {
+   "servico": "Entrega kit higiene bucal – kits entregues",
+   "quantidade": "687"
+  },
+  {
+   "servico": "Implanon – Implanons inseridos",
+   "quantidade": "317"
+  },
+  {
+   "servico": "Entrega absorventes – unidades entregues (pacotes)",
+   "quantidade": "1.571"
+  },
+  {
+   "servico": "TOTAL DE TESTES RÁPIDOS",
+   "quantidade": "392"
+  },
+  {
+   "servico": "Vacinação – TOTAL DE DOSES",
+   "quantidade": "244"
+  },
+  {
+   "servico": "Vacinação antirrábica – TOTAL DE ANIMAIS",
+   "quantidade": "93"
+  },
+  {
+   "servico": "Visitas domiciliares – imóveis inspecionados",
+   "quantidade": "947"
+  }
+ ],
+ "ressalvas": "O relatório não traz um total geral único: traz três linhas 'TOTAL DE OFERTAS EM SAÚDE', uma por bloco (5059, 212 e 2646). Painel = 7917 corresponde à soma dessas três linhas (5059+212+2646). O número conta 'ofertas em saúde', não pessoas: inclui kits, pacotes de absorventes, testes, doses, triagens, animais vacinados, imóveis e depósitos inspecionados. Local não informado no arquivo.",
+ "conta": "ofertas em saúde",
+ "observacao": "",
+ "omitir": false
 }

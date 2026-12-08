@@ -1,52 +1,54 @@
 {
-  "orgao": "004 - SEDES",
-  "cod_ra": "P002",
-  "file_id": "1NXG5Xd9iYrO9kqVneUjjgfN3WH8EWtGO",
-  "arquivo": "Relatório GDF na sua porta Paranoá SEDES.pdf",
-  "leitura": "ok",
-  "periodo": "13/04 a 17/04",
-  "local": "Território: Paranoá",
-  "atuacao": "Atendimento a famílias: prontuário, consulta ao Cadastro Único/PBF, solicitações Prato Cheio, provimentos, orientação.",
-  "total_declarado": 206,
-  "total_trecho": "Total de Famílias atendidas 41 41 42 42 40 206",
-  "itens": [
-    {
-      "servico": "Total de Famílias atendidas",
-      "quantidade": "206"
-    },
-    {
-      "servico": "Total de pessoas atendidas",
-      "quantidade": "2060"
-    },
-    {
-      "servico": "Solicitações Prato Cheio",
-      "quantidade": "1510"
-    },
-    {
-      "servico": "Ações de atendimento",
-      "quantidade": "206"
-    },
-    {
-      "servico": "Abertura/atualização de Prontuário",
-      "quantidade": "206"
-    },
-    {
-      "servico": "Agendamento de atendimento",
-      "quantidade": "100"
-    },
-    {
-      "servico": "Emissão de declaração para comprovar inscrição no Cadastro Único ou número de NIS",
-      "quantidade": "206"
-    },
-    {
-      "servico": "Entrega da Carteira do Idoso",
-      "quantidade": "1"
-    },
-    {
-      "servico": "Cestas emergenciais",
-      "quantidade": "0"
-    }
-  ],
-  "ressalvas": "Confere com o painel (206 = Total de Famílias atendidas). ATENÇÃO: duas células da coluna Total não fecham com os lançamentos diários do próprio quadro: 'Total de pessoas atendidas' traz 2060, mas os dias somam 206 (41+41+42+42+40); 'Solicitações Prato Cheio' traz 1510, mas os dias somam 151 (34+35+24+31+27). Os valores foram copiados como estão no arquivo. Várias linhas repetem exatamente os mesmos números diários das famílias atendidas (206).",
-  "conta": "famílias atendidas pela SEDES"
+ "orgao": "004 - SEDES",
+ "cod_ra": "P002",
+ "file_id": "1NXG5Xd9iYrO9kqVneUjjgfN3WH8EWtGO",
+ "arquivo": "Relatório GDF na sua porta Paranoá SEDES.pdf",
+ "leitura": "ok",
+ "periodo": "13/04 a 17/04",
+ "local": "Território: Paranoá",
+ "atuacao": "Atendimento a famílias: prontuário, consulta ao Cadastro Único/PBF, solicitações Prato Cheio, provimentos, orientação.",
+ "total_declarado": 206,
+ "total_trecho": "Total de Famílias atendidas 41 41 42 42 40 206",
+ "itens": [
+  {
+   "servico": "Total de Famílias atendidas",
+   "quantidade": "206"
+  },
+  {
+   "servico": "Total de pessoas atendidas",
+   "quantidade": "2060"
+  },
+  {
+   "servico": "Solicitações Prato Cheio",
+   "quantidade": "1510"
+  },
+  {
+   "servico": "Ações de atendimento",
+   "quantidade": "206"
+  },
+  {
+   "servico": "Abertura/atualização de Prontuário",
+   "quantidade": "206"
+  },
+  {
+   "servico": "Agendamento de atendimento",
+   "quantidade": "100"
+  },
+  {
+   "servico": "Emissão de declaração para comprovar inscrição no Cadastro Único ou número de NIS",
+   "quantidade": "206"
+  },
+  {
+   "servico": "Entrega da Carteira do Idoso",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Cestas emergenciais",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "Confere com o painel (206 = Total de Famílias atendidas). ATENÇÃO: duas células da coluna Total não fecham com os lançamentos diários do próprio quadro: 'Total de pessoas atendidas' traz 2060, mas os dias somam 206 (41+41+42+42+40); 'Solicitações Prato Cheio' traz 1510, mas os dias somam 151 (34+35+24+31+27). Os valores foram copiados como estão no arquivo. Várias linhas repetem exatamente os mesmos números diários das famílias atendidas (206).",
+ "conta": "famílias atendidas pela SEDES",
+ "observacao": "",
+ "omitir": false
 }

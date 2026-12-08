@@ -1,20 +1,22 @@
 {
-  "orgao": "036 - SEL",
-  "cod_ra": "P002",
-  "file_id": "1iAeMCsanP69XDqPH3ox75qR_E59qhW8Q",
-  "arquivo": "ilovepdf_merged-8.pdf",
-  "leitura": "parcial",
-  "periodo": "13/04/2026 à 17/04/2026",
-  "local": null,
-  "atuacao": "Subsecretaria de Eventos de Modalidades Esportivas: relatório fotográfico e relatório final de atendimentos realizados (fichas).",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Fichas numeradas na lista de atendimentos",
-      "quantidade": "217 (última ficha com dados; há ainda uma linha '218' sem nome)"
-    }
-  ],
-  "ressalvas": "LEITURA PARCIAL: PDF de 191 páginas, quase todas de imagem (só as páginas 1 a 16 têm texto). O quadro final de totais traz os rótulos 'TOTAL DE ADULTOS', 'TOTAL DE CRIANÇAS E ADOLESCENTES', 'TOTAL DE HOMENS', 'TOTAL DE MULHERES', 'TOTAL DE ATENDIMENTOS REGISTRADOS' e os números 218, 23, 91, 81, 175 soltos, sem que o texto extraído permita ligar com segurança cada número ao seu rótulo; por isso total_declarado ficou nulo — conferir visualmente a página 16. O painel (218) coincide com o número 218 desse quadro. Observação: 91 + 81 = 172 e 175 + 23 = 198, nenhum dos dois igual a 218. O arquivo contém LISTA NOMINAL com nome, idade, faixa etária e gênero de 217 pessoas, inclusive crianças e adolescentes — nenhum dado pessoal foi copiado. Há nomes repetidos na lista (um mesmo nome aparece três vezes), fichas sem nome ('-') e fichas marcadas 'Indecifrável'/'Não Identificado'. A capa traz '14/04/2026 - SEGUNDA TERÇA-FEIRA' e não há página de 13/04. Não descreve quais atividades foram oferecidas nem o local.",
-  "conta": "atendimentos registrados em fichas (modalidades esportivas)"
+ "orgao": "036 - SEL",
+ "cod_ra": "P002",
+ "file_id": "1iAeMCsanP69XDqPH3ox75qR_E59qhW8Q",
+ "arquivo": "ilovepdf_merged-8.pdf",
+ "leitura": "parcial",
+ "periodo": "13/04/2026 à 17/04/2026",
+ "local": null,
+ "atuacao": "Subsecretaria de Eventos de Modalidades Esportivas: relatório fotográfico e relatório final de atendimentos realizados (fichas).",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Fichas numeradas na lista de atendimentos",
+   "quantidade": "217 (última ficha com dados; há ainda uma linha '218' sem nome)"
+  }
+ ],
+ "ressalvas": "LEITURA PARCIAL: PDF de 191 páginas, quase todas de imagem (só as páginas 1 a 16 têm texto). O quadro final de totais traz os rótulos 'TOTAL DE ADULTOS', 'TOTAL DE CRIANÇAS E ADOLESCENTES', 'TOTAL DE HOMENS', 'TOTAL DE MULHERES', 'TOTAL DE ATENDIMENTOS REGISTRADOS' e os números 218, 23, 91, 81, 175 soltos, sem que o texto extraído permita ligar com segurança cada número ao seu rótulo; por isso total_declarado ficou nulo — conferir visualmente a página 16. O painel (218) coincide com o número 218 desse quadro. Observação: 91 + 81 = 172 e 175 + 23 = 198, nenhum dos dois igual a 218. O arquivo contém LISTA NOMINAL com nome, idade, faixa etária e gênero de 217 pessoas, inclusive crianças e adolescentes — nenhum dado pessoal foi copiado. Há nomes repetidos na lista (um mesmo nome aparece três vezes), fichas sem nome ('-') e fichas marcadas 'Indecifrável'/'Não Identificado'. A capa traz '14/04/2026 - SEGUNDA TERÇA-FEIRA' e não há página de 13/04. Não descreve quais atividades foram oferecidas nem o local.",
+ "conta": "atendimentos registrados em fichas (modalidades esportivas)",
+ "observacao": "",
+ "omitir": false
 }

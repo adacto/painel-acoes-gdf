@@ -1,24 +1,26 @@
 {
-  "orgao": "048 - SERINTER",
-  "cod_ra": "P004",
-  "file_id": "168byU_tQYJWDBkTkLz9b9CiFod-c-7Fj",
-  "arquivo": "gdf relatório.docx",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Articulação da participação de Embaixadas no programa, com atividades culturais, educativas, promocionais e institucionais.",
-  "total_declarado": 425,
-  "total_trecho": "um total de 23 Embaixadas e cerca de 425 atendimentos a população",
-  "itens": [
-    {
-      "servico": "Embaixadas participantes",
-      "quantidade": "23"
-    },
-    {
-      "servico": "Atendimentos à população",
-      "quantidade": "cerca de 425"
-    }
-  ],
-  "ressalvas": "Painel = 425 corresponde a \"cerca de 425 atendimentos\" — número aproximado. ATENÇÃO: o arquivo não cita Samambaia, nem edição, nem datas do evento; é um relatório geral de participação de Embaixadas no programa, datado de 31/07/2026, que fala em \"edições do Programa\" (plural). O arquivo não permite afirmar que os 425 atendimentos e as 23 Embaixadas se refiram só a esta RA. Lista 23 países. Nome do signatário (agente público) não copiado.",
-  "conta": "atendimentos à população pelas Embaixadas (número aproximado)"
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P004",
+ "file_id": "168byU_tQYJWDBkTkLz9b9CiFod-c-7Fj",
+ "arquivo": "gdf relatório.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Articulação da participação de Embaixadas no programa, com atividades culturais, educativas, promocionais e institucionais.",
+ "total_declarado": 425,
+ "total_trecho": "um total de 23 Embaixadas e cerca de 425 atendimentos a população",
+ "itens": [
+  {
+   "servico": "Embaixadas participantes",
+   "quantidade": "23"
+  },
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "cerca de 425"
+  }
+ ],
+ "ressalvas": "Painel = 425 corresponde a \"cerca de 425 atendimentos\" — número aproximado. ATENÇÃO: o arquivo não cita Samambaia, nem edição, nem datas do evento; é um relatório geral de participação de Embaixadas no programa, datado de 31/07/2026, que fala em \"edições do Programa\" (plural). O arquivo não permite afirmar que os 425 atendimentos e as 23 Embaixadas se refiram só a esta RA. Lista 23 países. Nome do signatário (agente público) não copiado.",
+ "conta": "atendimentos à população pelas Embaixadas (número aproximado)",
+ "observacao": "",
+ "omitir": false
 }

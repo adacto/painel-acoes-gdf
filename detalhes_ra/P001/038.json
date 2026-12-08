@@ -1,32 +1,34 @@
 {
-  "orgao": "038 - Deficiência",
-  "cod_ra": "P001",
-  "file_id": "1pR5UgNdaDl-CBU5alymM5ap4CPFl_pap",
-  "arquivo": "Relatório de Atividade do Paranoá - Secretaria da Pessoa com Deficiência.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Atendimento e orientações sobre direitos e benefícios da Pessoa com Deficiência: CADPCD, BPC e orientações gerais.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": null,
-  "itens": [
-    {
-      "servico": "Realização do Cadastro da Pessoa com Deficiência",
-      "quantidade": "9 atendimentos"
-    },
-    {
-      "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
-      "quantidade": "8 atendimentos"
-    },
-    {
-      "servico": "Consulta de cadastros ao status do processo do CADPCD",
-      "quantidade": "7 atendimentos"
-    },
-    {
-      "servico": "Orientações sobre o Benefício de Prestação Continuada (BPC)",
-      "quantidade": "2 atendimentos"
-    }
-  ],
-  "ressalvas": "ARQUIVO CITA OUTRA RA: o título é 'Relatório de Atividade do Paranoá' e o texto fala na '2ª edição' do GDF na sua Porta; o Itapoã (1ª edição) não é citado em nenhum ponto. Não declara total (as quatro linhas somam 26) nem datas. Painel sem número. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) traz para a SEPD no Itapoã outros números (10, 5, 4, 8, 3 e 15 atendimentos), que não constam deste arquivo."
+ "orgao": "038 - Deficiência",
+ "cod_ra": "P001",
+ "file_id": "1pR5UgNdaDl-CBU5alymM5ap4CPFl_pap",
+ "arquivo": "Relatório de Atividade do Paranoá - Secretaria da Pessoa com Deficiência.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimento e orientações sobre direitos e benefícios da Pessoa com Deficiência: CADPCD, BPC e orientações gerais.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Realização do Cadastro da Pessoa com Deficiência",
+   "quantidade": "9 atendimentos"
+  },
+  {
+   "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
+   "quantidade": "8 atendimentos"
+  },
+  {
+   "servico": "Consulta de cadastros ao status do processo do CADPCD",
+   "quantidade": "7 atendimentos"
+  },
+  {
+   "servico": "Orientações sobre o Benefício de Prestação Continuada (BPC)",
+   "quantidade": "2 atendimentos"
+  }
+ ],
+ "ressalvas": "ARQUIVO CITA OUTRA RA: o título é 'Relatório de Atividade do Paranoá' e o texto fala na '2ª edição' do GDF na sua Porta; o Itapoã (1ª edição) não é citado em nenhum ponto. Não declara total (as quatro linhas somam 26) nem datas. Painel sem número. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) traz para a SEPD no Itapoã outros números (10, 5, 4, 8, 3 e 15 atendimentos), que não constam deste arquivo.",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,28 +1,30 @@
 {
-  "orgao": "030 - Juventude",
-  "cod_ra": "P017",
-  "file_id": "1ZmgfS06S7HZa4xBZa1k-BBeaANCAbLqT",
-  "arquivo": "GDF_na_Sua_Porta_Brazlandia_Setembro2026.pdf",
-  "leitura": "ok",
-  "periodo": "14 a 18 de Setembro de 2026",
-  "local": "Brazlândia",
-  "atuacao": "Oficinas de Confeitaria e de Barbeiro e orientações sobre ID Jovem e Estatuto da Juventude.",
-  "total_declarado": 74,
-  "total_trecho": "TOTAL ... 74 (Total geral de 74 cadastros)",
-  "itens": [
-    {
-      "servico": "Oficina de Confeitaria (16/09) - cadastros",
-      "quantidade": "23"
-    },
-    {
-      "servico": "Oficina de Barbeiro (18/09) - cadastros",
-      "quantidade": "13"
-    },
-    {
-      "servico": "Orientação sobre ID Jovem e Estatuto da Juventude - jovens orientados",
-      "quantidade": "38"
-    }
-  ],
-  "ressalvas": "Confere com o painel (74) e a soma fecha (23+13+38=74). São 'cadastros', e o próprio relatório avisa que o total soma participantes das oficinas e jovens orientados 'com possível participação em mais de uma atividade' (não são necessariamente 74 pessoas diferentes). Dias 14, 15 e 17/09 aparecem sem cadastros ('—'). Faixa etária atendida: 15–29.",
-  "conta": "cadastros em oficinas e orientações sobre ID Jovem"
+ "orgao": "030 - Juventude",
+ "cod_ra": "P017",
+ "file_id": "1ZmgfS06S7HZa4xBZa1k-BBeaANCAbLqT",
+ "arquivo": "GDF_na_Sua_Porta_Brazlandia_Setembro2026.pdf",
+ "leitura": "ok",
+ "periodo": "14 a 18 de Setembro de 2026",
+ "local": "Brazlândia",
+ "atuacao": "Oficinas de Confeitaria e de Barbeiro e orientações sobre ID Jovem e Estatuto da Juventude.",
+ "total_declarado": 74,
+ "total_trecho": "TOTAL ... 74 (Total geral de 74 cadastros)",
+ "itens": [
+  {
+   "servico": "Oficina de Confeitaria (16/09) - cadastros",
+   "quantidade": "23"
+  },
+  {
+   "servico": "Oficina de Barbeiro (18/09) - cadastros",
+   "quantidade": "13"
+  },
+  {
+   "servico": "Orientação sobre ID Jovem e Estatuto da Juventude - jovens orientados",
+   "quantidade": "38"
+  }
+ ],
+ "ressalvas": "Confere com o painel (74) e a soma fecha (23+13+38=74). São 'cadastros', e o próprio relatório avisa que o total soma participantes das oficinas e jovens orientados 'com possível participação em mais de uma atividade' (não são necessariamente 74 pessoas diferentes). Dias 14, 15 e 17/09 aparecem sem cadastros ('—'). Faixa etária atendida: 15–29.",
+ "conta": "cadastros em oficinas e orientações sobre ID Jovem",
+ "observacao": "",
+ "omitir": false
 }

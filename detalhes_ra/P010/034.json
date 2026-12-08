@@ -1,52 +1,54 @@
 {
-  "orgao": "034 - Atendimento a Comunidade",
-  "cod_ra": "P010",
-  "file_id": "1iII6WNQ-ymRhCgCt7ILFYIfeEZoRfzR7",
-  "arquivo": "Atendimento_em_Movimento_Recanto_das_Emas_v 2.pdf",
-  "leitura": "ok",
-  "periodo": "13/07/2026 a 17/07/2026 (linhas diárias)",
-  "local": null,
-  "atuacao": "Projeto Atendimento em Movimento (SEAC): registro diário de demandas e CPF, e serviços/atendimentos lúdicos.",
-  "total_declarado": 351,
-  "total_trecho": "TOTAL 351 (coluna DEMANDAS)",
-  "conta": "demandas registradas (projeto Atendimento em Movimento)",
-  "itens": [
-    {
-      "servico": "Demandas – total",
-      "quantidade": "351"
-    },
-    {
-      "servico": "CPF – total",
-      "quantidade": "180"
-    },
-    {
-      "servico": "Demandas em 13/07/2026",
-      "quantidade": "157"
-    },
-    {
-      "servico": "Demandas em 14/07/2026",
-      "quantidade": "67"
-    },
-    {
-      "servico": "Demandas em 15/07/2026",
-      "quantidade": "48"
-    },
-    {
-      "servico": "Demandas em 16/07/2026",
-      "quantidade": "44"
-    },
-    {
-      "servico": "Demandas em 17/07/2026",
-      "quantidade": "35"
-    },
-    {
-      "servico": "Lúdicos – total de serviços realizados",
-      "quantidade": "68"
-    },
-    {
-      "servico": "Lúdicos – total de atendimentos realizados",
-      "quantidade": "34"
-    }
-  ],
-  "ressalvas": "Painel = 351 corresponde ao total da coluna DEMANDAS (157+67+48+44+35). A coluna CPF soma 180 (83+38+22+23+14) — o arquivo não explica, mas é o segundo total da tabela. O relatório traz ainda um quadro \"LÚDICOS\" com \"TOTAL DE ATENDIMENTOS REALIZADOS 34\" e \"TOTAL DE SERVIÇOS REALIZADOS 68\", fora dos 351. Ou seja, o número rotulado \"atendimentos\" no arquivo é 34 (lúdicos); 351 são demandas."
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P010",
+ "file_id": "1iII6WNQ-ymRhCgCt7ILFYIfeEZoRfzR7",
+ "arquivo": "Atendimento_em_Movimento_Recanto_das_Emas_v 2.pdf",
+ "leitura": "ok",
+ "periodo": "13/07/2026 a 17/07/2026 (linhas diárias)",
+ "local": null,
+ "atuacao": "Projeto Atendimento em Movimento (SEAC): registro diário de demandas e CPF, e serviços/atendimentos lúdicos.",
+ "total_declarado": 351,
+ "total_trecho": "TOTAL 351 (coluna DEMANDAS)",
+ "conta": "demandas registradas (projeto Atendimento em Movimento)",
+ "itens": [
+  {
+   "servico": "Demandas – total",
+   "quantidade": "351"
+  },
+  {
+   "servico": "CPF – total",
+   "quantidade": "180"
+  },
+  {
+   "servico": "Demandas em 13/07/2026",
+   "quantidade": "157"
+  },
+  {
+   "servico": "Demandas em 14/07/2026",
+   "quantidade": "67"
+  },
+  {
+   "servico": "Demandas em 15/07/2026",
+   "quantidade": "48"
+  },
+  {
+   "servico": "Demandas em 16/07/2026",
+   "quantidade": "44"
+  },
+  {
+   "servico": "Demandas em 17/07/2026",
+   "quantidade": "35"
+  },
+  {
+   "servico": "Lúdicos – total de serviços realizados",
+   "quantidade": "68"
+  },
+  {
+   "servico": "Lúdicos – total de atendimentos realizados",
+   "quantidade": "34"
+  }
+ ],
+ "ressalvas": "Painel = 351 corresponde ao total da coluna DEMANDAS (157+67+48+44+35). A coluna CPF soma 180 (83+38+22+23+14) — o arquivo não explica, mas é o segundo total da tabela. O relatório traz ainda um quadro \"LÚDICOS\" com \"TOTAL DE ATENDIMENTOS REALIZADOS 34\" e \"TOTAL DE SERVIÇOS REALIZADOS 68\", fora dos 351. Ou seja, o número rotulado \"atendimentos\" no arquivo é 34 (lúdicos); 351 são demandas.",
+ "observacao": "",
+ "omitir": false
 }

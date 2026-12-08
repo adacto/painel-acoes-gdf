@@ -1,24 +1,26 @@
 {
-  "orgao": "048 - SERINTER",
-  "cod_ra": "P017",
-  "file_id": "1bH5-r9-MAkf9zorxGVOq2OgvLal4xPI3",
-  "arquivo": "GDF na sua porta Brazlandia.docx",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Participação de Embaixadas com atividades culturais, educativas e institucionais: materiais, vídeos, yoga, danças típicas e degustação.",
-  "total_declarado": 237,
-  "total_trecho": "participação de 24 Embaixadas, com aproximadamente 237 atendimentos à população",
-  "itens": [
-    {
-      "servico": "Atendimentos à população",
-      "quantidade": "aproximadamente 237"
-    },
-    {
-      "servico": "Embaixadas participantes",
-      "quantidade": "24"
-    }
-  ],
-  "ressalvas": "Número aproximado ('aproximadamente 237'). Coincide com o painel (237). O corpo do relatório NÃO cita Brazlândia nem datas: fala em participação 'nas edições do Programa' de forma geral; a ligação com esta RA está só no nome do arquivo. Não é possível afirmar pelo texto que as 24 Embaixadas e os 237 atendimentos se referem só a esta edição. O arquivo traz o nome do Secretário signatário.",
-  "conta": "atendimentos à população pelas Embaixadas participantes"
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P017",
+ "file_id": "1bH5-r9-MAkf9zorxGVOq2OgvLal4xPI3",
+ "arquivo": "GDF na sua porta Brazlandia.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Participação de Embaixadas com atividades culturais, educativas e institucionais: materiais, vídeos, yoga, danças típicas e degustação.",
+ "total_declarado": 237,
+ "total_trecho": "participação de 24 Embaixadas, com aproximadamente 237 atendimentos à população",
+ "itens": [
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "aproximadamente 237"
+  },
+  {
+   "servico": "Embaixadas participantes",
+   "quantidade": "24"
+  }
+ ],
+ "ressalvas": "Número aproximado ('aproximadamente 237'). Coincide com o painel (237). O corpo do relatório NÃO cita Brazlândia nem datas: fala em participação 'nas edições do Programa' de forma geral; a ligação com esta RA está só no nome do arquivo. Não é possível afirmar pelo texto que as 24 Embaixadas e os 237 atendimentos se referem só a esta edição. O arquivo traz o nome do Secretário signatário.",
+ "conta": "atendimentos à população pelas Embaixadas participantes",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,32 +1,34 @@
 {
-  "orgao": "002 - SEE",
-  "cod_ra": "P010",
-  "file_id": "16T7GXF1JxEnApTc4cVqKZrMfAyvh06tH",
-  "arquivo": "GDF NA SUA PORTA - RECANTO DAS EMAS.pdf",
-  "leitura": "ok",
-  "periodo": "13 a 17 de Julho de 2026",
-  "local": null,
-  "atuacao": "Atendimentos individuais da SEEDF: inscrição e orientações para creche, encaminhamento para creche, orientações ENCEJA.",
-  "total_declarado": 22,
-  "total_trecho": "Total de atendimentos registrados 22",
-  "conta": "atendimentos individuais registrados pela SEEDF",
-  "itens": [
-    {
-      "servico": "Orientações Inscrição Creche",
-      "quantidade": "10"
-    },
-    {
-      "servico": "Inscrição Creche",
-      "quantidade": "8"
-    },
-    {
-      "servico": "Encaminhamento para Creche",
-      "quantidade": "3"
-    },
-    {
-      "servico": "Orientações ENCEJA",
-      "quantidade": "1"
-    }
-  ],
-  "ressalvas": "Confere com o painel (22) e a soma dos itens fecha (8+10+3+1=22). Atendimentos coletivos aparecem sem registro (\"-\")."
+ "orgao": "002 - SEE",
+ "cod_ra": "P010",
+ "file_id": "16T7GXF1JxEnApTc4cVqKZrMfAyvh06tH",
+ "arquivo": "GDF NA SUA PORTA - RECANTO DAS EMAS.pdf",
+ "leitura": "ok",
+ "periodo": "13 a 17 de Julho de 2026",
+ "local": null,
+ "atuacao": "Atendimentos individuais da SEEDF: inscrição e orientações para creche, encaminhamento para creche, orientações ENCEJA.",
+ "total_declarado": 22,
+ "total_trecho": "Total de atendimentos registrados 22",
+ "conta": "atendimentos individuais registrados pela SEEDF",
+ "itens": [
+  {
+   "servico": "Orientações Inscrição Creche",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Inscrição Creche",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Encaminhamento para Creche",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Orientações ENCEJA",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "Confere com o painel (22) e a soma dos itens fecha (8+10+3+1=22). Atendimentos coletivos aparecem sem registro (\"-\").",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,24 +1,26 @@
 {
-  "orgao": "009 - SEMOB",
-  "cod_ra": "P020",
-  "file_id": "1F_rnHTZK0NW2sOlQQJoQiIJDkr9TxdWJ",
-  "arquivo": "Relatório Semana 20",
-  "leitura": "ok",
-  "periodo": "13/10/2026 a 17/10/2026",
-  "local": "Região Administrativa do Núcleo Bandeirante",
-  "atuacao": "Atendimentos de demandas relativas à Ouvidoria e aos Cartões (BRB).",
-  "total_declarado": 8,
-  "total_trecho": "Foram realizados um total de 8 atendimentos",
-  "itens": [
-    {
-      "servico": "Demanda relativa à Ouvidoria",
-      "quantidade": "1"
-    },
-    {
-      "servico": "Demandas relativas aos Cartões (BRB)",
-      "quantidade": "7"
-    }
-  ],
-  "ressalvas": "Confere com o painel (8). O arquivo traz lista nominal das 8 pessoas atendidas (1 de ouvidoria, com número de protocolo, e 7 de cartão); nomes não copiados. Os 7 atendimentos de cartão constam como \"INFORMAÇÃO\" (tipos: PCD, Mobilidade, Sênior, Estudantil).",
-  "conta": "atendimentos (1 de ouvidoria e 7 sobre cartões BRB)"
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P020",
+ "file_id": "1F_rnHTZK0NW2sOlQQJoQiIJDkr9TxdWJ",
+ "arquivo": "Relatório Semana 20",
+ "leitura": "ok",
+ "periodo": "13/10/2026 a 17/10/2026",
+ "local": "Região Administrativa do Núcleo Bandeirante",
+ "atuacao": "Atendimentos de demandas relativas à Ouvidoria e aos Cartões (BRB).",
+ "total_declarado": 8,
+ "total_trecho": "Foram realizados um total de 8 atendimentos",
+ "itens": [
+  {
+   "servico": "Demanda relativa à Ouvidoria",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "7"
+  }
+ ],
+ "ressalvas": "Confere com o painel (8). O arquivo traz lista nominal das 8 pessoas atendidas (1 de ouvidoria, com número de protocolo, e 7 de cartão); nomes não copiados. Os 7 atendimentos de cartão constam como \"INFORMAÇÃO\" (tipos: PCD, Mobilidade, Sênior, Estudantil).",
+ "conta": "atendimentos (1 de ouvidoria e 7 sobre cartões BRB)",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,52 +1,54 @@
 {
-  "orgao": "041 - TERRACAP",
-  "cod_ra": "P010",
-  "file_id": "1dJFxzRpb54BWIQsf_pWH3CIIvx4uue6beMWtOP8zOdg",
-  "arquivo": "Dados - Terracap",
-  "leitura": "ok",
-  "periodo": "13/07 a 17/07",
-  "local": "Cidade: Recanto das Emas",
-  "atuacao": "Atendimento GEATE da Terracap: andamento de processos, formalização de doação, IPTU, consulta de imóveis e outros.",
-  "total_declarado": 36,
-  "total_trecho": "Atendimento GEATE: 36 / Total 36",
-  "conta": "atendimentos GEATE (Terracap)",
-  "itens": [
-    {
-      "servico": "Atendimento GEATE (total)",
-      "quantidade": "36"
-    },
-    {
-      "servico": "Formalização de doação",
-      "quantidade": "10 atendimentos"
-    },
-    {
-      "servico": "IPTU",
-      "quantidade": "9 atendimentos"
-    },
-    {
-      "servico": "Andamento de processos",
-      "quantidade": "4 atendimentos"
-    },
-    {
-      "servico": "Consulta de imóveis e lotes",
-      "quantidade": "3 atendimentos"
-    },
-    {
-      "servico": "Aquisição de imóveis/Licitação",
-      "quantidade": "2 atendimentos"
-    },
-    {
-      "servico": "Regularização de imóveis",
-      "quantidade": "2 atendimentos"
-    },
-    {
-      "servico": "Escritura/Escrituração",
-      "quantidade": "1 atendimento"
-    },
-    {
-      "servico": "Outros assuntos (concessão de uso, mapa do Recanto das Emas, boleto de financiamento)",
-      "quantidade": "3 (1 cada)"
-    }
-  ],
-  "ressalvas": "Painel sem número para o órgão nesta RA; o arquivo declara 36 atendimentos. O detalhamento na coluna Observações soma 34 (4+10+2+3+1+2+9+3), 2 a menos que o total de 36. As linhas Termos e Contratos, Certidões e Pró-DF estão em branco."
+ "orgao": "041 - TERRACAP",
+ "cod_ra": "P010",
+ "file_id": "1dJFxzRpb54BWIQsf_pWH3CIIvx4uue6beMWtOP8zOdg",
+ "arquivo": "Dados - Terracap",
+ "leitura": "ok",
+ "periodo": "13/07 a 17/07",
+ "local": "Cidade: Recanto das Emas",
+ "atuacao": "Atendimento GEATE da Terracap: andamento de processos, formalização de doação, IPTU, consulta de imóveis e outros.",
+ "total_declarado": 36,
+ "total_trecho": "Atendimento GEATE: 36 / Total 36",
+ "conta": "atendimentos GEATE (Terracap)",
+ "itens": [
+  {
+   "servico": "Atendimento GEATE (total)",
+   "quantidade": "36"
+  },
+  {
+   "servico": "Formalização de doação",
+   "quantidade": "10 atendimentos"
+  },
+  {
+   "servico": "IPTU",
+   "quantidade": "9 atendimentos"
+  },
+  {
+   "servico": "Andamento de processos",
+   "quantidade": "4 atendimentos"
+  },
+  {
+   "servico": "Consulta de imóveis e lotes",
+   "quantidade": "3 atendimentos"
+  },
+  {
+   "servico": "Aquisição de imóveis/Licitação",
+   "quantidade": "2 atendimentos"
+  },
+  {
+   "servico": "Regularização de imóveis",
+   "quantidade": "2 atendimentos"
+  },
+  {
+   "servico": "Escritura/Escrituração",
+   "quantidade": "1 atendimento"
+  },
+  {
+   "servico": "Outros assuntos (concessão de uso, mapa do Recanto das Emas, boleto de financiamento)",
+   "quantidade": "3 (1 cada)"
+  }
+ ],
+ "ressalvas": "Painel sem número para o órgão nesta RA; o arquivo declara 36 atendimentos. O detalhamento na coluna Observações soma 34 (4+10+2+3+1+2+9+3), 2 a menos que o total de 36. As linhas Termos e Contratos, Certidões e Pró-DF estão em branco.",
+ "observacao": "",
+ "omitir": false
 }

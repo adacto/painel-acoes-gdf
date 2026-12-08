@@ -1,40 +1,42 @@
 {
-  "orgao": "039 - SEAGRI",
-  "cod_ra": "P018",
-  "file_id": "1TjdJjs_JmTlc85qBo9EW3U7Ob44PspTR",
-  "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA GAMA.pdf",
-  "leitura": "ok",
-  "periodo": "21 a 25 de setembro de 2026",
-  "local": "Região Administrativa do Gama",
-  "atuacao": "Orientações sobre serviços da Secretaria, principalmente a produtores rurais, e distribuição de mudas e kits de sementes.",
-  "total_declarado": 205,
-  "total_trecho": "Foram realizados 205 atendimentos",
-  "itens": [
-    {
-      "servico": "Regularização Fundiária",
-      "quantidade": "08"
-    },
-    {
-      "servico": "Defesa Agropecuária",
-      "quantidade": "15"
-    },
-    {
-      "servico": "Apreensão de Animais",
-      "quantidade": "05"
-    },
-    {
-      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
-      "quantidade": "177"
-    },
-    {
-      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
-      "quantidade": "25"
-    },
-    {
-      "servico": "Kits de sementes distribuídos",
-      "quantidade": "100"
-    }
-  ],
-  "ressalvas": "O parágrafo final fala em \"atendimento direto à população do Sol Nascente\", embora título, local e período sejam do Gama. Mudas (25) e kits de sementes (100) são informados à parte do total de 205.",
-  "conta": "atendimentos (orientações sobre serviços da seagri)"
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P018",
+ "file_id": "1TjdJjs_JmTlc85qBo9EW3U7Ob44PspTR",
+ "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA GAMA.pdf",
+ "leitura": "ok",
+ "periodo": "21 a 25 de setembro de 2026",
+ "local": "Região Administrativa do Gama",
+ "atuacao": "Orientações sobre serviços da Secretaria, principalmente a produtores rurais, e distribuição de mudas e kits de sementes.",
+ "total_declarado": 205,
+ "total_trecho": "Foram realizados 205 atendimentos",
+ "itens": [
+  {
+   "servico": "Regularização Fundiária",
+   "quantidade": "08"
+  },
+  {
+   "servico": "Defesa Agropecuária",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Apreensão de Animais",
+   "quantidade": "05"
+  },
+  {
+   "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+   "quantidade": "177"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "25"
+  },
+  {
+   "servico": "Kits de sementes distribuídos",
+   "quantidade": "100"
+  }
+ ],
+ "ressalvas": "O parágrafo final fala em \"atendimento direto à população do Sol Nascente\", embora título, local e período sejam do Gama. Mudas (25) e kits de sementes (100) são informados à parte do total de 205.",
+ "conta": "atendimentos (orientações sobre serviços da seagri)",
+ "observacao": "",
+ "omitir": false
 }

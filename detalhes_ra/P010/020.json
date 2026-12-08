@@ -1,36 +1,38 @@
 {
-  "orgao": "020 - Defensoria",
-  "cod_ra": "P010",
-  "file_id": "1-G9-slBIUVO8P5LeQIvfgPiU0QVUDUNn",
-  "arquivo": "SEI_208802142_Relatorio_88.pdf",
-  "leitura": "ok",
-  "periodo": "13 de julho de 2026 a 17 de julho de 2026, das 9h às 16h",
-  "local": "Quadra 206, Área Especial 1, ao lado do Skate Parque do Recanto",
-  "atuacao": "Atendimento jurídico gratuito do Núcleo de Assistência Jurídica Itinerante, com orientação e encaminhamentos.",
-  "total_declarado": 264,
-  "total_trecho": "Foram realizados no total 264 (duzentos e sessenta e quatro) atendimentos no evento",
-  "conta": "atendimentos jurídicos da Defensoria Pública",
-  "itens": [
-    {
-      "servico": "Atendimentos no dia 13/07",
-      "quantidade": "50"
-    },
-    {
-      "servico": "Atendimentos no dia 14/07",
-      "quantidade": "56"
-    },
-    {
-      "servico": "Atendimentos no dia 15/07",
-      "quantidade": "45"
-    },
-    {
-      "servico": "Atendimentos no dia 16/07",
-      "quantidade": "46"
-    },
-    {
-      "servico": "Atendimentos no dia 17/07",
-      "quantidade": "67"
-    }
-  ],
-  "ressalvas": "Confere com o painel (264) e a soma diária fecha (50+56+45+46+67=264). O relatório (SEI nº 88/2026) lista nominalmente a equipe de defensores públicos — nomes não copiados."
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P010",
+ "file_id": "1-G9-slBIUVO8P5LeQIvfgPiU0QVUDUNn",
+ "arquivo": "SEI_208802142_Relatorio_88.pdf",
+ "leitura": "ok",
+ "periodo": "13 de julho de 2026 a 17 de julho de 2026, das 9h às 16h",
+ "local": "Quadra 206, Área Especial 1, ao lado do Skate Parque do Recanto",
+ "atuacao": "Atendimento jurídico gratuito do Núcleo de Assistência Jurídica Itinerante, com orientação e encaminhamentos.",
+ "total_declarado": 264,
+ "total_trecho": "Foram realizados no total 264 (duzentos e sessenta e quatro) atendimentos no evento",
+ "conta": "atendimentos jurídicos da Defensoria Pública",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 13/07",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Atendimentos no dia 14/07",
+   "quantidade": "56"
+  },
+  {
+   "servico": "Atendimentos no dia 15/07",
+   "quantidade": "45"
+  },
+  {
+   "servico": "Atendimentos no dia 16/07",
+   "quantidade": "46"
+  },
+  {
+   "servico": "Atendimentos no dia 17/07",
+   "quantidade": "67"
+  }
+ ],
+ "ressalvas": "Confere com o painel (264) e a soma diária fecha (50+56+45+46+67=264). O relatório (SEI nº 88/2026) lista nominalmente a equipe de defensores públicos — nomes não copiados.",
+ "observacao": "",
+ "omitir": false
 }

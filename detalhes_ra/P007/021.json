@@ -1,56 +1,58 @@
 {
-  "orgao": "021 - Na Hora",
-  "cod_ra": "P007",
-  "file_id": "11dbj7dkjC8UxgUNrJTvgK2g7hDZOiDGb",
-  "arquivo": "PLANILHA DE ATENDIMENTO - PLANALTINA 19.06.pdf",
-  "leitura": "ok",
-  "periodo": "15 a 19 de junho de 2026",
-  "local": "Planaltina",
-  "atuacao": "Planilha de atendimento por dia e por órgão (autoatendimento, DETRAN, SEDES, DPDF, Neoenergia, PCDF, CAESB, CODHAB e outros).",
-  "total_declarado": 2062,
-  "total_trecho": "TOTAL ORGÃO ... 2062",
-  "conta": "atendimentos na planilha de atendimento, somados todos os órgãos",
-  "itens": [
-    {
-      "servico": "PCDF",
-      "quantidade": "845"
-    },
-    {
-      "servico": "SEDES",
-      "quantidade": "381"
-    },
-    {
-      "servico": "DPDF",
-      "quantidade": "261"
-    },
-    {
-      "servico": "CODHAB",
-      "quantidade": "136"
-    },
-    {
-      "servico": "NEOENERGIA",
-      "quantidade": "95"
-    },
-    {
-      "servico": "CAESB",
-      "quantidade": "95"
-    },
-    {
-      "servico": "DETRAN",
-      "quantidade": "73"
-    },
-    {
-      "servico": "DF LEGAL",
-      "quantidade": "51"
-    },
-    {
-      "servico": "SEEC",
-      "quantidade": "41"
-    },
-    {
-      "servico": "AUTOATENDIMENTO",
-      "quantidade": "21"
-    }
-  ],
-  "ressalvas": "Confere com o painel (2062); os totais diários (401+446+449+424+342) fecham em 2062. O total soma atendimentos de vários órgãos, que têm relatório próprio nesta mesma edição (ex.: colunas SEDES 381, DPDF 261, NEOENERGIA 95, CAESB 95, CODHAB 136, DETRAN 73) — risco de dupla contagem se somado aos números desses órgãos; os valores das colunas não coincidem com os dos relatórios próprios. Colunas não listadas em itens: MTE 20, BIOMETRIA 19, PROCON 11, BRB MOBILIDADE 9, PROCURADORIA 4, CBM 0, DER 0. A linha de 19/06 tem uma célula a menos no texto extraído (pela soma das colunas, a célula vazia é a de DPDF). O arquivo não traz o nome 'Na Hora' no conteúdo."
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P007",
+ "file_id": "11dbj7dkjC8UxgUNrJTvgK2g7hDZOiDGb",
+ "arquivo": "PLANILHA DE ATENDIMENTO - PLANALTINA 19.06.pdf",
+ "leitura": "ok",
+ "periodo": "15 a 19 de junho de 2026",
+ "local": "Planaltina",
+ "atuacao": "Planilha de atendimento por dia e por órgão (autoatendimento, DETRAN, SEDES, DPDF, Neoenergia, PCDF, CAESB, CODHAB e outros).",
+ "total_declarado": 2062,
+ "total_trecho": "TOTAL ORGÃO ... 2062",
+ "conta": "atendimentos na planilha de atendimento, somados todos os órgãos",
+ "itens": [
+  {
+   "servico": "PCDF",
+   "quantidade": "845"
+  },
+  {
+   "servico": "SEDES",
+   "quantidade": "381"
+  },
+  {
+   "servico": "DPDF",
+   "quantidade": "261"
+  },
+  {
+   "servico": "CODHAB",
+   "quantidade": "136"
+  },
+  {
+   "servico": "NEOENERGIA",
+   "quantidade": "95"
+  },
+  {
+   "servico": "CAESB",
+   "quantidade": "95"
+  },
+  {
+   "servico": "DETRAN",
+   "quantidade": "73"
+  },
+  {
+   "servico": "DF LEGAL",
+   "quantidade": "51"
+  },
+  {
+   "servico": "SEEC",
+   "quantidade": "41"
+  },
+  {
+   "servico": "AUTOATENDIMENTO",
+   "quantidade": "21"
+  }
+ ],
+ "ressalvas": "Confere com o painel (2062); os totais diários (401+446+449+424+342) fecham em 2062. O total soma atendimentos de vários órgãos, que têm relatório próprio nesta mesma edição (ex.: colunas SEDES 381, DPDF 261, NEOENERGIA 95, CAESB 95, CODHAB 136, DETRAN 73) — risco de dupla contagem se somado aos números desses órgãos; os valores das colunas não coincidem com os dos relatórios próprios. Colunas não listadas em itens: MTE 20, BIOMETRIA 19, PROCON 11, BRB MOBILIDADE 9, PROCURADORIA 4, CBM 0, DER 0. A linha de 19/06 tem uma célula a menos no texto extraído (pela soma das colunas, a célula vazia é a de DPDF). O arquivo não traz o nome 'Na Hora' no conteúdo.",
+ "observacao": "",
+ "omitir": false
 }

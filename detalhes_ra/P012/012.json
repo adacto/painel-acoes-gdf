@@ -38,5 +38,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (49). Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata; não contar duas vezes). O cabeçalho diz '12ª Edição · Sobradinho I e II': o número 49 é único para as duas regiões, sem separação. Segundo o próprio relatório, os atendimentos são solicitações registradas no Sistema Administração 24 Horas, nos sistemas da CEB-IPES, no aplicativo e na Central de Atendimento 'no período do evento' (o período não é informado em datas), não atendimentos presenciais. 'População impactada' das obras não é público atendido. Das obras, só 'Ruas Buriti' traz a região (Sobradinho II) no nome.",
- "conta": "solicitações de manutenção registradas no período do evento"
+ "conta": "solicitações de manutenção registradas no período do evento",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,40 +1,17 @@
 {
-  "orgao": "024 - SEJUS",
-  "cod_ra": "P002",
-  "file_id": "1kJmFliKtee038LQmvTpxdmTSoW3xUDuM",
-  "arquivo": "PLANILHA DE ATENDIMENTO - PARANOA 13 A 17 .04.2026.pdf",
-  "leitura": "ok",
-  "periodo": "13 A 17 DE ABRIL 2026",
-  "local": "PARANOÁ",
-  "atuacao": "Planilha de atendimentos por dia e por órgão (mesma planilha depositada pelo Na Hora).",
-  "total_declarado": 1492,
-  "total_trecho": "TOTAL ORGÃO 1 108 201 255 84 143 8 318 40 3 2 47 249 1492",
-  "itens": [
-    {
-      "servico": "TOTAL (todos os órgãos, 13 a 17/04)",
-      "quantidade": "1492"
-    },
-    {
-      "servico": "Total do dia 13/04/2026",
-      "quantidade": "294"
-    },
-    {
-      "servico": "Total do dia 14/04/2026",
-      "quantidade": "297"
-    },
-    {
-      "servico": "Total do dia 15/04/2026",
-      "quantidade": "307"
-    },
-    {
-      "servico": "Total do dia 16/04/2026",
-      "quantidade": "314"
-    },
-    {
-      "servico": "Total do dia 17/04/2026",
-      "quantidade": "280"
-    }
-  ],
-  "ressalvas": "DUPLICADO: o conteúdo é a MESMA planilha depositada na pasta do Na Hora (021), com os mesmos números e o mesmo total (1492). NÃO somar com o 021. O total de 1492 é o da planilha inteira (vários órgãos), não um total da SEJUS: a planilha não tem coluna 'SEJUS' e o arquivo não traz nenhuma atuação própria da secretaria. O painel não publica número para a SEJUS nesta RA.",
-  "conta": null
+ "orgao": "024 - SEJUS",
+ "cod_ra": "P002",
+ "file_id": "1kJmFliKtee038LQmvTpxdmTSoW3xUDuM",
+ "arquivo": "PLANILHA DE ATENDIMENTO - PARANOA 13 A 17 .04.2026.pdf",
+ "leitura": "ok",
+ "periodo": "13 A 17 DE ABRIL 2026",
+ "local": "PARANOÁ",
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
+ "total_declarado": 1492,
+ "total_trecho": "TOTAL ORGÃO 1 108 201 255 84 143 8 318 40 3 2 47 249 1492",
+ "itens": [],
+ "ressalvas": "DUPLICADO: o conteúdo é a MESMA planilha depositada na pasta do Na Hora (021), com os mesmos números e o mesmo total (1492). NÃO somar com o 021. O total de 1492 é o da planilha inteira (vários órgãos), não um total da SEJUS: a planilha não tem coluna 'SEJUS' e o arquivo não traz nenhuma atuação própria da secretaria. O painel não publica número para a SEJUS nesta RA.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

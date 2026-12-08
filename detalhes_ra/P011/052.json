@@ -1,28 +1,30 @@
 {
-  "orgao": "052 - JUCIS",
-  "cod_ra": "P011",
-  "file_id": "17KSbhyuM5jhv8mHxTXRY24bafJfwcQFo",
-  "arquivo": "Estrutural.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Atendimentos JUCIS DF: instruções de abertura e de baixa de MEI e restituição de taxa.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "atendimentos",
-  "itens": [
-    {
-      "servico": "Instruções de Abertura de MEI (redirecionado para o SEBRAE)",
-      "quantidade": "1"
-    },
-    {
-      "servico": "Restituição de Taxa (processo vencido em exigência)",
-      "quantidade": "1"
-    },
-    {
-      "servico": "Instrução sobre Baixa de MEI (direcionado à carreta do SEBRAE)",
-      "quantidade": "1"
-    }
-  ],
-  "ressalvas": "Arquivo é só uma tabela (quantidade x assunto), sem linha de total, sem datas e sem local. Painel = 3 corresponde à soma das 3 linhas (1+1+1), soma feita fora do arquivo. Dois dos três atendimentos foram redirecionados ao SEBRAE e o terceiro refere-se a processo 'vencido em exigência'."
+ "orgao": "052 - JUCIS",
+ "cod_ra": "P011",
+ "file_id": "17KSbhyuM5jhv8mHxTXRY24bafJfwcQFo",
+ "arquivo": "Estrutural.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimentos JUCIS DF: instruções de abertura e de baixa de MEI e restituição de taxa.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "atendimentos",
+ "itens": [
+  {
+   "servico": "Instruções de Abertura de MEI (redirecionado para o SEBRAE)",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Restituição de Taxa (processo vencido em exigência)",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Instrução sobre Baixa de MEI (direcionado à carreta do SEBRAE)",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "Arquivo é só uma tabela (quantidade x assunto), sem linha de total, sem datas e sem local. Painel = 3 corresponde à soma das 3 linhas (1+1+1), soma feita fora do arquivo. Dois dos três atendimentos foram redirecionados ao SEBRAE e o terceiro refere-se a processo 'vencido em exigência'.",
+ "observacao": "",
+ "omitir": false
 }

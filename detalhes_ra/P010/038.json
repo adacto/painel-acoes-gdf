@@ -1,32 +1,34 @@
 {
-  "orgao": "038 - Deficiência",
-  "cod_ra": "P010",
-  "file_id": "1LbEHqMS0JXVgrU8Hr_eoGLiawfdg-7aH",
-  "arquivo": "Relatório de Atividade da Região Administrativa do Recanto das Emas.pdf",
-  "leitura": "ok",
-  "periodo": "13 de julho de 2026 a 17 de julho de 2026, de 9h às 16h",
-  "local": "região administrativa do Recanto das Emas",
-  "atuacao": "Atendimento e orientações da Secretaria da Pessoa com Deficiência: cadastro, benefícios do INSS/BPC, direitos, passe livre.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "atendimentos (cadastro PcD, orientações, BPC, passe livre)",
-  "itens": [
-    {
-      "servico": "Cadastro da Pessoa com Deficiência",
-      "quantidade": "10 atendimentos"
-    },
-    {
-      "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
-      "quantidade": "4 atendimentos"
-    },
-    {
-      "servico": "Orientações de benefícios do INSS, principalmente BPC",
-      "quantidade": "1 atendimentos"
-    },
-    {
-      "servico": "Passe livre Interestadual",
-      "quantidade": "1 atendimentos"
-    }
-  ],
-  "ressalvas": "O relatório não declara total; painel = 16 corresponde à soma dos quatro itens (10+1+4+1), soma feita aqui."
+ "orgao": "038 - Deficiência",
+ "cod_ra": "P010",
+ "file_id": "1LbEHqMS0JXVgrU8Hr_eoGLiawfdg-7aH",
+ "arquivo": "Relatório de Atividade da Região Administrativa do Recanto das Emas.pdf",
+ "leitura": "ok",
+ "periodo": "13 de julho de 2026 a 17 de julho de 2026, de 9h às 16h",
+ "local": "região administrativa do Recanto das Emas",
+ "atuacao": "Atendimento e orientações da Secretaria da Pessoa com Deficiência: cadastro, benefícios do INSS/BPC, direitos, passe livre.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "atendimentos (cadastro PcD, orientações, BPC, passe livre)",
+ "itens": [
+  {
+   "servico": "Cadastro da Pessoa com Deficiência",
+   "quantidade": "10 atendimentos"
+  },
+  {
+   "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
+   "quantidade": "4 atendimentos"
+  },
+  {
+   "servico": "Orientações de benefícios do INSS, principalmente BPC",
+   "quantidade": "1 atendimentos"
+  },
+  {
+   "servico": "Passe livre Interestadual",
+   "quantidade": "1 atendimentos"
+  }
+ ],
+ "ressalvas": "O relatório não declara total; painel = 16 corresponde à soma dos quatro itens (10+1+4+1), soma feita aqui.",
+ "observacao": "",
+ "omitir": false
 }

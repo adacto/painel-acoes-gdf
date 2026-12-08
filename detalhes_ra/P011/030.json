@@ -1,44 +1,46 @@
 {
-  "orgao": "030 - Juventude",
-  "cod_ra": "P011",
-  "file_id": "1ODbIMgMV7pHJBPOYzvbU7t5pxAxkEt7m",
-  "arquivo": "Relatorio_SEJUVE_Estrutural_Julho2026.pdf",
-  "leitura": "ok",
-  "periodo": "27 a 31 de Julho de 2026",
-  "local": "Avenida em frente à Praça Central da Cidade Estrutural",
-  "atuacao": "Oficinas (Dança Charme, Barbeiro, Influencer Digital, Confeitaria), informações sobre ID Jovem e exemplar do Estatuto da Juventude.",
-  "total_declarado": 50,
-  "total_trecho": "TOTAL 5 dias · 4 modalidades 50",
-  "conta": "cadastros de jovens nas oficinas",
-  "itens": [
-    {
-      "servico": "Oficina de Barbeiro (SW Studio) – cadastros",
-      "quantidade": "14"
-    },
-    {
-      "servico": "Oficina de Influencer Digital – cadastros",
-      "quantidade": "12"
-    },
-    {
-      "servico": "Oficina de Dança Charme – cadastros",
-      "quantidade": "10"
-    },
-    {
-      "servico": "Oficina de Confeitaria – cadastros",
-      "quantidade": "9"
-    },
-    {
-      "servico": "Encerramento — Atividades Integradas – cadastros",
-      "quantidade": "5"
-    },
-    {
-      "servico": "Dias de atividades",
-      "quantidade": "5"
-    },
-    {
-      "servico": "Modalidades de oficina",
-      "quantidade": "4"
-    }
-  ],
-  "ressalvas": "Confere com o painel (50) e a soma fecha (14+12+10+9+5; por faixa etária 6+15+19+9+1). O número é de 'cadastros' de participantes das oficinas; pintura de rosto e distribuição de pipoca são citadas sem quantidade. O relatório diz que o barbeiro prestou atendimento gratuito à comunidade, sem informar quantos cortes. Cita nominalmente instrutores das oficinas (não são cidadãos atendidos); não copiados."
+ "orgao": "030 - Juventude",
+ "cod_ra": "P011",
+ "file_id": "1ODbIMgMV7pHJBPOYzvbU7t5pxAxkEt7m",
+ "arquivo": "Relatorio_SEJUVE_Estrutural_Julho2026.pdf",
+ "leitura": "ok",
+ "periodo": "27 a 31 de Julho de 2026",
+ "local": "Avenida em frente à Praça Central da Cidade Estrutural",
+ "atuacao": "Oficinas (Dança Charme, Barbeiro, Influencer Digital, Confeitaria), informações sobre ID Jovem e exemplar do Estatuto da Juventude.",
+ "total_declarado": 50,
+ "total_trecho": "TOTAL 5 dias · 4 modalidades 50",
+ "conta": "cadastros de jovens nas oficinas",
+ "itens": [
+  {
+   "servico": "Oficina de Barbeiro (SW Studio) – cadastros",
+   "quantidade": "14"
+  },
+  {
+   "servico": "Oficina de Influencer Digital – cadastros",
+   "quantidade": "12"
+  },
+  {
+   "servico": "Oficina de Dança Charme – cadastros",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Oficina de Confeitaria – cadastros",
+   "quantidade": "9"
+  },
+  {
+   "servico": "Encerramento — Atividades Integradas – cadastros",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Dias de atividades",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Modalidades de oficina",
+   "quantidade": "4"
+  }
+ ],
+ "ressalvas": "Confere com o painel (50) e a soma fecha (14+12+10+9+5; por faixa etária 6+15+19+9+1). O número é de 'cadastros' de participantes das oficinas; pintura de rosto e distribuição de pipoca são citadas sem quantidade. O relatório diz que o barbeiro prestou atendimento gratuito à comunidade, sem informar quantos cortes. Cita nominalmente instrutores das oficinas (não são cidadãos atendidos); não copiados.",
+ "observacao": "",
+ "omitir": false
 }

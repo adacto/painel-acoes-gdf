@@ -1,40 +1,42 @@
 {
-  "orgao": "010 - DETRAN",
-  "cod_ra": "P002",
-  "file_id": "17fBrC2ZzxPXU6JvA907gD2lLerJ1CkmZ",
-  "arquivo": "Planilha GDF NA SUA PORTA - EDIÇÃO PARANOÁ - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx",
-  "leitura": "ok",
-  "periodo": "13/04 a 17/04 (segunda a sexta)",
-  "local": null,
-  "atuacao": "Educação de trânsito: público atendido por dia.",
-  "total_declarado": 3600,
-  "total_trecho": "Público atendido,,1275,375,870,555,555,3600",
-  "itens": [
-    {
-      "servico": "Público atendido – Segunda 13/04",
-      "quantidade": "1275"
-    },
-    {
-      "servico": "Público atendido – Terça 14/04",
-      "quantidade": "375"
-    },
-    {
-      "servico": "Público atendido – Quarta 15/04",
-      "quantidade": "870"
-    },
-    {
-      "servico": "Público atendido – Quinta 16/04",
-      "quantidade": "555"
-    },
-    {
-      "servico": "Público atendido – Sexta 17/04",
-      "quantidade": "555"
-    },
-    {
-      "servico": "Público atendido – TOTAL",
-      "quantidade": "3600"
-    }
-  ],
-  "ressalvas": "Confere com o painel (3600), mas o TOTAL da planilha NÃO fecha com os dias: 1275+375+870+555+555 = 3630 (30 a mais que o total escrito). A planilha tem uma única linha ('Público atendido'), sem descrever as atividades nem o local; só o título do arquivo fala em educação de trânsito.",
-  "conta": "público atendido na educação de trânsito"
+ "orgao": "010 - DETRAN",
+ "cod_ra": "P002",
+ "file_id": "17fBrC2ZzxPXU6JvA907gD2lLerJ1CkmZ",
+ "arquivo": "Planilha GDF NA SUA PORTA - EDIÇÃO PARANOÁ - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx",
+ "leitura": "ok",
+ "periodo": "13/04 a 17/04 (segunda a sexta)",
+ "local": null,
+ "atuacao": "Educação de trânsito: público atendido por dia.",
+ "total_declarado": 3600,
+ "total_trecho": "Público atendido,,1275,375,870,555,555,3600",
+ "itens": [
+  {
+   "servico": "Público atendido – Segunda 13/04",
+   "quantidade": "1275"
+  },
+  {
+   "servico": "Público atendido – Terça 14/04",
+   "quantidade": "375"
+  },
+  {
+   "servico": "Público atendido – Quarta 15/04",
+   "quantidade": "870"
+  },
+  {
+   "servico": "Público atendido – Quinta 16/04",
+   "quantidade": "555"
+  },
+  {
+   "servico": "Público atendido – Sexta 17/04",
+   "quantidade": "555"
+  },
+  {
+   "servico": "Público atendido – TOTAL",
+   "quantidade": "3600"
+  }
+ ],
+ "ressalvas": "Confere com o painel (3600), mas o TOTAL da planilha NÃO fecha com os dias: 1275+375+870+555+555 = 3630 (30 a mais que o total escrito). A planilha tem uma única linha ('Público atendido'), sem descrever as atividades nem o local; só o título do arquivo fala em educação de trânsito.",
+ "conta": "público atendido na educação de trânsito",
+ "observacao": "",
+ "omitir": false
 }

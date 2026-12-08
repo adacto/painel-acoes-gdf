@@ -16,5 +16,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (35). O relatório traz um único número, sem detalhar por dia ou por programa. Endereço não informado.",
- "conta": "atendimentos dos programas Família Protegida e Família Resiliente"
+ "conta": "atendimentos dos programas Família Protegida e Família Resiliente",
+ "observacao": "",
+ "omitir": false
 }

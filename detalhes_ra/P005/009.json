@@ -1,24 +1,26 @@
 {
-  "orgao": "009 - SEMOB",
-  "cod_ra": "P005",
-  "file_id": "1Pd_uKYQYIgl-jkio09LFjHT5hZOYhYyT",
-  "arquivo": "Relatório - Semana 05.pdf",
-  "leitura": "ok",
-  "periodo": "25/05/2026 a 29/05/2026",
-  "local": "“Região Administrativa” de 26 de setembro",
-  "atuacao": "Atendimentos de informação sobre Cartões (BRB) e sobre Motoristas de Aplicativos / DF no Ponto.",
-  "conta": "atendimentos (demandas de informação) da SEMOB",
-  "total_declarado": 4,
-  "total_trecho": "Foram realizados um total de 4 atendimentos",
-  "itens": [
-    {
-      "servico": "Demandas relativas aos Cartões (BRB)",
-      "quantidade": "3"
-    },
-    {
-      "servico": "Demanda relativa aos Motoristas de Aplicativos",
-      "quantidade": "1"
-    }
-  ],
-  "ressalvas": "Confere com o painel (4). O arquivo traz lista nominal de 4 pessoas atendidas (nomes não copiados), todas com solicitação do tipo 'informação'. O documento se intitula 'Relatório de Ação de Zeladoria'. Na tabela, a 4ª demanda aparece sob 'DF NO PONTO / uso do aplicativo', enquanto o texto fala em 'Motoristas de Aplicativos'."
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P005",
+ "file_id": "1Pd_uKYQYIgl-jkio09LFjHT5hZOYhYyT",
+ "arquivo": "Relatório - Semana 05.pdf",
+ "leitura": "ok",
+ "periodo": "25/05/2026 a 29/05/2026",
+ "local": "“Região Administrativa” de 26 de setembro",
+ "atuacao": "Atendimentos de informação sobre Cartões (BRB) e sobre Motoristas de Aplicativos / DF no Ponto.",
+ "conta": "atendimentos (demandas de informação) da SEMOB",
+ "total_declarado": 4,
+ "total_trecho": "Foram realizados um total de 4 atendimentos",
+ "itens": [
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Demanda relativa aos Motoristas de Aplicativos",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "Confere com o painel (4). O arquivo traz lista nominal de 4 pessoas atendidas (nomes não copiados), todas com solicitação do tipo 'informação'. O documento se intitula 'Relatório de Ação de Zeladoria'. Na tabela, a 4ª demanda aparece sob 'DF NO PONTO / uso do aplicativo', enquanto o texto fala em 'Motoristas de Aplicativos'.",
+ "observacao": "",
+ "omitir": false
 }

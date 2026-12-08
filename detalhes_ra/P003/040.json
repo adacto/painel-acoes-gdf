@@ -1,40 +1,42 @@
 {
-  "orgao": "040 - CODHAB",
-  "cod_ra": "P003",
-  "file_id": "1hYslZmLEVPiUYBaKJmsUULyJslP7NWG5",
-  "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - Riacho Fundo II.pdf",
-  "leitura": "ok",
-  "periodo": "04 de maio a 08 de maio de 2026",
-  "local": "Quadradão Cultural - 1A Etapa, ao lado do Restaurante Comunitário",
-  "atuacao": "Carreta da Regularização: esclarecimento de dúvidas sobre regularização fundiária, com orientações ao público e consultas de processos.",
-  "total_declarado": 788,
-  "total_trecho": "totalizando 788 atendimentos nesse período",
-  "itens": [
-    {
-      "servico": "Atendimentos no dia 04 de maio de 2026",
-      "quantidade": "236"
-    },
-    {
-      "servico": "Atendimentos no dia 05 de maio de 2026",
-      "quantidade": "147"
-    },
-    {
-      "servico": "Atendimentos no dia 06 de maio de 2026",
-      "quantidade": "87"
-    },
-    {
-      "servico": "Atendimentos no dia 07 de maio de 2026",
-      "quantidade": "180"
-    },
-    {
-      "servico": "Atendimentos no dia 08 de maio de 2026",
-      "quantidade": "138"
-    },
-    {
-      "servico": "Total de atendimentos no período",
-      "quantidade": "788"
-    }
-  ],
-  "conta": "atendimentos na Carreta da Regularização",
-  "ressalvas": "Total declarado (788) confere com o painel e com a soma dos cinco dias. O relatório registra que todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária'. Os trechos diários terminam em 'conforme .' (referência a anexo/imagem que não veio no texto extraído). A planilha do órgão 021 - Na Hora traz uma coluna CODHAB com 142 atendimentos; este relatório não diz se são os mesmos."
+ "orgao": "040 - CODHAB",
+ "cod_ra": "P003",
+ "file_id": "1hYslZmLEVPiUYBaKJmsUULyJslP7NWG5",
+ "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - Riacho Fundo II.pdf",
+ "leitura": "ok",
+ "periodo": "04 de maio a 08 de maio de 2026",
+ "local": "Quadradão Cultural - 1A Etapa, ao lado do Restaurante Comunitário",
+ "atuacao": "Carreta da Regularização: esclarecimento de dúvidas sobre regularização fundiária, com orientações ao público e consultas de processos.",
+ "total_declarado": 788,
+ "total_trecho": "totalizando 788 atendimentos nesse período",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 04 de maio de 2026",
+   "quantidade": "236"
+  },
+  {
+   "servico": "Atendimentos no dia 05 de maio de 2026",
+   "quantidade": "147"
+  },
+  {
+   "servico": "Atendimentos no dia 06 de maio de 2026",
+   "quantidade": "87"
+  },
+  {
+   "servico": "Atendimentos no dia 07 de maio de 2026",
+   "quantidade": "180"
+  },
+  {
+   "servico": "Atendimentos no dia 08 de maio de 2026",
+   "quantidade": "138"
+  },
+  {
+   "servico": "Total de atendimentos no período",
+   "quantidade": "788"
+  }
+ ],
+ "conta": "atendimentos na Carreta da Regularização",
+ "ressalvas": "Total declarado (788) confere com o painel e com a soma dos cinco dias. O relatório registra que todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária'. Os trechos diários terminam em 'conforme .' (referência a anexo/imagem que não veio no texto extraído). A planilha do órgão 021 - Na Hora traz uma coluna CODHAB com 142 atendimentos; este relatório não diz se são os mesmos.",
+ "observacao": "",
+ "omitir": false
 }

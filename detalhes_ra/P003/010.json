@@ -1,40 +1,42 @@
 {
-  "orgao": "010 - DETRAN",
-  "cod_ra": "P003",
-  "file_id": "13wNQri3uwfH_DhU91f6v1-20OsnqFn7R",
-  "arquivo": "Planilha GDF NA SUA PORTA - 3ª EDIÇÃO RIACHO FUNDO II - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx - Planilha1.pdf",
-  "leitura": "ok",
-  "periodo": "04/05 a 08/05",
-  "local": null,
-  "atuacao": "Planilha de público atendido por dia no evento (o título do arquivo indica Educação de Trânsito).",
-  "total_declarado": 1420,
-  "total_trecho": "Público Atendido ... TOTAL 1420",
-  "itens": [
-    {
-      "servico": "Público Atendido - Segunda 04/05",
-      "quantidade": "250"
-    },
-    {
-      "servico": "Público Atendido - Terça 05/05",
-      "quantidade": "270"
-    },
-    {
-      "servico": "Público Atendido - Quarta 06/05",
-      "quantidade": "350"
-    },
-    {
-      "servico": "Público Atendido - Quinta 07/05",
-      "quantidade": "400"
-    },
-    {
-      "servico": "Público Atendido - Sexta 08/05",
-      "quantidade": "150"
-    },
-    {
-      "servico": "Público Atendido - TOTAL",
-      "quantidade": "1420"
-    }
-  ],
-  "conta": "público atendido (educação de trânsito)",
-  "ressalvas": "Total declarado (1420) confere com o painel e com a soma dos dias. O arquivo é só uma linha de público por dia: não descreve as atividades; 'Educação de Trânsito' aparece apenas no título do arquivo. Os valores diários são números redondos."
+ "orgao": "010 - DETRAN",
+ "cod_ra": "P003",
+ "file_id": "13wNQri3uwfH_DhU91f6v1-20OsnqFn7R",
+ "arquivo": "Planilha GDF NA SUA PORTA - 3ª EDIÇÃO RIACHO FUNDO II - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx - Planilha1.pdf",
+ "leitura": "ok",
+ "periodo": "04/05 a 08/05",
+ "local": null,
+ "atuacao": "Planilha de público atendido por dia no evento (o título do arquivo indica Educação de Trânsito).",
+ "total_declarado": 1420,
+ "total_trecho": "Público Atendido ... TOTAL 1420",
+ "itens": [
+  {
+   "servico": "Público Atendido - Segunda 04/05",
+   "quantidade": "250"
+  },
+  {
+   "servico": "Público Atendido - Terça 05/05",
+   "quantidade": "270"
+  },
+  {
+   "servico": "Público Atendido - Quarta 06/05",
+   "quantidade": "350"
+  },
+  {
+   "servico": "Público Atendido - Quinta 07/05",
+   "quantidade": "400"
+  },
+  {
+   "servico": "Público Atendido - Sexta 08/05",
+   "quantidade": "150"
+  },
+  {
+   "servico": "Público Atendido - TOTAL",
+   "quantidade": "1420"
+  }
+ ],
+ "conta": "público atendido (educação de trânsito)",
+ "ressalvas": "Total declarado (1420) confere com o painel e com a soma dos dias. O arquivo é só uma linha de público por dia: não descreve as atividades; 'Educação de Trânsito' aparece apenas no título do arquivo. Os valores diários são números redondos.",
+ "observacao": "",
+ "omitir": false
 }

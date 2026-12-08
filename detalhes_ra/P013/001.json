@@ -1,56 +1,58 @@
 {
-  "orgao": "001 - SES",
-  "cod_ra": "P013",
-  "file_id": "1rrE2-8vL_gzJuMZtY1XXq-zaDdzuo-Ds",
-  "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Sol Nascente.pdf",
-  "leitura": "ok",
-  "periodo": "17/08/2026 a 21/08/2026",
-  "local": null,
-  "atuacao": "Tabela diária de ofertas em saúde: higiene bucal, Implanon, absorventes, vacinação, saúde mental, vigilância ambiental e sanitária.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "ofertas em saúde",
-  "itens": [
-    {
-      "servico": "Entrega kit higiene bucal – kits entregues",
-      "quantidade": "2389"
-    },
-    {
-      "servico": "Orientação higiene bucal – pessoas orientadas",
-      "quantidade": "2.389"
-    },
-    {
-      "servico": "Implanon – implanons inseridos",
-      "quantidade": "401"
-    },
-    {
-      "servico": "Entrega absorventes – unidades entregues",
-      "quantidade": "2.423"
-    },
-    {
-      "servico": "Entrega absorventes – pessoas atendidas",
-      "quantidade": "1.289"
-    },
-    {
-      "servico": "Vacinação – total de doses",
-      "quantidade": "550"
-    },
-    {
-      "servico": "Educação em Saúde Mental e prevenção da violência – participantes",
-      "quantidade": "165"
-    },
-    {
-      "servico": "Vacinação antirrábica – total de animais",
-      "quantidade": "130"
-    },
-    {
-      "servico": "Visitas domiciliares – imóveis inspecionados",
-      "quantidade": "1330"
-    },
-    {
-      "servico": "Visitas domiciliares – depósitos inspecionados",
-      "quantidade": "1828"
-    }
-  ],
-  "ressalvas": "DIVERGE do painel. O relatório não traz um total geral único: traz três linhas 'TOTAL DE OFERTAS EM SAÚDE', uma por página/bloco (10023; 330; 4250). A soma desses três blocos, feita fora do relatório, é 14603; o painel publica 14625 (diferença de 22), número que não aparece no arquivo. Os totais são de 'ofertas em saúde', não de pessoas: somam, por exemplo, kits de higiene bucal (2389) e pessoas orientadas (2.389), triagem (401) e inserção de Implanon (401), unidades de absorvente (2.423) e pessoas (1.289), imóveis e depósitos inspecionados. A linha 'Educação em saúde trabalhador' (DISAT) traz só quatro valores diários (18, 28, 22, 25) e total 93. Arquivo não informa endereço."
+ "orgao": "001 - SES",
+ "cod_ra": "P013",
+ "file_id": "1rrE2-8vL_gzJuMZtY1XXq-zaDdzuo-Ds",
+ "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Sol Nascente.pdf",
+ "leitura": "ok",
+ "periodo": "17/08/2026 a 21/08/2026",
+ "local": null,
+ "atuacao": "Tabela diária de ofertas em saúde: higiene bucal, Implanon, absorventes, vacinação, saúde mental, vigilância ambiental e sanitária.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "ofertas em saúde",
+ "itens": [
+  {
+   "servico": "Entrega kit higiene bucal – kits entregues",
+   "quantidade": "2389"
+  },
+  {
+   "servico": "Orientação higiene bucal – pessoas orientadas",
+   "quantidade": "2.389"
+  },
+  {
+   "servico": "Implanon – implanons inseridos",
+   "quantidade": "401"
+  },
+  {
+   "servico": "Entrega absorventes – unidades entregues",
+   "quantidade": "2.423"
+  },
+  {
+   "servico": "Entrega absorventes – pessoas atendidas",
+   "quantidade": "1.289"
+  },
+  {
+   "servico": "Vacinação – total de doses",
+   "quantidade": "550"
+  },
+  {
+   "servico": "Educação em Saúde Mental e prevenção da violência – participantes",
+   "quantidade": "165"
+  },
+  {
+   "servico": "Vacinação antirrábica – total de animais",
+   "quantidade": "130"
+  },
+  {
+   "servico": "Visitas domiciliares – imóveis inspecionados",
+   "quantidade": "1330"
+  },
+  {
+   "servico": "Visitas domiciliares – depósitos inspecionados",
+   "quantidade": "1828"
+  }
+ ],
+ "ressalvas": "DIVERGE do painel. O relatório não traz um total geral único: traz três linhas 'TOTAL DE OFERTAS EM SAÚDE', uma por página/bloco (10023; 330; 4250). A soma desses três blocos, feita fora do relatório, é 14603; o painel publica 14625 (diferença de 22), número que não aparece no arquivo. Os totais são de 'ofertas em saúde', não de pessoas: somam, por exemplo, kits de higiene bucal (2389) e pessoas orientadas (2.389), triagem (401) e inserção de Implanon (401), unidades de absorvente (2.423) e pessoas (1.289), imóveis e depósitos inspecionados. A linha 'Educação em saúde trabalhador' (DISAT) traz só quatro valores diários (18, 28, 22, 25) e total 93. Arquivo não informa endereço.",
+ "observacao": "",
+ "omitir": false
 }

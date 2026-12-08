@@ -32,5 +32,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (1110); a soma dos cinco dias fecha em 1110. A planilha tem uma única linha ('Público Atendido') e não descreve as atividades; 'educação de trânsito' consta apenas no título do arquivo. Todos os valores diários são números redondos. Ano não escrito nas datas da planilha (consta no título). Endereço não informado.",
- "conta": "público atendido (educação de trânsito)"
+ "conta": "público atendido (educação de trânsito)",
+ "observacao": "",
+ "omitir": false
 }

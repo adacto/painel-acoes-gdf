@@ -1,44 +1,46 @@
 {
-  "orgao": "039 - SEAGRI",
-  "cod_ra": "P005",
-  "file_id": "1gdkzQ5WPYfg82ko3i2S9dyfGVw1lYVf6",
-  "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA 26 DE SETEMBRO.pdf",
-  "leitura": "ok",
-  "periodo": "25 a 29 de maio de 2026",
-  "local": "Região Administrativa de 26 de Setembro",
-  "atuacao": "Orientações sobre serviços da Secretaria, principalmente a produtores rurais; Programa Reflorestar com disponibilização de mudas e kits de sementes.",
-  "conta": "atendimentos da SEAGRI",
-  "total_declarado": 202,
-  "total_trecho": "Foram realizados 202 atendimentos",
-  "itens": [
-    {
-      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
-      "quantidade": "160"
-    },
-    {
-      "servico": "Defesa Agropecuária",
-      "quantidade": "21"
-    },
-    {
-      "servico": "Regularização Fundiária",
-      "quantidade": "15"
-    },
-    {
-      "servico": "Ouvidoria",
-      "quantidade": "04"
-    },
-    {
-      "servico": "Apreensão de Animais",
-      "quantidade": "02"
-    },
-    {
-      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
-      "quantidade": "60"
-    },
-    {
-      "servico": "Kits de sementes distribuídos",
-      "quantidade": "100"
-    }
-  ],
-  "ressalvas": "Confere com o painel (202) e a soma dos itens fecha (15+4+21+2+160). 160 dos 202 atendimentos são do Programa Reflorestar, número igual à soma de 60 mudas + 100 kits de sementes distribuídos. O parágrafo final cita outra localidade ('atendimento direto à população do Sol Nascente'). Há nome e matrícula da servidora responsável (não copiados)."
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P005",
+ "file_id": "1gdkzQ5WPYfg82ko3i2S9dyfGVw1lYVf6",
+ "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA 26 DE SETEMBRO.pdf",
+ "leitura": "ok",
+ "periodo": "25 a 29 de maio de 2026",
+ "local": "Região Administrativa de 26 de Setembro",
+ "atuacao": "Orientações sobre serviços da Secretaria, principalmente a produtores rurais; Programa Reflorestar com disponibilização de mudas e kits de sementes.",
+ "conta": "atendimentos da SEAGRI",
+ "total_declarado": 202,
+ "total_trecho": "Foram realizados 202 atendimentos",
+ "itens": [
+  {
+   "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+   "quantidade": "160"
+  },
+  {
+   "servico": "Defesa Agropecuária",
+   "quantidade": "21"
+  },
+  {
+   "servico": "Regularização Fundiária",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Ouvidoria",
+   "quantidade": "04"
+  },
+  {
+   "servico": "Apreensão de Animais",
+   "quantidade": "02"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "60"
+  },
+  {
+   "servico": "Kits de sementes distribuídos",
+   "quantidade": "100"
+  }
+ ],
+ "ressalvas": "Confere com o painel (202) e a soma dos itens fecha (15+4+21+2+160). 160 dos 202 atendimentos são do Programa Reflorestar, número igual à soma de 60 mudas + 100 kits de sementes distribuídos. O parágrafo final cita outra localidade ('atendimento direto à população do Sol Nascente'). Há nome e matrícula da servidora responsável (não copiados).",
+ "observacao": "",
+ "omitir": false
 }

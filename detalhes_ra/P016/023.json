@@ -36,5 +36,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (201); a soma das linhas fecha em 201 (103 + 72 + 26). O período está escrito apenas como 'set-26', sem dias. A planilha não explica a sigla TSEE. Troca de lâmpadas e podas de árvores constam com 0.",
- "conta": "atendimentos e ações (TSEE e atendimento comercial)"
+ "conta": "atendimentos e ações (TSEE e atendimento comercial)",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,40 +1,42 @@
 {
-  "orgao": "035 - SETUR (Turismo)",
-  "cod_ra": "P021",
-  "file_id": "10wTAwd82UDQZq7ohNMq6t9NOUO44gah6",
-  "arquivo": "RIACHO FUNDO I.xlsx",
-  "leitura": "ok",
-  "periodo": "10/19/2026 a 10/23/2026 (datas das linhas, como estão na planilha)",
-  "local": "RIACHO FUNDO I",
-  "atuacao": "Atendimento de carteira de artesãos e manualistas",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "atendimentos de carteira de artesãos e manualistas",
-  "itens": [
-    {
-      "servico": "Atendimentos - 10/19/2026",
-      "quantidade": "10"
-    },
-    {
-      "servico": "Atendimentos - 10/20/2026",
-      "quantidade": "15"
-    },
-    {
-      "servico": "Atendimentos - 10/21/2026",
-      "quantidade": "12"
-    },
-    {
-      "servico": "Atendimentos - 10/22/2026",
-      "quantidade": "11"
-    },
-    {
-      "servico": "Atendimentos - 10/23/2026",
-      "quantidade": "9"
-    },
-    {
-      "servico": "Atendimentos - cinco dias",
-      "quantidade": "57 (soma dos lançamentos diários)"
-    }
-  ],
-  "ressalvas": "A planilha não traz linha de total; só os cinco lançamentos diários, cuja soma (10+15+12+11+9) é 57, igual ao painel."
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P021",
+ "file_id": "10wTAwd82UDQZq7ohNMq6t9NOUO44gah6",
+ "arquivo": "RIACHO FUNDO I.xlsx",
+ "leitura": "ok",
+ "periodo": "10/19/2026 a 10/23/2026 (datas das linhas, como estão na planilha)",
+ "local": "RIACHO FUNDO I",
+ "atuacao": "Atendimento de carteira de artesãos e manualistas",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "atendimentos de carteira de artesãos e manualistas",
+ "itens": [
+  {
+   "servico": "Atendimentos - 10/19/2026",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Atendimentos - 10/20/2026",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Atendimentos - 10/21/2026",
+   "quantidade": "12"
+  },
+  {
+   "servico": "Atendimentos - 10/22/2026",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Atendimentos - 10/23/2026",
+   "quantidade": "9"
+  },
+  {
+   "servico": "Atendimentos - cinco dias",
+   "quantidade": "57"
+  }
+ ],
+ "ressalvas": "A planilha não traz linha de total; só os cinco lançamentos diários, cuja soma (10+15+12+11+9) é 57, igual ao painel.",
+ "observacao": "",
+ "omitir": false
 }

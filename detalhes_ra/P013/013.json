@@ -1,28 +1,30 @@
 {
-  "orgao": "013 - DFLEGAL",
-  "cod_ra": "P013",
-  "file_id": "1pqvnAw2vcLtrqM_XISMr-uQXQOZBxNz5",
-  "arquivo": "SOL NASCENTE.pdf",
-  "leitura": "ok",
-  "periodo": "17/082026 à 21/08/2026",
-  "local": "SOL NASCENTE E POR DO SOL",
-  "atuacao": "Painel de ações fiscais do DF Legal: total de ações realizadas, manifestações da ouvidoria e atendimentos ao cidadão.",
-  "total_declarado": 11,
-  "total_trecho": "TOTAL DE AÇÕES REALIZADAS: 11",
-  "conta": null,
-  "itens": [
-    {
-      "servico": "Total de ações realizadas",
-      "quantidade": "11"
-    },
-    {
-      "servico": "Manifestações da Ouvidoria",
-      "quantidade": "6"
-    },
-    {
-      "servico": "Atendimentos ao cidadão",
-      "quantidade": "11"
-    }
-  ],
-  "ressalvas": "DIVERGE do painel: o relatório declara 'TOTAL DE AÇÕES REALIZADAS: 11' (e 'ATENDIMENTOS AO CIDADÃO 11', 'MANIFESTAÇÕES DA OUVIDORIA: 6'), mas o painel não tem número para o órgão. O arquivo é uma tela de painel (Monitora) cujo texto extraído vem fora de ordem; todos os demais quadros (atividades econômicas, resíduos, obras, operações, vistorias, autos de notificação, autos de interdição, relatório operacional) aparecem com 0, sem ser possível garantir qual zero pertence a qual rótulo. O arquivo não diz se as 6 manifestações de ouvidoria estão dentro das 11 ações. Data grafada '17/082026'."
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P013",
+ "file_id": "1pqvnAw2vcLtrqM_XISMr-uQXQOZBxNz5",
+ "arquivo": "SOL NASCENTE.pdf",
+ "leitura": "ok",
+ "periodo": "17/082026 à 21/08/2026",
+ "local": "SOL NASCENTE E POR DO SOL",
+ "atuacao": "Painel de ações fiscais do DF Legal: total de ações realizadas, manifestações da ouvidoria e atendimentos ao cidadão.",
+ "total_declarado": 11,
+ "total_trecho": "TOTAL DE AÇÕES REALIZADAS: 11",
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Total de ações realizadas",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Manifestações da Ouvidoria",
+   "quantidade": "6"
+  },
+  {
+   "servico": "Atendimentos ao cidadão",
+   "quantidade": "11"
+  }
+ ],
+ "ressalvas": "DIVERGE do painel: o relatório declara 'TOTAL DE AÇÕES REALIZADAS: 11' (e 'ATENDIMENTOS AO CIDADÃO 11', 'MANIFESTAÇÕES DA OUVIDORIA: 6'), mas o painel não tem número para o órgão. O arquivo é uma tela de painel (Monitora) cujo texto extraído vem fora de ordem; todos os demais quadros (atividades econômicas, resíduos, obras, operações, vistorias, autos de notificação, autos de interdição, relatório operacional) aparecem com 0, sem ser possível garantir qual zero pertence a qual rótulo. O arquivo não diz se as 6 manifestações de ouvidoria estão dentro das 11 ações. Data grafada '17/082026'.",
+ "observacao": "",
+ "omitir": false
 }

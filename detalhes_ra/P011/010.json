@@ -1,40 +1,42 @@
 {
-  "orgao": "010 - DETRAN",
-  "cod_ra": "P011",
-  "file_id": "1co0gqyTNDoc18jlMoi9UZbCp-3Z3Q_dy",
-  "arquivo": "Planilha GDF NA SUA PORTA - 11ª EDIÇÃO - ESTRUTURAL - 2026 - EDUCAÇÃO DE TRÂNSITO .xlsx",
-  "leitura": "ok",
-  "periodo": "27/07 a 31/07",
-  "local": null,
-  "atuacao": "Educação de trânsito: público atendido por dia (planilha de uma linha).",
-  "total_declarado": 1720,
-  "total_trecho": "Público Atendido ... TOTAL 1720",
-  "conta": "público atendido (educação de trânsito)",
-  "itens": [
-    {
-      "servico": "Público Atendido – Segunda 27/07",
-      "quantidade": "650"
-    },
-    {
-      "servico": "Público Atendido – Terça 28/07",
-      "quantidade": "250"
-    },
-    {
-      "servico": "Público Atendido – Quarta 29/07",
-      "quantidade": "270"
-    },
-    {
-      "servico": "Público Atendido – Quinta 30/07",
-      "quantidade": "250"
-    },
-    {
-      "servico": "Público Atendido – Sexta 31/07",
-      "quantidade": "300"
-    },
-    {
-      "servico": "Público Atendido – TOTAL",
-      "quantidade": "1720"
-    }
-  ],
-  "ressalvas": "Confere com o painel (1720) e com a soma diária (650+250+270+250+300). A planilha tem uma única linha ('Público Atendido') e não descreve as atividades; 'Educação de Trânsito' consta só no nome do arquivo. Valores diários são números redondos. Ano e local não constam no conteúdo (só no nome do arquivo)."
+ "orgao": "010 - DETRAN",
+ "cod_ra": "P011",
+ "file_id": "1co0gqyTNDoc18jlMoi9UZbCp-3Z3Q_dy",
+ "arquivo": "Planilha GDF NA SUA PORTA - 11ª EDIÇÃO - ESTRUTURAL - 2026 - EDUCAÇÃO DE TRÂNSITO .xlsx",
+ "leitura": "ok",
+ "periodo": "27/07 a 31/07",
+ "local": null,
+ "atuacao": "Educação de trânsito: público atendido por dia (planilha de uma linha).",
+ "total_declarado": 1720,
+ "total_trecho": "Público Atendido ... TOTAL 1720",
+ "conta": "público atendido (educação de trânsito)",
+ "itens": [
+  {
+   "servico": "Público Atendido – Segunda 27/07",
+   "quantidade": "650"
+  },
+  {
+   "servico": "Público Atendido – Terça 28/07",
+   "quantidade": "250"
+  },
+  {
+   "servico": "Público Atendido – Quarta 29/07",
+   "quantidade": "270"
+  },
+  {
+   "servico": "Público Atendido – Quinta 30/07",
+   "quantidade": "250"
+  },
+  {
+   "servico": "Público Atendido – Sexta 31/07",
+   "quantidade": "300"
+  },
+  {
+   "servico": "Público Atendido – TOTAL",
+   "quantidade": "1720"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1720) e com a soma diária (650+250+270+250+300). A planilha tem uma única linha ('Público Atendido') e não descreve as atividades; 'Educação de Trânsito' consta só no nome do arquivo. Valores diários são números redondos. Ano e local não constam no conteúdo (só no nome do arquivo).",
+ "observacao": "",
+ "omitir": false
 }

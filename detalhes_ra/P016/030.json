@@ -32,5 +32,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (74). O próprio relatório ressalva: 'Total geral de 74 cadastros = 42 participantes das oficinas (Currículo e Confeitaria) + 32 jovens orientados sobre o ID Jovem ao longo da semana, com possível participação em mais de uma atividade', e que as 36 participações em Confeitaria são 'não necessariamente 36 pessoas distintas'. Logo 74 são cadastros, não pessoas distintas. Em 10/09 e 12/09 houve só atendimento ao público, sem cadastros registrados.",
- "conta": "cadastros em oficinas e orientações sobre ID Jovem"
+ "conta": "cadastros em oficinas e orientações sobre ID Jovem",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,36 +1,38 @@
 {
-  "orgao": "020 - Defensoria",
-  "cod_ra": "P013",
-  "file_id": "1-0hBMy6pxZUwWBJ_Ld_R7_XGVKpQkH4a",
-  "arquivo": "SEI_212096024_Relatorio_103.pdf",
-  "leitura": "ok",
-  "periodo": "17 de agosto de 2026 a 21 de agosto de 2026, das 9h às 16h",
-  "local": "VC 311 - Sol Nascente - Estacionamento da Feira do Sol",
-  "atuacao": "Núcleo de Assistência Jurídica Itinerante: orientação jurídica e encaminhamentos a núcleos da Defensoria e instituições parceiras.",
-  "total_declarado": 279,
-  "total_trecho": "Foram realizados 279 (duzentos e setenta e nove) atendimentos no total do evento",
-  "conta": "atendimentos da defensoria (unidade móvel itinerante)",
-  "itens": [
-    {
-      "servico": "Atendimentos no dia 17/08",
-      "quantidade": "54"
-    },
-    {
-      "servico": "Atendimentos no dia 18/08",
-      "quantidade": "75"
-    },
-    {
-      "servico": "Atendimentos no dia 19/08",
-      "quantidade": "51"
-    },
-    {
-      "servico": "Atendimentos no dia 20/08",
-      "quantidade": "58"
-    },
-    {
-      "servico": "Atendimentos no dia 21/08",
-      "quantidade": "41"
-    }
-  ],
-  "ressalvas": "Confere com o painel (279) e a soma dos dias fecha (54+75+51+58+41=279). O relatório cobre a '13ª edição do Programa GDF na sua Porta e 7º Aniversário da Administração Regional'. Traz a relação nominal da equipe de atendimento (defensores públicos), não copiada; não há dados de cidadãos."
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P013",
+ "file_id": "1-0hBMy6pxZUwWBJ_Ld_R7_XGVKpQkH4a",
+ "arquivo": "SEI_212096024_Relatorio_103.pdf",
+ "leitura": "ok",
+ "periodo": "17 de agosto de 2026 a 21 de agosto de 2026, das 9h às 16h",
+ "local": "VC 311 - Sol Nascente - Estacionamento da Feira do Sol",
+ "atuacao": "Núcleo de Assistência Jurídica Itinerante: orientação jurídica e encaminhamentos a núcleos da Defensoria e instituições parceiras.",
+ "total_declarado": 279,
+ "total_trecho": "Foram realizados 279 (duzentos e setenta e nove) atendimentos no total do evento",
+ "conta": "atendimentos da defensoria (unidade móvel itinerante)",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 17/08",
+   "quantidade": "54"
+  },
+  {
+   "servico": "Atendimentos no dia 18/08",
+   "quantidade": "75"
+  },
+  {
+   "servico": "Atendimentos no dia 19/08",
+   "quantidade": "51"
+  },
+  {
+   "servico": "Atendimentos no dia 20/08",
+   "quantidade": "58"
+  },
+  {
+   "servico": "Atendimentos no dia 21/08",
+   "quantidade": "41"
+  }
+ ],
+ "ressalvas": "Confere com o painel (279) e a soma dos dias fecha (54+75+51+58+41=279). O relatório cobre a '13ª edição do Programa GDF na sua Porta e 7º Aniversário da Administração Regional'. Traz a relação nominal da equipe de atendimento (defensores públicos), não copiada; não há dados de cidadãos.",
+ "observacao": "",
+ "omitir": false
 }

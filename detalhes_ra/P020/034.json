@@ -1,44 +1,46 @@
 {
-  "orgao": "034 - Atendimento a Comunidade",
-  "cod_ra": "P020",
-  "file_id": "1yhWR1jAXkXLButs-ThtrXYeMYMaoaVpv",
-  "arquivo": "Relatório_Atendimento_em_Movimento_-_Núcleo_Bandeirante.pdf",
-  "leitura": "ok",
-  "periodo": "13/10/2026 a 17/10/2026",
-  "local": "NÚCLEO BANDEIRANTE",
-  "atuacao": "Projeto Atendimento em Movimento: demandas registradas por dia.",
-  "total_declarado": 66,
-  "total_trecho": "TOTAL 66 36",
-  "itens": [
-    {
-      "servico": "Demandas - 13/10/2026",
-      "quantidade": "23"
-    },
-    {
-      "servico": "Demandas - 14/10/2026",
-      "quantidade": "16"
-    },
-    {
-      "servico": "Demandas - 15/10/2026",
-      "quantidade": "17"
-    },
-    {
-      "servico": "Demandas - 16/10/2026",
-      "quantidade": "2"
-    },
-    {
-      "servico": "Demandas - 17/10/2026",
-      "quantidade": "8"
-    },
-    {
-      "servico": "TOTAL - Demandas",
-      "quantidade": "66"
-    },
-    {
-      "servico": "TOTAL - CPF",
-      "quantidade": "36"
-    }
-  ],
-  "ressalvas": "Confere com o painel (66), que corresponde ao total da coluna \"DEMANDAS\"; a coluna \"CPF\" totaliza 36 (o relatório não explica o que as colunas contam). As somas diárias fecham (23+16+17+2+8=66; 9+12+7+1+7=36). O cabeçalho do arquivo diz \"18ª EDIÇÃO\", embora as datas (13 a 17/10/2026) sejam as da 20ª edição.",
-  "conta": "demandas registradas no projeto Atendimento em Movimento"
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P020",
+ "file_id": "1yhWR1jAXkXLButs-ThtrXYeMYMaoaVpv",
+ "arquivo": "Relatório_Atendimento_em_Movimento_-_Núcleo_Bandeirante.pdf",
+ "leitura": "ok",
+ "periodo": "13/10/2026 a 17/10/2026",
+ "local": "NÚCLEO BANDEIRANTE",
+ "atuacao": "Projeto Atendimento em Movimento: demandas registradas por dia.",
+ "total_declarado": 66,
+ "total_trecho": "TOTAL 66 36",
+ "itens": [
+  {
+   "servico": "Demandas - 13/10/2026",
+   "quantidade": "23"
+  },
+  {
+   "servico": "Demandas - 14/10/2026",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Demandas - 15/10/2026",
+   "quantidade": "17"
+  },
+  {
+   "servico": "Demandas - 16/10/2026",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Demandas - 17/10/2026",
+   "quantidade": "8"
+  },
+  {
+   "servico": "TOTAL - Demandas",
+   "quantidade": "66"
+  },
+  {
+   "servico": "TOTAL - CPF",
+   "quantidade": "36"
+  }
+ ],
+ "ressalvas": "Confere com o painel (66), que corresponde ao total da coluna \"DEMANDAS\"; a coluna \"CPF\" totaliza 36 (o relatório não explica o que as colunas contam). As somas diárias fecham (23+16+17+2+8=66; 9+12+7+1+7=36). O cabeçalho do arquivo diz \"18ª EDIÇÃO\", embora as datas (13 a 17/10/2026) sejam as da 20ª edição.",
+ "conta": "demandas registradas no projeto Atendimento em Movimento",
+ "observacao": "",
+ "omitir": false
 }

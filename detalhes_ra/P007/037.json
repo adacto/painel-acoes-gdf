@@ -1,20 +1,22 @@
 {
-  "orgao": "037 - CULTURA",
-  "cod_ra": "P007",
-  "file_id": "1TsPuTUTDQTdX7RD-_BZtBSe_Szu6tTKP",
-  "arquivo": "Planaltina.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Projeto Mala do Livro com distribuição gratuita de livros e exposição sobre o Grupo Via Sacra ao Vivo e a Folia do Divino.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "livros distribuídos (Mala do Livro), valor aproximado",
-  "itens": [
-    {
-      "servico": "Exemplares distribuídos gratuitamente (Projeto Mala do Livro)",
-      "quantidade": "aproximadamente 500"
-    }
-  ],
-  "ressalvas": "O relatório não traz total de atendimentos nem de pessoas. O painel (500) corresponde a 'aproximadamente 500 exemplares' de livros distribuídos — número aproximado e que conta livros, não pessoas atendidas. Visitantes da exposição não são quantificados. O arquivo não informa datas nem local."
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P007",
+ "file_id": "1TsPuTUTDQTdX7RD-_BZtBSe_Szu6tTKP",
+ "arquivo": "Planaltina.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Projeto Mala do Livro com distribuição gratuita de livros e exposição sobre o Grupo Via Sacra ao Vivo e a Folia do Divino.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "livros distribuídos (Mala do Livro), valor aproximado",
+ "itens": [
+  {
+   "servico": "Exemplares distribuídos gratuitamente (Projeto Mala do Livro)",
+   "quantidade": "aproximadamente 500"
+  }
+ ],
+ "ressalvas": "O relatório não traz total de atendimentos nem de pessoas. O painel (500) corresponde a 'aproximadamente 500 exemplares' de livros distribuídos — número aproximado e que conta livros, não pessoas atendidas. Visitantes da exposição não são quantificados. O arquivo não informa datas nem local.",
+ "observacao": "",
+ "omitir": false
 }

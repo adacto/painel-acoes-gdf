@@ -1,24 +1,26 @@
 {
-  "orgao": "044 - Família",
-  "cod_ra": "P009",
-  "file_id": "1K7K2i84XlGFldelRtmKHQAnydjO6A87j",
-  "arquivo": "RELATÓRIO SÃO SEBASTIÃO.pdf",
-  "leitura": "ok",
-  "periodo": "30 de Maio a 03 de Junho de 2026",
-  "local": "Região Administrativa de São Sebastião",
-  "atuacao": "Atendimento, orientação e acolhimento ao público pelos Programas Família Protegida e Família Resiliente, com participação da Ouvidoria",
-  "total_declarado": 32,
-  "total_trecho": "Atendimentos realizados: aproximadamente 32",
-  "itens": [
-    {
-      "servico": "Atendimentos realizados",
-      "quantidade": "aproximadamente 32"
-    },
-    {
-      "servico": "Encaminhamentos de material educacional realizados",
-      "quantidade": "32"
-    }
-  ],
-  "ressalvas": "Número aproximado ('aproximadamente 32'). O período escrito no relatório é '30 de Maio a 03 de Junho de 2026' (duas vezes), diferente do período da edição de São Sebastião informado por outros órgãos (30/06 a 04/07/2026); o texto também diz que as abordagens ocorreram de terça a sexta-feira. Total confere com o painel (32).",
-  "conta": "atendimentos dos programas Família Protegida e Família Resiliente"
+ "orgao": "044 - Família",
+ "cod_ra": "P009",
+ "file_id": "1K7K2i84XlGFldelRtmKHQAnydjO6A87j",
+ "arquivo": "RELATÓRIO SÃO SEBASTIÃO.pdf",
+ "leitura": "ok",
+ "periodo": "30 de Maio a 03 de Junho de 2026",
+ "local": "Região Administrativa de São Sebastião",
+ "atuacao": "Atendimento, orientação e acolhimento ao público pelos Programas Família Protegida e Família Resiliente, com participação da Ouvidoria",
+ "total_declarado": 32,
+ "total_trecho": "Atendimentos realizados: aproximadamente 32",
+ "itens": [
+  {
+   "servico": "Atendimentos realizados",
+   "quantidade": "aproximadamente 32"
+  },
+  {
+   "servico": "Encaminhamentos de material educacional realizados",
+   "quantidade": "32"
+  }
+ ],
+ "ressalvas": "Número aproximado ('aproximadamente 32'). O período escrito no relatório é '30 de Maio a 03 de Junho de 2026' (duas vezes), diferente do período da edição de São Sebastião informado por outros órgãos (30/06 a 04/07/2026); o texto também diz que as abordagens ocorreram de terça a sexta-feira. Total confere com o painel (32).",
+ "conta": "atendimentos dos programas Família Protegida e Família Resiliente",
+ "observacao": "",
+ "omitir": false
 }

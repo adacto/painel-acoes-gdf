@@ -1,24 +1,26 @@
 {
-  "orgao": "036 - SEL",
-  "cod_ra": "P005",
-  "file_id": "1qu_rWDfDZfYLSQ5Oigl0bYxYh10dDj_f",
-  "arquivo": "Relatorio Completo.pdf",
-  "leitura": "parcial",
-  "periodo": "25/05/26 à 29/05/26 (período solicitado nos relatórios do sistema)",
-  "local": null,
-  "atuacao": "Relatório de entrega de itens esportivos, listas de inscritos e de matriculados em Centro Olímpico e Paraolímpico, e fichas de satisfação.",
-  "conta": "inscritos (lista de inscritos do centro olímpico e paraolímpico)",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Lista de Inscritos - quantitativo",
-      "quantidade": "41"
-    },
-    {
-      "servico": "Lista de Matriculados - quantitativo",
-      "quantidade": "59"
-    }
-  ],
-  "ressalvas": "O relatório não declara um total único de atendimentos. O painel (41) corresponde ao 'Quantitativo [41]' da 'Lista de Inscritos'; o arquivo traz também a 'Lista de Matriculados' com quantitativo 59 (há ao menos dois números de inscrição que aparecem nas duas listas). As duas listas são nominais (número de inscrição e nome completo; nomes não copiados). Ambas indicam 'Centro Olímpico e Paraolímpico [Estrutural]', sem citar 26 de Setembro. Leitura parcial: as páginas de capa são fotos com legendas de dia ('SEGUNDA-FEIRA 25/06' a 'SEXTA-FEIRA 29/06', mês escrito como 06) e não há quantidade de itens esportivos entregues em texto; o restante são fichas manuscritas de 'Relatório de Satisfação' (o título aparece cerca de 55 vezes no texto extraído) (com nome e idade, não copiados), de leitura não confiável. Relatórios do sistema emitidos em 01/06/2026."
+ "orgao": "036 - SEL",
+ "cod_ra": "P005",
+ "file_id": "1qu_rWDfDZfYLSQ5Oigl0bYxYh10dDj_f",
+ "arquivo": "Relatorio Completo.pdf",
+ "leitura": "parcial",
+ "periodo": "25/05/26 à 29/05/26 (período solicitado nos relatórios do sistema)",
+ "local": null,
+ "atuacao": "Relatório de entrega de itens esportivos, listas de inscritos e de matriculados em Centro Olímpico e Paraolímpico, e fichas de satisfação.",
+ "conta": "inscritos (lista de inscritos do centro olímpico e paraolímpico)",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Lista de Inscritos - quantitativo",
+   "quantidade": "41"
+  },
+  {
+   "servico": "Lista de Matriculados - quantitativo",
+   "quantidade": "59"
+  }
+ ],
+ "ressalvas": "O relatório não declara um total único de atendimentos. O painel (41) corresponde ao 'Quantitativo [41]' da 'Lista de Inscritos'; o arquivo traz também a 'Lista de Matriculados' com quantitativo 59 (há ao menos dois números de inscrição que aparecem nas duas listas). As duas listas são nominais (número de inscrição e nome completo; nomes não copiados). Ambas indicam 'Centro Olímpico e Paraolímpico [Estrutural]', sem citar 26 de Setembro. Leitura parcial: as páginas de capa são fotos com legendas de dia ('SEGUNDA-FEIRA 25/06' a 'SEXTA-FEIRA 29/06', mês escrito como 06) e não há quantidade de itens esportivos entregues em texto; o restante são fichas manuscritas de 'Relatório de Satisfação' (o título aparece cerca de 55 vezes no texto extraído) (com nome e idade, não copiados), de leitura não confiável. Relatórios do sistema emitidos em 01/06/2026.",
+ "observacao": "",
+ "omitir": false
 }

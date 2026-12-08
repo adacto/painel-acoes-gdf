@@ -1,20 +1,22 @@
 {
-  "orgao": "038 - Deficiência",
-  "cod_ra": "P019",
-  "file_id": "1TbGmTFNNIvULc9H_pjNuz2MisfxvG7am",
-  "arquivo": "Relatório de Atividade da Região Administrativa de Arniqueiras.pdf",
-  "leitura": "ok",
-  "periodo": "28 de setembro a 02 de outubro de 2026, de 9h às 16h",
-  "local": "Região Administrativa de Arniqueiras",
-  "atuacao": "Realização do Cadastro da Pessoa com Deficiência e consulta ao status do processo do CADPCD.",
-  "total_declarado": 6,
-  "total_trecho": "(6 atendimentos)",
-  "itens": [
-    {
-      "servico": "Cadastro da Pessoa com Deficiência e consulta ao status do processo do CADPCD",
-      "quantidade": "6"
-    }
-  ],
-  "ressalvas": "Confere com o painel (6).",
-  "conta": "atendimentos de cadastro e consulta do CADPCD"
+ "orgao": "038 - Deficiência",
+ "cod_ra": "P019",
+ "file_id": "1TbGmTFNNIvULc9H_pjNuz2MisfxvG7am",
+ "arquivo": "Relatório de Atividade da Região Administrativa de Arniqueiras.pdf",
+ "leitura": "ok",
+ "periodo": "28 de setembro a 02 de outubro de 2026, de 9h às 16h",
+ "local": "Região Administrativa de Arniqueiras",
+ "atuacao": "Realização do Cadastro da Pessoa com Deficiência e consulta ao status do processo do CADPCD.",
+ "total_declarado": 6,
+ "total_trecho": "(6 atendimentos)",
+ "itens": [
+  {
+   "servico": "Cadastro da Pessoa com Deficiência e consulta ao status do processo do CADPCD",
+   "quantidade": "6"
+  }
+ ],
+ "ressalvas": "Confere com o painel (6).",
+ "conta": "atendimentos de cadastro e consulta do CADPCD",
+ "observacao": "",
+ "omitir": false
 }

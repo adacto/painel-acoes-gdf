@@ -1,36 +1,38 @@
 {
-  "orgao": "012 - CEB",
-  "cod_ra": "P009",
-  "file_id": "1yu2a0-PK_U37-DI7ddnUcKfZ5M6xJHTN",
-  "arquivo": "GDF_NaSuaPorta_Edicao_SaoSebastiao_4.pdf",
-  "leitura": "ok",
-  "periodo": "no período do evento (sem datas)",
-  "local": "Edição São Sebastião",
-  "atuacao": "Dados de manutenção (solicitações de atendimento registradas) e dados de obras de iluminação pública concluídas e em execução",
-  "total_declarado": 24,
-  "total_trecho": "Atendimentos: 24",
-  "itens": [
-    {
-      "servico": "Atendimentos (solicitações registradas nos sistemas, aplicativo e Central de Atendimento)",
-      "quantidade": "24"
-    },
-    {
-      "servico": "Obra concluída - Praça da Quadra 205, Residencial Oeste (valor investido)",
-      "quantidade": "R$ 40.301,17"
-    },
-    {
-      "servico": "Obra concluída - Praça do Bela Vista (valor investido)",
-      "quantidade": "R$ 102.158,59"
-    },
-    {
-      "servico": "Obra concluída - Rua Santo Antônio (valor investido)",
-      "quantidade": "R$ 173.292,06"
-    },
-    {
-      "servico": "Obra concluída - DF-140, trecho entre o Balão do Tororó e Balão do Mangueiral (valor investido)",
-      "quantidade": "R$ 4.916.775,46"
-    }
-  ],
-  "ressalvas": "Os 24 atendimentos são solicitações de manutenção registradas 'no período do evento', não atendimentos presenciais. O arquivo lista 4 obras concluídas (com população impactada de 3.404, 3.909, 2.401 e 84.594) e 6 em execução com previsão 17/09/2026, sem dizer quando as concluídas foram entregues. Total confere com o painel (24).",
-  "conta": "solicitações de manutenção registradas no período do evento"
+ "orgao": "012 - CEB",
+ "cod_ra": "P009",
+ "file_id": "1yu2a0-PK_U37-DI7ddnUcKfZ5M6xJHTN",
+ "arquivo": "GDF_NaSuaPorta_Edicao_SaoSebastiao_4.pdf",
+ "leitura": "ok",
+ "periodo": "no período do evento (sem datas)",
+ "local": "Edição São Sebastião",
+ "atuacao": "Dados de manutenção (solicitações de atendimento registradas) e dados de obras de iluminação pública concluídas e em execução",
+ "total_declarado": 24,
+ "total_trecho": "Atendimentos: 24",
+ "itens": [
+  {
+   "servico": "Atendimentos (solicitações registradas nos sistemas, aplicativo e Central de Atendimento)",
+   "quantidade": "24"
+  },
+  {
+   "servico": "Obra concluída - Praça da Quadra 205, Residencial Oeste (valor investido)",
+   "quantidade": "R$ 40.301,17"
+  },
+  {
+   "servico": "Obra concluída - Praça do Bela Vista (valor investido)",
+   "quantidade": "R$ 102.158,59"
+  },
+  {
+   "servico": "Obra concluída - Rua Santo Antônio (valor investido)",
+   "quantidade": "R$ 173.292,06"
+  },
+  {
+   "servico": "Obra concluída - DF-140, trecho entre o Balão do Tororó e Balão do Mangueiral (valor investido)",
+   "quantidade": "R$ 4.916.775,46"
+  }
+ ],
+ "ressalvas": "Os 24 atendimentos são solicitações de manutenção registradas 'no período do evento', não atendimentos presenciais. O arquivo lista 4 obras concluídas (com população impactada de 3.404, 3.909, 2.401 e 84.594) e 6 em execução com previsão 17/09/2026, sem dizer quando as concluídas foram entregues. Total confere com o painel (24).",
+ "conta": "solicitações de manutenção registradas no período do evento",
+ "observacao": "",
+ "omitir": false
 }

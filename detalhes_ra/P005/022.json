@@ -1,20 +1,22 @@
 {
-  "orgao": "022 - IBRAM",
-  "cod_ra": "P005",
-  "file_id": "10t1HohumOgxKi0uW5z1FSNSJY-tYLUiV",
-  "arquivo": "Relatório de Atividades - 26 de Setembro (1).pdf",
-  "leitura": "ok",
-  "periodo": "13 a 16 de outubro de 2026 (\"Período Oficial\")",
-  "local": "26 de Setembro (RA XXXV)",
-  "atuacao": "Atendimento presencial com orientações sobre serviços ambientais, registro de demandas de ouvidoria e cartazes informativos.",
-  "conta": "manifestações de ouvidoria registradas durante o evento",
-  "total_declarado": 36,
-  "total_trecho": "Foram registradas 36 manifestações de ouvidoria durante o evento",
-  "itens": [
-    {
-      "servico": "Manifestações de ouvidoria registradas",
-      "quantidade": "36"
-    }
-  ],
-  "ressalvas": "ATENÇÃO: o arquivo declara 'Período Oficial: 13 a 16 de outubro de 2026', data diferente da 5ª edição (25 a 29 de maio de 2026) informada pelos demais órgãos. O painel não tem número para este órgão, enquanto o relatório declara 36 manifestações de ouvidoria. Na tabela, 'Atendimentos Presenciais' e 'Cartazes Informativos' aparecem sem quantidade numérica ('Atendimento Direto', 'Material Institucional'). O mesmo número (36 manifestações) aparece no relatório do órgão 027 - Ouvidoria Geral."
+ "orgao": "022 - IBRAM",
+ "cod_ra": "P005",
+ "file_id": "10t1HohumOgxKi0uW5z1FSNSJY-tYLUiV",
+ "arquivo": "Relatório de Atividades - 26 de Setembro (1).pdf",
+ "leitura": "ok",
+ "periodo": "13 a 16 de outubro de 2026 (\"Período Oficial\")",
+ "local": "26 de Setembro (RA XXXV)",
+ "atuacao": "Atendimento presencial com orientações sobre serviços ambientais, registro de demandas de ouvidoria e cartazes informativos.",
+ "conta": "manifestações de ouvidoria registradas durante o evento",
+ "total_declarado": 36,
+ "total_trecho": "Foram registradas 36 manifestações de ouvidoria durante o evento",
+ "itens": [
+  {
+   "servico": "Manifestações de ouvidoria registradas",
+   "quantidade": "36"
+  }
+ ],
+ "ressalvas": "ATENÇÃO: o arquivo declara 'Período Oficial: 13 a 16 de outubro de 2026', data diferente da 5ª edição (25 a 29 de maio de 2026) informada pelos demais órgãos. O painel não tem número para este órgão, enquanto o relatório declara 36 manifestações de ouvidoria. Na tabela, 'Atendimentos Presenciais' e 'Cartazes Informativos' aparecem sem quantidade numérica ('Atendimento Direto', 'Material Institucional'). O mesmo número (36 manifestações) aparece no relatório do órgão 027 - Ouvidoria Geral.",
+ "observacao": "",
+ "omitir": false
 }

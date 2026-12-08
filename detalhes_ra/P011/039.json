@@ -1,40 +1,42 @@
 {
-  "orgao": "039 - SEAGRI",
-  "cod_ra": "P011",
-  "file_id": "1AWfJIz8K_e7FvZhDlWEBN4_yHPaHMuV8",
-  "arquivo": "SEAGRI - RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA ESTRUTURAL.pdf",
-  "leitura": "ok",
-  "periodo": "entre os dias 27 de julho e 31 de julho de 2026",
-  "local": null,
-  "atuacao": "Atendimentos sobre regularização fundiária, Defesa Agropecuária, apreensão de animais e Programa Reflorestar, com mudas e kits de sementes.",
-  "total_declarado": 214,
-  "total_trecho": "foram realizados 214 atendimentos ao público",
-  "conta": "atendimentos ao público",
-  "itens": [
-    {
-      "servico": "Atendimento referente à regularização fundiária",
-      "quantidade": "1"
-    },
-    {
-      "servico": "Atendimentos relacionados à Defesa Agropecuária",
-      "quantidade": "16"
-    },
-    {
-      "servico": "Atendimentos referentes à apreensão de animais",
-      "quantidade": "6"
-    },
-    {
-      "servico": "Atendimentos relacionados ao Programa Reflorestar e à disponibilização de mudas e sementes",
-      "quantidade": "191"
-    },
-    {
-      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
-      "quantidade": "20"
-    },
-    {
-      "servico": "Kits de sementes de espécies nativas do Cerrado distribuídos",
-      "quantidade": "180"
-    }
-  ],
-  "ressalvas": "Confere com o painel (214) e a soma fecha (1+16+6+191). 191 dos 214 atendimentos são do Programa Reflorestar/disponibilização de mudas e sementes; foram distribuídas 20 mudas e 180 kits (200 itens), listados à parte. Endereço não informado. Nome e matrícula da responsável pelo atendimento não copiados."
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P011",
+ "file_id": "1AWfJIz8K_e7FvZhDlWEBN4_yHPaHMuV8",
+ "arquivo": "SEAGRI - RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA ESTRUTURAL.pdf",
+ "leitura": "ok",
+ "periodo": "entre os dias 27 de julho e 31 de julho de 2026",
+ "local": null,
+ "atuacao": "Atendimentos sobre regularização fundiária, Defesa Agropecuária, apreensão de animais e Programa Reflorestar, com mudas e kits de sementes.",
+ "total_declarado": 214,
+ "total_trecho": "foram realizados 214 atendimentos ao público",
+ "conta": "atendimentos ao público",
+ "itens": [
+  {
+   "servico": "Atendimento referente à regularização fundiária",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Atendimentos relacionados à Defesa Agropecuária",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Atendimentos referentes à apreensão de animais",
+   "quantidade": "6"
+  },
+  {
+   "servico": "Atendimentos relacionados ao Programa Reflorestar e à disponibilização de mudas e sementes",
+   "quantidade": "191"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "20"
+  },
+  {
+   "servico": "Kits de sementes de espécies nativas do Cerrado distribuídos",
+   "quantidade": "180"
+  }
+ ],
+ "ressalvas": "Confere com o painel (214) e a soma fecha (1+16+6+191). 191 dos 214 atendimentos são do Programa Reflorestar/disponibilização de mudas e sementes; foram distribuídas 20 mudas e 180 kits (200 itens), listados à parte. Endereço não informado. Nome e matrícula da responsável pelo atendimento não copiados.",
+ "observacao": "",
+ "omitir": false
 }

@@ -40,5 +40,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (991) e a soma dos itens numéricos fecha (476+321+136+50+5+2+1 = 991). O total inclui 136 solicitações indeferidas de Cesta do Trabalhador. Emissões/orientações de CTPS Digital são citadas sem número. O relatório situa a ação em Sobradinho (não menciona Sobradinho II).",
- "conta": "atendimentos na carreta da Agência do Trabalhador"
+ "conta": "atendimentos na carreta da Agência do Trabalhador",
+ "observacao": "",
+ "omitir": false
 }

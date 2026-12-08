@@ -1,24 +1,26 @@
 {
-  "orgao": "017 - PROCON",
-  "cod_ra": "P002",
-  "file_id": "1rwQZuaXly0Ps8YcQA0oaowBeUebC33vI",
-  "arquivo": "GDF na Sua Porta - São Sebastião.odt",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Atendimento para tirar dúvidas e registro de reclamações.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Aberturas de Reclamações",
-      "quantidade": "16"
-    },
-    {
-      "servico": "Consultas",
-      "quantidade": "7"
-    }
-  ],
-  "ressalvas": "ARQUIVO DE OUTRA RA: o título e o cabeçalho dizem 'GDF NA SUA PORTA – SÃO SEBASTIÃO'; o Paranoá não é citado em nenhum ponto. O arquivo não declara total (16 reclamações + 7 consultas somariam 23) e não traz datas. O painel publica 8 para o Paranoá e esse número NÃO aparece neste arquivo: não há, aqui, relatório do PROCON para o Paranoá.",
-  "conta": null
+ "orgao": "017 - PROCON",
+ "cod_ra": "P002",
+ "file_id": "1rwQZuaXly0Ps8YcQA0oaowBeUebC33vI",
+ "arquivo": "GDF na Sua Porta - São Sebastião.odt",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimento para tirar dúvidas e registro de reclamações.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Aberturas de Reclamações",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Consultas",
+   "quantidade": "7"
+  }
+ ],
+ "ressalvas": "ARQUIVO DE OUTRA RA: o título e o cabeçalho dizem 'GDF NA SUA PORTA – SÃO SEBASTIÃO'; o Paranoá não é citado em nenhum ponto. O arquivo não declara total (16 reclamações + 7 consultas somariam 23) e não traz datas. O painel publica 8 para o Paranoá e esse número NÃO aparece neste arquivo: não há, aqui, relatório do PROCON para o Paranoá.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

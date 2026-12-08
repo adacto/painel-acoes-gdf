@@ -1,56 +1,58 @@
 {
-  "orgao": "021 - Na Hora",
-  "cod_ra": "P013",
-  "file_id": "1J889YhE_iZC0Hv4uhUfpnhH2077xqVAY",
-  "arquivo": "PLANILHA DE ATENDIMENTO - SOL NASCENTE 17 A 21 DE AGOSTO.pdf",
-  "leitura": "ok",
-  "periodo": "17 de agosto a 21 de agosto de 2026",
-  "local": "SOL NASCENTE",
-  "atuacao": "Planilha de atendimentos por dia e por órgão/serviço presente (PCDF, SEDES, DPDF, CODHAB, Neoenergia e outros).",
-  "total_declarado": 1885,
-  "total_trecho": "TOTAL ORGÃO ... 1885",
-  "conta": "atendimentos na planilha por órgão (todas as colunas)",
-  "itens": [
-    {
-      "servico": "PCDF",
-      "quantidade": "637"
-    },
-    {
-      "servico": "SEDES",
-      "quantidade": "351"
-    },
-    {
-      "servico": "DPDF",
-      "quantidade": "278"
-    },
-    {
-      "servico": "CODHAB",
-      "quantidade": "147"
-    },
-    {
-      "servico": "NEOENERGIA",
-      "quantidade": "135"
-    },
-    {
-      "servico": "SEEC",
-      "quantidade": "110"
-    },
-    {
-      "servico": "CAESB",
-      "quantidade": "81"
-    },
-    {
-      "servico": "DETRAN",
-      "quantidade": "60"
-    },
-    {
-      "servico": "AUTOATENDIMENTO",
-      "quantidade": "38"
-    },
-    {
-      "servico": "BIOMETRIA",
-      "quantidade": "19"
-    }
-  ],
-  "ressalvas": "Confere com o painel (1885); as somas fecham por coluna (38+60+351+278+135+110+4+637+3+19+3+81+10+9+147=1885) e por dia (323+450+428+394+290=1885). O total é a soma de 15 colunas de órgãos/serviços; além das 10 listadas em itens há PROCON 4, DF LEGAL 3, DER 3, RECEITA FEDERAL 10 e PROCURADORIA 9. Várias colunas são de órgãos que também têm relatório próprio nesta edição (DETRAN, DPDF, NEOENERGIA, DF LEGAL, CAESB, CODHAB); o arquivo não diz se esses atendimentos são os mesmos dos relatórios próprios. A atribuição dos valores às colunas segue a ordem do cabeçalho no texto extraído. O MESMO CONTEÚDO foi depositado também na pasta da SEJUS (órgão 024), com outro file_id."
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P013",
+ "file_id": "1J889YhE_iZC0Hv4uhUfpnhH2077xqVAY",
+ "arquivo": "PLANILHA DE ATENDIMENTO - SOL NASCENTE 17 A 21 DE AGOSTO.pdf",
+ "leitura": "ok",
+ "periodo": "17 de agosto a 21 de agosto de 2026",
+ "local": "SOL NASCENTE",
+ "atuacao": "Planilha de atendimentos por dia e por órgão/serviço presente (PCDF, SEDES, DPDF, CODHAB, Neoenergia e outros).",
+ "total_declarado": 1885,
+ "total_trecho": "TOTAL ORGÃO ... 1885",
+ "conta": "atendimentos na planilha por órgão (todas as colunas)",
+ "itens": [
+  {
+   "servico": "PCDF",
+   "quantidade": "637"
+  },
+  {
+   "servico": "SEDES",
+   "quantidade": "351"
+  },
+  {
+   "servico": "DPDF",
+   "quantidade": "278"
+  },
+  {
+   "servico": "CODHAB",
+   "quantidade": "147"
+  },
+  {
+   "servico": "NEOENERGIA",
+   "quantidade": "135"
+  },
+  {
+   "servico": "SEEC",
+   "quantidade": "110"
+  },
+  {
+   "servico": "CAESB",
+   "quantidade": "81"
+  },
+  {
+   "servico": "DETRAN",
+   "quantidade": "60"
+  },
+  {
+   "servico": "AUTOATENDIMENTO",
+   "quantidade": "38"
+  },
+  {
+   "servico": "BIOMETRIA",
+   "quantidade": "19"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1885); as somas fecham por coluna (38+60+351+278+135+110+4+637+3+19+3+81+10+9+147=1885) e por dia (323+450+428+394+290=1885). O total é a soma de 15 colunas de órgãos/serviços; além das 10 listadas em itens há PROCON 4, DF LEGAL 3, DER 3, RECEITA FEDERAL 10 e PROCURADORIA 9. Várias colunas são de órgãos que também têm relatório próprio nesta edição (DETRAN, DPDF, NEOENERGIA, DF LEGAL, CAESB, CODHAB); o arquivo não diz se esses atendimentos são os mesmos dos relatórios próprios. A atribuição dos valores às colunas segue a ordem do cabeçalho no texto extraído. O MESMO CONTEÚDO foi depositado também na pasta da SEJUS (órgão 024), com outro file_id.",
+ "observacao": "",
+ "omitir": false
 }

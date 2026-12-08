@@ -1,20 +1,22 @@
 {
-  "orgao": "050 - Emater",
-  "cod_ra": "P010",
-  "file_id": "1lYG0A3Dw2CpPn18-tFVryUONnVFs4-0f",
-  "arquivo": "Edição Recanto das Emas.docx",
-  "leitura": "ok",
-  "periodo": "ao longo de toda a semana (sem datas)",
-  "local": null,
-  "atuacao": "Atendimentos realizados pela Emater-DF na edição Recanto das Emas.",
-  "total_declarado": 7,
-  "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 07 pessoas",
-  "conta": "pessoas atendidas pela Emater-DF",
-  "itens": [
-    {
-      "servico": "Pessoas atendidas ao longo de toda a semana",
-      "quantidade": "07"
-    }
-  ],
-  "ressalvas": "Confere com o painel (7). O relatório tem uma única informação (pessoas atendidas), sem descrever os serviços nem as datas."
+ "orgao": "050 - Emater",
+ "cod_ra": "P010",
+ "file_id": "1lYG0A3Dw2CpPn18-tFVryUONnVFs4-0f",
+ "arquivo": "Edição Recanto das Emas.docx",
+ "leitura": "ok",
+ "periodo": "ao longo de toda a semana (sem datas)",
+ "local": null,
+ "atuacao": "Atendimentos realizados pela Emater-DF na edição Recanto das Emas.",
+ "total_declarado": 7,
+ "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 07 pessoas",
+ "conta": "pessoas atendidas pela Emater-DF",
+ "itens": [
+  {
+   "servico": "Pessoas atendidas ao longo de toda a semana",
+   "quantidade": "07"
+  }
+ ],
+ "ressalvas": "Confere com o painel (7). O relatório tem uma única informação (pessoas atendidas), sem descrever os serviços nem as datas.",
+ "observacao": "",
+ "omitir": false
 }

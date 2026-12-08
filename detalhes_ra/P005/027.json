@@ -1,52 +1,54 @@
 {
-  "orgao": "027 - Ouvidoria Geral",
-  "cod_ra": "P005",
-  "file_id": "1QSFdJlFikKNb4o2W_oXP1Y0vTWLi145V",
-  "arquivo": "Relatório do Ouvidor da RA 26 de Setembro ",
-  "leitura": "ok",
-  "periodo": "25 - 29 de maio de 2026",
-  "local": "26 DE SETEMBRO RA-VP",
-  "atuacao": "Manifestações de ouvidoria formalizadas a partir de pesquisa de campo (entrevistas de busca ativa).",
-  "conta": "manifestações de ouvidoria formalizadas no período do evento",
-  "total_declarado": 36,
-  "total_trecho": "foram formalizadas 36 manifestações, sendo 11 reclamações, 16 elogios e 8 solicitações",
-  "itens": [
-    {
-      "servico": "Reclamações",
-      "quantidade": "11"
-    },
-    {
-      "servico": "Elogios",
-      "quantidade": "16"
-    },
-    {
-      "servico": "Solicitações",
-      "quantidade": "8"
-    },
-    {
-      "servico": "Registros no último dia (maior volume)",
-      "quantidade": "15"
-    },
-    {
-      "servico": "Assunto mais demandado: programa GDF na Sua Porta - ocorrências",
-      "quantidade": "13"
-    },
-    {
-      "servico": "Assunto: Servidor Público - ocorrências",
-      "quantidade": "5"
-    },
-    {
-      "servico": "Órgão mais acionado: SES - Saúde",
-      "quantidade": "7"
-    },
-    {
-      "servico": "Órgão acionado: Casa Civil",
-      "quantidade": "5"
-    },
-    {
-      "servico": "Órgão acionado: SEAGRI",
-      "quantidade": "4"
-    }
-  ],
-  "ressalvas": "Confere com o painel (36). A soma das parcelas não fecha: 11 reclamações + 16 elogios + 8 solicitações = 35, não 36. O relatório esclarece que todas as demandas decorreram de pesquisa de campo (busca ativa), diante do baixo fluxo espontâneo. Os percentuais dos gráficos (ex.: 'Reclamações 68.7%', 'Elogios 25.4%', 'Solicitações 6%') não coincidem com os das considerações finais (elogios 44%, reclamações 31%, solicitações 22%). O título interno é 'Cópia de Relatórios Ouvidorias Seccionais'; os blocos 'Assunto 04' e 'Assunto 08' trazem texto de modelo não preenchido. O título do arquivo no Drive termina com um espaço."
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P005",
+ "file_id": "1QSFdJlFikKNb4o2W_oXP1Y0vTWLi145V",
+ "arquivo": "Relatório do Ouvidor da RA 26 de Setembro ",
+ "leitura": "ok",
+ "periodo": "25 - 29 de maio de 2026",
+ "local": "26 DE SETEMBRO RA-VP",
+ "atuacao": "Manifestações de ouvidoria formalizadas a partir de pesquisa de campo (entrevistas de busca ativa).",
+ "conta": "manifestações de ouvidoria formalizadas no período do evento",
+ "total_declarado": 36,
+ "total_trecho": "foram formalizadas 36 manifestações, sendo 11 reclamações, 16 elogios e 8 solicitações",
+ "itens": [
+  {
+   "servico": "Reclamações",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Solicitações",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Registros no último dia (maior volume)",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Assunto mais demandado: programa GDF na Sua Porta - ocorrências",
+   "quantidade": "13"
+  },
+  {
+   "servico": "Assunto: Servidor Público - ocorrências",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Órgão mais acionado: SES - Saúde",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Órgão acionado: Casa Civil",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Órgão acionado: SEAGRI",
+   "quantidade": "4"
+  }
+ ],
+ "ressalvas": "Confere com o painel (36). A soma das parcelas não fecha: 11 reclamações + 16 elogios + 8 solicitações = 35, não 36. O relatório esclarece que todas as demandas decorreram de pesquisa de campo (busca ativa), diante do baixo fluxo espontâneo. Os percentuais dos gráficos (ex.: 'Reclamações 68.7%', 'Elogios 25.4%', 'Solicitações 6%') não coincidem com os das considerações finais (elogios 44%, reclamações 31%, solicitações 22%). O título interno é 'Cópia de Relatórios Ouvidorias Seccionais'; os blocos 'Assunto 04' e 'Assunto 08' trazem texto de modelo não preenchido. O título do arquivo no Drive termina com um espaço.",
+ "observacao": "",
+ "omitir": false
 }

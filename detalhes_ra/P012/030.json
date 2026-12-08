@@ -48,5 +48,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (189). Os totais fecham por dia (55+45+45+30+14), por sessão e por modalidade (105+50+34). O número é de CADASTROS nas oficinas. Pintura de rosto e distribuição de pipoca são citadas sem número. O relatório diz que 'todos os 189 jovens cadastrados' receberam informações sobre o ID Jovem e um exemplar do Estatuto da Juventude. A tabela por faixa etária inclui 'Até 15' (16) e '26–30' (9). Local não informado; cita só Sobradinho.",
- "conta": "cadastros nas oficinas"
+ "conta": "cadastros nas oficinas",
+ "observacao": "",
+ "omitir": false
 }

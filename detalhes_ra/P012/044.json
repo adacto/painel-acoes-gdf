@@ -20,5 +20,7 @@
   }
  ],
  "ressalvas": "Total é aproximado: o relatório diz 'aproximadamente 44'. Confere com o painel (44). Os encaminhamentos de material educacional têm o mesmo número (aproximadamente 44) e não devem ser somados aos atendimentos. O relatório refere-se apenas a 'Sobradinho 1'; não há arquivo de Sobradinho II para este órgão.",
- "conta": "atendimentos (valor aproximado)"
+ "conta": "atendimentos (valor aproximado)",
+ "observacao": "",
+ "omitir": false
 }

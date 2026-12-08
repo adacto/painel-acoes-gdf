@@ -1,56 +1,58 @@
 {
-  "orgao": "001 - SES",
-  "cod_ra": "P017",
-  "file_id": "1sBLmLSKg2sLdJzdWn7293z4h6BR8UX60",
-  "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Brazlândia.pdf",
-  "leitura": "ok",
-  "periodo": "14/09/2026 a 18/09/2026",
-  "local": null,
-  "atuacao": "Ofertas em saúde: kits e orientação de higiene bucal, Implanon, absorventes, vacinação, saúde mental, vacinação antirrábica, visitas domiciliares, vigilância sanitária.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Entrega kit higiene bucal - kits entregues",
-      "quantidade": "1.150"
-    },
-    {
-      "servico": "Implanon - Implanons inseridos",
-      "quantidade": "325"
-    },
-    {
-      "servico": "Entrega absorventes - unidades entregues (pacotes)",
-      "quantidade": "2.055"
-    },
-    {
-      "servico": "Entrega absorventes - pessoas atendidas",
-      "quantidade": "691"
-    },
-    {
-      "servico": "Atendimento Básico - Unidade de Odontologia Móvel - pessoas atendidas",
-      "quantidade": "46"
-    },
-    {
-      "servico": "Vacinação - total de doses",
-      "quantidade": "69"
-    },
-    {
-      "servico": "Educação em Saúde Mental e prevenção da violência - participantes",
-      "quantidade": "135"
-    },
-    {
-      "servico": "Vacinação antirrábica - total de animais",
-      "quantidade": "230"
-    },
-    {
-      "servico": "Visitas domiciliares - imóveis inspecionados",
-      "quantidade": "1091"
-    },
-    {
-      "servico": "DIVISA - ações educativas - atendimentos",
-      "quantidade": "158"
-    }
-  ],
-  "ressalvas": "O relatório não traz total geral único: traz três quadros, cada um com sua linha 'TOTAL DE OFERTAS EM SAÚDE' (6085, 270 e 3498). Painel = 9853 corresponde à soma desses três totais (6085+270+3498), soma que não está escrita no arquivo. São 'ofertas em saúde', não pessoas: os totais contam triagem e procedimento em linhas separadas com o mesmo número (Implanon 325 + triagem para Implanon 325 + educação em saúde da mulher 325; kit de higiene bucal 1.150 + orientação 1.150; saúde mental 135 + triagem SAMIA 135) e, no quadro de 3498, incluem imóveis fechados (202), imóveis tratados (339), depósitos inspecionados (876), depósitos tratados (481), amostra (1) e atividade via drone. No 1º quadro as linhas trazem só quatro valores diários e a linha de totais mostra 0 em um dos dias. Conferência aritmética minha: as linhas do 1º quadro somam 6165, 80 a mais que o total escrito de 6085 (a diferença está no primeiro dia: as linhas somam 1239 e o total escrito é 1159). Testes rápidos, consultas e práticas integrativas aparecem com 0. Arquivo não informa local.",
-  "conta": "ofertas em saúde (soma dos três quadros)"
+ "orgao": "001 - SES",
+ "cod_ra": "P017",
+ "file_id": "1sBLmLSKg2sLdJzdWn7293z4h6BR8UX60",
+ "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Brazlândia.pdf",
+ "leitura": "ok",
+ "periodo": "14/09/2026 a 18/09/2026",
+ "local": null,
+ "atuacao": "Ofertas em saúde: kits e orientação de higiene bucal, Implanon, absorventes, vacinação, saúde mental, vacinação antirrábica, visitas domiciliares, vigilância sanitária.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Entrega kit higiene bucal - kits entregues",
+   "quantidade": "1.150"
+  },
+  {
+   "servico": "Implanon - Implanons inseridos",
+   "quantidade": "325"
+  },
+  {
+   "servico": "Entrega absorventes - unidades entregues (pacotes)",
+   "quantidade": "2.055"
+  },
+  {
+   "servico": "Entrega absorventes - pessoas atendidas",
+   "quantidade": "691"
+  },
+  {
+   "servico": "Atendimento Básico - Unidade de Odontologia Móvel - pessoas atendidas",
+   "quantidade": "46"
+  },
+  {
+   "servico": "Vacinação - total de doses",
+   "quantidade": "69"
+  },
+  {
+   "servico": "Educação em Saúde Mental e prevenção da violência - participantes",
+   "quantidade": "135"
+  },
+  {
+   "servico": "Vacinação antirrábica - total de animais",
+   "quantidade": "230"
+  },
+  {
+   "servico": "Visitas domiciliares - imóveis inspecionados",
+   "quantidade": "1091"
+  },
+  {
+   "servico": "DIVISA - ações educativas - atendimentos",
+   "quantidade": "158"
+  }
+ ],
+ "ressalvas": "O relatório não traz total geral único: traz três quadros, cada um com sua linha 'TOTAL DE OFERTAS EM SAÚDE' (6085, 270 e 3498). Painel = 9853 corresponde à soma desses três totais (6085+270+3498), soma que não está escrita no arquivo. São 'ofertas em saúde', não pessoas: os totais contam triagem e procedimento em linhas separadas com o mesmo número (Implanon 325 + triagem para Implanon 325 + educação em saúde da mulher 325; kit de higiene bucal 1.150 + orientação 1.150; saúde mental 135 + triagem SAMIA 135) e, no quadro de 3498, incluem imóveis fechados (202), imóveis tratados (339), depósitos inspecionados (876), depósitos tratados (481), amostra (1) e atividade via drone. No 1º quadro as linhas trazem só quatro valores diários e a linha de totais mostra 0 em um dos dias. Conferência aritmética minha: as linhas do 1º quadro somam 6165, 80 a mais que o total escrito de 6085 (a diferença está no primeiro dia: as linhas somam 1239 e o total escrito é 1159). Testes rápidos, consultas e práticas integrativas aparecem com 0. Arquivo não informa local.",
+ "conta": "ofertas em saúde",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,28 +1,30 @@
 {
-  "orgao": "002 - SEE",
-  "cod_ra": "P011",
-  "file_id": "1ngR8xf9qp9-ZfkVU5_VxVYJwD5s-LHyu",
-  "arquivo": "GDF NA SUA PORTA - ESTRUTURAL.pdf",
-  "leitura": "ok",
-  "periodo": "27 a 31 de Julho de 2026",
-  "local": null,
-  "atuacao": "Atendimentos à comunidade e orientações educacionais: EJA, inscrição e orientações sobre creche, demandas de escolas.",
-  "total_declarado": 100,
-  "total_trecho": "Total de atendimentos registrados 100",
-  "conta": "atendimentos individuais registrados",
-  "itens": [
-    {
-      "servico": "Orientações Educação Jovens e Adultos (EJA)",
-      "quantidade": "50"
-    },
-    {
-      "servico": "Inscrição e Orientações sobre Creche",
-      "quantidade": "40"
-    },
-    {
-      "servico": "Demandas de Escolas",
-      "quantidade": "10"
-    }
-  ],
-  "ressalvas": "Confere com o painel (100) e com a soma dos itens (50+40+10). A tabela 'Atendimentos Coletivos' está em branco ('-'). O texto lista como ofertados Cartão Uniforme e matrículas, mas a tabela de resultados não traz quantidade para esses serviços. Endereço não informado."
+ "orgao": "002 - SEE",
+ "cod_ra": "P011",
+ "file_id": "1ngR8xf9qp9-ZfkVU5_VxVYJwD5s-LHyu",
+ "arquivo": "GDF NA SUA PORTA - ESTRUTURAL.pdf",
+ "leitura": "ok",
+ "periodo": "27 a 31 de Julho de 2026",
+ "local": null,
+ "atuacao": "Atendimentos à comunidade e orientações educacionais: EJA, inscrição e orientações sobre creche, demandas de escolas.",
+ "total_declarado": 100,
+ "total_trecho": "Total de atendimentos registrados 100",
+ "conta": "atendimentos individuais registrados",
+ "itens": [
+  {
+   "servico": "Orientações Educação Jovens e Adultos (EJA)",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Inscrição e Orientações sobre Creche",
+   "quantidade": "40"
+  },
+  {
+   "servico": "Demandas de Escolas",
+   "quantidade": "10"
+  }
+ ],
+ "ressalvas": "Confere com o painel (100) e com a soma dos itens (50+40+10). A tabela 'Atendimentos Coletivos' está em branco ('-'). O texto lista como ofertados Cartão Uniforme e matrículas, mas a tabela de resultados não traz quantidade para esses serviços. Endereço não informado.",
+ "observacao": "",
+ "omitir": false
 }

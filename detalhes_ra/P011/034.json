@@ -1,56 +1,58 @@
 {
-  "orgao": "034 - Atendimento a Comunidade",
-  "cod_ra": "P011",
-  "file_id": "1UGaKYGMV5264kk8B1LKgJ4_0lxa0m0Yn",
-  "arquivo": "Atendimento_em_Movimento_Estrutural_11Edicao_v11.pdf",
-  "leitura": "ok",
-  "periodo": "27/07/2026 a 31/07/2026",
-  "local": null,
-  "atuacao": "Projeto Atendimento em Movimento: registro de demandas por dia e atendimentos lúdicos.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "demandas registradas no projeto Atendimento em Movimento",
-  "itens": [
-    {
-      "servico": "DEMANDAS – TOTAL",
-      "quantidade": "301"
-    },
-    {
-      "servico": "CPF – TOTAL",
-      "quantidade": "122"
-    },
-    {
-      "servico": "Demandas em 27/07/2026",
-      "quantidade": "88"
-    },
-    {
-      "servico": "Demandas em 28/07/2026",
-      "quantidade": "52"
-    },
-    {
-      "servico": "Demandas em 29/07/2026",
-      "quantidade": "41"
-    },
-    {
-      "servico": "Demandas em 30/07/2026",
-      "quantidade": "83"
-    },
-    {
-      "servico": "Demandas em 31/07/2026",
-      "quantidade": "37"
-    },
-    {
-      "servico": "LÚDICOS – atendimentos",
-      "quantidade": "48"
-    },
-    {
-      "servico": "TOTAL DE ATENDIMENTOS REALIZADOS",
-      "quantidade": "48"
-    },
-    {
-      "servico": "TOTAL DE SERVIÇOS REALIZADOS",
-      "quantidade": "48"
-    }
-  ],
-  "ressalvas": "O relatório traz totais diferentes e nenhum total único: 301 demandas (88+52+41+83+37, fecha), 122 CPF (43+21+12+32+14, fecha) e 'TOTAL DE ATENDIMENTOS REALIZADOS 48' (lúdicos). Painel = 301 corresponde ao total de DEMANDAS; a linha que o relatório chama de 'total de atendimentos realizados' é 48; a coluna CPF (122) indica, ao que parece, pessoas distintas, mas o arquivo não explica. O arquivo não descreve quais são as demandas. total_declarado ficou nulo por haver mais de um total."
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P011",
+ "file_id": "1UGaKYGMV5264kk8B1LKgJ4_0lxa0m0Yn",
+ "arquivo": "Atendimento_em_Movimento_Estrutural_11Edicao_v11.pdf",
+ "leitura": "ok",
+ "periodo": "27/07/2026 a 31/07/2026",
+ "local": null,
+ "atuacao": "Projeto Atendimento em Movimento: registro de demandas por dia e atendimentos lúdicos.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "demandas registradas no projeto Atendimento em Movimento",
+ "itens": [
+  {
+   "servico": "DEMANDAS – TOTAL",
+   "quantidade": "301"
+  },
+  {
+   "servico": "CPF – TOTAL",
+   "quantidade": "122"
+  },
+  {
+   "servico": "Demandas em 27/07/2026",
+   "quantidade": "88"
+  },
+  {
+   "servico": "Demandas em 28/07/2026",
+   "quantidade": "52"
+  },
+  {
+   "servico": "Demandas em 29/07/2026",
+   "quantidade": "41"
+  },
+  {
+   "servico": "Demandas em 30/07/2026",
+   "quantidade": "83"
+  },
+  {
+   "servico": "Demandas em 31/07/2026",
+   "quantidade": "37"
+  },
+  {
+   "servico": "LÚDICOS – atendimentos",
+   "quantidade": "48"
+  },
+  {
+   "servico": "TOTAL DE ATENDIMENTOS REALIZADOS",
+   "quantidade": "48"
+  },
+  {
+   "servico": "TOTAL DE SERVIÇOS REALIZADOS",
+   "quantidade": "48"
+  }
+ ],
+ "ressalvas": "O relatório traz totais diferentes e nenhum total único: 301 demandas (88+52+41+83+37, fecha), 122 CPF (43+21+12+32+14, fecha) e 'TOTAL DE ATENDIMENTOS REALIZADOS 48' (lúdicos). Painel = 301 corresponde ao total de DEMANDAS; a linha que o relatório chama de 'total de atendimentos realizados' é 48; a coluna CPF (122) indica, ao que parece, pessoas distintas, mas o arquivo não explica. O arquivo não descreve quais são as demandas. total_declarado ficou nulo por haver mais de um total.",
+ "observacao": "",
+ "omitir": false
 }

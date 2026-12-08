@@ -1,48 +1,50 @@
 {
-  "orgao": "005 - SEDET",
-  "cod_ra": "P020",
-  "file_id": "1lhaPoW6YYuMDEY4EX9_8Z5BxcJfYSJLA",
-  "arquivo": "RelatÃ³rio Programa GDF na Sua Porta NÃºcleo Bandeirante.pdf",
-  "leitura": "ok",
-  "periodo": "13 a 17 de outubro de 2026",
-  "local": "Projeção II, 3ª Avenida, ao lado da Administração Regional, Núcleo Bandeirante/Vila Cauhy",
-  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: intermediação de emprego, Cesta do Trabalhador, CTPS Digital, orientações.",
-  "total_declarado": 475,
-  "total_trecho": "foram realizados 475 atendimentos",
-  "itens": [
-    {
-      "servico": "Cestas do Trabalhador entregues",
-      "quantidade": "126"
-    },
-    {
-      "servico": "Solicitações indeferidas (requerentes já recebendo benefícios incompatíveis)",
-      "quantidade": "106"
-    },
-    {
-      "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
-      "quantidade": "205"
-    },
-    {
-      "servico": "Cartas de encaminhamento para oportunidades de emprego",
-      "quantidade": "18"
-    },
-    {
-      "servico": "Orientações e emissões de Carteira de Trabalho Digital (CTPS Digital)",
-      "quantidade": "06"
-    },
-    {
-      "servico": "Orientações sobre o Programa Prospera",
-      "quantidade": "04"
-    },
-    {
-      "servico": "Orientações jurídicas",
-      "quantidade": "05"
-    },
-    {
-      "servico": "Orientações contábeis",
-      "quantidade": "05"
-    }
-  ],
-  "ressalvas": "Confere com o painel (475) e a soma dos itens fecha (126+106+205+18+6+4+5+5=475). O total inclui 106 solicitações indeferidas de Cesta do Trabalhador. O relatório registra que não houve atendimentos de Seguro-Desemprego. Título do arquivo vem do Drive com acentuação corrompida.",
-  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante"
+ "orgao": "005 - SEDET",
+ "cod_ra": "P020",
+ "file_id": "1lhaPoW6YYuMDEY4EX9_8Z5BxcJfYSJLA",
+ "arquivo": "RelatÃ³rio Programa GDF na Sua Porta NÃºcleo Bandeirante.pdf",
+ "leitura": "ok",
+ "periodo": "13 a 17 de outubro de 2026",
+ "local": "Projeção II, 3ª Avenida, ao lado da Administração Regional, Núcleo Bandeirante/Vila Cauhy",
+ "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: intermediação de emprego, Cesta do Trabalhador, CTPS Digital, orientações.",
+ "total_declarado": 475,
+ "total_trecho": "foram realizados 475 atendimentos",
+ "itens": [
+  {
+   "servico": "Cestas do Trabalhador entregues",
+   "quantidade": "126"
+  },
+  {
+   "servico": "Solicitações indeferidas (requerentes já recebendo benefícios incompatíveis)",
+   "quantidade": "106"
+  },
+  {
+   "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
+   "quantidade": "205"
+  },
+  {
+   "servico": "Cartas de encaminhamento para oportunidades de emprego",
+   "quantidade": "18"
+  },
+  {
+   "servico": "Orientações e emissões de Carteira de Trabalho Digital (CTPS Digital)",
+   "quantidade": "06"
+  },
+  {
+   "servico": "Orientações sobre o Programa Prospera",
+   "quantidade": "04"
+  },
+  {
+   "servico": "Orientações jurídicas",
+   "quantidade": "05"
+  },
+  {
+   "servico": "Orientações contábeis",
+   "quantidade": "05"
+  }
+ ],
+ "ressalvas": "Confere com o painel (475) e a soma dos itens fecha (126+106+205+18+6+4+5+5=475). O total inclui 106 solicitações indeferidas de Cesta do Trabalhador. O relatório registra que não houve atendimentos de Seguro-Desemprego. Título do arquivo vem do Drive com acentuação corrompida.",
+ "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
+ "observacao": "",
+ "omitir": false
 }

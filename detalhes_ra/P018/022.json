@@ -1,24 +1,26 @@
 {
-  "orgao": "022 - IBRAM",
-  "cod_ra": "P018",
-  "file_id": "1fH1tw_6-MzNFD8U7qLSv3ise5--Z0UvDvAUNDmVPpxk",
-  "arquivo": "Atendimento IBRAM",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Atendimentos com cartazes e mudas.",
-  "total_declarado": 550,
-  "total_trecho": "Total de Atendimentos – 550",
-  "itens": [
-    {
-      "servico": "Cartazes",
-      "quantidade": "400"
-    },
-    {
-      "servico": "Mudas",
-      "quantidade": "150"
-    }
-  ],
-  "ressalvas": "O total declarado (550) é diferente do painel (150). O painel = 150 corresponde à linha \"Mudas: 150\"; os 400 restantes são \"Cartazes\". O arquivo tem apenas essas três linhas: não informa RA, período nem local.",
-  "conta": "mudas"
+ "orgao": "022 - IBRAM",
+ "cod_ra": "P018",
+ "file_id": "1fH1tw_6-MzNFD8U7qLSv3ise5--Z0UvDvAUNDmVPpxk",
+ "arquivo": "Atendimento IBRAM",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimentos com cartazes e mudas.",
+ "total_declarado": 550,
+ "total_trecho": "Total de Atendimentos – 550",
+ "itens": [
+  {
+   "servico": "Cartazes",
+   "quantidade": "400"
+  },
+  {
+   "servico": "Mudas",
+   "quantidade": "150"
+  }
+ ],
+ "ressalvas": "O total declarado (550) é diferente do painel (150). O painel = 150 corresponde à linha \"Mudas: 150\"; os 400 restantes são \"Cartazes\". O arquivo tem apenas essas três linhas: não informa RA, período nem local.",
+ "conta": "mudas",
+ "observacao": "",
+ "omitir": false
 }

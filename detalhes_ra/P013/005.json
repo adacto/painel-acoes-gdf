@@ -1,44 +1,46 @@
 {
-  "orgao": "005 - SEDET",
-  "cod_ra": "P013",
-  "file_id": "1bZDd6j2Wj-SAipH_rIbFo4cPUqOhKxtO",
-  "arquivo": "RelatÃ³rio Programa GDF na Sua Porta Sol Nascente.pdf",
-  "leitura": "ok",
-  "periodo": "17 a 21 de agosto de 2026",
-  "local": "VC 311 - Sol Nascente - Estacionamento da Feira do Sol, Sol Nascente/DF",
-  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: intermediação de emprego, Cesta do Trabalhador, orientações.",
-  "total_declarado": 540,
-  "total_trecho": "foram realizados 540 atendimentos",
-  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
-  "itens": [
-    {
-      "servico": "Cestas do Trabalhador entregues",
-      "quantidade": "196"
-    },
-    {
-      "servico": "Solicitações indeferidas (requerentes já recebem benefícios incompatíveis)",
-      "quantidade": "50"
-    },
-    {
-      "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
-      "quantidade": "257"
-    },
-    {
-      "servico": "Cartas de encaminhamento para oportunidades de emprego",
-      "quantidade": "25"
-    },
-    {
-      "servico": "Requerimento de seguro-desemprego",
-      "quantidade": "01"
-    },
-    {
-      "servico": "Orientações jurídicas",
-      "quantidade": "07"
-    },
-    {
-      "servico": "Orientações contábeis",
-      "quantidade": "04"
-    }
-  ],
-  "ressalvas": "Confere com o painel (540) e a soma dos itens fecha (196+50+257+25+1+7+4=540). O total de 540 atendimentos inclui 50 solicitações indeferidas de Cesta do Trabalhador. Título do arquivo vem do Drive com acentuação corrompida ('RelatÃ³rio')."
+ "orgao": "005 - SEDET",
+ "cod_ra": "P013",
+ "file_id": "1bZDd6j2Wj-SAipH_rIbFo4cPUqOhKxtO",
+ "arquivo": "RelatÃ³rio Programa GDF na Sua Porta Sol Nascente.pdf",
+ "leitura": "ok",
+ "periodo": "17 a 21 de agosto de 2026",
+ "local": "VC 311 - Sol Nascente - Estacionamento da Feira do Sol, Sol Nascente/DF",
+ "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: intermediação de emprego, Cesta do Trabalhador, orientações.",
+ "total_declarado": 540,
+ "total_trecho": "foram realizados 540 atendimentos",
+ "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
+ "itens": [
+  {
+   "servico": "Cestas do Trabalhador entregues",
+   "quantidade": "196"
+  },
+  {
+   "servico": "Solicitações indeferidas (requerentes já recebem benefícios incompatíveis)",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
+   "quantidade": "257"
+  },
+  {
+   "servico": "Cartas de encaminhamento para oportunidades de emprego",
+   "quantidade": "25"
+  },
+  {
+   "servico": "Requerimento de seguro-desemprego",
+   "quantidade": "01"
+  },
+  {
+   "servico": "Orientações jurídicas",
+   "quantidade": "07"
+  },
+  {
+   "servico": "Orientações contábeis",
+   "quantidade": "04"
+  }
+ ],
+ "ressalvas": "Confere com o painel (540) e a soma dos itens fecha (196+50+257+25+1+7+4=540). O total de 540 atendimentos inclui 50 solicitações indeferidas de Cesta do Trabalhador. Título do arquivo vem do Drive com acentuação corrompida ('RelatÃ³rio').",
+ "observacao": "",
+ "omitir": false
 }

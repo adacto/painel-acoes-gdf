@@ -1,36 +1,38 @@
 {
-  "orgao": "014 - SEPAN",
-  "cod_ra": "P021",
-  "file_id": "1-Vr0QhN5aFmrvWrRrRL0E7rE7ZXamdp4",
-  "arquivo": "GDF na Sua Porta RIACHO FUNDO (19-23_10_26) (1).pdf",
-  "leitura": "ok",
-  "periodo": "dias 19 a 23 de outubro de 2026",
-  "local": null,
-  "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração",
-  "total_declarado": 446,
-  "total_trecho": "foram distribuídas ao público 446 vagas de castração",
-  "conta": "vagas de castração distribuídas",
-  "itens": [
-    {
-      "servico": "Vagas de castração distribuídas",
-      "quantidade": "446"
-    },
-    {
-      "servico": "Cachorros",
-      "quantidade": "101"
-    },
-    {
-      "servico": "Cadelas",
-      "quantidade": "203"
-    },
-    {
-      "servico": "Gatas",
-      "quantidade": "81"
-    },
-    {
-      "servico": "Gatos",
-      "quantidade": "61"
-    }
-  ],
-  "ressalvas": "O título e o cabeçalho dizem RIACHO FUNDO, mas a frase que traz o número diz 'Na campanha do GDF na Sua Porta - NÚCLEO BANDEIRANTE (dias 19 a 23 de outubro de 2026)': o corpo do texto cita outra RA com as datas da edição do Riacho Fundo. A soma por espécie (101+203+81+61) é 446."
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P021",
+ "file_id": "1-Vr0QhN5aFmrvWrRrRL0E7rE7ZXamdp4",
+ "arquivo": "GDF na Sua Porta RIACHO FUNDO (19-23_10_26) (1).pdf",
+ "leitura": "ok",
+ "periodo": "dias 19 a 23 de outubro de 2026",
+ "local": null,
+ "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração",
+ "total_declarado": 446,
+ "total_trecho": "foram distribuídas ao público 446 vagas de castração",
+ "conta": "vagas de castração distribuídas",
+ "itens": [
+  {
+   "servico": "Vagas de castração distribuídas",
+   "quantidade": "446"
+  },
+  {
+   "servico": "Cachorros",
+   "quantidade": "101"
+  },
+  {
+   "servico": "Cadelas",
+   "quantidade": "203"
+  },
+  {
+   "servico": "Gatas",
+   "quantidade": "81"
+  },
+  {
+   "servico": "Gatos",
+   "quantidade": "61"
+  }
+ ],
+ "ressalvas": "O título e o cabeçalho dizem RIACHO FUNDO, mas a frase que traz o número diz 'Na campanha do GDF na Sua Porta - NÚCLEO BANDEIRANTE (dias 19 a 23 de outubro de 2026)': o corpo do texto cita outra RA com as datas da edição do Riacho Fundo. A soma por espécie (101+203+81+61) é 446.",
+ "observacao": "",
+ "omitir": false
 }

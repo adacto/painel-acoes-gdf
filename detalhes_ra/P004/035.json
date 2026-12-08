@@ -1,20 +1,22 @@
 {
-  "orgao": "035 - SETUR (Turismo)",
-  "cod_ra": "P004",
-  "file_id": "1AXlhKRWgVh8nu1_3vM9tGIwQnoWAuytQ",
-  "arquivo": "ATENDIMENTO SAMAMBAIA.xls",
-  "leitura": "ok",
-  "periodo": "18/05/2026 a 22/05/2026 (datas em formato de planilha)",
-  "local": "Samambaia",
-  "atuacao": "Atendimento de carteiras de artesãos e manualistas.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Atendimentos - carteiras de artesãos e manualistas",
-      "quantidade": "10 (soma dos lançamentos diários)"
-    }
-  ],
-  "ressalvas": "O read_file_content não leu o .xls; arquivo baixado e aberto com Python. A planilha (aba \"SAMAMBAIA\") traz só os lançamentos diários (3, 2, 3, 1, 1), sem linha de total; painel = 10 corresponde à soma desses cinco valores (soma minha). O título interno é \"PROGRAMA GDF BATE À SUA PORTA\". Há uma segunda aba (\"Planilha1\") vazia.",
-  "conta": "atendimentos de carteiras de artesãos e manualistas"
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P004",
+ "file_id": "1AXlhKRWgVh8nu1_3vM9tGIwQnoWAuytQ",
+ "arquivo": "ATENDIMENTO SAMAMBAIA.xls",
+ "leitura": "ok",
+ "periodo": "18/05/2026 a 22/05/2026 (datas em formato de planilha)",
+ "local": "Samambaia",
+ "atuacao": "Atendimento de carteiras de artesãos e manualistas.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Atendimentos - carteiras de artesãos e manualistas",
+   "quantidade": "10"
+  }
+ ],
+ "ressalvas": "O read_file_content não leu o .xls; arquivo baixado e aberto com Python. A planilha (aba \"SAMAMBAIA\") traz só os lançamentos diários (3, 2, 3, 1, 1), sem linha de total; painel = 10 corresponde à soma desses cinco valores (soma minha). O título interno é \"PROGRAMA GDF BATE À SUA PORTA\". Há uma segunda aba (\"Planilha1\") vazia.",
+ "conta": "atendimentos de carteiras de artesãos e manualistas",
+ "observacao": "",
+ "omitir": false
 }

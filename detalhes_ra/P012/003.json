@@ -17,5 +17,7 @@
  "total_trecho": null,
  "itens": [],
  "ressalvas": "Os dois arquivos têm o mesmo título e texto idêntico (um único relatório para Sobradinho e Sobradinho II, sem separar as regiões). Arquivo sem número algum: não informa datas, quantidade de veículos, de notificações nem de endereços ('parte dos proprietários procedeu à retirada voluntária'; demais 'recolhidos ao depósito'). Diz que as ações foram executadas nos endereços constantes do Plano de ações, que não acompanha o arquivo. Sem total declarado; painel sem número.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": true
 }

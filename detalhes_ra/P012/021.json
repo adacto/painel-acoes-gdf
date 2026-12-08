@@ -52,5 +52,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (1818); as somas por órgão e por dia (266+324+417+403+408) fecham em 1818. O total soma os guichês de TODOS os órgãos presentes no posto, inclusive órgãos que têm relatório próprio nesta edição (DETRAN, SEDES, DPDF, NEOENERGIA, CAESB, CODHAB, DF LEGAL), o que pode gerar dupla contagem com os números desses órgãos. Demais colunas: MTE 7, DER 7, DF LEGAL 6, PROCON 3, RECEITA FEDERAL 2, JUNTA C. 0. Local não informado; cita só 'SOBRADINHO'.",
- "conta": "atendimentos no posto, somados os guichês de todos os órgãos"
+ "conta": "atendimentos no posto, somados os guichês de todos os órgãos",
+ "observacao": "",
+ "omitir": false
 }

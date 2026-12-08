@@ -1,20 +1,22 @@
 {
-  "orgao": "036 - SEL",
-  "cod_ra": "P018",
-  "file_id": "1LMMW0ckdLeT9wMXCa1hYGBxuaTad6Mpy",
-  "arquivo": "Relatório de Inscritos de 21 a 25.09.2026 - COP Gama.pdf",
-  "leitura": "ok",
-  "periodo": "21/09/26 à 25/09/26",
-  "local": "Centro Olímpico e Paraolímpico - Gama",
-  "atuacao": "Lista de inscritos no Centro Olímpico e Paraolímpico do Gama no período.",
-  "total_declarado": 48,
-  "total_trecho": "[ Lista de Inscritos ] [ Inscrito ][ De 0 à 100 anos ] [ 48 ]",
-  "itens": [
-    {
-      "servico": "Inscritos (status \"Inscrito\") - quantitativo",
-      "quantidade": "48"
-    }
-  ],
-  "ressalvas": "O arquivo é uma lista nominal de 48 inscritos (número de inscrição e nome completo), não reproduzida aqui; contém dados pessoais. É relatório do sistema de inscrições dos Centros Olímpicos emitido em 26/09/2026; o arquivo não menciona o GDF na Sua Porta.",
-  "conta": "inscritos no centro olímpico e paraolímpico do gama"
+ "orgao": "036 - SEL",
+ "cod_ra": "P018",
+ "file_id": "1LMMW0ckdLeT9wMXCa1hYGBxuaTad6Mpy",
+ "arquivo": "Relatório de Inscritos de 21 a 25.09.2026 - COP Gama.pdf",
+ "leitura": "ok",
+ "periodo": "21/09/26 à 25/09/26",
+ "local": "Centro Olímpico e Paraolímpico - Gama",
+ "atuacao": "Lista de inscritos no Centro Olímpico e Paraolímpico do Gama no período.",
+ "total_declarado": 48,
+ "total_trecho": "[ Lista de Inscritos ] [ Inscrito ][ De 0 à 100 anos ] [ 48 ]",
+ "itens": [
+  {
+   "servico": "Inscritos (status \"Inscrito\") - quantitativo",
+   "quantidade": "48"
+  }
+ ],
+ "ressalvas": "O arquivo é uma lista nominal de 48 inscritos (número de inscrição e nome completo), não reproduzida aqui; contém dados pessoais. É relatório do sistema de inscrições dos Centros Olímpicos emitido em 26/09/2026; o arquivo não menciona o GDF na Sua Porta.",
+ "conta": "inscritos no centro olímpico e paraolímpico do gama",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,20 +1,22 @@
 {
-  "orgao": "017 - PROCON",
-  "cod_ra": "P001",
-  "file_id": "12QQDqJSQ1ApYWZvvvI03exgU4OVVLeCY",
-  "arquivo": "Atividades Procon - GDF na sua Porta - Itapoã.docx",
-  "leitura": "ok",
-  "periodo": "reclamações abertas no dia 01/04/2026",
-  "local": "Itapoã",
-  "atuacao": "Entrega de cartilhas à população sobre direito do consumidor; atendimento para tirar dúvidas e registro de reclamações.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "reclamações abertas",
-  "itens": [
-    {
-      "servico": "Reclamações abertas no dia 01/04/2026",
-      "quantidade": "2 (contagem das reclamações listadas)"
-    }
-  ],
-  "ressalvas": "O relatório não declara total; lista duas reclamações abertas em 01/04/2026 (com número de protocolo), o que coincide com o painel (2). Não informa quantidade de cartilhas nem de atendimentos para dúvidas. O arquivo traz o nome das consumidoras e das empresas reclamadas (dados pessoais não copiados)."
+ "orgao": "017 - PROCON",
+ "cod_ra": "P001",
+ "file_id": "12QQDqJSQ1ApYWZvvvI03exgU4OVVLeCY",
+ "arquivo": "Atividades Procon - GDF na sua Porta - Itapoã.docx",
+ "leitura": "ok",
+ "periodo": "reclamações abertas no dia 01/04/2026",
+ "local": "Itapoã",
+ "atuacao": "Entrega de cartilhas à população sobre direito do consumidor; atendimento para tirar dúvidas e registro de reclamações.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "reclamações abertas",
+ "itens": [
+  {
+   "servico": "Reclamações abertas no dia 01/04/2026",
+   "quantidade": "2"
+  }
+ ],
+ "ressalvas": "O relatório não declara total; lista duas reclamações abertas em 01/04/2026 (com número de protocolo), o que coincide com o painel (2). Não informa quantidade de cartilhas nem de atendimentos para dúvidas. O arquivo traz o nome das consumidoras e das empresas reclamadas (dados pessoais não copiados).",
+ "observacao": "",
+ "omitir": false
 }

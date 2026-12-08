@@ -52,5 +52,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (301 = 'Total de Famílias atendidas'). ARQUIVO CITA OUTRA RA: o nome do arquivo é 'sobradinho', mas o cabeçalho da planilha diz 'Território: planaltina'. O campo 'Data:' está em branco; a planilha traz só dias da semana (Segunda a Sexta). A linha 'Total de pessoas atendidas' está em branco (total 0). Outros itens: Concessão de provimentos diversos 5; Emissão de declaração de inscrição no Cadastro Único/NIS 4. Não separa Sobradinho de Sobradinho II.",
- "conta": "famílias atendidas"
+ "conta": "famílias atendidas",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,40 +1,42 @@
 {
-  "orgao": "023 - NEOENERGIA",
-  "cod_ra": "P003",
-  "file_id": "1bSkf0GELY35TabaGFLDL-VmUTyNltU1cY9UO6lDX-bc",
-  "arquivo": "NeoEnergia GDF_na_Sua_Porta_Resultados_2026_Riacho Fundo II",
-  "leitura": "ok",
-  "periodo": "mai.-26",
-  "local": "Riacho Fundo II",
-  "atuacao": "Orientação sobre TSEE, troca de lâmpadas, atendimentos comerciais e podas.",
-  "total_declarado": 1006,
-  "total_trecho": "Subtotal 1.006 / Total detalhado 1.006",
-  "itens": [
-    {
-      "servico": "Lâmpadas trocadas",
-      "quantidade": "531"
-    },
-    {
-      "servico": "Orientados TSEE",
-      "quantidade": "153"
-    },
-    {
-      "servico": "Clientes atendidos em troca de lâmpadas",
-      "quantidade": "124"
-    },
-    {
-      "servico": "Atendimentos comerciais",
-      "quantidade": "100"
-    },
-    {
-      "servico": "Podas",
-      "quantidade": "98"
-    },
-    {
-      "servico": "Subtotal",
-      "quantidade": "1.006"
-    }
-  ],
-  "conta": "soma de orientados TSEE, clientes, lâmpadas trocadas, atendimentos comerciais e podas",
-  "ressalvas": "Total declarado (subtotal 1.006) confere com o painel. O subtotal soma unidades diferentes: pessoas (153 orientados TSEE, 124 clientes atendidos em troca de lâmpadas, 100 atendimentos comerciais), objetos (531 lâmpadas trocadas) e serviços (98 podas); os 124 clientes e as 531 lâmpadas referem-se à mesma ação. 'Cadastrados TSEE' está em branco (0 no total). A planilha só indica o mês (mai.-26), sem os dias."
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P003",
+ "file_id": "1bSkf0GELY35TabaGFLDL-VmUTyNltU1cY9UO6lDX-bc",
+ "arquivo": "NeoEnergia GDF_na_Sua_Porta_Resultados_2026_Riacho Fundo II",
+ "leitura": "ok",
+ "periodo": "mai.-26",
+ "local": "Riacho Fundo II",
+ "atuacao": "Orientação sobre TSEE, troca de lâmpadas, atendimentos comerciais e podas.",
+ "total_declarado": 1006,
+ "total_trecho": "Subtotal 1.006 / Total detalhado 1.006",
+ "itens": [
+  {
+   "servico": "Lâmpadas trocadas",
+   "quantidade": "531"
+  },
+  {
+   "servico": "Orientados TSEE",
+   "quantidade": "153"
+  },
+  {
+   "servico": "Clientes atendidos em troca de lâmpadas",
+   "quantidade": "124"
+  },
+  {
+   "servico": "Atendimentos comerciais",
+   "quantidade": "100"
+  },
+  {
+   "servico": "Podas",
+   "quantidade": "98"
+  },
+  {
+   "servico": "Subtotal",
+   "quantidade": "1.006"
+  }
+ ],
+ "conta": "soma de orientados TSEE, clientes, lâmpadas trocadas, atendimentos comerciais e podas",
+ "ressalvas": "Total declarado (subtotal 1.006) confere com o painel. O subtotal soma unidades diferentes: pessoas (153 orientados TSEE, 124 clientes atendidos em troca de lâmpadas, 100 atendimentos comerciais), objetos (531 lâmpadas trocadas) e serviços (98 podas); os 124 clientes e as 531 lâmpadas referem-se à mesma ação. 'Cadastrados TSEE' está em branco (0 no total). A planilha só indica o mês (mai.-26), sem os dias.",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,20 +1,22 @@
 {
-  "orgao": "037 - CULTURA",
-  "cod_ra": "P020",
-  "file_id": "1DvjJKC4fxvFIBisVyf1qrFch6_rDH092",
-  "arquivo": "GDF NA SUA PORTA NÚCLEO BANDEIRANTE.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Doação de livros (SECEC-GDF).",
-  "total_declarado": 732,
-  "total_trecho": "NÚCLEO BANDEIRANTE : 732 LIVROS DOADOS",
-  "itens": [
-    {
-      "servico": "Livros doados",
-      "quantidade": "732"
-    }
-  ],
-  "ressalvas": "Confere com o painel (732). O número conta livros doados, não pessoas atendidas. O arquivo tem uma única linha de conteúdo, sem período, local ou descrição da ação.",
-  "conta": "livros doados"
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P020",
+ "file_id": "1DvjJKC4fxvFIBisVyf1qrFch6_rDH092",
+ "arquivo": "GDF NA SUA PORTA NÚCLEO BANDEIRANTE.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Doação de livros (SECEC-GDF).",
+ "total_declarado": 732,
+ "total_trecho": "NÚCLEO BANDEIRANTE : 732 LIVROS DOADOS",
+ "itens": [
+  {
+   "servico": "Livros doados",
+   "quantidade": "732"
+  }
+ ],
+ "ressalvas": "Confere com o painel (732). O número conta livros doados, não pessoas atendidas. O arquivo tem uma única linha de conteúdo, sem período, local ou descrição da ação.",
+ "conta": "livros doados",
+ "observacao": "",
+ "omitir": false
 }

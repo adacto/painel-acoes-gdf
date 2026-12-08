@@ -26,5 +26,7 @@
   }
  ],
  "ressalvas": "ARQUIVO CITA OUTRA RA: os dois arquivos têm a mesma planilha (período 10/08 a 14/08, Atendimento GEATE 56, Total 56) e diferem só no campo 'Cidade': a planilha Google diz 'Sobradinho II' e o .xlsx diz 'Sol Nascente'. Aparentam ser o mesmo dado em duas versões; o 56 não deve ser contado duas vezes. As linhas 'Termos e Contratos', 'Certidões' e 'Pró-DF' estão em branco, e o total é igual ao único item preenchido. Não há ano no período. Nenhum arquivo traz dado identificado como Sobradinho (I). Painel sem número, embora o relatório declare total de 56.",
- "conta": "atendimentos GEATE"
+ "conta": "atendimentos GEATE",
+ "observacao": "",
+ "omitir": false
 }

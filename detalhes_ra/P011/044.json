@@ -1,24 +1,26 @@
 {
-  "orgao": "044 - Família",
-  "cod_ra": "P011",
-  "file_id": "1EBJ-nNk8fc0yXOmU7H2oqBzUKLyFpGbm",
-  "arquivo": "RELATÓRIO Cidade Estrutural.pdf",
-  "leitura": "ok",
-  "periodo": "27 a 31 de Julho de 2026",
-  "local": "Região Administrativa da Cidade Estrutural",
-  "atuacao": "Atendimento, orientação e acolhimento ao público pelos Programas Família Protegida e Família Resiliente, com participação da Ouvidoria.",
-  "total_declarado": 39,
-  "total_trecho": "Atendimentos realizados: aproximadamente 39",
-  "conta": "atendimentos (valor aproximado)",
-  "itens": [
-    {
-      "servico": "Atendimentos realizados",
-      "quantidade": "aproximadamente 39"
-    },
-    {
-      "servico": "Encaminhamentos de material educacional realizados",
-      "quantidade": "aproximadamente 39"
-    }
-  ],
-  "ressalvas": "Total é aproximado: o relatório diz 'aproximadamente 39'. Confere com o painel (39). Os encaminhamentos de material educacional ('aproximadamente 39') são listados à parte, sem indicação de que integrem ou não os atendimentos. Anexo de registros fotográficos sem conteúdo textual. Endereço não informado."
+ "orgao": "044 - Família",
+ "cod_ra": "P011",
+ "file_id": "1EBJ-nNk8fc0yXOmU7H2oqBzUKLyFpGbm",
+ "arquivo": "RELATÓRIO Cidade Estrutural.pdf",
+ "leitura": "ok",
+ "periodo": "27 a 31 de Julho de 2026",
+ "local": "Região Administrativa da Cidade Estrutural",
+ "atuacao": "Atendimento, orientação e acolhimento ao público pelos Programas Família Protegida e Família Resiliente, com participação da Ouvidoria.",
+ "total_declarado": 39,
+ "total_trecho": "Atendimentos realizados: aproximadamente 39",
+ "conta": "atendimentos (valor aproximado)",
+ "itens": [
+  {
+   "servico": "Atendimentos realizados",
+   "quantidade": "aproximadamente 39"
+  },
+  {
+   "servico": "Encaminhamentos de material educacional realizados",
+   "quantidade": "aproximadamente 39"
+  }
+ ],
+ "ressalvas": "Total é aproximado: o relatório diz 'aproximadamente 39'. Confere com o painel (39). Os encaminhamentos de material educacional ('aproximadamente 39') são listados à parte, sem indicação de que integrem ou não os atendimentos. Anexo de registros fotográficos sem conteúdo textual. Endereço não informado.",
+ "observacao": "",
+ "omitir": false
 }

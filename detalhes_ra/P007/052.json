@@ -1,28 +1,30 @@
 {
-  "orgao": "052 - JUCIS",
-  "cod_ra": "P007",
-  "file_id": "1wu9jlWncb9gD_lH7XDV-jgljEzy0QroK",
-  "arquivo": "Planaltina.docx",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Atendimentos JUCIS/DF: orientações sobre baixa de documentos (contrato social e certidão), solicitação de certidão e erro no sistema.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "atendimentos da JUCIS/DF (orientações e informações)",
-  "itens": [
-    {
-      "servico": "Orientações quanto à baixa de documentos fornecidos pela JUCIS/DF (contrato social e certidão)",
-      "quantidade": "2"
-    },
-    {
-      "servico": "Informações de como solicitar certidão",
-      "quantidade": "1"
-    },
-    {
-      "servico": "Informações acerca de erro no sistema",
-      "quantidade": "1"
-    }
-  ],
-  "ressalvas": "A tabela não traz linha de total; as quantidades por assunto (2+1+1) somam 4, igual ao painel (4). O arquivo não informa datas nem local."
+ "orgao": "052 - JUCIS",
+ "cod_ra": "P007",
+ "file_id": "1wu9jlWncb9gD_lH7XDV-jgljEzy0QroK",
+ "arquivo": "Planaltina.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimentos JUCIS/DF: orientações sobre baixa de documentos (contrato social e certidão), solicitação de certidão e erro no sistema.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "atendimentos da JUCIS/DF (orientações e informações)",
+ "itens": [
+  {
+   "servico": "Orientações quanto à baixa de documentos fornecidos pela JUCIS/DF (contrato social e certidão)",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Informações de como solicitar certidão",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Informações acerca de erro no sistema",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "A tabela não traz linha de total; as quantidades por assunto (2+1+1) somam 4, igual ao painel (4). O arquivo não informa datas nem local.",
+ "observacao": "",
+ "omitir": false
 }

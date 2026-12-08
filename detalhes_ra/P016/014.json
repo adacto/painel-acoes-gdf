@@ -28,5 +28,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (494); a soma por espécie/sexo fecha em 494. O número é de vagas distribuídas, não de castrações realizadas nem de pessoas atendidas. Ano não escrito no texto. Endereço não informado.",
- "conta": "vagas de castração distribuídas"
+ "conta": "vagas de castração distribuídas",
+ "observacao": "",
+ "omitir": false
 }

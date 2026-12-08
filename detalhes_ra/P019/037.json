@@ -1,20 +1,22 @@
 {
-  "orgao": "037 - CULTURA",
-  "cod_ra": "P019",
-  "file_id": "1wXiUBddbVXdkuJbSXjxUr0gmPEa-3v36",
-  "arquivo": "GDF NA SUA PORTA ARNIQUEIRA.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": "Arniqueira",
-  "atuacao": "Livros doados.",
-  "total_declarado": 721,
-  "total_trecho": "ARNIQUEIRA: 721 Livros doados",
-  "itens": [
-    {
-      "servico": "Livros doados",
-      "quantidade": "721"
-    }
-  ],
-  "ressalvas": "Confere com o painel (721). O arquivo tem uma única linha de conteúdo, sem período nem local do atendimento. O número é de livros doados, não de pessoas atendidas.",
-  "conta": "livros doados"
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P019",
+ "file_id": "1wXiUBddbVXdkuJbSXjxUr0gmPEa-3v36",
+ "arquivo": "GDF NA SUA PORTA ARNIQUEIRA.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Arniqueira",
+ "atuacao": "Livros doados.",
+ "total_declarado": 721,
+ "total_trecho": "ARNIQUEIRA: 721 Livros doados",
+ "itens": [
+  {
+   "servico": "Livros doados",
+   "quantidade": "721"
+  }
+ ],
+ "ressalvas": "Confere com o painel (721). O arquivo tem uma única linha de conteúdo, sem período nem local do atendimento. O número é de livros doados, não de pessoas atendidas.",
+ "conta": "livros doados",
+ "observacao": "",
+ "omitir": false
 }

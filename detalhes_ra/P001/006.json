@@ -1,56 +1,58 @@
 {
-  "orgao": "006 - DER/DF",
-  "cod_ra": "P001",
-  "file_id": "1ka18KAAn4i9UF09kQBY2MoEXawvI8DXD",
-  "arquivo": "GDF NA SUA PORTA - DER-DF (Itapoã).pdf",
-  "leitura": "parcial",
-  "periodo": "Segunda (30/03), Terça (31/03), Quarta (01/04)",
-  "local": null,
-  "atuacao": "Escola Vivencial de Trânsito (atendimento a crianças e a adultos), sinalização, placas, meios-fios, pavimentação, tapa-buracos, roçada e balizadores.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "atendimento a crianças e a adultos (educativos de trânsito)",
-  "itens": [
-    {
-      "servico": "Atendimento à Crianças – painéis de jogos infantis educativos de trânsito, quebra-cabeças do trânsito (Total)",
-      "quantidade": "240"
-    },
-    {
-      "servico": "Atendimento a Adultos – óculos de simulação de embriaguez, orientações, chaveiro cordão (Total)",
-      "quantidade": "111"
-    },
-    {
-      "servico": "Sinalização Horizontal da ciclovia DF 250 e DF 001",
-      "quantidade": "1000 metros"
-    },
-    {
-      "servico": "Limpeza de placas",
-      "quantidade": "8"
-    },
-    {
-      "servico": "Instalação e substituição de placas",
-      "quantidade": "8"
-    },
-    {
-      "servico": "Recuperação de meios-fios",
-      "quantidade": "150 metros"
-    },
-    {
-      "servico": "Pavimentação acesso NR Capão da Erva",
-      "quantidade": "850 m²"
-    },
-    {
-      "servico": "Operação tapa-buracos",
-      "quantidade": "6 toneladas massa"
-    },
-    {
-      "servico": "Roçada manual",
-      "quantidade": "9.000 m²"
-    },
-    {
-      "servico": "Instalação de balizadores",
-      "quantidade": "12 unidades"
-    }
-  ],
-  "ressalvas": "Leitura parcial: o PDF é uma tabela e o texto extraído desalinha rótulos e valores; a associação serviço/quantidade acima segue a ordem do texto e deve ser conferida no PDF. O relatório não traz total de atendimentos; painel = 351 corresponde à soma das linhas de atendimento a crianças (96+144+0 = 240) e a adultos (62+49+0 = 111). Constam ainda 'Execução de estacionamento' com '12 vagas', um valor '21' ligado à instalação de placas (associação incerta) e uma coluna 'Total R$' com total 363250."
+ "orgao": "006 - DER/DF",
+ "cod_ra": "P001",
+ "file_id": "1ka18KAAn4i9UF09kQBY2MoEXawvI8DXD",
+ "arquivo": "GDF NA SUA PORTA - DER-DF (Itapoã).pdf",
+ "leitura": "parcial",
+ "periodo": "Segunda (30/03), Terça (31/03), Quarta (01/04)",
+ "local": null,
+ "atuacao": "Escola Vivencial de Trânsito (atendimento a crianças e a adultos), sinalização, placas, meios-fios, pavimentação, tapa-buracos, roçada e balizadores.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "atendimento a crianças e a adultos (educativos de trânsito)",
+ "itens": [
+  {
+   "servico": "Atendimento à Crianças – painéis de jogos infantis educativos de trânsito, quebra-cabeças do trânsito (Total)",
+   "quantidade": "240"
+  },
+  {
+   "servico": "Atendimento a Adultos – óculos de simulação de embriaguez, orientações, chaveiro cordão (Total)",
+   "quantidade": "111"
+  },
+  {
+   "servico": "Sinalização Horizontal da ciclovia DF 250 e DF 001",
+   "quantidade": "1000 metros"
+  },
+  {
+   "servico": "Limpeza de placas",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Instalação e substituição de placas",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Recuperação de meios-fios",
+   "quantidade": "150 metros"
+  },
+  {
+   "servico": "Pavimentação acesso NR Capão da Erva",
+   "quantidade": "850 m²"
+  },
+  {
+   "servico": "Operação tapa-buracos",
+   "quantidade": "6 toneladas massa"
+  },
+  {
+   "servico": "Roçada manual",
+   "quantidade": "9.000 m²"
+  },
+  {
+   "servico": "Instalação de balizadores",
+   "quantidade": "12 unidades"
+  }
+ ],
+ "ressalvas": "Leitura parcial: o PDF é uma tabela e o texto extraído desalinha rótulos e valores; a associação serviço/quantidade acima segue a ordem do texto e deve ser conferida no PDF. O relatório não traz total de atendimentos; painel = 351 corresponde à soma das linhas de atendimento a crianças (96+144+0 = 240) e a adultos (62+49+0 = 111). Constam ainda 'Execução de estacionamento' com '12 vagas', um valor '21' ligado à instalação de placas (associação incerta) e uma coluna 'Total R$' com total 363250.",
+ "observacao": "",
+ "omitir": false
 }

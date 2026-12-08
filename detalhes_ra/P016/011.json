@@ -16,5 +16,7 @@
   }
  ],
  "ressalvas": "Relatório não traz total de atendimentos nem qualquer contagem de pessoas; painel = 75 NÃO aparece neste arquivo e sua origem não é localizável aqui. O único número ('até 500 litros de água por dia') é capacidade de distribuição, não volume distribuído.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

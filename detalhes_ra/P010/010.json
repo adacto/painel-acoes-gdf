@@ -1,40 +1,42 @@
 {
-  "orgao": "010 - DETRAN",
-  "cod_ra": "P010",
-  "file_id": "1r5G0ILuWdYRzg-Y7V3UmDOVmRoDjT4Nx",
-  "arquivo": "Planilha GDF NA SUA PORTA - 10ª EDIÇÃO - RECANTO DAS EMAS - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx",
-  "leitura": "ok",
-  "periodo": "13/07 a 17/07 (colunas diárias, segunda a sexta)",
-  "local": null,
-  "atuacao": "Planilha de Educação de Trânsito do Detran: público atendido por dia.",
-  "total_declarado": 1900,
-  "total_trecho": "Público Atendido,330,300,400,270,600,1900",
-  "conta": "público atendido (educação de trânsito)",
-  "itens": [
-    {
-      "servico": "Público atendido – Segunda 13/07",
-      "quantidade": "330"
-    },
-    {
-      "servico": "Público atendido – Terça 14/07",
-      "quantidade": "300"
-    },
-    {
-      "servico": "Público atendido – Quarta 15/07",
-      "quantidade": "400"
-    },
-    {
-      "servico": "Público atendido – Quinta 16/07",
-      "quantidade": "270"
-    },
-    {
-      "servico": "Público atendido – Sexta 17/07",
-      "quantidade": "600"
-    },
-    {
-      "servico": "Público atendido – TOTAL",
-      "quantidade": "1900"
-    }
-  ],
-  "ressalvas": "Confere com o painel (1900) e a soma diária fecha. A planilha só traz a linha \"Público Atendido\", sem descrever a atividade; \"Educação de Trânsito\" consta apenas no nome do arquivo. Os valores diários são todos números redondos."
+ "orgao": "010 - DETRAN",
+ "cod_ra": "P010",
+ "file_id": "1r5G0ILuWdYRzg-Y7V3UmDOVmRoDjT4Nx",
+ "arquivo": "Planilha GDF NA SUA PORTA - 10ª EDIÇÃO - RECANTO DAS EMAS - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx",
+ "leitura": "ok",
+ "periodo": "13/07 a 17/07 (colunas diárias, segunda a sexta)",
+ "local": null,
+ "atuacao": "Planilha de Educação de Trânsito do Detran: público atendido por dia.",
+ "total_declarado": 1900,
+ "total_trecho": "Público Atendido,330,300,400,270,600,1900",
+ "conta": "público atendido (educação de trânsito)",
+ "itens": [
+  {
+   "servico": "Público atendido – Segunda 13/07",
+   "quantidade": "330"
+  },
+  {
+   "servico": "Público atendido – Terça 14/07",
+   "quantidade": "300"
+  },
+  {
+   "servico": "Público atendido – Quarta 15/07",
+   "quantidade": "400"
+  },
+  {
+   "servico": "Público atendido – Quinta 16/07",
+   "quantidade": "270"
+  },
+  {
+   "servico": "Público atendido – Sexta 17/07",
+   "quantidade": "600"
+  },
+  {
+   "servico": "Público atendido – TOTAL",
+   "quantidade": "1900"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1900) e a soma diária fecha. A planilha só traz a linha \"Público Atendido\", sem descrever a atividade; \"Educação de Trânsito\" consta apenas no nome do arquivo. Os valores diários são todos números redondos.",
+ "observacao": "",
+ "omitir": false
 }

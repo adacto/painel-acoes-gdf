@@ -1,20 +1,22 @@
 {
-  "orgao": "041 - TERRACAP",
-  "cod_ra": "P004",
-  "file_id": "1HTrXSgCxGVIwQcG_9ZNN06tCaMMwgAxrKZ7WT0hcej0",
-  "arquivo": "Dados - Terracap",
-  "leitura": "ok",
-  "periodo": "18/05 à 22/05",
-  "local": "Samambaia",
-  "atuacao": "Atendimento GEATE: informações sobre doações, IPTU, regularização e outros assuntos.",
-  "total_declarado": 25,
-  "total_trecho": "Total 25",
-  "itens": [
-    {
-      "servico": "Atendimento GEATE",
-      "quantidade": "25"
-    }
-  ],
-  "ressalvas": "Painel sem número para este órgão; o relatório declara Total = 25 (Atendimento GEATE). Linhas \"Termos e Contratos\", \"Escrituras\" e \"Pró-DF\" estão em branco. Observação do arquivo: \"Teve entregas por parte da ETR e atendimento da Terracap\", sem quantidade. Não informa o ano.",
-  "conta": null
+ "orgao": "041 - TERRACAP",
+ "cod_ra": "P004",
+ "file_id": "1HTrXSgCxGVIwQcG_9ZNN06tCaMMwgAxrKZ7WT0hcej0",
+ "arquivo": "Dados - Terracap",
+ "leitura": "ok",
+ "periodo": "18/05 à 22/05",
+ "local": "Samambaia",
+ "atuacao": "Atendimento GEATE: informações sobre doações, IPTU, regularização e outros assuntos.",
+ "total_declarado": 25,
+ "total_trecho": "Total 25",
+ "itens": [
+  {
+   "servico": "Atendimento GEATE",
+   "quantidade": "25"
+  }
+ ],
+ "ressalvas": "Painel sem número para este órgão; o relatório declara Total = 25 (Atendimento GEATE). Linhas \"Termos e Contratos\", \"Escrituras\" e \"Pró-DF\" estão em branco. Observação do arquivo: \"Teve entregas por parte da ETR e atendimento da Terracap\", sem quantidade. Não informa o ano.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

@@ -58,5 +58,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (175) e a soma da tabela fecha (15+7+3+37+113 = 175). Os dois arquivos são de naturezas e regiões diferentes: (1) 'RELATÓRIO DE ATENDIMENTO' = atendimentos ao público na Região Administrativa de Sobradinho, 10 a 14/08/2026 (175); (2) 'SOBRADINHO 2 - MAIO 2026' = planilha de serviços de recuperação de estradas em Sobradinho II (Lago Oeste), com datas de MAIO de 2026 (04/05 a 29/05/2026), fora da semana do evento, em km (4 linhas: 5,0; 2,7; 4,2; 2,5), sem total. As 35 mudas e os 200 kits de sementes são itens distribuídos, não somados aos 175. Nome da responsável pelo atendimento não copiado.",
- "conta": "atendimentos ao público (Sobradinho)"
+ "conta": "atendimentos ao público (Sobradinho)",
+ "observacao": "",
+ "omitir": false
 }

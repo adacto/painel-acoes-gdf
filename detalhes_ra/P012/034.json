@@ -40,5 +40,7 @@
   }
  ],
  "ressalvas": "Painel = 260 corresponde ao total de DEMANDAS; a coluna 'CPF' soma 101 (o arquivo não explica a coluna; não está escrito que seja o número de pessoas). As somas diárias fecham (59+47+77+50+27 = 260; 25+18+27+21+10 = 101). O arquivo não descreve o tipo de demanda nem o local. Cita só 'SOBRADINHO'.",
- "conta": "demandas registradas"
+ "conta": "demandas registradas",
+ "observacao": "",
+ "omitir": false
 }

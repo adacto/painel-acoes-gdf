@@ -20,5 +20,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (11). O arquivo traz relação nominal das pessoas atendidas (8 linhas de cartão, com um nome repetido em duas linhas; 3 manifestações de ouvidoria com número de protocolo, 2 delas anônimas) — nomes e protocolos não copiados. Todas as 8 solicitações de cartão são do tipo 'INFORMAÇÃO'; as 3 ouvidorias tratam de 'LINHA DE ÔNIBUS'. O relatório se intitula 'Relatório de Ação de Zeladoria'.",
- "conta": "atendimentos (ouvidoria e cartões BRB)"
+ "conta": "atendimentos (ouvidoria e cartões BRB)",
+ "observacao": "",
+ "omitir": false
 }

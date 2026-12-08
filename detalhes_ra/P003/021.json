@@ -1,56 +1,58 @@
 {
-  "orgao": "021 - Na Hora",
-  "cod_ra": "P003",
-  "file_id": "1BYiCyZVNuW59OPVbJd5TEvMcF5G1vfHX",
-  "arquivo": "PLANILHA DE ATENDIMENTO - RIACHO FUNDO II 05.05 a 08.05.pdf",
-  "leitura": "ok",
-  "periodo": "04 A 08 DE MAIO DE 2026",
-  "local": null,
-  "atuacao": "Planilha de atendimento por dia e por órgão/serviço (Autoatendimento, Detran, Sedes, DPDF, Neoenergia, SEEC, Procon, PCDF e outros).",
-  "total_declarado": 1942,
-  "total_trecho": "TOTAL ORGÃO ... TOTAL 1942",
-  "itens": [
-    {
-      "servico": "TOTAL (todos os órgãos, 04 a 08/05)",
-      "quantidade": "1942"
-    },
-    {
-      "servico": "PCDF",
-      "quantidade": "523"
-    },
-    {
-      "servico": "SEDES",
-      "quantidade": "330"
-    },
-    {
-      "servico": "DPDF",
-      "quantidade": "266"
-    },
-    {
-      "servico": "DETRAN",
-      "quantidade": "153"
-    },
-    {
-      "servico": "CODHAB",
-      "quantidade": "142"
-    },
-    {
-      "servico": "SEEC",
-      "quantidade": "136"
-    },
-    {
-      "servico": "NEOENERGIA",
-      "quantidade": "113"
-    },
-    {
-      "servico": "BRB MOBI",
-      "quantidade": "74"
-    },
-    {
-      "servico": "CAESB",
-      "quantidade": "69"
-    }
-  ],
-  "conta": "atendimentos por órgão na planilha de atendimento",
-  "ressalvas": "Total declarado (1942) confere com o painel e com a soma das colunas. Demais colunas: BIOMETRIA 50, DF LEGAL 40, AUTOATENDIMENTO 19, DER 17, MTE 10, PROCON 0. ATENÇÃO para possível dupla contagem: a planilha contabiliza atendimentos de órgãos que também entregaram relatório próprio nesta RA (DETRAN, SEDES, DPDF/Defensoria, NEOENERGIA, DF LEGAL, CAESB, CODHAB); o arquivo não diz se esses atendimentos estão ou não incluídos nos relatórios desses órgãos. O nome do arquivo diz '05.05 a 08.05', mas a planilha cobre 04/05 a 08/05/2026. O mesmo nome de arquivo aparece na lista do órgão 024 - SEJUS. A atribuição dos números às colunas segue a ordem do cabeçalho no texto extraído (soma das colunas confere com o total)."
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P003",
+ "file_id": "1BYiCyZVNuW59OPVbJd5TEvMcF5G1vfHX",
+ "arquivo": "PLANILHA DE ATENDIMENTO - RIACHO FUNDO II 05.05 a 08.05.pdf",
+ "leitura": "ok",
+ "periodo": "04 A 08 DE MAIO DE 2026",
+ "local": null,
+ "atuacao": "Planilha de atendimento por dia e por órgão/serviço (Autoatendimento, Detran, Sedes, DPDF, Neoenergia, SEEC, Procon, PCDF e outros).",
+ "total_declarado": 1942,
+ "total_trecho": "TOTAL ORGÃO ... TOTAL 1942",
+ "itens": [
+  {
+   "servico": "TOTAL (todos os órgãos, 04 a 08/05)",
+   "quantidade": "1942"
+  },
+  {
+   "servico": "PCDF",
+   "quantidade": "523"
+  },
+  {
+   "servico": "SEDES",
+   "quantidade": "330"
+  },
+  {
+   "servico": "DPDF",
+   "quantidade": "266"
+  },
+  {
+   "servico": "DETRAN",
+   "quantidade": "153"
+  },
+  {
+   "servico": "CODHAB",
+   "quantidade": "142"
+  },
+  {
+   "servico": "SEEC",
+   "quantidade": "136"
+  },
+  {
+   "servico": "NEOENERGIA",
+   "quantidade": "113"
+  },
+  {
+   "servico": "BRB MOBI",
+   "quantidade": "74"
+  },
+  {
+   "servico": "CAESB",
+   "quantidade": "69"
+  }
+ ],
+ "conta": "atendimentos por órgão na planilha de atendimento",
+ "ressalvas": "Total declarado (1942) confere com o painel e com a soma das colunas. Demais colunas: BIOMETRIA 50, DF LEGAL 40, AUTOATENDIMENTO 19, DER 17, MTE 10, PROCON 0. ATENÇÃO para possível dupla contagem: a planilha contabiliza atendimentos de órgãos que também entregaram relatório próprio nesta RA (DETRAN, SEDES, DPDF/Defensoria, NEOENERGIA, DF LEGAL, CAESB, CODHAB); o arquivo não diz se esses atendimentos estão ou não incluídos nos relatórios desses órgãos. O nome do arquivo diz '05.05 a 08.05', mas a planilha cobre 04/05 a 08/05/2026. O mesmo nome de arquivo aparece na lista do órgão 024 - SEJUS. A atribuição dos números às colunas segue a ordem do cabeçalho no texto extraído (soma das colunas confere com o total).",
+ "observacao": "",
+ "omitir": false
 }

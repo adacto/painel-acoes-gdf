@@ -52,5 +52,7 @@
   }
  ],
  "ressalvas": "O relatório não traz um total geral único: traz três linhas 'TOTAL DE OFERTAS EM SAÚDE' (7990, 272 e 5053). Painel = 13315 corresponde à soma dessas três linhas (soma feita fora do relatório); cada uma fecha com os seus totais diários. Os totais são de 'ofertas em saúde', não de pessoas: incluem kits e absorventes entregues ao lado das pessoas atendidas pelo mesmo serviço, triagens ao lado do procedimento, testes, doses de vacina e, no 3º quadro, imóveis e depósitos inspecionados/tratados, imóveis fechados e recusados e animais vacinados. Leitura parcial: o texto extraído do PDF veio com a coluna de totais por linha embaralhada; só entraram em 'itens' os totais legíveis com segurança (os demais serviços têm apenas valores diários no texto extraído e não foram somados). Várias linhas com 0 nos cinco dias (nefrologia, práticas integrativas, atendimentos individuais de psicologia/assistência social/psiquiatria). Local não informado.",
- "conta": "ofertas em saúde (soma dos três quadros)"
+ "conta": "ofertas em saúde",
+ "observacao": "",
+ "omitir": false
 }

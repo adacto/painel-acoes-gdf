@@ -1,24 +1,26 @@
 {
-  "orgao": "036 - SEL",
-  "cod_ra": "P013",
-  "file_id": "18HvaPTjoKSquhK_myVP5LC0q_eZtFuHG",
-  "arquivo": "Relatório Sol Nascente.pdf",
-  "leitura": "ok",
-  "periodo": "17/08/26 À 21/08/26 (período solicitado nos relatórios)",
-  "local": "Centro Olímpico e Paraolímpico Parque da Vaquejada",
-  "atuacao": "Relatórios do Sistema de Inscrições dos Centros Olímpicos e Paraolímpicos: Lista de Inscritos e Lista de Matriculados.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "inscritos e matriculados no centro olímpico e paraolímpico parque da vaquejada",
-  "itens": [
-    {
-      "servico": "Lista de Inscritos – quantitativo",
-      "quantidade": "98"
-    },
-    {
-      "servico": "Lista de Matriculados – quantitativo",
-      "quantidade": "94"
-    }
-  ],
-  "ressalvas": "O arquivo NÃO declara um total único. Painel = 192 corresponde à soma dos dois 'Quantitativo' (98 inscritos + 94 matriculados), feita fora do relatório. Essa soma mistura inscritos e matriculados e contém repetição: pelo menos 5 números de inscrição aparecem nas duas listas. São duas listas nominais (nº de inscrição e nome completo) emitidas em 25/08/2026 — nomes NÃO copiados; a contagem nominal linha a linha não foi refeita. O arquivo não menciona o GDF na Sua Porta nem o Sol Nascente no corpo (só no título); é um relatório do sistema filtrado pelo período 17 a 21/08/26."
+ "orgao": "036 - SEL",
+ "cod_ra": "P013",
+ "file_id": "18HvaPTjoKSquhK_myVP5LC0q_eZtFuHG",
+ "arquivo": "Relatório Sol Nascente.pdf",
+ "leitura": "ok",
+ "periodo": "17/08/26 À 21/08/26 (período solicitado nos relatórios)",
+ "local": "Centro Olímpico e Paraolímpico Parque da Vaquejada",
+ "atuacao": "Relatórios do Sistema de Inscrições dos Centros Olímpicos e Paraolímpicos: Lista de Inscritos e Lista de Matriculados.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "inscritos e matriculados no centro olímpico e paraolímpico parque da vaquejada",
+ "itens": [
+  {
+   "servico": "Lista de Inscritos – quantitativo",
+   "quantidade": "98"
+  },
+  {
+   "servico": "Lista de Matriculados – quantitativo",
+   "quantidade": "94"
+  }
+ ],
+ "ressalvas": "O arquivo NÃO declara um total único. Painel = 192 corresponde à soma dos dois 'Quantitativo' (98 inscritos + 94 matriculados), feita fora do relatório. Essa soma mistura inscritos e matriculados e contém repetição: pelo menos 5 números de inscrição aparecem nas duas listas. São duas listas nominais (nº de inscrição e nome completo) emitidas em 25/08/2026 — nomes NÃO copiados; a contagem nominal linha a linha não foi refeita. O arquivo não menciona o GDF na Sua Porta nem o Sol Nascente no corpo (só no título); é um relatório do sistema filtrado pelo período 17 a 21/08/26.",
+ "observacao": "",
+ "omitir": false
 }

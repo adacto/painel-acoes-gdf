@@ -16,5 +16,7 @@
   }
  ],
  "ressalvas": "O relatório declara 0 atendimento ('Não houve registro de atendimento'); painel sem número para este órgão. Não informa datas.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

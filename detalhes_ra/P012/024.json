@@ -6,15 +6,12 @@
  "leitura": "ok",
  "periodo": "10 a 14 de agosto de 2026",
  "local": null,
- "atuacao": "Planilha de atendimentos diários do posto, por órgão (mesmo conteúdo do arquivo do Na Hora)",
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
  "total_declarado": null,
  "total_trecho": null,
- "itens": [
-  {
-   "servico": "TOTAL (todos os órgãos do posto, 10 a 14/08/2026)",
-   "quantidade": "1818"
-  }
- ],
+ "itens": [],
  "ressalvas": "O arquivo depositado tem o mesmo título e o mesmo conteúdo da planilha do Na Hora (órgão 021): atendimentos diários por órgão, total 1818. Não há coluna nem linha 'SEJUS' e a planilha não descreve nenhum serviço próprio da SEJUS; por isso não foi registrado total do órgão (o 1818 já é o número do Na Hora e não deve ser contado de novo). Painel sem número. Cita só 'SOBRADINHO'.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

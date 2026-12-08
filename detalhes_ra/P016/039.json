@@ -36,5 +36,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (187); a soma da tabela fecha em 187. O texto final cita outra RA: 'facilitando o atendimento direto à população do Sol Nascente'. Os 164 atendimentos do Programa Reflorestar superam o material distribuído declarado (25 mudas e 100 kits de sementes); o relatório não detalha. O arquivo traz nome e matrícula da servidora responsável (não copiados).",
- "conta": "atendimentos (maioria programa Reflorestar)"
+ "conta": "atendimentos (maioria programa Reflorestar)",
+ "observacao": "",
+ "omitir": false
 }

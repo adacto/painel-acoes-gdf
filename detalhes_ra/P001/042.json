@@ -1,32 +1,34 @@
 {
-  "orgao": "042 - POLO RURAL",
-  "cod_ra": "P001",
-  "file_id": "1ggVT4NfV8HdqJV0r5-3aulnCaK0Oq6b7",
-  "arquivo": "Relatório polo rural GDF NA SUA PORTA 02.ITAPOA.pdf",
-  "leitura": "ok",
-  "periodo": "datas como escritas no arquivo: 4/5/2026, 4/6/2026, 4/7/2026, 4/8/2026 e 4/9/2026",
-  "local": "Capão da Erva, entradas E e D",
-  "atuacao": "Terraplanagem com aplicação de RCC na recuperação das estradas rurais / DER com serviço de limpeza da SLU.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": null,
-  "itens": [
-    {
-      "servico": "Terraplanagem com aplicação de RCC na recuperação das estradas rurais (valor repetido em cada uma das cinco datas)",
-      "quantidade": "9km"
-    },
-    {
-      "servico": "OBS: na via",
-      "quantidade": "5km"
-    },
-    {
-      "servico": "OBS: na entrada E",
-      "quantidade": "2.5km"
-    },
-    {
-      "servico": "OBS: na entrada D",
-      "quantidade": "1.5km"
-    }
-  ],
-  "ressalvas": "Não há atendimentos ao público; é serviço de infraestrutura. Painel sem número. '9km' aparece repetido nas cinco linhas (uma por data) e a observação detalha 5km + 2.5km + 1.5km, o que indica que é o mesmo trecho, não 45 km; não somei. ARQUIVO CITA OUTRA DATA: as datas estão escritas como 4/5/2026 a 4/9/2026, formato que não permite afirmar se é dia/mês ou mês/dia; em nenhuma leitura coincidem com 30/03 a 01/04/2026. Título do arquivo traz '02.ITAPOA'."
+ "orgao": "042 - POLO RURAL",
+ "cod_ra": "P001",
+ "file_id": "1ggVT4NfV8HdqJV0r5-3aulnCaK0Oq6b7",
+ "arquivo": "Relatório polo rural GDF NA SUA PORTA 02.ITAPOA.pdf",
+ "leitura": "ok",
+ "periodo": "datas como escritas no arquivo: 4/5/2026, 4/6/2026, 4/7/2026, 4/8/2026 e 4/9/2026",
+ "local": "Capão da Erva, entradas E e D",
+ "atuacao": "Terraplanagem com aplicação de RCC na recuperação das estradas rurais / DER com serviço de limpeza da SLU.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Terraplanagem com aplicação de RCC na recuperação das estradas rurais (valor repetido em cada uma das cinco datas)",
+   "quantidade": "9km"
+  },
+  {
+   "servico": "OBS: na via",
+   "quantidade": "5km"
+  },
+  {
+   "servico": "OBS: na entrada E",
+   "quantidade": "2.5km"
+  },
+  {
+   "servico": "OBS: na entrada D",
+   "quantidade": "1.5km"
+  }
+ ],
+ "ressalvas": "Não há atendimentos ao público; é serviço de infraestrutura. Painel sem número. '9km' aparece repetido nas cinco linhas (uma por data) e a observação detalha 5km + 2.5km + 1.5km, o que indica que é o mesmo trecho, não 45 km; não somei. ARQUIVO CITA OUTRA DATA: as datas estão escritas como 4/5/2026 a 4/9/2026, formato que não permite afirmar se é dia/mês ou mês/dia; em nenhuma leitura coincidem com 30/03 a 01/04/2026. Título do arquivo traz '02.ITAPOA'.",
+ "observacao": "",
+ "omitir": false
 }

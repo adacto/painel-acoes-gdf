@@ -1,24 +1,26 @@
 {
-  "orgao": "048 - SERINTER",
-  "cod_ra": "P018",
-  "file_id": "1JszjHqybn40gtZ6Z10yBwoW9WbVHURtR",
-  "arquivo": "GDF na sua porta Gama.docx",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Participação de Embaixadas com atividades culturais, educativas, promocionais e institucionais em espaço institucional.",
-  "total_declarado": 270,
-  "total_trecho": "participação de 24 Embaixadas, com aproximadamente 270 atendimentos à população",
-  "itens": [
-    {
-      "servico": "Embaixadas participantes",
-      "quantidade": "24"
-    },
-    {
-      "servico": "Atendimentos à população",
-      "quantidade": "aproximadamente 270"
-    }
-  ],
-  "ressalvas": "Número aproximado (\"aproximadamente 270\"). O texto é um relatório da participação de Embaixadas no Programa como um todo (\"ações itinerantes realizadas nas Regiões Administrativas\", \"edições do Programa\") e não diz que os 24 países e os 270 atendimentos sejam apenas da edição do Gama; o Gama é citado só no destaque à Embaixada da Rússia. Não informa período.",
-  "conta": "atendimentos à população pelas embaixadas (aproximado)"
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P018",
+ "file_id": "1JszjHqybn40gtZ6Z10yBwoW9WbVHURtR",
+ "arquivo": "GDF na sua porta Gama.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Participação de Embaixadas com atividades culturais, educativas, promocionais e institucionais em espaço institucional.",
+ "total_declarado": 270,
+ "total_trecho": "participação de 24 Embaixadas, com aproximadamente 270 atendimentos à população",
+ "itens": [
+  {
+   "servico": "Embaixadas participantes",
+   "quantidade": "24"
+  },
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "aproximadamente 270"
+  }
+ ],
+ "ressalvas": "Número aproximado (\"aproximadamente 270\"). O texto é um relatório da participação de Embaixadas no Programa como um todo (\"ações itinerantes realizadas nas Regiões Administrativas\", \"edições do Programa\") e não diz que os 24 países e os 270 atendimentos sejam apenas da edição do Gama; o Gama é citado só no destaque à Embaixada da Rússia. Não informa período.",
+ "conta": "atendimentos à população pelas embaixadas (aproximado)",
+ "observacao": "",
+ "omitir": false
 }

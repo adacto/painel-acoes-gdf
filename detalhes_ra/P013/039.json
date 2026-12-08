@@ -1,40 +1,42 @@
 {
-  "orgao": "039 - SEAGRI",
-  "cod_ra": "P013",
-  "file_id": "12zARjUXpyBDioq4YEXwdklPlaB8J3Tct",
-  "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA.pdf",
-  "leitura": "ok",
-  "periodo": "17 a 21 de agosto de 2026",
-  "local": "Região Administrativa do Sol Nascente",
-  "atuacao": "Orientações sobre serviços da SEAGRI e Programa Reflorestar, com distribuição de mudas e kits de sementes.",
-  "total_declarado": 215,
-  "total_trecho": "Foram realizados 215 atendimentos",
-  "conta": "atendimentos da seagri (maioria programa reflorestar)",
-  "itens": [
-    {
-      "servico": "Regularização Fundiária",
-      "quantidade": "04"
-    },
-    {
-      "servico": "Defesa Agropecuária",
-      "quantidade": "16"
-    },
-    {
-      "servico": "Apreensão de Animais",
-      "quantidade": "05"
-    },
-    {
-      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
-      "quantidade": "190"
-    },
-    {
-      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
-      "quantidade": "25"
-    },
-    {
-      "servico": "Kits de sementes distribuídos",
-      "quantidade": "100"
-    }
-  ],
-  "ressalvas": "Confere com o painel (215) e a soma da tabela fecha (4+16+5+190=215). As 25 mudas e os 100 kits de sementes são informados à parte, fora do total de atendimentos. O arquivo traz o nome e a matrícula da servidora responsável (não copiados)."
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P013",
+ "file_id": "12zARjUXpyBDioq4YEXwdklPlaB8J3Tct",
+ "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA.pdf",
+ "leitura": "ok",
+ "periodo": "17 a 21 de agosto de 2026",
+ "local": "Região Administrativa do Sol Nascente",
+ "atuacao": "Orientações sobre serviços da SEAGRI e Programa Reflorestar, com distribuição de mudas e kits de sementes.",
+ "total_declarado": 215,
+ "total_trecho": "Foram realizados 215 atendimentos",
+ "conta": "atendimentos da seagri (maioria programa reflorestar)",
+ "itens": [
+  {
+   "servico": "Regularização Fundiária",
+   "quantidade": "04"
+  },
+  {
+   "servico": "Defesa Agropecuária",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Apreensão de Animais",
+   "quantidade": "05"
+  },
+  {
+   "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+   "quantidade": "190"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "25"
+  },
+  {
+   "servico": "Kits de sementes distribuídos",
+   "quantidade": "100"
+  }
+ ],
+ "ressalvas": "Confere com o painel (215) e a soma da tabela fecha (4+16+5+190=215). As 25 mudas e os 100 kits de sementes são informados à parte, fora do total de atendimentos. O arquivo traz o nome e a matrícula da servidora responsável (não copiados).",
+ "observacao": "",
+ "omitir": false
 }

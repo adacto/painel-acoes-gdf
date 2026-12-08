@@ -1,24 +1,26 @@
 {
-  "orgao": "048 - SERINTER",
-  "cod_ra": "P020",
-  "file_id": "1hofIGDGoL8bSuShbKK6QOoSIADn5xH-K",
-  "arquivo": "Núcleo Bandeirante - Gdf na sua porta.docx",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Articulação com Embaixadas para atividades culturais, educativas e institucionais; no Núcleo Bandeirante, distribuição de materiais impressos por três Embaixadas.",
-  "total_declarado": 230,
-  "total_trecho": "participação de 25 Embaixadas, com aproximadamente 230 atendimentos à população",
-  "itens": [
-    {
-      "servico": "Embaixadas participantes (relação geral do relatório)",
-      "quantidade": "25"
-    },
-    {
-      "servico": "Atendimentos à população",
-      "quantidade": "aproximadamente 230"
-    }
-  ],
-  "ressalvas": "Painel (230) coincide com o número do relatório, mas com duas ressalvas fortes: (1) o número é aproximado (\"aproximadamente 230\"); (2) o texto associa os 230 atendimentos à participação de 25 Embaixadas no Programa, sem dizer que se referem só ao Núcleo Bandeirante — sobre esta RA o relatório diz apenas que participaram as Embaixadas de El Salvador, Equador e Guatemala, com distribuição de materiais impressos, sem número próprio. O arquivo não traz período nem local da ação.",
-  "conta": "atendimentos à população pelas embaixadas (número aproximado)"
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P020",
+ "file_id": "1hofIGDGoL8bSuShbKK6QOoSIADn5xH-K",
+ "arquivo": "Núcleo Bandeirante - Gdf na sua porta.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Articulação com Embaixadas para atividades culturais, educativas e institucionais; no Núcleo Bandeirante, distribuição de materiais impressos por três Embaixadas.",
+ "total_declarado": 230,
+ "total_trecho": "participação de 25 Embaixadas, com aproximadamente 230 atendimentos à população",
+ "itens": [
+  {
+   "servico": "Embaixadas participantes (relação geral do relatório)",
+   "quantidade": "25"
+  },
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "aproximadamente 230"
+  }
+ ],
+ "ressalvas": "Painel (230) coincide com o número do relatório, mas com duas ressalvas fortes: (1) o número é aproximado (\"aproximadamente 230\"); (2) o texto associa os 230 atendimentos à participação de 25 Embaixadas no Programa, sem dizer que se referem só ao Núcleo Bandeirante — sobre esta RA o relatório diz apenas que participaram as Embaixadas de El Salvador, Equador e Guatemala, com distribuição de materiais impressos, sem número próprio. O arquivo não traz período nem local da ação.",
+ "conta": "atendimentos à população pelas embaixadas (número aproximado)",
+ "observacao": "",
+ "omitir": false
 }

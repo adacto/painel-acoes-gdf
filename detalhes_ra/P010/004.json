@@ -1,56 +1,58 @@
 {
-  "orgao": "004 - SEDES",
-  "cod_ra": "P010",
-  "file_id": "1SgGWOLcJOvUMfaNb8geap1xkYh5hUsj9QJJaAZySNTM",
-  "arquivo": "Planilha sem título",
-  "leitura": "ok",
-  "periodo": null,
-  "local": "Território: planaltina (como escrito no arquivo)",
-  "atuacao": "Planilha de atendimento da SEDES por dia da semana: famílias atendidas, cestas emergenciais, Prato Cheio e ações de atendimento.",
-  "total_declarado": 304,
-  "total_trecho": "Total de Famílias atendidas ... Total 304",
-  "conta": "famílias atendidas",
-  "itens": [
-    {
-      "servico": "Total de Famílias atendidas",
-      "quantidade": "304"
-    },
-    {
-      "servico": "Orientação",
-      "quantidade": "294"
-    },
-    {
-      "servico": "Abertura/atualização de Prontuário",
-      "quantidade": "225"
-    },
-    {
-      "servico": "Apresentação dos Serviços",
-      "quantidade": "206"
-    },
-    {
-      "servico": "Agendamento de atendimento",
-      "quantidade": "175"
-    },
-    {
-      "servico": "Consulta situação cadastral ou do PBF",
-      "quantidade": "128"
-    },
-    {
-      "servico": "Solicitações Prato Cheio",
-      "quantidade": "125"
-    },
-    {
-      "servico": "Consulta situação do benefício PBF (SIBEC)",
-      "quantidade": "42"
-    },
-    {
-      "servico": "Cestas emergenciais",
-      "quantidade": "16"
-    },
-    {
-      "servico": "Entrega da Carteira do Idoso",
-      "quantidade": "6"
-    }
-  ],
-  "ressalvas": "ATENÇÃO: o cabeçalho da planilha diz \"Território: planaltina\", não Recanto das Emas, e o campo \"Data:\" está em branco; o arquivo se chama \"Planilha sem título\". Nada no conteúdo cita Recanto das Emas nem a semana de 13 a 17/07/2026 (só \"Segunda\" a \"Sexta\"). Painel = 304 confere com a linha \"Total de Famílias atendidas\" (61+61+58+53+71). A linha \"Total de pessoas atendidas\" está vazia (total 0). Outras linhas: Concessão de provimentos diversos 5; Emissão de declaração de Cadastro Único/NIS 6."
+ "orgao": "004 - SEDES",
+ "cod_ra": "P010",
+ "file_id": "1SgGWOLcJOvUMfaNb8geap1xkYh5hUsj9QJJaAZySNTM",
+ "arquivo": "Planilha sem título",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Território: planaltina (como escrito no arquivo)",
+ "atuacao": "Planilha de atendimento da SEDES por dia da semana: famílias atendidas, cestas emergenciais, Prato Cheio e ações de atendimento.",
+ "total_declarado": 304,
+ "total_trecho": "Total de Famílias atendidas ... Total 304",
+ "conta": "famílias atendidas",
+ "itens": [
+  {
+   "servico": "Total de Famílias atendidas",
+   "quantidade": "304"
+  },
+  {
+   "servico": "Orientação",
+   "quantidade": "294"
+  },
+  {
+   "servico": "Abertura/atualização de Prontuário",
+   "quantidade": "225"
+  },
+  {
+   "servico": "Apresentação dos Serviços",
+   "quantidade": "206"
+  },
+  {
+   "servico": "Agendamento de atendimento",
+   "quantidade": "175"
+  },
+  {
+   "servico": "Consulta situação cadastral ou do PBF",
+   "quantidade": "128"
+  },
+  {
+   "servico": "Solicitações Prato Cheio",
+   "quantidade": "125"
+  },
+  {
+   "servico": "Consulta situação do benefício PBF (SIBEC)",
+   "quantidade": "42"
+  },
+  {
+   "servico": "Cestas emergenciais",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Entrega da Carteira do Idoso",
+   "quantidade": "6"
+  }
+ ],
+ "ressalvas": "ATENÇÃO: o cabeçalho da planilha diz \"Território: planaltina\", não Recanto das Emas, e o campo \"Data:\" está em branco; o arquivo se chama \"Planilha sem título\". Nada no conteúdo cita Recanto das Emas nem a semana de 13 a 17/07/2026 (só \"Segunda\" a \"Sexta\"). Painel = 304 confere com a linha \"Total de Famílias atendidas\" (61+61+58+53+71). A linha \"Total de pessoas atendidas\" está vazia (total 0). Outras linhas: Concessão de provimentos diversos 5; Emissão de declaração de Cadastro Único/NIS 6.",
+ "observacao": "",
+ "omitir": false
 }

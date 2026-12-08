@@ -1,20 +1,22 @@
 {
-  "orgao": "011 - CAESB",
-  "cod_ra": "P018",
-  "file_id": "1o3514cn9RmUx7KOz3y7BJwA4fKFNFgDm",
-  "arquivo": "Relatório GDF na Sua Porta - Gama.pdf",
-  "leitura": "ok",
-  "periodo": "21 a 25 de setembro de 2026",
-  "local": null,
-  "atuacao": "Unidade móvel para fornecimento de água potável, atendimento comercial (Carreta Na Hora) e atendimento de Ouvidoria.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Capacidade da unidade móvel de água potável",
-      "quantidade": "até 500 litros de água por dia"
-    }
-  ],
-  "ressalvas": "O relatório não traz número de atendimentos; o único número é a capacidade da unidade móvel (\"até 500 litros de água por dia\"), que não é quantidade distribuída. O painel publica 62 e esse número não aparece no arquivo.",
-  "conta": null
+ "orgao": "011 - CAESB",
+ "cod_ra": "P018",
+ "file_id": "1o3514cn9RmUx7KOz3y7BJwA4fKFNFgDm",
+ "arquivo": "Relatório GDF na Sua Porta - Gama.pdf",
+ "leitura": "ok",
+ "periodo": "21 a 25 de setembro de 2026",
+ "local": null,
+ "atuacao": "Unidade móvel para fornecimento de água potável, atendimento comercial (Carreta Na Hora) e atendimento de Ouvidoria.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Capacidade da unidade móvel de água potável",
+   "quantidade": "até 500 litros de água por dia"
+  }
+ ],
+ "ressalvas": "O relatório não traz número de atendimentos; o único número é a capacidade da unidade móvel (\"até 500 litros de água por dia\"), que não é quantidade distribuída. O painel publica 62 e esse número não aparece no arquivo.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

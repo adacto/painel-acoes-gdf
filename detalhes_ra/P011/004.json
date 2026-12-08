@@ -1,56 +1,58 @@
 {
-  "orgao": "004 - SEDES",
-  "cod_ra": "P011",
-  "file_id": "1GxpMyOfM4TRl5uXdTqUAU04aecEY7O6J3N6vJ79EeQM",
-  "arquivo": "Planilha sem título",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Atendimento a famílias: abertura/atualização de prontuário, agendamento, apresentação dos serviços, orientação, Prato Cheio, cestas emergenciais.",
-  "total_declarado": 277,
-  "total_trecho": "Total de Famílias atendidas ... Total 277",
-  "conta": "famílias atendidas",
-  "itens": [
-    {
-      "servico": "Total de Famílias atendidas",
-      "quantidade": "277"
-    },
-    {
-      "servico": "Cestas emergenciais",
-      "quantidade": "12"
-    },
-    {
-      "servico": "Solicitações Prato Cheio",
-      "quantidade": "160"
-    },
-    {
-      "servico": "Abertura/atualização de Prontuário",
-      "quantidade": "197"
-    },
-    {
-      "servico": "Agendamento de atendimento",
-      "quantidade": "130"
-    },
-    {
-      "servico": "Apresentação dos Serviços",
-      "quantidade": "210"
-    },
-    {
-      "servico": "Consulta situação cadastral ou do PBF",
-      "quantidade": "106"
-    },
-    {
-      "servico": "Consulta situação do benefício PBF (SIBEC)",
-      "quantidade": "39"
-    },
-    {
-      "servico": "Entrega da Carteira do Idoso",
-      "quantidade": "5"
-    },
-    {
-      "servico": "Orientação",
-      "quantidade": "260"
-    }
-  ],
-  "ressalvas": "Confere com o painel (277 = 'Total de Famílias atendidas'; soma diária 63+66+71+77). ATENÇÃO: a planilha traz 'Território: planaltina', não Estrutural, e o campo 'Data:' está em branco; o arquivo chama-se 'Planilha sem título' e não cita Estrutural nem a edição em lugar algum. Só há dias da semana (Segunda a Sexta), e a coluna de Sexta está vazia. 'Total de pessoas atendidas' está com 0 (sem lançamentos). Outras linhas: Concessão de provimentos diversos 5; Emissão de declaração de Cadastro Único/NIS 4. A leitura devolveu a tabela até a linha 20 (última: 'Orientação'); não é possível confirmar se há linhas abaixo."
+ "orgao": "004 - SEDES",
+ "cod_ra": "P011",
+ "file_id": "1GxpMyOfM4TRl5uXdTqUAU04aecEY7O6J3N6vJ79EeQM",
+ "arquivo": "Planilha sem título",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimento a famílias: abertura/atualização de prontuário, agendamento, apresentação dos serviços, orientação, Prato Cheio, cestas emergenciais.",
+ "total_declarado": 277,
+ "total_trecho": "Total de Famílias atendidas ... Total 277",
+ "conta": "famílias atendidas",
+ "itens": [
+  {
+   "servico": "Total de Famílias atendidas",
+   "quantidade": "277"
+  },
+  {
+   "servico": "Cestas emergenciais",
+   "quantidade": "12"
+  },
+  {
+   "servico": "Solicitações Prato Cheio",
+   "quantidade": "160"
+  },
+  {
+   "servico": "Abertura/atualização de Prontuário",
+   "quantidade": "197"
+  },
+  {
+   "servico": "Agendamento de atendimento",
+   "quantidade": "130"
+  },
+  {
+   "servico": "Apresentação dos Serviços",
+   "quantidade": "210"
+  },
+  {
+   "servico": "Consulta situação cadastral ou do PBF",
+   "quantidade": "106"
+  },
+  {
+   "servico": "Consulta situação do benefício PBF (SIBEC)",
+   "quantidade": "39"
+  },
+  {
+   "servico": "Entrega da Carteira do Idoso",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Orientação",
+   "quantidade": "260"
+  }
+ ],
+ "ressalvas": "Confere com o painel (277 = 'Total de Famílias atendidas'; soma diária 63+66+71+77). ATENÇÃO: a planilha traz 'Território: planaltina', não Estrutural, e o campo 'Data:' está em branco; o arquivo chama-se 'Planilha sem título' e não cita Estrutural nem a edição em lugar algum. Só há dias da semana (Segunda a Sexta), e a coluna de Sexta está vazia. 'Total de pessoas atendidas' está com 0 (sem lançamentos). Outras linhas: Concessão de provimentos diversos 5; Emissão de declaração de Cadastro Único/NIS 4. A leitura devolveu a tabela até a linha 20 (última: 'Orientação'); não é possível confirmar se há linhas abaixo.",
+ "observacao": "",
+ "omitir": false
 }

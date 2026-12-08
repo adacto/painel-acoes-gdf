@@ -1,48 +1,50 @@
 {
-  "orgao": "020 - Defensoria",
-  "cod_ra": "P021",
-  "file_id": "1IjxNChgtLSdAL93pfc4nRODVuJJ0oYTU",
-  "arquivo": "SEI_218133185_Relatorio_128.pdf",
-  "leitura": "ok",
-  "periodo": "19 de outubro de 2026 a 23 de outubro, das 9h às 17h",
-  "local": "AC 03, Lote 06, Riacho Fundo I, estacionamento ao lado do Conselho Tutelar",
-  "atuacao": "Núcleo de Assistência Jurídica Itinerante: atendimento jurídico gratuito com orientação aos moradores",
-  "total_declarado": 232,
-  "total_trecho": "Foram realizados 232 (duzentos e trinta e dois) atendimentos no total do evento",
-  "conta": "atendimentos jurídicos da unidade itinerante da Defensoria",
-  "itens": [
-    {
-      "servico": "Atendimentos no dia 19/10",
-      "quantidade": "54"
-    },
-    {
-      "servico": "Atendimentos no dia 20/10",
-      "quantidade": "41"
-    },
-    {
-      "servico": "Atendimentos no dia 21/10",
-      "quantidade": "55"
-    },
-    {
-      "servico": "Atendimentos no dia 22/10",
-      "quantidade": "41"
-    },
-    {
-      "servico": "Atendimentos no dia 23/10",
-      "quantidade": "41"
-    },
-    {
-      "servico": "Atendimentos no total do evento",
-      "quantidade": "232"
-    },
-    {
-      "servico": "Petição inicial elaborada na área de família",
-      "quantidade": "01"
-    },
-    {
-      "servico": "Encaminhamento para a SEMED",
-      "quantidade": "01"
-    }
-  ],
-  "ressalvas": "A soma dos dias (54+41+55+41+41) é 232. O relatório traz relação nominal de 10 defensores públicos (nomes não copiados), um deles registrado como ausente."
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P021",
+ "file_id": "1IjxNChgtLSdAL93pfc4nRODVuJJ0oYTU",
+ "arquivo": "SEI_218133185_Relatorio_128.pdf",
+ "leitura": "ok",
+ "periodo": "19 de outubro de 2026 a 23 de outubro, das 9h às 17h",
+ "local": "AC 03, Lote 06, Riacho Fundo I, estacionamento ao lado do Conselho Tutelar",
+ "atuacao": "Núcleo de Assistência Jurídica Itinerante: atendimento jurídico gratuito com orientação aos moradores",
+ "total_declarado": 232,
+ "total_trecho": "Foram realizados 232 (duzentos e trinta e dois) atendimentos no total do evento",
+ "conta": "atendimentos jurídicos da unidade itinerante da Defensoria",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 19/10",
+   "quantidade": "54"
+  },
+  {
+   "servico": "Atendimentos no dia 20/10",
+   "quantidade": "41"
+  },
+  {
+   "servico": "Atendimentos no dia 21/10",
+   "quantidade": "55"
+  },
+  {
+   "servico": "Atendimentos no dia 22/10",
+   "quantidade": "41"
+  },
+  {
+   "servico": "Atendimentos no dia 23/10",
+   "quantidade": "41"
+  },
+  {
+   "servico": "Atendimentos no total do evento",
+   "quantidade": "232"
+  },
+  {
+   "servico": "Petição inicial elaborada na área de família",
+   "quantidade": "01"
+  },
+  {
+   "servico": "Encaminhamento para a SEMED",
+   "quantidade": "01"
+  }
+ ],
+ "ressalvas": "A soma dos dias (54+41+55+41+41) é 232. O relatório traz relação nominal de 10 defensores públicos (nomes não copiados), um deles registrado como ausente.",
+ "observacao": "",
+ "omitir": false
 }

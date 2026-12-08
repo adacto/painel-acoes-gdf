@@ -1,56 +1,58 @@
 {
-  "orgao": "014 - SEPAN",
-  "cod_ra": "P007",
-  "file_id": "1HkIVj3sFACp_ctJ0VCa1UYUYg8qohj8x",
-  "arquivo": "Programa GDF Na Sua Porta – Planaltina_DF.pdf",
-  "leitura": "ok",
-  "periodo": "15 a 19 de maio de 2026 (como escrito no arquivo)",
-  "local": null,
-  "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
-  "total_declarado": 571,
-  "total_trecho": "foram distribuídas ao público 571 vagas de castração",
-  "conta": "vagas de castração distribuídas",
-  "itens": [
-    {
-      "servico": "Vagas - Vidas que Salvam Pets: Paranoá",
-      "quantidade": "205"
-    },
-    {
-      "servico": "Vagas - Hospital Veterinário Brasília Norte: Sobradinho",
-      "quantidade": "366"
-    },
-    {
-      "servico": "Paranoá - cachorros",
-      "quantidade": "60"
-    },
-    {
-      "servico": "Paranoá - cadelas",
-      "quantidade": "53"
-    },
-    {
-      "servico": "Paranoá - gatas",
-      "quantidade": "50"
-    },
-    {
-      "servico": "Paranoá - gatos",
-      "quantidade": "42"
-    },
-    {
-      "servico": "Sobradinho - cachorros",
-      "quantidade": "102"
-    },
-    {
-      "servico": "Sobradinho - cadelas",
-      "quantidade": "141"
-    },
-    {
-      "servico": "Sobradinho - gatas",
-      "quantidade": "68"
-    },
-    {
-      "servico": "Sobradinho - gatos",
-      "quantidade": "55"
-    }
-  ],
-  "ressalvas": "Confere com o painel (571); as somas fecham (205+366=571). ATENÇÃO: o arquivo escreve 'Nos dias 15 a 19 de maio de 2026', enquanto os demais relatórios desta edição de Planaltina indicam 15 a 19 de junho de 2026 — divergência de mês no próprio arquivo. O número conta vagas distribuídas, não castrações realizadas; as clínicas citadas ficam no Paranoá e em Sobradinho."
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P007",
+ "file_id": "1HkIVj3sFACp_ctJ0VCa1UYUYg8qohj8x",
+ "arquivo": "Programa GDF Na Sua Porta – Planaltina_DF.pdf",
+ "leitura": "ok",
+ "periodo": "15 a 19 de maio de 2026 (como escrito no arquivo)",
+ "local": null,
+ "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
+ "total_declarado": 571,
+ "total_trecho": "foram distribuídas ao público 571 vagas de castração",
+ "conta": "vagas de castração distribuídas",
+ "itens": [
+  {
+   "servico": "Vagas - Vidas que Salvam Pets: Paranoá",
+   "quantidade": "205"
+  },
+  {
+   "servico": "Vagas - Hospital Veterinário Brasília Norte: Sobradinho",
+   "quantidade": "366"
+  },
+  {
+   "servico": "Paranoá - cachorros",
+   "quantidade": "60"
+  },
+  {
+   "servico": "Paranoá - cadelas",
+   "quantidade": "53"
+  },
+  {
+   "servico": "Paranoá - gatas",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Paranoá - gatos",
+   "quantidade": "42"
+  },
+  {
+   "servico": "Sobradinho - cachorros",
+   "quantidade": "102"
+  },
+  {
+   "servico": "Sobradinho - cadelas",
+   "quantidade": "141"
+  },
+  {
+   "servico": "Sobradinho - gatas",
+   "quantidade": "68"
+  },
+  {
+   "servico": "Sobradinho - gatos",
+   "quantidade": "55"
+  }
+ ],
+ "ressalvas": "Confere com o painel (571); as somas fecham (205+366=571). ATENÇÃO: o arquivo escreve 'Nos dias 15 a 19 de maio de 2026', enquanto os demais relatórios desta edição de Planaltina indicam 15 a 19 de junho de 2026 — divergência de mês no próprio arquivo. O número conta vagas distribuídas, não castrações realizadas; as clínicas citadas ficam no Paranoá e em Sobradinho.",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,20 +1,17 @@
 {
-  "orgao": "045 - SEPE",
-  "cod_ra": "P003",
-  "file_id": "1CWF_pARzJ53RXfOJzlzfTcCPXfsOUsgYrMIEWzM8P-g",
-  "arquivo": "Relatorio_ações_Riacho Fundo II",
-  "leitura": "parcial",
-  "periodo": "28/04 a 08/05 de 2026",
-  "local": "Região Administrativa do Riacho Fundo II",
-  "atuacao": "Programa Adote uma Praça: visitas técnicas de pré-evento para identificar áreas com potencial de adoção e prospecção de parceiros.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Ordens de Serviço listadas para assinatura da Governadora (itens numerados de 1 a 24)",
-      "quantidade": "24"
-    }
-  ],
-  "conta": null,
-  "ressalvas": "Leitura parcial: o texto devolvido pelo Drive termina cortado no meio de uma frase da lista final de pendências. Relatório sem total de atendimentos; painel sem número para o órgão. O período (28/04 a 08/05) inclui ações de pré-evento, anteriores à semana da edição; o texto está em parte no futuro ('estão sendo realizadas', 'serão coletadas'). Informa 'Nenhum termo se encontra vigente na região'. A lista de 24 ordens de serviço (reforma de quadras, reinstalação de parquinhos e PECs, revitalização de calçadas) aparece como itens que 'a Governadora vai assinar'; o relatório não diz que foram assinadas nem que são ações da SEPE. Os números 'mais de 266 áreas públicas' e 'mais de R$ 92 milhões' referem-se ao programa em todo o DF desde 2019, não a esta RA. DADOS PESSOAIS: o documento traz nomes, telefones e e-mail de lideranças comunitárias e uma 'lista de leads' com 9 registros de requerentes (nome e telefone); nada disso foi copiado. Dois leads são de Taguatinga/Taguapark, e as pendências citam também o Paranoá."
+ "orgao": "045 - SEPE",
+ "cod_ra": "P003",
+ "file_id": "1CWF_pARzJ53RXfOJzlzfTcCPXfsOUsgYrMIEWzM8P-g",
+ "arquivo": "Relatorio_ações_Riacho Fundo II",
+ "leitura": "parcial",
+ "periodo": "28/04 a 08/05 de 2026",
+ "local": "Região Administrativa do Riacho Fundo II",
+ "atuacao": "Programa Adote uma Praça: visitas técnicas de pré-evento para identificar áreas com potencial de adoção e prospecção de parceiros.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "conta": null,
+ "ressalvas": "Leitura parcial: o texto devolvido pelo Drive termina cortado no meio de uma frase da lista final de pendências. Relatório sem total de atendimentos; painel sem número para o órgão. O período (28/04 a 08/05) inclui ações de pré-evento, anteriores à semana da edição; o texto está em parte no futuro ('estão sendo realizadas', 'serão coletadas'). Informa 'Nenhum termo se encontra vigente na região'. A lista de 24 ordens de serviço (reforma de quadras, reinstalação de parquinhos e PECs, revitalização de calçadas) aparece como itens que 'a Governadora vai assinar'; o relatório não diz que foram assinadas nem que são ações da SEPE. Os números 'mais de 266 áreas públicas' e 'mais de R$ 92 milhões' referem-se ao programa em todo o DF desde 2019, não a esta RA. DADOS PESSOAIS: o documento traz nomes, telefones e e-mail de lideranças comunitárias e uma 'lista de leads' com 9 registros de requerentes (nome e telefone); nada disso foi copiado. Dois leads são de Taguatinga/Taguapark, e as pendências citam também o Paranoá.",
+ "observacao": "",
+ "omitir": true
 }

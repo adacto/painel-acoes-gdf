@@ -1,48 +1,50 @@
 {
-  "orgao": "005 - SEDET",
-  "cod_ra": "P009",
-  "file_id": "1CL_svlksI5H12NvQrwbAJ1xTJ2tO4qzz",
-  "arquivo": "RelatÃ³rio Programa GDF na Sua Porta SÃ£o SebastiÃ£o.docx (1).pdf",
-  "leitura": "ok",
-  "periodo": "30/06 a 03/07/2026 das 9h às 16h",
-  "local": "Praça da Administração Regional de São Sebastião - Av. Comercial, 1511A",
-  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: Cesta do Trabalhador, CTPS Digital, encaminhamento a vagas, orientações",
-  "total_declarado": 563,
-  "total_trecho": "Ao longo dos quatro dias de ação, foram realizados 563 atendimentos",
-  "itens": [
-    {
-      "servico": "Cestas do Trabalhador entregues",
-      "quantidade": "195"
-    },
-    {
-      "servico": "Solicitações indeferidas",
-      "quantidade": "173"
-    },
-    {
-      "servico": "Homologações de processos",
-      "quantidade": "07"
-    },
-    {
-      "servico": "Orientações e emissões da CTPS Digital",
-      "quantidade": "02"
-    },
-    {
-      "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
-      "quantidade": "333"
-    },
-    {
-      "servico": "Cartas de encaminhamento para oportunidades de trabalho",
-      "quantidade": "23"
-    },
-    {
-      "servico": "Orientações jurídicas",
-      "quantidade": "06"
-    },
-    {
-      "servico": "Orientações contábeis",
-      "quantidade": "04"
-    }
-  ],
-  "ressalvas": "O relatório fala em quatro dias (30/06 a 03/07/2026). A soma dos itens listados (743) é maior que o total declarado (563); o relatório não explica a relação entre eles. Total confere com o painel (563).",
-  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante"
+ "orgao": "005 - SEDET",
+ "cod_ra": "P009",
+ "file_id": "1CL_svlksI5H12NvQrwbAJ1xTJ2tO4qzz",
+ "arquivo": "RelatÃ³rio Programa GDF na Sua Porta SÃ£o SebastiÃ£o.docx (1).pdf",
+ "leitura": "ok",
+ "periodo": "30/06 a 03/07/2026 das 9h às 16h",
+ "local": "Praça da Administração Regional de São Sebastião - Av. Comercial, 1511A",
+ "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: Cesta do Trabalhador, CTPS Digital, encaminhamento a vagas, orientações",
+ "total_declarado": 563,
+ "total_trecho": "Ao longo dos quatro dias de ação, foram realizados 563 atendimentos",
+ "itens": [
+  {
+   "servico": "Cestas do Trabalhador entregues",
+   "quantidade": "195"
+  },
+  {
+   "servico": "Solicitações indeferidas",
+   "quantidade": "173"
+  },
+  {
+   "servico": "Homologações de processos",
+   "quantidade": "07"
+  },
+  {
+   "servico": "Orientações e emissões da CTPS Digital",
+   "quantidade": "02"
+  },
+  {
+   "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
+   "quantidade": "333"
+  },
+  {
+   "servico": "Cartas de encaminhamento para oportunidades de trabalho",
+   "quantidade": "23"
+  },
+  {
+   "servico": "Orientações jurídicas",
+   "quantidade": "06"
+  },
+  {
+   "servico": "Orientações contábeis",
+   "quantidade": "04"
+  }
+ ],
+ "ressalvas": "O relatório fala em quatro dias (30/06 a 03/07/2026). A soma dos itens listados (743) é maior que o total declarado (563); o relatório não explica a relação entre eles. Total confere com o painel (563).",
+ "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
+ "observacao": "",
+ "omitir": false
 }

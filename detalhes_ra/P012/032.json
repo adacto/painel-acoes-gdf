@@ -22,5 +22,7 @@
   }
  ],
  "ressalvas": "Os dois arquivos são um por região (um 'Região Administrativa Sobradinho I', outro 'Sobradinho II'), com texto idêntico, mesmo local (Estacionamento do Estádio Augustinho Lima) e diferença só no campo 'Tipo de Atividade': Sobradinho I = 'Oficina de Informática Básica e Oficina de Inteligência Artificial'; Sobradinho II = 'Oficina de Audiovisual com Inteligência Artificial'. Nenhum traz número de atendidos, datas ou total; o único número ('até 80 alunos por formação') é capacidade, não público atendido. Sem total declarado; painel sem número. A ação é realizada pelo Instituto Bombeiros de Responsabilidade Social – IBRES em parceria com a SECTI-DF.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

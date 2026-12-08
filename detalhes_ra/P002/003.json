@@ -1,20 +1,22 @@
 {
-  "orgao": "003 - SSP",
-  "cod_ra": "P002",
-  "file_id": "1eSbnHmZuUEd45-05viGndm7ichP0sq4r",
-  "arquivo": "Relatório GDF na Sua Porta - Paranoá.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": "14 pontos em quadras do Paranoá (endereços listados no arquivo)",
-  "atuacao": "Providências sobre solicitações relacionadas à presença de veículos abandonados (carcaças) em logradouros públicos.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Pontos (endereços) onde as ações sobre veículos abandonados foram executadas",
-      "quantidade": "14 (pontos numerados de 1 a 14 na lista)"
-    }
-  ],
-  "ressalvas": "O relatório não traz total de atendimentos nem quantidade de veículos; o painel também não publica número. A lista tem 14 pontos numerados, mas há endereços repetidos (pontos 10 e 11 iguais; 6 e 12; 7 e 13; 8 e 14), de modo que os endereços distintos são menos de 14. O arquivo diz que parte dos proprietários retirou os veículos após notificação e que os demais foram recolhidos ao depósito, sem quantificar. Não informa datas. Alguns pontos são endereços de casas/lotes (não reproduzidos aqui).",
-  "conta": null
+ "orgao": "003 - SSP",
+ "cod_ra": "P002",
+ "file_id": "1eSbnHmZuUEd45-05viGndm7ichP0sq4r",
+ "arquivo": "Relatório GDF na Sua Porta - Paranoá.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "14 pontos em quadras do Paranoá (endereços listados no arquivo)",
+ "atuacao": "Providências sobre solicitações relacionadas à presença de veículos abandonados (carcaças) em logradouros públicos. As ações foram oriundas de solicitações pretéritas da população pelo canal ADM24h",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Pontos (endereços) onde as ações sobre veículos abandonados foram executadas",
+   "quantidade": "14 (pontos numerados de 1 a 14 na lista)"
+  }
+ ],
+ "ressalvas": "O relatório não traz total de atendimentos nem quantidade de veículos; o painel também não publica número. A lista tem 14 pontos numerados, mas há endereços repetidos (pontos 10 e 11 iguais; 6 e 12; 7 e 13; 8 e 14), de modo que os endereços distintos são menos de 14. O arquivo diz que parte dos proprietários retirou os veículos após notificação e que os demais foram recolhidos ao depósito, sem quantificar. Não informa datas. Alguns pontos são endereços de casas/lotes (não reproduzidos aqui).",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

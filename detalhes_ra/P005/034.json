@@ -1,44 +1,46 @@
 {
-  "orgao": "034 - Atendimento a Comunidade",
-  "cod_ra": "P005",
-  "file_id": "1kIgHbYkx88Djo--g5LntKUuNcieCX8jh",
-  "arquivo": "GDF NA SUA PORTA - 26 DE SETEMBRO - SEAC.pdf",
-  "leitura": "ok",
-  "periodo": "25/05/2026 a 29/05/2026",
-  "local": null,
-  "atuacao": "Projeto Atendimento em Movimento: tabela diária de demandas e de CPF.",
-  "conta": "demandas do projeto Atendimento em Movimento",
-  "total_declarado": 769,
-  "total_trecho": "TOTAL 769 228",
-  "itens": [
-    {
-      "servico": "Demandas (total)",
-      "quantidade": "769"
-    },
-    {
-      "servico": "CPF (total)",
-      "quantidade": "228"
-    },
-    {
-      "servico": "Demandas em 25/05/2026",
-      "quantidade": "130"
-    },
-    {
-      "servico": "Demandas em 26/05/2026",
-      "quantidade": "256"
-    },
-    {
-      "servico": "Demandas em 27/05/2026",
-      "quantidade": "141"
-    },
-    {
-      "servico": "Demandas em 28/05/2026",
-      "quantidade": "120"
-    },
-    {
-      "servico": "Demandas em 29/05/2026",
-      "quantidade": "122"
-    }
-  ],
-  "ressalvas": "O painel (769) corresponde ao total da coluna 'DEMANDAS'; o relatório traz também a coluna 'CPF' com total 228 (42+59+45+32+50), sem explicar o que ela conta. As somas diárias fecham. O arquivo é só a tabela, sem descrição das demandas."
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P005",
+ "file_id": "1kIgHbYkx88Djo--g5LntKUuNcieCX8jh",
+ "arquivo": "GDF NA SUA PORTA - 26 DE SETEMBRO - SEAC.pdf",
+ "leitura": "ok",
+ "periodo": "25/05/2026 a 29/05/2026",
+ "local": null,
+ "atuacao": "Projeto Atendimento em Movimento: tabela diária de demandas e de CPF.",
+ "conta": "demandas do projeto Atendimento em Movimento",
+ "total_declarado": 769,
+ "total_trecho": "TOTAL 769 228",
+ "itens": [
+  {
+   "servico": "Demandas (total)",
+   "quantidade": "769"
+  },
+  {
+   "servico": "CPF (total)",
+   "quantidade": "228"
+  },
+  {
+   "servico": "Demandas em 25/05/2026",
+   "quantidade": "130"
+  },
+  {
+   "servico": "Demandas em 26/05/2026",
+   "quantidade": "256"
+  },
+  {
+   "servico": "Demandas em 27/05/2026",
+   "quantidade": "141"
+  },
+  {
+   "servico": "Demandas em 28/05/2026",
+   "quantidade": "120"
+  },
+  {
+   "servico": "Demandas em 29/05/2026",
+   "quantidade": "122"
+  }
+ ],
+ "ressalvas": "O painel (769) corresponde ao total da coluna 'DEMANDAS'; o relatório traz também a coluna 'CPF' com total 228 (42+59+45+32+50), sem explicar o que ela conta. As somas diárias fecham. O arquivo é só a tabela, sem descrição das demandas.",
+ "observacao": "",
+ "omitir": false
 }

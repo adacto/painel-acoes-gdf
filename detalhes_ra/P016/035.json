@@ -12,7 +12,7 @@
  "itens": [
   {
    "servico": "Atendimentos",
-   "quantidade": "47 (soma dos lançamentos diários)"
+   "quantidade": "47"
   },
   {
    "servico": "9/8/2026",
@@ -36,5 +36,7 @@
   }
  ],
  "ressalvas": "A planilha traz só lançamentos diários, sem linha de total: 10, 9, 10, 11 e 7; a soma (47) confere com o painel, mas foi feita fora do arquivo. As datas aparecem no texto extraído como 9/8/2026 a 9/12/2026 (formato mês/dia, isto é, 8 a 12 de setembro). O título da planilha diz 'PROGRAMA GDF BATE À SUA PORTA'. Endereço não informado.",
- "conta": "atendimentos de carteira de artesão e manualista"
+ "conta": "atendimentos de carteira de artesão e manualista",
+ "observacao": "",
+ "omitir": false
 }

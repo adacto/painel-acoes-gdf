@@ -1,28 +1,30 @@
 {
-  "orgao": "030 - Juventude",
-  "cod_ra": "P021",
-  "file_id": "1OIVjPR1HZN2s-HmTS_55kaM41I7BejnO",
-  "arquivo": "GDF_na_Sua_Porta_RiachoFundo_Outubro2026.pdf",
-  "leitura": "ok",
-  "periodo": "19 a 23 de Outubro de 2026",
-  "local": "Riacho Fundo — Sucupira e Kanegae",
-  "atuacao": "Orientações aos jovens e informações sobre o ID Jovem; Oficina de Barbeiro na sexta-feira",
-  "total_declarado": 52,
-  "total_trecho": "TOTAL 5 dias 52",
-  "conta": "jovens atendidos (oficina de barbeiro e orientações sobre ID Jovem)",
-  "itens": [
-    {
-      "servico": "Jovens atendidos - total",
-      "quantidade": "52"
-    },
-    {
-      "servico": "Oficina de Barbeiro (sexta, 23/10) - participantes",
-      "quantidade": "8"
-    },
-    {
-      "servico": "Orientações aos jovens e ID Jovem (durante a semana)",
-      "quantidade": "44"
-    }
-  ],
-  "ressalvas": "O relatório registra que a quantidade de atendimentos por dia nas orientações não foi anotada separadamente; o total de 44 refere-se à semana inteira. 8 + 44 = 52."
+ "orgao": "030 - Juventude",
+ "cod_ra": "P021",
+ "file_id": "1OIVjPR1HZN2s-HmTS_55kaM41I7BejnO",
+ "arquivo": "GDF_na_Sua_Porta_RiachoFundo_Outubro2026.pdf",
+ "leitura": "ok",
+ "periodo": "19 a 23 de Outubro de 2026",
+ "local": "Riacho Fundo — Sucupira e Kanegae",
+ "atuacao": "Orientações aos jovens e informações sobre o ID Jovem; Oficina de Barbeiro na sexta-feira",
+ "total_declarado": 52,
+ "total_trecho": "TOTAL 5 dias 52",
+ "conta": "jovens atendidos (oficina de barbeiro e orientações sobre ID Jovem)",
+ "itens": [
+  {
+   "servico": "Jovens atendidos - total",
+   "quantidade": "52"
+  },
+  {
+   "servico": "Oficina de Barbeiro (sexta, 23/10) - participantes",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Orientações aos jovens e ID Jovem (durante a semana)",
+   "quantidade": "44"
+  }
+ ],
+ "ressalvas": "O relatório registra que a quantidade de atendimentos por dia nas orientações não foi anotada separadamente; o total de 44 refere-se à semana inteira. 8 + 44 = 52.",
+ "observacao": "",
+ "omitir": false
 }

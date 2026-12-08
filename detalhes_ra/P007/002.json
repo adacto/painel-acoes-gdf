@@ -1,36 +1,38 @@
 {
-  "orgao": "002 - SEE",
-  "cod_ra": "P007",
-  "file_id": "1ta7lQWa4LgRtbLaSZhMHZQMq2RAZMi3j",
-  "arquivo": "GDF NA SUA PORTA - PLANALTINA.pdf",
-  "leitura": "ok",
-  "periodo": "15 a 19 de Junho de 2026",
-  "local": null,
-  "atuacao": "Atendimentos à comunidade e orientações educacionais: Cartão Uniforme, inscrição para creche, matrículas, pagamento de professores temporários.",
-  "total_declarado": 14,
-  "total_trecho": "Total de atendimentos registrados 14",
-  "conta": "atendimentos individuais registrados pela SEEDF",
-  "itens": [
-    {
-      "servico": "Dúvidas sobre Cartão Uniforme",
-      "quantidade": "3"
-    },
-    {
-      "servico": "Orientações de Remanejamento de ENEEs",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Orientações para inscrição em creche",
-      "quantidade": "1"
-    },
-    {
-      "servico": "Orientações sobre matrículas na rede pública",
-      "quantidade": "5 (EJA)"
-    },
-    {
-      "servico": "Dúvidas sobre pagamento de professores temporários",
-      "quantidade": "5"
-    }
-  ],
-  "ressalvas": "Confere com o painel (14); a soma dos itens fecha (3+0+1+5+5=14). Quadro de atendimentos coletivos está em branco ('-')."
+ "orgao": "002 - SEE",
+ "cod_ra": "P007",
+ "file_id": "1ta7lQWa4LgRtbLaSZhMHZQMq2RAZMi3j",
+ "arquivo": "GDF NA SUA PORTA - PLANALTINA.pdf",
+ "leitura": "ok",
+ "periodo": "15 a 19 de Junho de 2026",
+ "local": null,
+ "atuacao": "Atendimentos à comunidade e orientações educacionais: Cartão Uniforme, inscrição para creche, matrículas, pagamento de professores temporários.",
+ "total_declarado": 14,
+ "total_trecho": "Total de atendimentos registrados 14",
+ "conta": "atendimentos individuais registrados pela SEEDF",
+ "itens": [
+  {
+   "servico": "Dúvidas sobre Cartão Uniforme",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Orientações de Remanejamento de ENEEs",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Orientações para inscrição em creche",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Orientações sobre matrículas na rede pública",
+   "quantidade": "5 (EJA)"
+  },
+  {
+   "servico": "Dúvidas sobre pagamento de professores temporários",
+   "quantidade": "5"
+  }
+ ],
+ "ressalvas": "Confere com o painel (14); a soma dos itens fecha (3+0+1+5+5=14). Quadro de atendimentos coletivos está em branco ('-').",
+ "observacao": "",
+ "omitir": false
 }

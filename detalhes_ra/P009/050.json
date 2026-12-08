@@ -1,20 +1,22 @@
 {
-  "orgao": "050 - Emater",
-  "cod_ra": "P009",
-  "file_id": "18Yd7hqNn-i-fVENNI-b6oBJZSZ7XeSGb",
-  "arquivo": "Edição São Sebastião.docx",
-  "leitura": "ok",
-  "periodo": "ao longo de toda a semana (sem datas)",
-  "local": "Edição São Sebastião",
-  "atuacao": "Atendimentos realizados pela Emater-DF (relatório não descreve os serviços)",
-  "total_declarado": 70,
-  "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 70 pessoas",
-  "itens": [
-    {
-      "servico": "Pessoas atendidas ao longo de toda a semana",
-      "quantidade": "70 pessoas"
-    }
-  ],
-  "ressalvas": "Relatório de duas linhas: só informa o total de pessoas atendidas, sem descrever serviços nem datas. Traz o nome do servidor responsável pela informação (não copiado). Total confere com o painel (70).",
-  "conta": "pessoas atendidas pela Emater-DF"
+ "orgao": "050 - Emater",
+ "cod_ra": "P009",
+ "file_id": "18Yd7hqNn-i-fVENNI-b6oBJZSZ7XeSGb",
+ "arquivo": "Edição São Sebastião.docx",
+ "leitura": "ok",
+ "periodo": "ao longo de toda a semana (sem datas)",
+ "local": "Edição São Sebastião",
+ "atuacao": "Atendimentos realizados pela Emater-DF (relatório não descreve os serviços)",
+ "total_declarado": 70,
+ "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 70 pessoas",
+ "itens": [
+  {
+   "servico": "Pessoas atendidas ao longo de toda a semana",
+   "quantidade": "70 pessoas"
+  }
+ ],
+ "ressalvas": "Relatório de duas linhas: só informa o total de pessoas atendidas, sem descrever serviços nem datas. Traz o nome do servidor responsável pela informação (não copiado). Total confere com o painel (70).",
+ "conta": "pessoas atendidas pela Emater-DF",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,20 +1,22 @@
 {
-  "orgao": "037 - CULTURA",
-  "cod_ra": "P013",
-  "file_id": "1JARhl-_k3_OdVd2rRnIQarRSVToJfJA9",
-  "arquivo": "Sol Nascente.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": "Região Administrativa do Sol Nascente",
-  "atuacao": "Projeto Mala do Livro: distribuição gratuita de exemplares à população e informações sobre o programa.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "livros distribuídos (mala do livro)",
-  "itens": [
-    {
-      "servico": "Exemplares distribuídos gratuitamente (Mala do Livro)",
-      "quantidade": "aproximadamente 450"
-    }
-  ],
-  "ressalvas": "O relatório NÃO declara total de atendimentos nem de pessoas. Painel = 450 vem de 'distribuição gratuita de aproximadamente 450 exemplares': é quantidade de livros, e aproximada, não atendimentos. O arquivo não informa datas nem endereço."
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P013",
+ "file_id": "1JARhl-_k3_OdVd2rRnIQarRSVToJfJA9",
+ "arquivo": "Sol Nascente.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Região Administrativa do Sol Nascente",
+ "atuacao": "Projeto Mala do Livro: distribuição gratuita de exemplares à população e informações sobre o programa.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "livros distribuídos (mala do livro)",
+ "itens": [
+  {
+   "servico": "Exemplares distribuídos gratuitamente (Mala do Livro)",
+   "quantidade": "aproximadamente 450"
+  }
+ ],
+ "ressalvas": "O relatório NÃO declara total de atendimentos nem de pessoas. Painel = 450 vem de 'distribuição gratuita de aproximadamente 450 exemplares': é quantidade de livros, e aproximada, não atendimentos. O arquivo não informa datas nem endereço.",
+ "observacao": "",
+ "omitir": false
 }

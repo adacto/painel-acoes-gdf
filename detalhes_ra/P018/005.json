@@ -1,40 +1,42 @@
 {
-  "orgao": "005 - SEDET",
-  "cod_ra": "P018",
-  "file_id": "1X5Qc7TDSChcR4-MSBBBaC5W_EwV6BkVg",
-  "arquivo": "RelatÃ³rio Programa GDF na Sua Porta GAMA.pdf",
-  "leitura": "ok",
-  "periodo": "21 a 25 de setembro de 2026",
-  "local": "Área Especial nº 07, Setor Central, estacionamento ao lado da Inspetoria de Saúde do Gama, próximo à Rodoviária do Gama",
-  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante.",
-  "total_declarado": 1086,
-  "total_trecho": "foram realizados 1.086 atendimentos",
-  "itens": [
-    {
-      "servico": "Cestas do Trabalhador entregues",
-      "quantidade": "300"
-    },
-    {
-      "servico": "Atendimentos relacionados à solicitação do benefício",
-      "quantidade": "562"
-    },
-    {
-      "servico": "Atendimentos de informações (Cesta do Trabalhador, QualificaDF e Programa Prospera)",
-      "quantidade": "489"
-    },
-    {
-      "servico": "Atendimentos relacionados a vagas de emprego",
-      "quantidade": "30"
-    },
-    {
-      "servico": "Orientações jurídicas",
-      "quantidade": "03"
-    },
-    {
-      "servico": "Orientações contábeis",
-      "quantidade": "02"
-    }
-  ],
-  "ressalvas": "O parágrafo do total diz \"cinco dias de ação do GDF na Sua Porta, realizados em Brazlândia\", embora o título, o período e o endereço sejam do Gama. Os itens 562 + 489 + 30 + 03 + 02 somam 1.086; as 300 cestas entregues ficam fora dessa soma.",
-  "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante"
+ "orgao": "005 - SEDET",
+ "cod_ra": "P018",
+ "file_id": "1X5Qc7TDSChcR4-MSBBBaC5W_EwV6BkVg",
+ "arquivo": "RelatÃ³rio Programa GDF na Sua Porta GAMA.pdf",
+ "leitura": "ok",
+ "periodo": "21 a 25 de setembro de 2026",
+ "local": "Área Especial nº 07, Setor Central, estacionamento ao lado da Inspetoria de Saúde do Gama, próximo à Rodoviária do Gama",
+ "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante.",
+ "total_declarado": 1086,
+ "total_trecho": "foram realizados 1.086 atendimentos",
+ "itens": [
+  {
+   "servico": "Cestas do Trabalhador entregues",
+   "quantidade": "300"
+  },
+  {
+   "servico": "Atendimentos relacionados à solicitação do benefício",
+   "quantidade": "562"
+  },
+  {
+   "servico": "Atendimentos de informações (Cesta do Trabalhador, QualificaDF e Programa Prospera)",
+   "quantidade": "489"
+  },
+  {
+   "servico": "Atendimentos relacionados a vagas de emprego",
+   "quantidade": "30"
+  },
+  {
+   "servico": "Orientações jurídicas",
+   "quantidade": "03"
+  },
+  {
+   "servico": "Orientações contábeis",
+   "quantidade": "02"
+  }
+ ],
+ "ressalvas": "O parágrafo do total diz \"cinco dias de ação do GDF na Sua Porta, realizados em Brazlândia\", embora o título, o período e o endereço sejam do Gama. Os itens 562 + 489 + 30 + 03 + 02 somam 1.086; as 300 cestas entregues ficam fora dessa soma.",
+ "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
+ "observacao": "",
+ "omitir": false
 }

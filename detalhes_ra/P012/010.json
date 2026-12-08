@@ -42,5 +42,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (1284); a soma dos cinco dias fecha. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata; o número não deve ser contado duas vezes). A planilha tem uma única linha ('Público Atendido') e não descreve a atividade nem o local; 'Educação de Trânsito' consta só no título do arquivo. Cita 'EDIÇÃO SOBRADINHO', sem separar as duas regiões.",
- "conta": "público atendido (educação de trânsito)"
+ "conta": "público atendido (educação de trânsito)",
+ "observacao": "",
+ "omitir": false
 }

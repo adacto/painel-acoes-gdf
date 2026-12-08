@@ -11,5 +11,7 @@
  "total_trecho": null,
  "itens": [],
  "ressalvas": "Arquivo sem número algum sobre a atuação em Santa Maria: não informa quantas praças ou locais foram visitados, quantas pessoas foram ouvidas nem datas (traz só o ano 2026). Os únicos números são históricos do programa em todo o DF ('mais de 229 áreas públicas' recuperadas desde 2019 e 'mais de R$ 72 milhões' em investimentos privados), que não se referem a esta edição. O texto pula do item 3 para o item 5. Painel sem número para este órgão.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": true
 }

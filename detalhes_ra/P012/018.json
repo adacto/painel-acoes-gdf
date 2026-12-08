@@ -26,5 +26,7 @@
   }
  ],
  "ressalvas": "Dois arquivos, um por serviço (remoção de entulho; coleta de animais mortos), cada um com uma única linha. Não há total de atendimentos nem de pessoas (são quantidades de serviço: toneladas e animais); painel sem número. A planilha de animais mortos traz o período '10/08/2026 a 14/07/2026)' (mês final 07, anterior ao inicial; provável erro de digitação do próprio arquivo). Nenhum dos arquivos informa a região administrativa nem o local (o nome Sobradinho não aparece no conteúdo), portanto não há separação entre Sobradinho e Sobradinho II.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

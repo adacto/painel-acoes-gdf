@@ -1,52 +1,54 @@
 {
-  "orgao": "030 - Juventude",
-  "cod_ra": "P007",
-  "file_id": "1OT6xKIIw5v3AZx6IIqMpxGV12ISJv8EY",
-  "arquivo": "Relatorio_SEJUVE_Planaltina_Junho2026_v2.pdf",
-  "leitura": "ok",
-  "periodo": "15 a 19 de Junho de 2026",
-  "local": "Espaço SEJUVE no GDF na Sua Porta — Planaltina",
-  "atuacao": "Oficinas (confeitaria, barbeiro, maquiagem, cabeleireiro, IA, defesa pessoal), informações sobre ID Jovem e exemplar do Estatuto da Juventude.",
-  "total_declarado": 33,
-  "total_trecho": "TOTAL GERAL 33 (33 cadastros · 5 dias · 10 sessões · 7 modalidades de oficinas)",
-  "conta": "cadastros de jovens nas oficinas da SEJUVE",
-  "itens": [
-    {
-      "servico": "Oficina de Maquiagem (2 sessões) - cadastros",
-      "quantidade": "9"
-    },
-    {
-      "servico": "Oficina de Confeitaria - cadastros",
-      "quantidade": "6"
-    },
-    {
-      "servico": "Oficina de IA (2 sessões) - cadastros",
-      "quantidade": "5"
-    },
-    {
-      "servico": "Oficina de Barbeiro - cadastros",
-      "quantidade": "4"
-    },
-    {
-      "servico": "Oficina de Cabeleireiro - cadastros",
-      "quantidade": "4"
-    },
-    {
-      "servico": "Defesa Pessoal — Jiu-Jitsu - cadastros",
-      "quantidade": "3"
-    },
-    {
-      "servico": "Show / Abertura Cultural (Handriell X) - cadastros",
-      "quantidade": "2"
-    },
-    {
-      "servico": "Sessões",
-      "quantidade": "10"
-    },
-    {
-      "servico": "Modalidades de oficina",
-      "quantidade": "7"
-    }
-  ],
-  "ressalvas": "Confere com o painel (33); as somas fecham por oficina (6+4+9+4+5+3+2=33) e por dia (2+10+8+8+5=33). O número conta cadastros, não pessoas distintas (o relatório não diz se há jovens em mais de uma oficina). 2 dos 33 cadastros são da abertura/show do dia 15/06, não de oficina. Pintura de rosto e distribuição de pipoca são citadas sem quantidade."
+ "orgao": "030 - Juventude",
+ "cod_ra": "P007",
+ "file_id": "1OT6xKIIw5v3AZx6IIqMpxGV12ISJv8EY",
+ "arquivo": "Relatorio_SEJUVE_Planaltina_Junho2026_v2.pdf",
+ "leitura": "ok",
+ "periodo": "15 a 19 de Junho de 2026",
+ "local": "Espaço SEJUVE no GDF na Sua Porta — Planaltina",
+ "atuacao": "Oficinas (confeitaria, barbeiro, maquiagem, cabeleireiro, IA, defesa pessoal), informações sobre ID Jovem e exemplar do Estatuto da Juventude.",
+ "total_declarado": 33,
+ "total_trecho": "TOTAL GERAL 33 (33 cadastros · 5 dias · 10 sessões · 7 modalidades de oficinas)",
+ "conta": "cadastros de jovens nas oficinas da SEJUVE",
+ "itens": [
+  {
+   "servico": "Oficina de Maquiagem (2 sessões) - cadastros",
+   "quantidade": "9"
+  },
+  {
+   "servico": "Oficina de Confeitaria - cadastros",
+   "quantidade": "6"
+  },
+  {
+   "servico": "Oficina de IA (2 sessões) - cadastros",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Oficina de Barbeiro - cadastros",
+   "quantidade": "4"
+  },
+  {
+   "servico": "Oficina de Cabeleireiro - cadastros",
+   "quantidade": "4"
+  },
+  {
+   "servico": "Defesa Pessoal — Jiu-Jitsu - cadastros",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Show / Abertura Cultural (Handriell X) - cadastros",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Sessões",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Modalidades de oficina",
+   "quantidade": "7"
+  }
+ ],
+ "ressalvas": "Confere com o painel (33); as somas fecham por oficina (6+4+9+4+5+3+2=33) e por dia (2+10+8+8+5=33). O número conta cadastros, não pessoas distintas (o relatório não diz se há jovens em mais de uma oficina). 2 dos 33 cadastros são da abertura/show do dia 15/06, não de oficina. Pintura de rosto e distribuição de pipoca são citadas sem quantidade.",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,56 +1,58 @@
 {
-  "orgao": "021 - Na Hora",
-  "cod_ra": "P001",
-  "file_id": "1MpRqh-3EkpT_kdei953fZt1XDkPLatZJ",
-  "arquivo": "PLANILHA DE ATENDIMENTO - ITAPOÃ 31.03.26 a 01.04.26.pdf",
-  "leitura": "ok",
-  "periodo": "30/03/26 a 01/04/26",
-  "local": "Itapoã – Unidade Móvel do Na Hora",
-  "atuacao": "Planilha de atendimento da Unidade Móvel do Na Hora, por dia e por órgão atendente.",
-  "total_declarado": 552,
-  "total_trecho": "TOTAL ORGÃO 14 61 20 24 36 61 148 28 1 1 153 5 552",
-  "conta": "atendimentos na unidade móvel do na hora",
-  "itens": [
-    {
-      "servico": "TOTAL (todos os órgãos, três dias)",
-      "quantidade": "552"
-    },
-    {
-      "servico": "SEDES",
-      "quantidade": "153"
-    },
-    {
-      "servico": "PCDF",
-      "quantidade": "148"
-    },
-    {
-      "servico": "DPDF",
-      "quantidade": "61"
-    },
-    {
-      "servico": "SEEC",
-      "quantidade": "61"
-    },
-    {
-      "servico": "NEO ENERGIA",
-      "quantidade": "36"
-    },
-    {
-      "servico": "CODHAB",
-      "quantidade": "28"
-    },
-    {
-      "servico": "CAESB",
-      "quantidade": "24"
-    },
-    {
-      "servico": "DETRAN",
-      "quantidade": "20"
-    },
-    {
-      "servico": "AUTOATENDIMENTO",
-      "quantidade": "14"
-    }
-  ],
-  "ressalvas": "Confere com o painel (552). Totais por dia: 153 (30/03), 225 (31/03) e 174 (01/04), soma 552. Além dos itens listados constam PROCON 5, DER 1 e DF LEGAL 1. O total reúne atendimentos de vários órgãos dentro da unidade móvel (SEDES, PCDF, DPDF etc.), que podem estar também nos relatórios desses órgãos; o arquivo não esclarece. O título do arquivo diz '31.03.26 a 01.04.26', mas o conteúdo cobre 30/03 a 01/04/26."
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P001",
+ "file_id": "1MpRqh-3EkpT_kdei953fZt1XDkPLatZJ",
+ "arquivo": "PLANILHA DE ATENDIMENTO - ITAPOÃ 31.03.26 a 01.04.26.pdf",
+ "leitura": "ok",
+ "periodo": "30/03/26 a 01/04/26",
+ "local": "Itapoã – Unidade Móvel do Na Hora",
+ "atuacao": "Planilha de atendimento da Unidade Móvel do Na Hora, por dia e por órgão atendente.",
+ "total_declarado": 552,
+ "total_trecho": "TOTAL ORGÃO 14 61 20 24 36 61 148 28 1 1 153 5 552",
+ "conta": "atendimentos na unidade móvel do na hora",
+ "itens": [
+  {
+   "servico": "TOTAL (todos os órgãos, três dias)",
+   "quantidade": "552"
+  },
+  {
+   "servico": "SEDES",
+   "quantidade": "153"
+  },
+  {
+   "servico": "PCDF",
+   "quantidade": "148"
+  },
+  {
+   "servico": "DPDF",
+   "quantidade": "61"
+  },
+  {
+   "servico": "SEEC",
+   "quantidade": "61"
+  },
+  {
+   "servico": "NEO ENERGIA",
+   "quantidade": "36"
+  },
+  {
+   "servico": "CODHAB",
+   "quantidade": "28"
+  },
+  {
+   "servico": "CAESB",
+   "quantidade": "24"
+  },
+  {
+   "servico": "DETRAN",
+   "quantidade": "20"
+  },
+  {
+   "servico": "AUTOATENDIMENTO",
+   "quantidade": "14"
+  }
+ ],
+ "ressalvas": "Confere com o painel (552). Totais por dia: 153 (30/03), 225 (31/03) e 174 (01/04), soma 552. Além dos itens listados constam PROCON 5, DER 1 e DF LEGAL 1. O total reúne atendimentos de vários órgãos dentro da unidade móvel (SEDES, PCDF, DPDF etc.), que podem estar também nos relatórios desses órgãos; o arquivo não esclarece. O título do arquivo diz '31.03.26 a 01.04.26', mas o conteúdo cobre 30/03 a 01/04/26.",
+ "observacao": "",
+ "omitir": false
 }

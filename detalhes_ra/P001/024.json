@@ -1,56 +1,17 @@
 {
-  "orgao": "024 - SEJUS",
-  "cod_ra": "P001",
-  "file_id": "1dp-n0lBBLNr8hrwN8TaS33OArw0SLsYD",
-  "arquivo": "PLANILHA DE ATENDIMENTO - ITAPOÃ 31.03.26 a 01.04.26.pdf",
-  "leitura": "ok",
-  "periodo": "30/03/26 a 01/04/26",
-  "local": "Itapoã – Unidade Móvel do Na Hora",
-  "atuacao": "Planilha de atendimento da Unidade Móvel do Na Hora, por dia e por órgão atendente.",
-  "total_declarado": 552,
-  "total_trecho": "TOTAL ORGÃO 14 61 20 24 36 61 148 28 1 1 153 5 552",
-  "conta": null,
-  "itens": [
-    {
-      "servico": "TOTAL (todos os órgãos, três dias)",
-      "quantidade": "552"
-    },
-    {
-      "servico": "SEDES",
-      "quantidade": "153"
-    },
-    {
-      "servico": "PCDF",
-      "quantidade": "148"
-    },
-    {
-      "servico": "DPDF",
-      "quantidade": "61"
-    },
-    {
-      "servico": "SEEC",
-      "quantidade": "61"
-    },
-    {
-      "servico": "NEO ENERGIA",
-      "quantidade": "36"
-    },
-    {
-      "servico": "CODHAB",
-      "quantidade": "28"
-    },
-    {
-      "servico": "CAESB",
-      "quantidade": "24"
-    },
-    {
-      "servico": "DETRAN",
-      "quantidade": "20"
-    },
-    {
-      "servico": "AUTOATENDIMENTO",
-      "quantidade": "14"
-    }
-  ],
-  "ressalvas": "RISCO DE CONTAGEM EM DOBRO: o arquivo depositado para a SEJUS tem o mesmo título e o mesmo conteúdo da planilha do Na Hora (órgão 021, outro file_id); o total 552 é o da Unidade Móvel do Na Hora, já publicado no painel para o órgão 021. O arquivo não traz linha nem coluna 'SEJUS' nem serviço próprio da SEJUS. Painel sem número para a SEJUS. O título diz '31.03.26 a 01.04.26', mas o conteúdo cobre 30/03 a 01/04/26."
+ "orgao": "024 - SEJUS",
+ "cod_ra": "P001",
+ "file_id": "1dp-n0lBBLNr8hrwN8TaS33OArw0SLsYD",
+ "arquivo": "PLANILHA DE ATENDIMENTO - ITAPOÃ 31.03.26 a 01.04.26.pdf",
+ "leitura": "ok",
+ "periodo": "30/03/26 a 01/04/26",
+ "local": "Itapoã – Unidade Móvel do Na Hora",
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
+ "total_declarado": 552,
+ "total_trecho": "TOTAL ORGÃO 14 61 20 24 36 61 148 28 1 1 153 5 552",
+ "conta": null,
+ "itens": [],
+ "ressalvas": "RISCO DE CONTAGEM EM DOBRO: o arquivo depositado para a SEJUS tem o mesmo título e o mesmo conteúdo da planilha do Na Hora (órgão 021, outro file_id); o total 552 é o da Unidade Móvel do Na Hora, já publicado no painel para o órgão 021. O arquivo não traz linha nem coluna 'SEJUS' nem serviço próprio da SEJUS. Painel sem número para a SEJUS. O título diz '31.03.26 a 01.04.26', mas o conteúdo cobre 30/03 a 01/04/26.",
+ "observacao": "",
+ "omitir": false
 }

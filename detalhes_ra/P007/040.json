@@ -1,36 +1,38 @@
 {
-  "orgao": "040 - CODHAB",
-  "cod_ra": "P007",
-  "file_id": "1fs0EwMxigA8EDbwsCeC0I0GI_QZ_fbmI",
-  "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - PLANALTINA.pdf",
-  "leitura": "ok",
-  "periodo": "15 de junho a 19 de junho de 2026",
-  "local": "Estacionamento de Funções Múltiplas, ao lado da Administração Regional, Avenida Uberdan Cardoso, Setor Administrativo",
-  "atuacao": "Carreta da Regularização: esclarecimentos sobre regularização fundiária, orientações ao público e consultas de processos.",
-  "total_declarado": 312,
-  "total_trecho": "totalizando 312 atendimentos nesse período",
-  "conta": "atendimentos na Carreta da Regularização",
-  "itens": [
-    {
-      "servico": "Atendimentos em 15 de junho de 2026",
-      "quantidade": "68"
-    },
-    {
-      "servico": "Atendimentos em 16 de junho de 2026",
-      "quantidade": "56"
-    },
-    {
-      "servico": "Atendimentos em 17 de junho de 2026",
-      "quantidade": "43"
-    },
-    {
-      "servico": "Atendimentos em 18 de junho de 2026",
-      "quantidade": "73"
-    },
-    {
-      "servico": "Atendimentos em 19 de junho de 2026",
-      "quantidade": "72"
-    }
-  ],
-  "ressalvas": "Confere com o painel (312); a soma dos dias fecha (68+56+43+73+72=312). Segundo o relatório, todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária'. O total (312) é igual ao da Defensoria (020) nesta edição — coincidência de valores entre relatórios distintos, ambos com soma diária própria. A planilha do Na Hora (021) traz uma coluna CODHAB com 136, valor diferente."
+ "orgao": "040 - CODHAB",
+ "cod_ra": "P007",
+ "file_id": "1fs0EwMxigA8EDbwsCeC0I0GI_QZ_fbmI",
+ "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - PLANALTINA.pdf",
+ "leitura": "ok",
+ "periodo": "15 de junho a 19 de junho de 2026",
+ "local": "Estacionamento de Funções Múltiplas, ao lado da Administração Regional, Avenida Uberdan Cardoso, Setor Administrativo",
+ "atuacao": "Carreta da Regularização: esclarecimentos sobre regularização fundiária, orientações ao público e consultas de processos.",
+ "total_declarado": 312,
+ "total_trecho": "totalizando 312 atendimentos nesse período",
+ "conta": "atendimentos na Carreta da Regularização",
+ "itens": [
+  {
+   "servico": "Atendimentos em 15 de junho de 2026",
+   "quantidade": "68"
+  },
+  {
+   "servico": "Atendimentos em 16 de junho de 2026",
+   "quantidade": "56"
+  },
+  {
+   "servico": "Atendimentos em 17 de junho de 2026",
+   "quantidade": "43"
+  },
+  {
+   "servico": "Atendimentos em 18 de junho de 2026",
+   "quantidade": "73"
+  },
+  {
+   "servico": "Atendimentos em 19 de junho de 2026",
+   "quantidade": "72"
+  }
+ ],
+ "ressalvas": "Confere com o painel (312); a soma dos dias fecha (68+56+43+73+72=312). Segundo o relatório, todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária'. O total (312) é igual ao da Defensoria (020) nesta edição — coincidência de valores entre relatórios distintos, ambos com soma diária própria. A planilha do Na Hora (021) traz uma coluna CODHAB com 136, valor diferente.",
+ "observacao": "",
+ "omitir": false
 }

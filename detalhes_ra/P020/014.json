@@ -1,32 +1,34 @@
 {
-  "orgao": "014 - SEPAN",
-  "cod_ra": "P020",
-  "file_id": "1Ide-6iisrl34SLmxuhQwd1uAS_1zKY58",
-  "arquivo": "GDF na Sua Porta NÚCLEO BANDEIRANTE.pdf",
-  "leitura": "ok",
-  "periodo": "13 a 17 de outubro de 2026",
-  "local": null,
-  "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
-  "total_declarado": 389,
-  "total_trecho": "foram distribuídas ao público 389 vagas de castração",
-  "itens": [
-    {
-      "servico": "Vagas de castração - cachorros",
-      "quantidade": "77"
-    },
-    {
-      "servico": "Vagas de castração - cadelas",
-      "quantidade": "152"
-    },
-    {
-      "servico": "Vagas de castração - gatas",
-      "quantidade": "94"
-    },
-    {
-      "servico": "Vagas de castração - gatos",
-      "quantidade": "66"
-    }
-  ],
-  "ressalvas": "Confere com o painel (389) e a soma fecha (77+152+94+66=389). O número conta vagas de castração distribuídas, não castrações realizadas.",
-  "conta": "vagas de castração distribuídas"
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P020",
+ "file_id": "1Ide-6iisrl34SLmxuhQwd1uAS_1zKY58",
+ "arquivo": "GDF na Sua Porta NÚCLEO BANDEIRANTE.pdf",
+ "leitura": "ok",
+ "periodo": "13 a 17 de outubro de 2026",
+ "local": null,
+ "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
+ "total_declarado": 389,
+ "total_trecho": "foram distribuídas ao público 389 vagas de castração",
+ "itens": [
+  {
+   "servico": "Vagas de castração - cachorros",
+   "quantidade": "77"
+  },
+  {
+   "servico": "Vagas de castração - cadelas",
+   "quantidade": "152"
+  },
+  {
+   "servico": "Vagas de castração - gatas",
+   "quantidade": "94"
+  },
+  {
+   "servico": "Vagas de castração - gatos",
+   "quantidade": "66"
+  }
+ ],
+ "ressalvas": "Confere com o painel (389) e a soma fecha (77+152+94+66=389). O número conta vagas de castração distribuídas, não castrações realizadas.",
+ "conta": "vagas de castração distribuídas",
+ "observacao": "",
+ "omitir": false
 }

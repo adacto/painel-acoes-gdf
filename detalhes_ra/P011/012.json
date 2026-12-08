@@ -1,36 +1,38 @@
 {
-  "orgao": "012 - CEB",
-  "cod_ra": "P011",
-  "file_id": "1UERKrF9VUxYcTkGbVoStrjSSbzKa6ji8",
-  "arquivo": "GDF_NaSuaPorta_CidadeEstrutural_Atualizacao.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Dados de manutenção (atendimentos de iluminação pública) e dados de obra em execução no Residencial Santa Luzia.",
-  "total_declarado": 26,
-  "total_trecho": "Atendimentos: 26",
-  "conta": "atendimentos de manutenção (solicitações registradas no período do evento)",
-  "itens": [
-    {
-      "servico": "Atendimentos (Dados de Manutenção)",
-      "quantidade": "26"
-    },
-    {
-      "servico": "Obra em execução – Residencial Santa Luzia Etapa 1 – valor investido",
-      "quantidade": "R$ 192.474,20"
-    },
-    {
-      "servico": "Obra em execução – Residencial Santa Luzia Etapa 1 – UC beneficiadas",
-      "quantidade": "743"
-    },
-    {
-      "servico": "Obra em execução – Residencial Santa Luzia Etapa 3 – valor investido",
-      "quantidade": "R$ 175.697,07"
-    },
-    {
-      "servico": "Obra em execução – Residencial Santa Luzia Etapa 3 – UC beneficiadas",
-      "quantidade": "1.724"
-    }
-  ],
-  "ressalvas": "Confere com o painel (26). Os atendimentos são solicitações registradas no Sistema Administração 24 Horas, nos sistemas da CEB-IPES, via aplicativo e na Central de Atendimento 'no período do evento' (o arquivo não informa as datas), não atendimentos presenciais no evento. As obras constam como 'Em Execução' (não concluídas); 'UC' = Unidades Consumidoras Beneficiadas."
+ "orgao": "012 - CEB",
+ "cod_ra": "P011",
+ "file_id": "1UERKrF9VUxYcTkGbVoStrjSSbzKa6ji8",
+ "arquivo": "GDF_NaSuaPorta_CidadeEstrutural_Atualizacao.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Dados de manutenção (atendimentos de iluminação pública) e dados de obra em execução no Residencial Santa Luzia.",
+ "total_declarado": 26,
+ "total_trecho": "Atendimentos: 26",
+ "conta": "atendimentos de manutenção (solicitações registradas no período do evento)",
+ "itens": [
+  {
+   "servico": "Atendimentos (Dados de Manutenção)",
+   "quantidade": "26"
+  },
+  {
+   "servico": "Obra em execução – Residencial Santa Luzia Etapa 1 – valor investido",
+   "quantidade": "R$ 192.474,20"
+  },
+  {
+   "servico": "Obra em execução – Residencial Santa Luzia Etapa 1 – UC beneficiadas",
+   "quantidade": "743"
+  },
+  {
+   "servico": "Obra em execução – Residencial Santa Luzia Etapa 3 – valor investido",
+   "quantidade": "R$ 175.697,07"
+  },
+  {
+   "servico": "Obra em execução – Residencial Santa Luzia Etapa 3 – UC beneficiadas",
+   "quantidade": "1.724"
+  }
+ ],
+ "ressalvas": "Confere com o painel (26). Os atendimentos são solicitações registradas no Sistema Administração 24 Horas, nos sistemas da CEB-IPES, via aplicativo e na Central de Atendimento 'no período do evento' (o arquivo não informa as datas), não atendimentos presenciais no evento. As obras constam como 'Em Execução' (não concluídas); 'UC' = Unidades Consumidoras Beneficiadas.",
+ "observacao": "",
+ "omitir": false
 }

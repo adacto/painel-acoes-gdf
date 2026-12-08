@@ -1,28 +1,30 @@
 {
-  "orgao": "018 - SLU",
-  "cod_ra": "P018",
-  "file_id": "1fZD-6tfL6GhT-efAF5gwUAHJd0ZdsbeT",
-  "arquivo": "catacao.xlsx",
-  "leitura": "ok",
-  "periodo": "21/09/2026 a 25/09/2026",
-  "local": null,
-  "atuacao": "Serviço de catação, com equipe de catadores.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Catação - quantidade de equipes",
-      "quantidade": "1 equipe por dia"
-    },
-    {
-      "servico": "Catação - catadores por equipe",
-      "quantidade": "15 catadores"
-    },
-    {
-      "servico": "Catação - área total",
-      "quantidade": "600m²"
-    }
-  ],
-  "ressalvas": "O arquivo não traz total de atendimentos nem menciona o Gama no conteúdo. Painel sem número para o órgão.",
-  "conta": null
+ "orgao": "018 - SLU",
+ "cod_ra": "P018",
+ "file_id": "1fZD-6tfL6GhT-efAF5gwUAHJd0ZdsbeT",
+ "arquivo": "catacao.xlsx",
+ "leitura": "ok",
+ "periodo": "21/09/2026 a 25/09/2026",
+ "local": null,
+ "atuacao": "Serviço de catação, com equipe de catadores.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Catação - quantidade de equipes",
+   "quantidade": "1 equipe por dia"
+  },
+  {
+   "servico": "Catação - catadores por equipe",
+   "quantidade": "15 catadores"
+  },
+  {
+   "servico": "Catação - área total",
+   "quantidade": "600m²"
+  }
+ ],
+ "ressalvas": "O arquivo não traz total de atendimentos nem menciona o Gama no conteúdo. Painel sem número para o órgão.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

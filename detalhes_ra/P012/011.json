@@ -50,5 +50,7 @@
   }
  ],
  "ressalvas": "DIVERGE/NÃO LOCALIZADO: painel = 84 NÃO aparece em nenhum dos dois arquivos. Relação entre os arquivos: um é o relatório da participação no evento (10 a 14/08/2026), sem número de atendimentos (só a capacidade 'até 500 litros de água por dia'); o outro ('Obras de Saneamento Sobradinho – CAESB 08/2026') é um informe de obras, com valores de investimento e obras de períodos anteriores (2025 e junho/2026) ou ainda em execução (conclusão prevista para o final de setembro de 2026), não de atendimentos do evento. 'Aproximadamente 355 mil habitantes' é a população beneficiada declarada para a obra, não público atendido. Para referência, a planilha do posto Na Hora desta edição (arquivo de outro órgão) traz 69 na coluna CAESB. Os arquivos citam Sobradinho, sem separar Sobradinho II. O informe de obras traz nomes de dirigentes e do elaborador, não copiados.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

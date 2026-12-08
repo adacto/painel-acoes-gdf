@@ -1,20 +1,22 @@
 {
-  "orgao": "037 - CULTURA",
-  "cod_ra": "P021",
-  "file_id": "1WNSa_B26xOeIZLd0gflC27JF7D4samdI",
-  "arquivo": "GDF NA SUA PORTA RIACHO FUNDO I.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": "RIACHO FUNDO I",
-  "atuacao": "Doação de livros (SECEC-GDF)",
-  "total_declarado": 1150,
-  "total_trecho": "RIACHO FUNDO I: 1.150 LIVROS DOADOS",
-  "conta": "livros doados",
-  "itens": [
-    {
-      "servico": "Livros doados",
-      "quantidade": "1.150"
-    }
-  ],
-  "ressalvas": "O arquivo tem uma única frase, sem datas nem detalhamento. O número é de livros doados, não de pessoas atendidas."
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P021",
+ "file_id": "1WNSa_B26xOeIZLd0gflC27JF7D4samdI",
+ "arquivo": "GDF NA SUA PORTA RIACHO FUNDO I.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "RIACHO FUNDO I",
+ "atuacao": "Doação de livros (SECEC-GDF)",
+ "total_declarado": 1150,
+ "total_trecho": "RIACHO FUNDO I: 1.150 LIVROS DOADOS",
+ "conta": "livros doados",
+ "itens": [
+  {
+   "servico": "Livros doados",
+   "quantidade": "1.150"
+  }
+ ],
+ "ressalvas": "O arquivo tem uma única frase, sem datas nem detalhamento. O número é de livros doados, não de pessoas atendidas.",
+ "observacao": "",
+ "omitir": false
 }

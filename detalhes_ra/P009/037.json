@@ -1,20 +1,22 @@
 {
-  "orgao": "037 - CULTURA",
-  "cod_ra": "P009",
-  "file_id": "1CEw0c-sYYlkRABtO8gaK77TLXA4Q_nwN",
-  "arquivo": "São Sebastião.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": "Região Administrativa de São Sebastião",
-  "atuacao": "Exposição do Projeto Mala do Livro, orientações ao público e doação de livros",
-  "total_declarado": 400,
-  "total_trecho": "promoveu a doação de aproximadamente 400 livros",
-  "itens": [
-    {
-      "servico": "Livros doados (Projeto Mala do Livro)",
-      "quantidade": "aproximadamente 400"
-    }
-  ],
-  "ressalvas": "Número aproximado ('aproximadamente 400') e conta livros doados, não pessoas atendidas. O relatório não informa datas nem número de atendimentos. Painel = 400 corresponde aos livros doados.",
-  "conta": "livros doados (Mala do Livro)"
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P009",
+ "file_id": "1CEw0c-sYYlkRABtO8gaK77TLXA4Q_nwN",
+ "arquivo": "São Sebastião.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Região Administrativa de São Sebastião",
+ "atuacao": "Exposição do Projeto Mala do Livro, orientações ao público e doação de livros",
+ "total_declarado": 400,
+ "total_trecho": "promoveu a doação de aproximadamente 400 livros",
+ "itens": [
+  {
+   "servico": "Livros doados (Projeto Mala do Livro)",
+   "quantidade": "aproximadamente 400"
+  }
+ ],
+ "ressalvas": "Número aproximado ('aproximadamente 400') e conta livros doados, não pessoas atendidas. O relatório não informa datas nem número de atendimentos. Painel = 400 corresponde aos livros doados.",
+ "conta": "livros doados (Mala do Livro)",
+ "observacao": "",
+ "omitir": false
 }

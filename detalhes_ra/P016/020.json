@@ -11,5 +11,7 @@
  "total_trecho": null,
  "itens": [],
  "ressalvas": "Conteúdo do relatório não pôde ser lido; nenhum número foi extraído deste arquivo. Painel = 274 não pôde ser conferido aqui. O texto extraído cita apenas o nome interno 'SEI_215206057_Relatorio_117.pdf'.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

@@ -1,56 +1,58 @@
 {
-  "orgao": "001 - SES",
-  "cod_ra": "P021",
-  "file_id": "1lainLGeZ0MBqJLuQ0ahzMq_e1LUcEyFI",
-  "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Riacho Fundo I.pdf",
-  "leitura": "ok",
-  "periodo": "19/10/2026 a 23/10/2026",
-  "local": null,
-  "atuacao": "Ofertas em saúde: odontologia móvel, consultas, Implanon, testes rápidos, saúde mental, vacinação antirrábica, visitas domiciliares, vigilância sanitária",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": "ofertas em saúde (soma dos três quadros do relatório)",
-  "itens": [
-    {
-      "servico": "Kits de higiene bucal entregues",
-      "quantidade": "400"
-    },
-    {
-      "servico": "Atendimento Básico - Unidade de Odontologia Móvel (pessoas atendidas)",
-      "quantidade": "49"
-    },
-    {
-      "servico": "Bolsa Família (atendimentos)",
-      "quantidade": "52"
-    },
-    {
-      "servico": "Consulta médica (família e comunidade) - consultas realizadas",
-      "quantidade": "66"
-    },
-    {
-      "servico": "Implanons inseridos",
-      "quantidade": "308"
-    },
-    {
-      "servico": "Total de testes rápidos",
-      "quantidade": "135"
-    },
-    {
-      "servico": "Educação em Saúde Mental e prevenção da violência (participantes)",
-      "quantidade": "158"
-    },
-    {
-      "servico": "Vacinação antirrábica - total de animais",
-      "quantidade": "94"
-    },
-    {
-      "servico": "Visitas domiciliares - imóveis inspecionados",
-      "quantidade": "743"
-    },
-    {
-      "servico": "Educação em saúde trabalhador (atendimentos)",
-      "quantidade": "111"
-    }
-  ],
-  "ressalvas": "O relatório não traz um total geral único: são três quadros, cada um com sua linha 'TOTAL DE OFERTAS EM SAÚDE' (1390, 316 e 1610). O painel (3316) é igual à soma desses três totais. Os totais dos quadros incluem triagens lançadas com o mesmo número do serviço (triagem para consulta médica 66, triagem para Implanon 308, triagem em saúde mental 158) e, no terceiro quadro, imóveis e depósitos inspecionados/tratados/eliminados, vistorias e animais vacinados, não apenas atendimentos a pessoas. Vacinação humana: total de doses 0."
+ "orgao": "001 - SES",
+ "cod_ra": "P021",
+ "file_id": "1lainLGeZ0MBqJLuQ0ahzMq_e1LUcEyFI",
+ "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Riacho Fundo I.pdf",
+ "leitura": "ok",
+ "periodo": "19/10/2026 a 23/10/2026",
+ "local": null,
+ "atuacao": "Ofertas em saúde: odontologia móvel, consultas, Implanon, testes rápidos, saúde mental, vacinação antirrábica, visitas domiciliares, vigilância sanitária",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "ofertas em saúde",
+ "itens": [
+  {
+   "servico": "Kits de higiene bucal entregues",
+   "quantidade": "400"
+  },
+  {
+   "servico": "Atendimento Básico - Unidade de Odontologia Móvel (pessoas atendidas)",
+   "quantidade": "49"
+  },
+  {
+   "servico": "Bolsa Família (atendimentos)",
+   "quantidade": "52"
+  },
+  {
+   "servico": "Consulta médica (família e comunidade) - consultas realizadas",
+   "quantidade": "66"
+  },
+  {
+   "servico": "Implanons inseridos",
+   "quantidade": "308"
+  },
+  {
+   "servico": "Total de testes rápidos",
+   "quantidade": "135"
+  },
+  {
+   "servico": "Educação em Saúde Mental e prevenção da violência (participantes)",
+   "quantidade": "158"
+  },
+  {
+   "servico": "Vacinação antirrábica - total de animais",
+   "quantidade": "94"
+  },
+  {
+   "servico": "Visitas domiciliares - imóveis inspecionados",
+   "quantidade": "743"
+  },
+  {
+   "servico": "Educação em saúde trabalhador (atendimentos)",
+   "quantidade": "111"
+  }
+ ],
+ "ressalvas": "O relatório não traz um total geral único: são três quadros, cada um com sua linha 'TOTAL DE OFERTAS EM SAÚDE' (1390, 316 e 1610). O painel (3316) é igual à soma desses três totais. Os totais dos quadros incluem triagens lançadas com o mesmo número do serviço (triagem para consulta médica 66, triagem para Implanon 308, triagem em saúde mental 158) e, no terceiro quadro, imóveis e depósitos inspecionados/tratados/eliminados, vistorias e animais vacinados, não apenas atendimentos a pessoas. Vacinação humana: total de doses 0.",
+ "observacao": "",
+ "omitir": false
 }

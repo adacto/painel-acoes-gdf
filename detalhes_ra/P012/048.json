@@ -20,5 +20,7 @@
   }
  ],
  "ressalvas": "Painel = 320 corresponde a 'aproximadamente 320 atendimentos' (número aproximado). O texto não diz o período nem o local, e não deixa claro que os 320 atendimentos e as 23 Embaixadas se referem só a Sobradinho: a frase trata da participação no Programa 'nas ações itinerantes realizadas nas Regiões Administrativas', e Sobradinho só é citado no destaque sobre a Embaixada de El Salvador. A relação de países lista 23 nomes, igual ao número declarado. Nomes de autoridades (embaixador, secretário) não copiados. Não menciona Sobradinho II.",
- "conta": "atendimentos em estandes de embaixadas (valor aproximado)"
+ "conta": "atendimentos em estandes de embaixadas (valor aproximado)",
+ "observacao": "",
+ "omitir": false
 }

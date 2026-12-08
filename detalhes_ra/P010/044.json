@@ -1,24 +1,26 @@
 {
-  "orgao": "044 - Família",
-  "cod_ra": "P010",
-  "file_id": "1_aV5nZDK7hYcvWOI1jWfelQXTXUzCxrq",
-  "arquivo": "RELATÓRIO RECANTO DAS EMAS.pdf",
-  "leitura": "ok",
-  "periodo": "13 a 17 de Julho de 2026",
-  "local": "Região Administrativa do Recanto das Emas",
-  "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria.",
-  "total_declarado": 67,
-  "total_trecho": "Atendimentos realizados: aproximadamente 67",
-  "conta": "atendimentos realizados (Família Protegida e Família Resiliente)",
-  "itens": [
-    {
-      "servico": "Atendimentos realizados",
-      "quantidade": "aproximadamente 67"
-    },
-    {
-      "servico": "Encaminhamentos de material educacional realizados",
-      "quantidade": "aproximadamente 67"
-    }
-  ],
-  "ressalvas": "Painel = 67 corresponde a \"Atendimentos realizados: aproximadamente 67\" — número aproximado, segundo o próprio relatório."
+ "orgao": "044 - Família",
+ "cod_ra": "P010",
+ "file_id": "1_aV5nZDK7hYcvWOI1jWfelQXTXUzCxrq",
+ "arquivo": "RELATÓRIO RECANTO DAS EMAS.pdf",
+ "leitura": "ok",
+ "periodo": "13 a 17 de Julho de 2026",
+ "local": "Região Administrativa do Recanto das Emas",
+ "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria.",
+ "total_declarado": 67,
+ "total_trecho": "Atendimentos realizados: aproximadamente 67",
+ "conta": "atendimentos realizados (Família Protegida e Família Resiliente)",
+ "itens": [
+  {
+   "servico": "Atendimentos realizados",
+   "quantidade": "aproximadamente 67"
+  },
+  {
+   "servico": "Encaminhamentos de material educacional realizados",
+   "quantidade": "aproximadamente 67"
+  }
+ ],
+ "ressalvas": "Painel = 67 corresponde a \"Atendimentos realizados: aproximadamente 67\" — número aproximado, segundo o próprio relatório.",
+ "observacao": "",
+ "omitir": false
 }

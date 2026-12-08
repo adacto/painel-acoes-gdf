@@ -1,24 +1,26 @@
 {
-  "orgao": "003 - SSP",
-  "cod_ra": "P011",
-  "file_id": "1MGuqZKWVi3E4MlAz5kssy_cN01NVawe1",
-  "arquivo": "relatorio GDF NA SUA PORTA - Estrutural.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": "Ponto 1: Quadra 03, conjunto 10, Esquina da Rua, Setor Norte, Estrutural/DF",
-  "atuacao": "Providências sobre solicitações de veículos abandonados em logradouros públicos, em articulação com o Departamento de Trânsito.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": null,
-  "itens": [
-    {
-      "servico": "Veículos retirados voluntariamente pelos proprietários após notificação",
-      "quantidade": "28"
-    },
-    {
-      "servico": "Endereços de execução listados (Ponto 1)",
-      "quantidade": "1"
-    }
-  ],
-  "ressalvas": "O relatório não traz total de atendimentos e o painel não tem número para este órgão. Único quantitativo: 'retirada voluntária de outros 28 veículos após a devida notificação' (o texto diz 'outros 28', sem informar a quantidade anterior). O arquivo diz que veículos foram recolhidos ao depósito, sem informar quantos. Não informa datas."
+ "orgao": "003 - SSP",
+ "cod_ra": "P011",
+ "file_id": "1MGuqZKWVi3E4MlAz5kssy_cN01NVawe1",
+ "arquivo": "relatorio GDF NA SUA PORTA - Estrutural.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Ponto 1: Quadra 03, conjunto 10, Esquina da Rua, Setor Norte, Estrutural/DF",
+ "atuacao": "Providências sobre solicitações de veículos abandonados em logradouros públicos, em articulação com o Departamento de Trânsito. As ações foram oriundas de solicitações pretéritas da população pelo canal ADM24h",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Veículos retirados voluntariamente pelos proprietários após notificação",
+   "quantidade": "28"
+  },
+  {
+   "servico": "Endereços de execução listados (Ponto 1)",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "O relatório não traz total de atendimentos e o painel não tem número para este órgão. Único quantitativo: 'retirada voluntária de outros 28 veículos após a devida notificação' (o texto diz 'outros 28', sem informar a quantidade anterior). O arquivo diz que veículos foram recolhidos ao depósito, sem informar quantos. Não informa datas.",
+ "observacao": "",
+ "omitir": false
 }

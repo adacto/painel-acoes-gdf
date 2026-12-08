@@ -1,44 +1,46 @@
 {
-  "orgao": "039 - SEAGRI",
-  "cod_ra": "P004",
-  "file_id": "1KdlRlNK7Jv9_UWvTPxaBJdvL-WdGkWhB",
-  "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA SAMAMBAIA.pdf",
-  "leitura": "ok",
-  "periodo": "18 a 22 de maio de 2026",
-  "local": "Região Administrativa de Samambaia",
-  "atuacao": "Orientações sobre serviços da Secretaria, principalmente a produtores rurais; Programa Reflorestar com disponibilização de mudas e kits de sementes.",
-  "total_declarado": 230,
-  "total_trecho": "Foram realizados 230 atendimentos",
-  "itens": [
-    {
-      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
-      "quantidade": "193"
-    },
-    {
-      "servico": "Defesa Agropecuária",
-      "quantidade": "16"
-    },
-    {
-      "servico": "Regularização Fundiária",
-      "quantidade": "08"
-    },
-    {
-      "servico": "Apreensão de Animais",
-      "quantidade": "08"
-    },
-    {
-      "servico": "Ouvidorias registradas",
-      "quantidade": "05"
-    },
-    {
-      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
-      "quantidade": "25"
-    },
-    {
-      "servico": "Kits de sementes distribuídos",
-      "quantidade": "100"
-    }
-  ],
-  "ressalvas": "Confere com o painel (230) e a soma da tabela fecha (8+16+8+5+193). O arquivo cita outra RA no texto: \"atendimento direto à população do Sol Nascente\", embora título, local e período sejam de Samambaia. 193 dos 230 atendimentos são do Programa Reflorestar (informações e mudas); o texto informa 25 mudas e 100 kits de sementes distribuídos. Nome e matrícula do servidor responsável não copiados.",
-  "conta": "atendimentos (193 do Programa Reflorestar)"
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P004",
+ "file_id": "1KdlRlNK7Jv9_UWvTPxaBJdvL-WdGkWhB",
+ "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA SAMAMBAIA.pdf",
+ "leitura": "ok",
+ "periodo": "18 a 22 de maio de 2026",
+ "local": "Região Administrativa de Samambaia",
+ "atuacao": "Orientações sobre serviços da Secretaria, principalmente a produtores rurais; Programa Reflorestar com disponibilização de mudas e kits de sementes.",
+ "total_declarado": 230,
+ "total_trecho": "Foram realizados 230 atendimentos",
+ "itens": [
+  {
+   "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+   "quantidade": "193"
+  },
+  {
+   "servico": "Defesa Agropecuária",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Regularização Fundiária",
+   "quantidade": "08"
+  },
+  {
+   "servico": "Apreensão de Animais",
+   "quantidade": "08"
+  },
+  {
+   "servico": "Ouvidorias registradas",
+   "quantidade": "05"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "25"
+  },
+  {
+   "servico": "Kits de sementes distribuídos",
+   "quantidade": "100"
+  }
+ ],
+ "ressalvas": "Confere com o painel (230) e a soma da tabela fecha (8+16+8+5+193). O arquivo cita outra RA no texto: \"atendimento direto à população do Sol Nascente\", embora título, local e período sejam de Samambaia. 193 dos 230 atendimentos são do Programa Reflorestar (informações e mudas); o texto informa 25 mudas e 100 kits de sementes distribuídos. Nome e matrícula do servidor responsável não copiados.",
+ "conta": "atendimentos (193 do Programa Reflorestar)",
+ "observacao": "",
+ "omitir": false
 }

@@ -52,5 +52,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (1547). ATENÇÃO: nesta versão da planilha a linha de 12/09/2026 está em branco; o total de 1547 soma apenas 08 a 11/09 (302 + 361 + 448 + 436). O arquivo depositado na pasta do órgão 024 - SEJUS tem o mesmo título e traz a linha de 12/09 preenchida (248), com total geral de 1795 — ou seja, existe versão mais completa da mesma planilha com 248 atendimentos a mais que o painel. Ficaram fora de 'itens' pelo limite de 10: PROCURADORIA DO DF 22, BIOMETRIA 20, PROCON 4, DF LEGAL 4, DER 0, JUCIS 0. O total inclui guichês de órgãos que têm relatório próprio nesta edição (NEOENERGIA 129, CODHAB 150, DETRAN 47, CAESB 74, DPDF 254); o arquivo não diz se esses atendimentos também estão nos relatórios desses órgãos. A planilha só traz quantidades, sem descrever serviços. Endereço não informado.",
- "conta": "atendimentos no posto, somados os guichês de todos os órgãos"
+ "conta": "atendimentos no posto, somados os guichês de todos os órgãos",
+ "observacao": "",
+ "omitir": false
 }

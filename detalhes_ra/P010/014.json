@@ -1,32 +1,34 @@
 {
-  "orgao": "014 - SEPAN",
-  "cod_ra": "P010",
-  "file_id": "1P-CK9Q-H1A_PFRqu7-Nq5wGdEyrYUlPN",
-  "arquivo": "Sepan - Recanto das Emas (13_07_2026 - 17_07_2026).pdf",
-  "leitura": "ok",
-  "periodo": "13 de julho de 2026 a 17 de julho de 2026",
-  "local": null,
-  "atuacao": "Distribuição ao público de vagas de castração em clínicas credenciadas do Programa de Castração da SEPAN.",
-  "total_declarado": 624,
-  "total_trecho": "foram distribuídas ao público 624 vagas de castração",
-  "conta": "vagas de castração distribuídas",
-  "itens": [
-    {
-      "servico": "Vagas – Gato.Cão: Recanto das Emas",
-      "quantidade": "336"
-    },
-    {
-      "servico": "Vagas – Dr. Juzo: Samambaia",
-      "quantidade": "183"
-    },
-    {
-      "servico": "Vagas – Coração Peludinho: Gama",
-      "quantidade": "98"
-    },
-    {
-      "servico": "Vagas – Vidas que Salvam Pets: Paranoá",
-      "quantidade": "7"
-    }
-  ],
-  "ressalvas": "Confere com o painel (624) e a soma das clínicas fecha (98+183+7+336=624). São vagas distribuídas, não castrações realizadas. O relatório registra que, por falhas no sistema de agendamento, 3 animais (2 na Coração Peludinho e 1 na Dr. Juzo) não tiveram espécie/sexo definidos. Três das quatro clínicas ficam em outras RAs (Gama, Samambaia, Paranoá)."
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P010",
+ "file_id": "1P-CK9Q-H1A_PFRqu7-Nq5wGdEyrYUlPN",
+ "arquivo": "Sepan - Recanto das Emas (13_07_2026 - 17_07_2026).pdf",
+ "leitura": "ok",
+ "periodo": "13 de julho de 2026 a 17 de julho de 2026",
+ "local": null,
+ "atuacao": "Distribuição ao público de vagas de castração em clínicas credenciadas do Programa de Castração da SEPAN.",
+ "total_declarado": 624,
+ "total_trecho": "foram distribuídas ao público 624 vagas de castração",
+ "conta": "vagas de castração distribuídas",
+ "itens": [
+  {
+   "servico": "Vagas – Gato.Cão: Recanto das Emas",
+   "quantidade": "336"
+  },
+  {
+   "servico": "Vagas – Dr. Juzo: Samambaia",
+   "quantidade": "183"
+  },
+  {
+   "servico": "Vagas – Coração Peludinho: Gama",
+   "quantidade": "98"
+  },
+  {
+   "servico": "Vagas – Vidas que Salvam Pets: Paranoá",
+   "quantidade": "7"
+  }
+ ],
+ "ressalvas": "Confere com o painel (624) e a soma das clínicas fecha (98+183+7+336=624). São vagas distribuídas, não castrações realizadas. O relatório registra que, por falhas no sistema de agendamento, 3 animais (2 na Coração Peludinho e 1 na Dr. Juzo) não tiveram espécie/sexo definidos. Três das quatro clínicas ficam em outras RAs (Gama, Samambaia, Paranoá).",
+ "observacao": "",
+ "omitir": false
 }

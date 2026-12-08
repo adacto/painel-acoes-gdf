@@ -32,5 +32,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (336); a soma dos cinco lançamentos diários fecha em 336. O quinto lançamento está escrito como 'Dia 18 de setembro de 2026', embora o próprio relatório declare que cobre os dias 08, 09, 10, 11 e 12 de setembro — data divergente dentro do arquivo. O relatório informa que todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária'. A planilha do posto (órgão 021) também tem uma coluna CODHAB, com números diferentes; os arquivos não dizem se há sobreposição.",
- "conta": "atendimentos na Carreta da Regularização"
+ "conta": "atendimentos na Carreta da Regularização",
+ "observacao": "",
+ "omitir": false
 }

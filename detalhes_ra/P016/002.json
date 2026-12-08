@@ -52,5 +52,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (65); a soma das 14 linhas da tabela fecha em 65 (4 linhas de 1 atendimento ficaram fora de 'itens' pelo limite de 10). O relatório escreve o período como '08 a 13 de Setembro de 2026', enquanto os demais órgãos desta edição indicam 08 a 12/09. O quadro 'Atendimentos Coletivos' está vazio. Endereço não informado.",
- "conta": "atendimentos diretos registrados"
+ "conta": "atendimentos diretos registrados",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,32 +1,34 @@
 {
-  "orgao": "002 - SEE",
-  "cod_ra": "P018",
-  "file_id": "1ZWEiZhmySw_xYu6DOxZwSkIwcPvJIIbR",
-  "arquivo": "GDF NA SUA PORTA - GAMA.pdf",
-  "leitura": "ok",
-  "periodo": "21 a 25 de setembro de 2026",
-  "local": null,
-  "atuacao": "Atendimentos e orientações sobre Cartão Uniforme, inscrição para creche, matrículas, EJA e registro de demandas.",
-  "total_declarado": 65,
-  "total_trecho": "Total de atendimentos registrados 65",
-  "itens": [
-    {
-      "servico": "EJA - Orientações sobre o ENCCEJA, período de inscrição e demais informações",
-      "quantidade": "17"
-    },
-    {
-      "servico": "Matrículas - informações e orientações",
-      "quantidade": "16"
-    },
-    {
-      "servico": "Creche - Orientações sobre a etapa Maternal II, inscrição e critérios",
-      "quantidade": "18"
-    },
-    {
-      "servico": "Demandas Diversas - informações e orientações",
-      "quantidade": "14"
-    }
-  ],
-  "ressalvas": "Quadro de atendimentos coletivos veio sem números (\"-\").",
-  "conta": "atendimentos diretos registrados"
+ "orgao": "002 - SEE",
+ "cod_ra": "P018",
+ "file_id": "1ZWEiZhmySw_xYu6DOxZwSkIwcPvJIIbR",
+ "arquivo": "GDF NA SUA PORTA - GAMA.pdf",
+ "leitura": "ok",
+ "periodo": "21 a 25 de setembro de 2026",
+ "local": null,
+ "atuacao": "Atendimentos e orientações sobre Cartão Uniforme, inscrição para creche, matrículas, EJA e registro de demandas.",
+ "total_declarado": 65,
+ "total_trecho": "Total de atendimentos registrados 65",
+ "itens": [
+  {
+   "servico": "EJA - Orientações sobre o ENCCEJA, período de inscrição e demais informações",
+   "quantidade": "17"
+  },
+  {
+   "servico": "Matrículas - informações e orientações",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Creche - Orientações sobre a etapa Maternal II, inscrição e critérios",
+   "quantidade": "18"
+  },
+  {
+   "servico": "Demandas Diversas - informações e orientações",
+   "quantidade": "14"
+  }
+ ],
+ "ressalvas": "Quadro de atendimentos coletivos veio sem números (\"-\").",
+ "conta": "atendimentos diretos registrados",
+ "observacao": "",
+ "omitir": false
 }

@@ -1,36 +1,38 @@
 {
-  "orgao": "020 - Defensoria",
-  "cod_ra": "P005",
-  "file_id": "1zBCcGuIDCKiEWSStRZyzTPw4dEC8vAQu",
-  "arquivo": "SEI_204527363_Relatorio_67.pdf",
-  "leitura": "ok",
-  "periodo": "nos dias 25/05 e 29/05 das 09h às 16h",
-  "local": "Região Administrativa de Vicente Pires - Rua 1 Entrada 2, Col. Agrícola 26 de Setembro",
-  "atuacao": "Atendimento jurídico e psicossocial gratuito, com orientação jurídica e encaminhamentos (Núcleo de Assistência Jurídica Itinerante).",
-  "conta": "atendimentos da Defensoria Pública no evento",
-  "total_declarado": 150,
-  "total_trecho": "Foram realizados no total 150 (cento e cinquenta) atendimentos no evento",
-  "itens": [
-    {
-      "servico": "Atendimentos no dia 25/05",
-      "quantidade": "35"
-    },
-    {
-      "servico": "Atendimentos no dia 26/05",
-      "quantidade": "28"
-    },
-    {
-      "servico": "Atendimentos no dia 27/05",
-      "quantidade": "34"
-    },
-    {
-      "servico": "Atendimentos no dia 28/05",
-      "quantidade": "35"
-    },
-    {
-      "servico": "Atendimentos no dia 29/05",
-      "quantidade": "18"
-    }
-  ],
-  "ressalvas": "Confere com o painel (150) e a soma diária fecha (35+28+34+35+18). O texto escreve 'nos dias 25/05 e 29/05', mas lista atendimentos nos cinco dias, de 25 a 29/05. O relatório lista nominalmente a equipe de defensores (nomes não copiados)."
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P005",
+ "file_id": "1zBCcGuIDCKiEWSStRZyzTPw4dEC8vAQu",
+ "arquivo": "SEI_204527363_Relatorio_67.pdf",
+ "leitura": "ok",
+ "periodo": "nos dias 25/05 e 29/05 das 09h às 16h",
+ "local": "Região Administrativa de Vicente Pires - Rua 1 Entrada 2, Col. Agrícola 26 de Setembro",
+ "atuacao": "Atendimento jurídico e psicossocial gratuito, com orientação jurídica e encaminhamentos (Núcleo de Assistência Jurídica Itinerante).",
+ "conta": "atendimentos da Defensoria Pública no evento",
+ "total_declarado": 150,
+ "total_trecho": "Foram realizados no total 150 (cento e cinquenta) atendimentos no evento",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 25/05",
+   "quantidade": "35"
+  },
+  {
+   "servico": "Atendimentos no dia 26/05",
+   "quantidade": "28"
+  },
+  {
+   "servico": "Atendimentos no dia 27/05",
+   "quantidade": "34"
+  },
+  {
+   "servico": "Atendimentos no dia 28/05",
+   "quantidade": "35"
+  },
+  {
+   "servico": "Atendimentos no dia 29/05",
+   "quantidade": "18"
+  }
+ ],
+ "ressalvas": "Confere com o painel (150) e a soma diária fecha (35+28+34+35+18). O texto escreve 'nos dias 25/05 e 29/05', mas lista atendimentos nos cinco dias, de 25 a 29/05. O relatório lista nominalmente a equipe de defensores (nomes não copiados).",
+ "observacao": "",
+ "omitir": false
 }

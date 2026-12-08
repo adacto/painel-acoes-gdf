@@ -44,5 +44,7 @@
   }
  ],
  "ressalvas": "O relatório declara total de 28 atendimentos, mas o painel está sem número para este órgão. O detalhamento da coluna Observações fecha em 28. As linhas 'Termos e Contratos', 'Certidões' e 'Pró-DF' estão em branco. Ano não escrito.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

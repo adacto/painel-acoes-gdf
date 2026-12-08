@@ -12,10 +12,12 @@
  "leitura": "parcial",
  "periodo": null,
  "local": null,
- "atuacao": "Listagem de tickets de poda de árvore e corte (erradicação) com status, data, local, endereço e ponto de referência",
+ "atuacao": "Atuou na manutenção e conservação conforme plano de ação, além de atuar na implementação das obras conforme Ordens de Serviço expedidas",
  "total_declarado": null,
  "total_trecho": null,
  "itens": [],
  "ressalvas": "Leitura parcial: os dois PDFs são tabelas de tickets (colunas TICKET, STATUS, DATA LIMITE/INÍCIO, ÓRGÃO EXECUTOR, ATIVIDADE, SERVIÇO, LOCAL, ENDEREÇO, PONTO REF.) cujo texto veio embaralhado (colunas e linhas fora de ordem); não há linha de total nem resumo, e as linhas não foram contadas por não ser seguro. Relação entre os arquivos: apesar dos títulos ('SOBRADINHO 2' e 'SOBRADINHO'), os dois trazem a mesma sequência de números de ticket (iniciando em 12524060), em versões de datas diferentes: um 'Atualizado em 26/10/2026' com todos os tickets em status 'Não recebido'; o outro 'Atualizado em 18/11/2026' com status variados (Solicitado, Completo, Nada Atender, Duplicado, Em Execução, Encerrado Administração, Aguardando Vistoria). Os endereços são majoritariamente de Sobradinho II, com alguns de Sobradinho, Lago Oeste e um de Arniqueira; os arquivos não separam as regiões. As datas dos tickets vão de 03/2025 a 01/2027, fora da semana do evento. Atividade única: PODA DE ÁRVORE (serviços 'Poda de Árvore' e 'Corte (erradicação)'). Sem total declarado; painel sem número.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

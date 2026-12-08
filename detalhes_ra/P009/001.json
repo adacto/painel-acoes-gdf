@@ -1,56 +1,58 @@
 {
-  "orgao": "001 - SES",
-  "cod_ra": "P009",
-  "file_id": "1Z4pcSmqmYYe4ByTmnfslHfNdcWFbo2CA",
-  "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - SÃO SEBASTIÃO.pdf",
-  "leitura": "ok",
-  "periodo": "30/06/2026 a 04/07/2026",
-  "local": "9ª EDIÇÃO - SÃO SEBASTIÃO",
-  "atuacao": "Ofertas em saúde das subsecretarias SAIS, SUSAM e SVS: higiene bucal, consultas, Implanon, vacinação, vacinação antirrábica, visitas domiciliares",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Entrega kit higiene bucal - kits entregues",
-      "quantidade": "10.667"
-    },
-    {
-      "servico": "Orientação higiene bucal - pessoas orientadas",
-      "quantidade": "10.647"
-    },
-    {
-      "servico": "Entrega absorventes - unidades entregues",
-      "quantidade": "1.489"
-    },
-    {
-      "servico": "Depósitos inspecionados (visitas domiciliares)",
-      "quantidade": "1387"
-    },
-    {
-      "servico": "Entrega absorventes - pessoas atendidas",
-      "quantidade": "743"
-    },
-    {
-      "servico": "Ações educativas (DIVISA) - atendimentos",
-      "quantidade": "609"
-    },
-    {
-      "servico": "Vacinação - total de doses",
-      "quantidade": "587"
-    },
-    {
-      "servico": "Imóveis inspecionados (visitas domiciliares)",
-      "quantidade": "445"
-    },
-    {
-      "servico": "Implanon - implanons inseridos",
-      "quantidade": "399"
-    },
-    {
-      "servico": "Vacinação antirrábica - total de animais",
-      "quantidade": "159"
-    }
-  ],
-  "ressalvas": "O relatório não traz um total geral único: traz três linhas 'TOTAL DE OFERTAS EM SAÚDE', uma por subsecretaria (SAIS 25441; SUSAM 203; SVS 3296). Painel = 28940 corresponde à soma desses três totais (soma não escrita no arquivo). Os totais contam 'ofertas' de naturezas distintas (kits e absorventes entregues, pessoas orientadas, doses, triagens, animais vacinados, imóveis e depósitos inspecionados), não pessoas atendidas. Várias linhas com total 0 (testes rápidos, práticas integrativas, nefrologia).",
-  "conta": "ofertas em saúde (soma dos totais SAIS, SUSAM e SVS)"
+ "orgao": "001 - SES",
+ "cod_ra": "P009",
+ "file_id": "1Z4pcSmqmYYe4ByTmnfslHfNdcWFbo2CA",
+ "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - SÃO SEBASTIÃO.pdf",
+ "leitura": "ok",
+ "periodo": "30/06/2026 a 04/07/2026",
+ "local": "9ª EDIÇÃO - SÃO SEBASTIÃO",
+ "atuacao": "Ofertas em saúde das subsecretarias SAIS, SUSAM e SVS: higiene bucal, consultas, Implanon, vacinação, vacinação antirrábica, visitas domiciliares",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Entrega kit higiene bucal - kits entregues",
+   "quantidade": "10.667"
+  },
+  {
+   "servico": "Orientação higiene bucal - pessoas orientadas",
+   "quantidade": "10.647"
+  },
+  {
+   "servico": "Entrega absorventes - unidades entregues",
+   "quantidade": "1.489"
+  },
+  {
+   "servico": "Depósitos inspecionados (visitas domiciliares)",
+   "quantidade": "1387"
+  },
+  {
+   "servico": "Entrega absorventes - pessoas atendidas",
+   "quantidade": "743"
+  },
+  {
+   "servico": "Ações educativas (DIVISA) - atendimentos",
+   "quantidade": "609"
+  },
+  {
+   "servico": "Vacinação - total de doses",
+   "quantidade": "587"
+  },
+  {
+   "servico": "Imóveis inspecionados (visitas domiciliares)",
+   "quantidade": "445"
+  },
+  {
+   "servico": "Implanon - implanons inseridos",
+   "quantidade": "399"
+  },
+  {
+   "servico": "Vacinação antirrábica - total de animais",
+   "quantidade": "159"
+  }
+ ],
+ "ressalvas": "O relatório não traz um total geral único: traz três linhas 'TOTAL DE OFERTAS EM SAÚDE', uma por subsecretaria (SAIS 25441; SUSAM 203; SVS 3296). Painel = 28940 corresponde à soma desses três totais (soma não escrita no arquivo). Os totais contam 'ofertas' de naturezas distintas (kits e absorventes entregues, pessoas orientadas, doses, triagens, animais vacinados, imóveis e depósitos inspecionados), não pessoas atendidas. Várias linhas com total 0 (testes rápidos, práticas integrativas, nefrologia).",
+ "conta": "ofertas em saúde",
+ "observacao": "",
+ "omitir": false
 }

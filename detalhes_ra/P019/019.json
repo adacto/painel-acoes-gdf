@@ -1,56 +1,58 @@
 {
-  "orgao": "019 - SEC Mulher",
-  "cod_ra": "P019",
-  "file_id": "1Kfog_2LcH8HM8XKsLPYO3ticJd9EViVw",
-  "arquivo": "GDF NA SUA PORTA ARNIQUEIRA - SUBATPP -SMDF.docx",
-  "leitura": "ok",
-  "periodo": "28 a 30/09/2026 A 02/10/2026 (como escrito); tabela traz 28/09, 29/09, 30/09, 01/10 e 02/10; 9h até 15 horas",
-  "local": "Arniqueiras – Avenida Central em frente à Administração",
-  "atuacao": "Unidade Móvel SMDF/SUBATPP prestou informação sobre as ferramentas de proteção às mulheres e entregou folders informativos.",
-  "total_declarado": 323,
-  "total_trecho": "Nossa unidade abordou (323)",
-  "itens": [
-    {
-      "servico": "Pessoas abordadas diretamente (ouvindo e explicando sobre a secretaria)",
-      "quantidade": "100"
-    },
-    {
-      "servico": "Pessoas abordadas de forma indireta (apenas entregando o material)",
-      "quantidade": "223"
-    },
-    {
-      "servico": "Folder A força da mulher",
-      "quantidade": "192 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Folder O amanhã de uma Mulher",
-      "quantidade": "131 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Card O amanhã de uma Mulher",
-      "quantidade": "0 (soma dos lançamentos diários)"
-    },
-    {
-      "servico": "Material entregue – total do dia 28/09",
-      "quantidade": "100"
-    },
-    {
-      "servico": "Material entregue – total do dia 29/09",
-      "quantidade": "50"
-    },
-    {
-      "servico": "Material entregue – total do dia 30/09",
-      "quantidade": "74"
-    },
-    {
-      "servico": "Material entregue – total do dia 01/10",
-      "quantidade": "44"
-    },
-    {
-      "servico": "Material entregue – total do dia 02/10",
-      "quantidade": "55"
-    }
-  ],
-  "ressalvas": "DIVERGE do painel: painel = 383; o relatório declara 323 pessoas abordadas (100 diretas + 223 indiretas) e os totais diários de material também somam 323 (100+50+74+44+55). O número 383 não aparece no arquivo. O relatório também estima o público presente nos cinco dias em '( 2000mil)' (como escrito), distribuído nos parceiros. Campo 'Dia da Semana' diz 'terça-feira' embora a tabela cubra cinco dias. Lista os nomes da equipe da unidade móvel (não copiados).",
-  "conta": "pessoas abordadas pela unidade móvel (relatório diz 323)"
+ "orgao": "019 - SEC Mulher",
+ "cod_ra": "P019",
+ "file_id": "1Kfog_2LcH8HM8XKsLPYO3ticJd9EViVw",
+ "arquivo": "GDF NA SUA PORTA ARNIQUEIRA - SUBATPP -SMDF.docx",
+ "leitura": "ok",
+ "periodo": "28 a 30/09/2026 A 02/10/2026 (como escrito); tabela traz 28/09, 29/09, 30/09, 01/10 e 02/10; 9h até 15 horas",
+ "local": "Arniqueiras – Avenida Central em frente à Administração",
+ "atuacao": "Unidade Móvel SMDF/SUBATPP prestou informação sobre as ferramentas de proteção às mulheres e entregou folders informativos.",
+ "total_declarado": 323,
+ "total_trecho": "Nossa unidade abordou (323)",
+ "itens": [
+  {
+   "servico": "Pessoas abordadas diretamente (ouvindo e explicando sobre a secretaria)",
+   "quantidade": "100"
+  },
+  {
+   "servico": "Pessoas abordadas de forma indireta (apenas entregando o material)",
+   "quantidade": "223"
+  },
+  {
+   "servico": "Folder A força da mulher",
+   "quantidade": "192"
+  },
+  {
+   "servico": "Folder O amanhã de uma Mulher",
+   "quantidade": "131"
+  },
+  {
+   "servico": "Card O amanhã de uma Mulher",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Material entregue – total do dia 28/09",
+   "quantidade": "100"
+  },
+  {
+   "servico": "Material entregue – total do dia 29/09",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Material entregue – total do dia 30/09",
+   "quantidade": "74"
+  },
+  {
+   "servico": "Material entregue – total do dia 01/10",
+   "quantidade": "44"
+  },
+  {
+   "servico": "Material entregue – total do dia 02/10",
+   "quantidade": "55"
+  }
+ ],
+ "ressalvas": "DIVERGE do painel: painel = 383; o relatório declara 323 pessoas abordadas (100 diretas + 223 indiretas) e os totais diários de material também somam 323 (100+50+74+44+55). O número 383 não aparece no arquivo. O relatório também estima o público presente nos cinco dias em '( 2000mil)' (como escrito), distribuído nos parceiros. Campo 'Dia da Semana' diz 'terça-feira' embora a tabela cubra cinco dias. Lista os nomes da equipe da unidade móvel (não copiados).",
+ "conta": "pessoas abordadas pela unidade móvel (relatório diz 323)",
+ "observacao": "",
+ "omitir": false
 }

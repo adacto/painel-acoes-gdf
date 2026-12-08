@@ -1,56 +1,17 @@
 {
-  "orgao": "024 - SEJUS",
-  "cod_ra": "P009",
-  "file_id": "1XKy6nmBSeArtPnUr42auEx2T1qjBxz-r",
-  "arquivo": "PLANILHA DE ATENDIMENTO - SÃO SEBASTIÃO 04.07.pdf",
-  "leitura": "ok",
-  "periodo": "30 DE JUNHO A 04 DE JULHO DE 2026",
-  "local": "SÃO SEBASTIÃO",
-  "atuacao": "Planilha de atendimento por dia e por órgão (PCDF, SEDES, DPDF, CODHAB, Neoenergia, SEEC, Detran e outros)",
-  "total_declarado": 1812,
-  "total_trecho": "TOTAL ORGÃO ... 1812",
-  "itens": [
-    {
-      "servico": "PCDF",
-      "quantidade": "619"
-    },
-    {
-      "servico": "SEDES",
-      "quantidade": "391"
-    },
-    {
-      "servico": "DPDF",
-      "quantidade": "308"
-    },
-    {
-      "servico": "CODHAB",
-      "quantidade": "105"
-    },
-    {
-      "servico": "NEOENERGIA",
-      "quantidade": "92"
-    },
-    {
-      "servico": "SEEC",
-      "quantidade": "91"
-    },
-    {
-      "servico": "DETRAN",
-      "quantidade": "62"
-    },
-    {
-      "servico": "CAESB",
-      "quantidade": "46"
-    },
-    {
-      "servico": "BIOMETRIA",
-      "quantidade": "36"
-    },
-    {
-      "servico": "BRB MOBILIDADE",
-      "quantidade": "23"
-    }
-  ],
-  "ressalvas": "ATENÇÃO: o arquivo tem o mesmo nome e conteúdo idêntico ao depositado pelo órgão 021 - Na Hora (file_id diferente). O total 1812 é o da planilha inteira, não um total da SEJUS; não há coluna 'SEJUS' na planilha. Somar este número ao do órgão 021 duplicaria a contagem. Planilha de atendimentos por dia e por órgão (18 colunas: AUTOATENDIMENTO, DETRAN, SEDES, DPDF, NEOENERGIA, SEEC, PROCON, PCDF, MTE, DF LEGAL, CBM, PROCURADORIA, BRB MOBILIDADE, BIOMETRIA, DER, CAESB, CODHAB, JUNTA M.). A soma dos totais por órgão dá 1813, e a linha de 03/07/2026 soma 393, mas o arquivo registra 392 no dia e 1812 no total geral (diferença de 1). A associação valor-coluna segue a ordem do texto extraído do PDF. Demais totais por órgão: PROCON 15, AUTOATENDIMENTO 10, MTE 7, DF LEGAL 5, PROCURADORIA 2, DER 1, CBM 0, JUNTA M. 0. Painel sem número para este órgão.",
-  "conta": null
+ "orgao": "024 - SEJUS",
+ "cod_ra": "P009",
+ "file_id": "1XKy6nmBSeArtPnUr42auEx2T1qjBxz-r",
+ "arquivo": "PLANILHA DE ATENDIMENTO - SÃO SEBASTIÃO 04.07.pdf",
+ "leitura": "ok",
+ "periodo": "30 DE JUNHO A 04 DE JULHO DE 2026",
+ "local": "SÃO SEBASTIÃO",
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
+ "total_declarado": 1812,
+ "total_trecho": "TOTAL ORGÃO ... 1812",
+ "itens": [],
+ "ressalvas": "ATENÇÃO: o arquivo tem o mesmo nome e conteúdo idêntico ao depositado pelo órgão 021 - Na Hora (file_id diferente). O total 1812 é o da planilha inteira, não um total da SEJUS; não há coluna 'SEJUS' na planilha. Somar este número ao do órgão 021 duplicaria a contagem. Planilha de atendimentos por dia e por órgão (18 colunas: AUTOATENDIMENTO, DETRAN, SEDES, DPDF, NEOENERGIA, SEEC, PROCON, PCDF, MTE, DF LEGAL, CBM, PROCURADORIA, BRB MOBILIDADE, BIOMETRIA, DER, CAESB, CODHAB, JUNTA M.). A soma dos totais por órgão dá 1813, e a linha de 03/07/2026 soma 393, mas o arquivo registra 392 no dia e 1812 no total geral (diferença de 1). A associação valor-coluna segue a ordem do texto extraído do PDF. Demais totais por órgão: PROCON 15, AUTOATENDIMENTO 10, MTE 7, DF LEGAL 5, PROCURADORIA 2, DER 1, CBM 0, JUNTA M. 0. Painel sem número para este órgão.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

@@ -1,28 +1,30 @@
 {
-  "orgao": "009 - SEMOB",
-  "cod_ra": "P007",
-  "file_id": "10M5oxFFfhyRcW4ahLKB0NScOnUMy7cA_",
-  "arquivo": "Relatório - Semana 07",
-  "leitura": "ok",
-  "periodo": "15/06/2026 a 19/06/2026",
-  "local": "Região Administrativa de Planaltina",
-  "atuacao": "Atendimentos de ouvidoria, demandas relativas aos Cartões (BRB) e aos motoristas de aplicativo.",
-  "total_declarado": 24,
-  "total_trecho": "Foram realizados um total de 24 atendimentos",
-  "conta": "atendimentos da SEMOB (ouvidoria, cartões BRB, motorista de aplicativo)",
-  "itens": [
-    {
-      "servico": "Demandas relativas à ouvidoria",
-      "quantidade": "9"
-    },
-    {
-      "servico": "Demandas relativas aos Cartões (BRB)",
-      "quantidade": "14"
-    },
-    {
-      "servico": "Demanda relativa aos motoristas de aplicativo",
-      "quantidade": "1"
-    }
-  ],
-  "ressalvas": "Confere com o painel (24); a soma fecha (9+14+1=24). O arquivo traz lista nominal de 24 lançamentos (9 ouvidorias com protocolo, 14 de cartão, 1 de motorista de aplicativo) com nomes de cidadãos — não copiados. Nas ouvidorias há nomes repetidos (9 protocolos, menos pessoas distintas). Todos os 14 lançamentos de cartão e o de motorista de aplicativo aparecem como 'INFORMAÇÃO'."
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P007",
+ "file_id": "10M5oxFFfhyRcW4ahLKB0NScOnUMy7cA_",
+ "arquivo": "Relatório - Semana 07",
+ "leitura": "ok",
+ "periodo": "15/06/2026 a 19/06/2026",
+ "local": "Região Administrativa de Planaltina",
+ "atuacao": "Atendimentos de ouvidoria, demandas relativas aos Cartões (BRB) e aos motoristas de aplicativo.",
+ "total_declarado": 24,
+ "total_trecho": "Foram realizados um total de 24 atendimentos",
+ "conta": "atendimentos da SEMOB (ouvidoria, cartões BRB, motorista de aplicativo)",
+ "itens": [
+  {
+   "servico": "Demandas relativas à ouvidoria",
+   "quantidade": "9"
+  },
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "14"
+  },
+  {
+   "servico": "Demanda relativa aos motoristas de aplicativo",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "Confere com o painel (24); a soma fecha (9+14+1=24). O arquivo traz lista nominal de 24 lançamentos (9 ouvidorias com protocolo, 14 de cartão, 1 de motorista de aplicativo) com nomes de cidadãos — não copiados. Nas ouvidorias há nomes repetidos (9 protocolos, menos pessoas distintas). Todos os 14 lançamentos de cartão e o de motorista de aplicativo aparecem como 'INFORMAÇÃO'.",
+ "observacao": "",
+ "omitir": false
 }

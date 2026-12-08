@@ -20,5 +20,7 @@
   }
  ],
  "ressalvas": "Leitura parcial: o PDF é uma tela de painel (dashboard) e o texto extraído separa rótulos e números dos gráficos; só 'TOTAL DE AÇÕES REALIZADAS: 57' e 'MANIFESTAÇÕES DA OUVIDORIA: 306' vêm com rótulo seguro. Os demais números (2, 21, 0, 0, 4, 0, 0, 7, 23) aparecem junto a rótulos (atividades econômicas, resíduos, obras, operações, vistorias, autos de notificação, atendimentos ao cidadão, autos de interdição, relatório operacional) sem correspondência segura e não foram registrados. O relatório não declara total de atendimentos/pessoas: 57 são ações fiscais; painel sem número. O período do arquivo começa em 11/08 (não 10/08). Cita só 'SOBRADINHO'. Fonte indicada no arquivo: SISAF, informado pela SUTEC/DF-LEGAL.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

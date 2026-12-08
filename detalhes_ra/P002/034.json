@@ -1,40 +1,42 @@
 {
-  "orgao": "034 - Atendimento a Comunidade",
-  "cod_ra": "P002",
-  "file_id": "1CMSHdIMrTz1JQ3ogASD75-UtQSv6RNAy",
-  "arquivo": "GDF NA SUA PORTA - PARANOA - SEAC.pdf",
-  "leitura": "ok",
-  "periodo": "13/04/2026 a 17/04/2026",
-  "local": "PARANOÁ",
-  "atuacao": "Projeto Atendimento em Movimento: registro de demandas e atendimentos lúdicos e de autocuidado.",
-  "total_declarado": 587,
-  "total_trecho": "TOTAL DE ATENDIMENTOS REALIZADOS 587",
-  "itens": [
-    {
-      "servico": "TOTAL DE ATENDIMENTOS REALIZADOS",
-      "quantidade": "587"
-    },
-    {
-      "servico": "TOTAL DE SERVIÇOS REALIZADOS",
-      "quantidade": "625"
-    },
-    {
-      "servico": "Serviços – LÚDICOS (atendimentos)",
-      "quantidade": "359"
-    },
-    {
-      "servico": "Serviços – AUTOCUIDADO (atendimentos)",
-      "quantidade": "266"
-    },
-    {
-      "servico": "DEMANDAS (total de 13 a 17/04)",
-      "quantidade": "57"
-    },
-    {
-      "servico": "CPF (total de 13 a 17/04)",
-      "quantidade": "34"
-    }
-  ],
-  "ressalvas": "Confere com o painel (587 = 'TOTAL DE ATENDIMENTOS REALIZADOS'). O relatório traz dois totais: 587 atendimentos e 625 serviços (359 lúdicos + 266 autocuidado = 625); não explica como se chega a 587 (não é 625 nem 625 mais ou menos as 57 demandas ou os 34 CPF). A coluna 'CPF' (34) não é explicada no arquivo. As demandas por dia somam 57 e os CPF somam 34, como escrito.",
-  "conta": "atendimentos realizados (Atendimento em Movimento)"
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P002",
+ "file_id": "1CMSHdIMrTz1JQ3ogASD75-UtQSv6RNAy",
+ "arquivo": "GDF NA SUA PORTA - PARANOA - SEAC.pdf",
+ "leitura": "ok",
+ "periodo": "13/04/2026 a 17/04/2026",
+ "local": "PARANOÁ",
+ "atuacao": "Projeto Atendimento em Movimento: registro de demandas e atendimentos lúdicos e de autocuidado.",
+ "total_declarado": 587,
+ "total_trecho": "TOTAL DE ATENDIMENTOS REALIZADOS 587",
+ "itens": [
+  {
+   "servico": "TOTAL DE ATENDIMENTOS REALIZADOS",
+   "quantidade": "587"
+  },
+  {
+   "servico": "TOTAL DE SERVIÇOS REALIZADOS",
+   "quantidade": "625"
+  },
+  {
+   "servico": "Serviços – LÚDICOS (atendimentos)",
+   "quantidade": "359"
+  },
+  {
+   "servico": "Serviços – AUTOCUIDADO (atendimentos)",
+   "quantidade": "266"
+  },
+  {
+   "servico": "DEMANDAS (total de 13 a 17/04)",
+   "quantidade": "57"
+  },
+  {
+   "servico": "CPF (total de 13 a 17/04)",
+   "quantidade": "34"
+  }
+ ],
+ "ressalvas": "Confere com o painel (587 = 'TOTAL DE ATENDIMENTOS REALIZADOS'). O relatório traz dois totais: 587 atendimentos e 625 serviços (359 lúdicos + 266 autocuidado = 625); não explica como se chega a 587 (não é 625 nem 625 mais ou menos as 57 demandas ou os 34 CPF). A coluna 'CPF' (34) não é explicada no arquivo. As demandas por dia somam 57 e os CPF somam 34, como escrito.",
+ "conta": "atendimentos realizados (Atendimento em Movimento)",
+ "observacao": "",
+ "omitir": false
 }

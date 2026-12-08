@@ -36,5 +36,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (190); a soma dos cinco totais diários fecha (52+30+48+27+33 = 190). O relatório declara que todos os atendimentos referem-se exclusivamente a dúvidas acerca da regularização fundiária (orientações e consultas de processos). Cita só Sobradinho. Para referência, a planilha do posto Na Hora (outro órgão) traz 157 na coluna CODHAB.",
- "conta": "atendimentos na Carreta da Regularização"
+ "conta": "atendimentos na Carreta da Regularização",
+ "observacao": "",
+ "omitir": false
 }

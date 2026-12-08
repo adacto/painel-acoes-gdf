@@ -24,5 +24,7 @@
   }
  ],
  "ressalvas": "Arquivo sem total de atendimentos (é serviço de limpeza, medido em área). Período escrito é 08/09 a 11/09/2026 (4 dias), não até 12/09. A planilha não cita Santa Maria nem o programa (o nome do arquivo é apenas 'catacao.xlsx'); a vinculação à RA decorre da pasta em que foi depositado. Não informa peso de resíduos. Painel sem número para este órgão.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

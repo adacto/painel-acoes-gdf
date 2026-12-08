@@ -58,5 +58,7 @@
   }
  ],
  "ressalvas": "O relatório NÃO declara um total; traz apenas os 10 itens. Painel = 634 corresponde à soma dos 8 itens rotulados como 'atendimentos' (161+37+45+148+164+3+8+68 = 634), soma feita fora do relatório; ficam de fora as 197 carteirinhas ('unidades') e os 87 agendamentos do Cras. A soma dos 10 itens daria 918. Uma mesma pessoa pode constar em mais de um item (o relatório não diz). O relatório é único para 'Sobradinho I e II', sem separar as regiões. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata). Nome do signatário não copiado.",
- "conta": "atendimentos na Carreta da Inclusão (itens rotulados como atendimentos)"
+ "conta": "atendimentos na Carreta da Inclusão (itens rotulados como atendimentos)",
+ "observacao": "",
+ "omitir": false
 }

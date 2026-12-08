@@ -1,20 +1,22 @@
 {
-  "orgao": "018 - SLU",
-  "cod_ra": "P004",
-  "file_id": "1FOB2of2RijP0yojTQvnP759U7Hl2D7_z",
-  "arquivo": "de_cara_nova.xlsx",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Planilha com uma linha: serviço \"GDF de cara nova\".",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "GDF de cara nova",
-      "quantidade": "20% do planejado"
-    }
-  ],
-  "ressalvas": "O arquivo tem uma única linha de dados (\"GDF de cara nova\" — \"20% do planejado\"), sem número absoluto, sem RA, sem período e sem dizer qual era o planejado. Painel sem número; relatório também não traz total.",
-  "conta": null
+ "orgao": "018 - SLU",
+ "cod_ra": "P004",
+ "file_id": "1FOB2of2RijP0yojTQvnP759U7Hl2D7_z",
+ "arquivo": "de_cara_nova.xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Planilha com uma linha: serviço \"GDF de cara nova\".",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "GDF de cara nova",
+   "quantidade": "20% do planejado"
+  }
+ ],
+ "ressalvas": "O arquivo tem uma única linha de dados (\"GDF de cara nova\" — \"20% do planejado\"), sem número absoluto, sem RA, sem período e sem dizer qual era o planejado. Painel sem número; relatório também não traz total.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

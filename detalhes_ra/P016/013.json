@@ -24,5 +24,7 @@
   }
  ],
  "ressalvas": "Infográfico: o texto extraído traz os números dos gráficos (5, 0, 0, 0, 6, 0, 0) separados dos rótulos (resíduos, obras, operações, vistorias, autos de notificação, autos de interdição), sem correspondência segura; por isso especialidades e tipos de ação ficaram fora de 'itens'. O número 4 aparece logo após o rótulo 'ATENDIMENTOS AO CIDADÃO', mas em infográfico a associação não é garantida. O total de 15 é de ações fiscais, não de atendimentos a pessoas; por isso 'total_declarado' ficou nulo. O arquivo não diz a que período se referem as 347 manifestações da ouvidoria. Painel sem número para este órgão.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

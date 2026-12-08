@@ -1,28 +1,30 @@
 {
-  "orgao": "012 - CEB",
-  "cod_ra": "P005",
-  "file_id": "1n9H2TYuLJ3zNmk_b7mhoeqxX0XY8eQBl",
-  "arquivo": "GDF_NaSuaPorta_26deSetembro_Atualizacao.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Dados de manutenção de iluminação pública (atendimentos a solicitações) e dados de obra concluída.",
-  "conta": "atendimentos a solicitações de manutenção da CEB-IPES",
-  "total_declarado": 4,
-  "total_trecho": "Atendimentos: 4",
-  "itens": [
-    {
-      "servico": "Atendimentos (dados de manutenção)",
-      "quantidade": "4"
-    },
-    {
-      "servico": "Obra concluída - Campo Sintético da 26 Setembro - valor investido",
-      "quantidade": "R$ 64.325,22"
-    },
-    {
-      "servico": "Obra concluída - Campo Sintético da 26 Setembro - população impactada",
-      "quantidade": "3.809"
-    }
-  ],
-  "ressalvas": "Confere com o painel (4). Segundo o arquivo, os atendimentos incluem solicitações registradas no Sistema Administração 24 Horas, nos sistemas da CEB-IPES, via aplicativo e na Central de Atendimento, 'no período do evento' — o arquivo não escreve as datas. 'População impactada 3.809' refere-se à obra, não a atendimentos."
+ "orgao": "012 - CEB",
+ "cod_ra": "P005",
+ "file_id": "1n9H2TYuLJ3zNmk_b7mhoeqxX0XY8eQBl",
+ "arquivo": "GDF_NaSuaPorta_26deSetembro_Atualizacao.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Dados de manutenção de iluminação pública (atendimentos a solicitações) e dados de obra concluída.",
+ "conta": "atendimentos a solicitações de manutenção da CEB-IPES",
+ "total_declarado": 4,
+ "total_trecho": "Atendimentos: 4",
+ "itens": [
+  {
+   "servico": "Atendimentos (dados de manutenção)",
+   "quantidade": "4"
+  },
+  {
+   "servico": "Obra concluída - Campo Sintético da 26 Setembro - valor investido",
+   "quantidade": "R$ 64.325,22"
+  },
+  {
+   "servico": "Obra concluída - Campo Sintético da 26 Setembro - população impactada",
+   "quantidade": "3.809"
+  }
+ ],
+ "ressalvas": "Confere com o painel (4). Segundo o arquivo, os atendimentos incluem solicitações registradas no Sistema Administração 24 Horas, nos sistemas da CEB-IPES, via aplicativo e na Central de Atendimento, 'no período do evento' — o arquivo não escreve as datas. 'População impactada 3.809' refere-se à obra, não a atendimentos.",
+ "observacao": "",
+ "omitir": false
 }

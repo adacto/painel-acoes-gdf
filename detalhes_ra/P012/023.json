@@ -36,5 +36,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (123) e a soma das linhas fecha (3+0+1+0+119+0 = 123). O período é só 'ago-26', sem dias. A aba lida chama-se 'Sobradinho' (o arquivo é 'separado'); não há dado identificado como Sobradinho II no conteúdo devolvido. Consta 1 cliente atendido em troca de lâmpadas e 0 lâmpadas trocadas. Para referência, a planilha do posto Na Hora (outro órgão) traz 113 na coluna NEOENERGIA.",
- "conta": "atendimentos e ações (quase todos atendimentos comerciais)"
+ "conta": "atendimentos e ações (quase todos atendimentos comerciais)",
+ "observacao": "",
+ "omitir": false
 }

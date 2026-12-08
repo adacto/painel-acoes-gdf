@@ -1,44 +1,46 @@
 {
-  "orgao": "034 - Atendimento a Comunidade",
-  "cod_ra": "P019",
-  "file_id": "1VL--6-vUPw_5asO0gDtbIOp1k7CDBirC",
-  "arquivo": "Relatório_Atendimento_em_Movimento_-_Arniqueira.pdf",
-  "leitura": "ok",
-  "periodo": "28/09/2026 a 02/10/2026 (linhas diárias)",
-  "local": "Arniqueira",
-  "atuacao": "Projeto Atendimento em Movimento: demandas e CPF por dia.",
-  "total_declarado": 56,
-  "total_trecho": "TOTAL 56 60 (colunas DEMANDAS e CPF)",
-  "itens": [
-    {
-      "servico": "Demandas – total",
-      "quantidade": "56"
-    },
-    {
-      "servico": "CPF – total",
-      "quantidade": "60"
-    },
-    {
-      "servico": "Demandas 28/09",
-      "quantidade": "16"
-    },
-    {
-      "servico": "Demandas 29/09",
-      "quantidade": "23"
-    },
-    {
-      "servico": "Demandas 30/09",
-      "quantidade": "5"
-    },
-    {
-      "servico": "Demandas 01/10",
-      "quantidade": "3"
-    },
-    {
-      "servico": "Demandas 02/10",
-      "quantidade": "9"
-    }
-  ],
-  "ressalvas": "Confere com o painel (56 = total da coluna DEMANDAS); o relatório traz também a coluna CPF com total 60, sem explicar o que ela conta. As somas diárias fecham (56 e 60). O cabeçalho do arquivo diz '17ª EDIÇÃO', embora Arniqueira seja a 19ª e as datas sejam 28/09 a 02/10/2026.",
-  "conta": "demandas do projeto Atendimento em Movimento"
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P019",
+ "file_id": "1VL--6-vUPw_5asO0gDtbIOp1k7CDBirC",
+ "arquivo": "Relatório_Atendimento_em_Movimento_-_Arniqueira.pdf",
+ "leitura": "ok",
+ "periodo": "28/09/2026 a 02/10/2026 (linhas diárias)",
+ "local": "Arniqueira",
+ "atuacao": "Projeto Atendimento em Movimento: demandas e CPF por dia.",
+ "total_declarado": 56,
+ "total_trecho": "TOTAL 56 60 (colunas DEMANDAS e CPF)",
+ "itens": [
+  {
+   "servico": "Demandas – total",
+   "quantidade": "56"
+  },
+  {
+   "servico": "CPF – total",
+   "quantidade": "60"
+  },
+  {
+   "servico": "Demandas 28/09",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Demandas 29/09",
+   "quantidade": "23"
+  },
+  {
+   "servico": "Demandas 30/09",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Demandas 01/10",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Demandas 02/10",
+   "quantidade": "9"
+  }
+ ],
+ "ressalvas": "Confere com o painel (56 = total da coluna DEMANDAS); o relatório traz também a coluna CPF com total 60, sem explicar o que ela conta. As somas diárias fecham (56 e 60). O cabeçalho do arquivo diz '17ª EDIÇÃO', embora Arniqueira seja a 19ª e as datas sejam 28/09 a 02/10/2026.",
+ "conta": "demandas do projeto Atendimento em Movimento",
+ "observacao": "",
+ "omitir": false
 }

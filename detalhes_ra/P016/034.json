@@ -52,5 +52,7 @@
   }
  ],
  "ressalvas": "Painel = 189 corresponde ao total da coluna DEMANDAS, adotado aqui como 'total_declarado'. ATENÇÃO: o relatório traz outros totais com rótulo próprio — 'TOTAL DE ATENDIMENTOS REALIZADOS 113' (linha de atendimentos lúdicos) e 'TOTAL DE SERVIÇOS REALIZADOS 363'. O 363 não corresponde a nenhuma soma evidente dos números do arquivo (189 + 113 = 302; 189 + 88 + 113 = 390); o arquivo não explica. A coluna CPF soma 88 (o arquivo não explica a coluna). Os totais de demandas e CPF fecham com os lançamentos diários. Não descreve os tipos de demanda nem informa endereço.",
- "conta": "demandas registradas"
+ "conta": "demandas registradas",
+ "observacao": "",
+ "omitir": false
 }

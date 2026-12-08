@@ -1,36 +1,38 @@
 {
-  "orgao": "014 - SEPAN",
-  "cod_ra": "P004",
-  "file_id": "1U3lQgcjnTZFZYw8ubuc5RMiSvY8HI5Sv",
-  "arquivo": "Programa GDF Na Sua Porta – Samambaia_DF.pdf",
-  "leitura": "ok",
-  "periodo": "18 a 22 de maio de 2026",
-  "local": null,
-  "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
-  "total_declarado": 579,
-  "total_trecho": "foram distribuídas ao público 579 vagas de castração",
-  "itens": [
-    {
-      "servico": "Dr. Juzo: Samambaia - vagas",
-      "quantidade": "308"
-    },
-    {
-      "servico": "Gato.Cão: Recanto das Emas - vagas",
-      "quantidade": "201"
-    },
-    {
-      "servico": "Coração Peludinho: Gama - vagas",
-      "quantidade": "52"
-    },
-    {
-      "servico": "Vidas que Salvam Pets: Paranoá - vagas",
-      "quantidade": "15"
-    },
-    {
-      "servico": "Hospital Veterinário Brasília Norte: Sobradinho - vagas",
-      "quantidade": "3"
-    }
-  ],
-  "ressalvas": "Confere com o painel (579) e a soma por clínica fecha (308+201+52+15+3). O número conta vagas de castração distribuídas, não castrações realizadas; 271 das vagas são em clínicas de outras RAs (Recanto das Emas, Gama, Paranoá, Sobradinho). Arquivo não informa local da ação.",
-  "conta": "vagas de castração distribuídas"
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P004",
+ "file_id": "1U3lQgcjnTZFZYw8ubuc5RMiSvY8HI5Sv",
+ "arquivo": "Programa GDF Na Sua Porta – Samambaia_DF.pdf",
+ "leitura": "ok",
+ "periodo": "18 a 22 de maio de 2026",
+ "local": null,
+ "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
+ "total_declarado": 579,
+ "total_trecho": "foram distribuídas ao público 579 vagas de castração",
+ "itens": [
+  {
+   "servico": "Dr. Juzo: Samambaia - vagas",
+   "quantidade": "308"
+  },
+  {
+   "servico": "Gato.Cão: Recanto das Emas - vagas",
+   "quantidade": "201"
+  },
+  {
+   "servico": "Coração Peludinho: Gama - vagas",
+   "quantidade": "52"
+  },
+  {
+   "servico": "Vidas que Salvam Pets: Paranoá - vagas",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Hospital Veterinário Brasília Norte: Sobradinho - vagas",
+   "quantidade": "3"
+  }
+ ],
+ "ressalvas": "Confere com o painel (579) e a soma por clínica fecha (308+201+52+15+3). O número conta vagas de castração distribuídas, não castrações realizadas; 271 das vagas são em clínicas de outras RAs (Recanto das Emas, Gama, Paranoá, Sobradinho). Arquivo não informa local da ação.",
+ "conta": "vagas de castração distribuídas",
+ "observacao": "",
+ "omitir": false
 }

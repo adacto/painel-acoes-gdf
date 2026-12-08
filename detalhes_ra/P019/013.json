@@ -1,24 +1,26 @@
 {
-  "orgao": "013 - DFLEGAL",
-  "cod_ra": "P019",
-  "file_id": "1svJPAPu5uxsXwJpIsiauc-m7RAaMND7j",
-  "arquivo": "ARNIQUEIRAS.pdf",
-  "leitura": "parcial",
-  "periodo": null,
-  "local": "Arniqueira",
-  "atuacao": "Painel 'Ações fiscais realizadas' do DF Legal, com ações por especialidade fiscal, tipos de ação e manifestações da ouvidoria.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "TOTAL DE AÇÕES REALIZADAS",
-      "quantidade": "0"
-    },
-    {
-      "servico": "MANIFESTAÇÕES DA OUVIDORIA",
-      "quantidade": "7"
-    }
-  ],
-  "ressalvas": "Leitura parcial: o PDF é uma imagem de painel e o texto extraído veio fora de ordem. Só dois números têm rótulo inequívoco: 'TOTAL DE AÇÕES REALIZADAS: 0' e 'MANIFESTAÇÕES DA OUVIDORIA: 7'. Aparecem ainda os números 19, 8, 0, 0, 3, 0, 5 e 0 junto aos rótulos Resíduos, Obras, Operações, Vistorias, Autos de Notificação, Atendimentos ao Cidadão, Autos de Interdição e Atividades Econômicas, mas não é possível associar com segurança cada número ao seu rótulo (e eles não condizem com o total 0). Sem período no arquivo. total_declarado ficou nulo porque o total escrito é de ações fiscais (0), não de atendimentos. Painel sem número para este órgão. Recomenda-se conferência visual do PDF.",
-  "conta": null
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P019",
+ "file_id": "1svJPAPu5uxsXwJpIsiauc-m7RAaMND7j",
+ "arquivo": "ARNIQUEIRAS.pdf",
+ "leitura": "parcial",
+ "periodo": null,
+ "local": "Arniqueira",
+ "atuacao": "Painel 'Ações fiscais realizadas' do DF Legal, com ações por especialidade fiscal, tipos de ação e manifestações da ouvidoria.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "TOTAL DE AÇÕES REALIZADAS",
+   "quantidade": "0"
+  },
+  {
+   "servico": "MANIFESTAÇÕES DA OUVIDORIA",
+   "quantidade": "7"
+  }
+ ],
+ "ressalvas": "Leitura parcial: o PDF é uma imagem de painel e o texto extraído veio fora de ordem. Só dois números têm rótulo inequívoco: 'TOTAL DE AÇÕES REALIZADAS: 0' e 'MANIFESTAÇÕES DA OUVIDORIA: 7'. Aparecem ainda os números 19, 8, 0, 0, 3, 0, 5 e 0 junto aos rótulos Resíduos, Obras, Operações, Vistorias, Autos de Notificação, Atendimentos ao Cidadão, Autos de Interdição e Atividades Econômicas, mas não é possível associar com segurança cada número ao seu rótulo (e eles não condizem com o total 0). Sem período no arquivo. total_declarado ficou nulo porque o total escrito é de ações fiscais (0), não de atendimentos. Painel sem número para este órgão. Recomenda-se conferência visual do PDF.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

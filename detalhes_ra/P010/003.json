@@ -1,20 +1,22 @@
 {
-  "orgao": "003 - SSP",
-  "cod_ra": "P010",
-  "file_id": "1G8ifngyt20sbEQ6P6zJAMOEG7Jnb3H0v",
-  "arquivo": "relatorio GDF NA SUA PORTA - Recanto das Emas.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": "Administração Regional do Recanto das Emas (endereços das ações: Quadras 201, 400 ADE, 511 e 602)",
-  "atuacao": "Providências sobre solicitações de veículos abandonados em logradouros públicos, em articulação com o Detran.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "conta": null,
-  "itens": [
-    {
-      "servico": "Endereços (pontos) onde as ações foram executadas",
-      "quantidade": "5 (pontos numerados de 1 a 5 no relatório)"
-    }
-  ],
-  "ressalvas": "Relatório sem total de atendimentos e sem período; painel também sem número. Não informa quantos veículos foram retirados voluntariamente nem quantos foram recolhidos ao depósito (\"parte dos proprietários\")."
+ "orgao": "003 - SSP",
+ "cod_ra": "P010",
+ "file_id": "1G8ifngyt20sbEQ6P6zJAMOEG7Jnb3H0v",
+ "arquivo": "relatorio GDF NA SUA PORTA - Recanto das Emas.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Administração Regional do Recanto das Emas (endereços das ações: Quadras 201, 400 ADE, 511 e 602)",
+ "atuacao": "Providências sobre solicitações de veículos abandonados em logradouros públicos, em articulação com o Detran. As ações foram oriundas de solicitações pretéritas da população pelo canal ADM24h",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Endereços (pontos) onde as ações foram executadas",
+   "quantidade": "5 (pontos numerados de 1 a 5 no relatório)"
+  }
+ ],
+ "ressalvas": "Relatório sem total de atendimentos e sem período; painel também sem número. Não informa quantos veículos foram retirados voluntariamente nem quantos foram recolhidos ao depósito (\"parte dos proprietários\").",
+ "observacao": "",
+ "omitir": false
 }

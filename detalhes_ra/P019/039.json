@@ -1,40 +1,42 @@
 {
-  "orgao": "039 - SEAGRI",
-  "cod_ra": "P019",
-  "file_id": "1WyGNYBwIgApgsitJro7StM0XD6OBvvtz",
-  "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA ARNIQUEIRAS.pdf",
-  "leitura": "ok",
-  "periodo": "28 de setembro a 02 de outubro de 2026",
-  "local": "Região Administrativa de Arniqueiras",
-  "atuacao": "Orientações aos cidadãos sobre serviços da SEAGRI e Programa Reflorestar, com distribuição de mudas e kits de sementes.",
-  "total_declarado": 172,
-  "total_trecho": "Foram realizados 172 atendimentos / Total de Atendimentos 172",
-  "itens": [
-    {
-      "servico": "Regularização Fundiária",
-      "quantidade": "05"
-    },
-    {
-      "servico": "Defesa Agropecuária",
-      "quantidade": "12"
-    },
-    {
-      "servico": "Apreensão de Animais",
-      "quantidade": "04"
-    },
-    {
-      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
-      "quantidade": "151"
-    },
-    {
-      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
-      "quantidade": "20"
-    },
-    {
-      "servico": "Kits de sementes distribuídos",
-      "quantidade": "100"
-    }
-  ],
-  "ressalvas": "Confere com o painel (172); soma fecha (5+12+4+151=172). O parágrafo final fala em 'atendimento direto à população do Sol Nascente' (trecho de outra RA), embora título, local e período sejam de Arniqueiras. Traz nome e matrícula da servidora responsável (não copiados).",
-  "conta": "atendimentos da SEAGRI (maioria do Programa Reflorestar)"
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P019",
+ "file_id": "1WyGNYBwIgApgsitJro7StM0XD6OBvvtz",
+ "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA ARNIQUEIRAS.pdf",
+ "leitura": "ok",
+ "periodo": "28 de setembro a 02 de outubro de 2026",
+ "local": "Região Administrativa de Arniqueiras",
+ "atuacao": "Orientações aos cidadãos sobre serviços da SEAGRI e Programa Reflorestar, com distribuição de mudas e kits de sementes.",
+ "total_declarado": 172,
+ "total_trecho": "Foram realizados 172 atendimentos / Total de Atendimentos 172",
+ "itens": [
+  {
+   "servico": "Regularização Fundiária",
+   "quantidade": "05"
+  },
+  {
+   "servico": "Defesa Agropecuária",
+   "quantidade": "12"
+  },
+  {
+   "servico": "Apreensão de Animais",
+   "quantidade": "04"
+  },
+  {
+   "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+   "quantidade": "151"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "20"
+  },
+  {
+   "servico": "Kits de sementes distribuídos",
+   "quantidade": "100"
+  }
+ ],
+ "ressalvas": "Confere com o painel (172); soma fecha (5+12+4+151=172). O parágrafo final fala em 'atendimento direto à população do Sol Nascente' (trecho de outra RA), embora título, local e período sejam de Arniqueiras. Traz nome e matrícula da servidora responsável (não copiados).",
+ "conta": "atendimentos da SEAGRI (maioria do Programa Reflorestar)",
+ "observacao": "",
+ "omitir": false
 }

@@ -16,5 +16,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (6). O relatório tem uma única informação, sem descrever os serviços, datas ou local. Traz o nome do servidor responsável pela informação (não copiado).",
- "conta": "pessoas atendidas"
+ "conta": "pessoas atendidas",
+ "observacao": "",
+ "omitir": false
 }

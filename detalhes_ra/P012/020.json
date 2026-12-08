@@ -34,5 +34,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (193) e a soma dos três dias fecha (73+65+55 = 193). Os dois arquivos são o mesmo documento (Relatório SEI nº 99/2026 - DPDF/NAJITI, de 20/08/2026), em duplicata; não contar duas vezes. O relatório cobre só 12 a 14/08 (3 dias), e trata conjuntamente da 12ª edição do GDF na Sua Porta e da 'Carreta da Inclusão – Etapa Sobradinho'. Traz relação nominal de 6 defensores(as) da equipe e do signatário, não copiada. Cita só Sobradinho. Para referência, a planilha do posto Na Hora (outro órgão) traz 200 na coluna DPDF (73, 64 e 63 nos mesmos dias).",
- "conta": "atendimentos jurídicos"
+ "conta": "atendimentos jurídicos",
+ "observacao": "",
+ "omitir": false
 }

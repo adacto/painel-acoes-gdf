@@ -1,24 +1,26 @@
 {
-  "orgao": "044 - Família",
-  "cod_ra": "P003",
-  "file_id": "1rtxdEc0U625I3NFSylmb-sTheQJxghBP",
-  "arquivo": "RELATÓRIO DA AÇÃO NO RIACHO FUNDO II.pdf",
-  "leitura": "ok",
-  "periodo": "04 a 08 de maio de 2026",
-  "local": "Região Administrativa Riacho Fundo II",
-  "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria da Secretaria.",
-  "total_declarado": 37,
-  "total_trecho": "Atendimentos realizados: aproximadamente 37",
-  "itens": [
-    {
-      "servico": "Atendimentos realizados",
-      "quantidade": "aproximadamente 37"
-    },
-    {
-      "servico": "Encaminhamentos realizados",
-      "quantidade": "25"
-    }
-  ],
-  "conta": "atendimentos realizados (número aproximado)",
-  "ressalvas": "Painel = 37 confere com o relatório, mas o número é declarado como aproximado ('aproximadamente 37'). O relatório traz ainda 25 encaminhamentos realizados. A conclusão diz 'realizada no Riacho Fundo/DF' (sem 'II'), enquanto o restante do texto diz Riacho Fundo II."
+ "orgao": "044 - Família",
+ "cod_ra": "P003",
+ "file_id": "1rtxdEc0U625I3NFSylmb-sTheQJxghBP",
+ "arquivo": "RELATÓRIO DA AÇÃO NO RIACHO FUNDO II.pdf",
+ "leitura": "ok",
+ "periodo": "04 a 08 de maio de 2026",
+ "local": "Região Administrativa Riacho Fundo II",
+ "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria da Secretaria.",
+ "total_declarado": 37,
+ "total_trecho": "Atendimentos realizados: aproximadamente 37",
+ "itens": [
+  {
+   "servico": "Atendimentos realizados",
+   "quantidade": "aproximadamente 37"
+  },
+  {
+   "servico": "Encaminhamentos realizados",
+   "quantidade": "25"
+  }
+ ],
+ "conta": "atendimentos realizados (número aproximado)",
+ "ressalvas": "Painel = 37 confere com o relatório, mas o número é declarado como aproximado ('aproximadamente 37'). O relatório traz ainda 25 encaminhamentos realizados. A conclusão diz 'realizada no Riacho Fundo/DF' (sem 'II'), enquanto o restante do texto diz Riacho Fundo II.",
+ "observacao": "",
+ "omitir": false
 }

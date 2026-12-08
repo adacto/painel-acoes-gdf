@@ -52,5 +52,7 @@
   }
  ],
  "ressalvas": "O relatório não traz total geral único: traz três quadros, cada um com sua linha 'TOTAL DE OFERTAS EM SAÚDE' (27563, 151 e 3062). Painel = 30776 corresponde à soma desses três totais (soma feita fora do relatório). São 'ofertas em saúde', não pessoas: incluem 21.664 unidades de absorventes (para 741 pessoas atendidas), kits de higiene bucal (1.927) junto com pessoas orientadas (1.927), triagens para Implanon (440) junto com Implanons inseridos (414), doses de vacina e, na vigilância, imóveis e depósitos inspecionados. Visitas domiciliares só têm lançamentos em 10, 11 e 12/08. Várias linhas zeradas (consultas, testes rápidos, drone, práticas integrativas exceto Ioga = 29). O cabeçalho diz apenas 'SOBRADINHO'; o arquivo não separa Sobradinho de Sobradinho II. Local não informado.",
- "conta": "ofertas em saúde (soma dos três quadros)"
+ "conta": "ofertas em saúde",
+ "observacao": "",
+ "omitir": false
 }

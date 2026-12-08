@@ -16,5 +16,7 @@
   }
  ],
  "ressalvas": "Número aproximado ('aproximadamente 600 exemplares'); painel = 600. É contagem de livros distribuídos, não de pessoas atendidas. O relatório não informa datas nem endereço.",
- "conta": "livros distribuídos (Mala do Livro)"
+ "conta": "livros distribuídos (Mala do Livro)",
+ "observacao": "",
+ "omitir": false
 }

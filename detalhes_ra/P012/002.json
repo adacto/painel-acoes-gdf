@@ -11,5 +11,7 @@
  "total_trecho": null,
  "itens": [],
  "ressalvas": "Arquivo sem número algum: as tabelas de resultados (Inscrição Creche, Orientações Inscrição Creche, Encaminhamento para Creche, Orientações ENCEJA, total de atendimentos, ações coletivas) estão com a coluna de quantidade em branco ou com traço, e o texto final diz 'resultou em XX atendimentos' (campo não preenchido). Sem total declarado; painel também sem número. Cita apenas 'SOBRADINHO', sem separar as duas regiões.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": true
 }

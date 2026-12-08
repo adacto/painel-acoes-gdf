@@ -1,40 +1,42 @@
 {
-  "orgao": "023 - NEOENERGIA",
-  "cod_ra": "P013",
-  "file_id": "1jdTrcquPasnncuT9nBzqfgdSx96G082W273ZlU3L_TQ",
-  "arquivo": "relatorio_atendimentos_neoenergia_separado",
-  "leitura": "ok",
-  "periodo": "ago-26",
-  "local": "Pôr do Sol e Sol Nascente",
-  "atuacao": "Planilha de atendimentos da Neoenergia: Tarifa Social (TSEE), troca de lâmpadas, atendimentos comerciais e podas.",
-  "total_declarado": 5,
-  "total_trecho": "TOTAL DE ATENDIMENTOS / AÇÕES 5",
-  "conta": "cadastrados TSEE",
-  "itens": [
-    {
-      "servico": "Orientados TSEE",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Cadastrados TSEE",
-      "quantidade": "5"
-    },
-    {
-      "servico": "Clientes Atendidos em Troca de Lâmpadas",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Lâmpadas Trocadas",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Atendimentos Comerciais",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Podas de Árvores",
-      "quantidade": "0"
-    }
-  ],
-  "ressalvas": "Confere com o painel (5). O total é formado só por 'Cadastrados TSEE' (5); todas as outras linhas estão em 0. O período informado é apenas 'ago-26', sem os dias. A planilha tem uma única aba, chamada 'Pôr do Sol'."
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P013",
+ "file_id": "1jdTrcquPasnncuT9nBzqfgdSx96G082W273ZlU3L_TQ",
+ "arquivo": "relatorio_atendimentos_neoenergia_separado",
+ "leitura": "ok",
+ "periodo": "ago-26",
+ "local": "Pôr do Sol e Sol Nascente",
+ "atuacao": "Planilha de atendimentos da Neoenergia: Tarifa Social (TSEE), troca de lâmpadas, atendimentos comerciais e podas.",
+ "total_declarado": 5,
+ "total_trecho": "TOTAL DE ATENDIMENTOS / AÇÕES 5",
+ "conta": "cadastrados TSEE",
+ "itens": [
+  {
+   "servico": "Orientados TSEE",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Cadastrados TSEE",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Clientes Atendidos em Troca de Lâmpadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Lâmpadas Trocadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Atendimentos Comerciais",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Podas de Árvores",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "Confere com o painel (5). O total é formado só por 'Cadastrados TSEE' (5); todas as outras linhas estão em 0. O período informado é apenas 'ago-26', sem os dias. A planilha tem uma única aba, chamada 'Pôr do Sol'.",
+ "observacao": "",
+ "omitir": false
 }

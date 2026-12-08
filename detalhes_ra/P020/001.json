@@ -1,56 +1,58 @@
 {
-  "orgao": "001 - SES",
-  "cod_ra": "P020",
-  "file_id": "18PqUPJ8IwT1nXTQChTfnzL74KQUqhxlW",
-  "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Núcleo Bandeirante.pdf",
-  "leitura": "ok",
-  "periodo": "13/10/2026 a 17/10/2026",
-  "local": null,
-  "atuacao": "Ofertas em saúde por área técnica: odontologia móvel, consultas, Implanon, testes rápidos, vacinação, saúde mental, vigilância ambiental e sanitária.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco CATES/COASIS/COAPS/testes rápidos/vacinação)",
-      "quantidade": "1811"
-    },
-    {
-      "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco SUSAM)",
-      "quantidade": "330"
-    },
-    {
-      "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco DIVAL/DIVEP/DIVISA/Ouvidorias/DISAT)",
-      "quantidade": "4241"
-    },
-    {
-      "servico": "Implanons inseridos",
-      "quantidade": "253"
-    },
-    {
-      "servico": "TOTAL DE TESTES RÁPIDOS (HIV, Sífilis, Hepatite C)",
-      "quantidade": "309"
-    },
-    {
-      "servico": "TOTAL DE DOSES (vacinação)",
-      "quantidade": "214"
-    },
-    {
-      "servico": "Consulta médica (família e comunidade) - consultas realizadas",
-      "quantidade": "70"
-    },
-    {
-      "servico": "Vacinação antirrábica - TOTAL DE ANIMAIS",
-      "quantidade": "84"
-    },
-    {
-      "servico": "Visitas domiciliares - imóveis inspecionados",
-      "quantidade": "1247"
-    },
-    {
-      "servico": "Visitas domiciliares - depósitos inspecionados",
-      "quantidade": "2150"
-    }
-  ],
-  "ressalvas": "O relatório não traz um total único: traz três linhas \"TOTAL DE OFERTAS EM SAÚDE\" (1811, 330 e 4241), uma por bloco. O painel (6382) corresponde à soma desses três subtotais (1811+330+4241), soma que não está escrita no arquivo. A unidade é \"ofertas em saúde\", não pessoas: o bloco de 1811 soma kits de higiene bucal (77), pacotes de absorventes (425) e pessoas atendidas na mesma entrega (161), triagens e procedimentos; o bloco de 4241 inclui imóveis inspecionados (1247), imóveis fechados (334) e recusados (18), depósitos inspecionados (2150), tratados (24) e eliminados (78) e amostras coletadas (13). No bloco SUSAM, as duas linhas com número (Educação em Saúde Mental e Triagem SAMIA) trazem valores idênticos dia a dia (165 cada), e o relatório não diz se são os mesmos participantes. As somas das linhas fecham com cada subtotal.",
-  "conta": "ofertas em saúde (soma de três subtotais do relatório)"
+ "orgao": "001 - SES",
+ "cod_ra": "P020",
+ "file_id": "18PqUPJ8IwT1nXTQChTfnzL74KQUqhxlW",
+ "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Núcleo Bandeirante.pdf",
+ "leitura": "ok",
+ "periodo": "13/10/2026 a 17/10/2026",
+ "local": null,
+ "atuacao": "Ofertas em saúde por área técnica: odontologia móvel, consultas, Implanon, testes rápidos, vacinação, saúde mental, vigilância ambiental e sanitária.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco CATES/COASIS/COAPS/testes rápidos/vacinação)",
+   "quantidade": "1811"
+  },
+  {
+   "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco SUSAM)",
+   "quantidade": "330"
+  },
+  {
+   "servico": "TOTAL DE OFERTAS EM SAÚDE (bloco DIVAL/DIVEP/DIVISA/Ouvidorias/DISAT)",
+   "quantidade": "4241"
+  },
+  {
+   "servico": "Implanons inseridos",
+   "quantidade": "253"
+  },
+  {
+   "servico": "TOTAL DE TESTES RÁPIDOS (HIV, Sífilis, Hepatite C)",
+   "quantidade": "309"
+  },
+  {
+   "servico": "TOTAL DE DOSES (vacinação)",
+   "quantidade": "214"
+  },
+  {
+   "servico": "Consulta médica (família e comunidade) - consultas realizadas",
+   "quantidade": "70"
+  },
+  {
+   "servico": "Vacinação antirrábica - TOTAL DE ANIMAIS",
+   "quantidade": "84"
+  },
+  {
+   "servico": "Visitas domiciliares - imóveis inspecionados",
+   "quantidade": "1247"
+  },
+  {
+   "servico": "Visitas domiciliares - depósitos inspecionados",
+   "quantidade": "2150"
+  }
+ ],
+ "ressalvas": "O relatório não traz um total único: traz três linhas \"TOTAL DE OFERTAS EM SAÚDE\" (1811, 330 e 4241), uma por bloco. O painel (6382) corresponde à soma desses três subtotais (1811+330+4241), soma que não está escrita no arquivo. A unidade é \"ofertas em saúde\", não pessoas: o bloco de 1811 soma kits de higiene bucal (77), pacotes de absorventes (425) e pessoas atendidas na mesma entrega (161), triagens e procedimentos; o bloco de 4241 inclui imóveis inspecionados (1247), imóveis fechados (334) e recusados (18), depósitos inspecionados (2150), tratados (24) e eliminados (78) e amostras coletadas (13). No bloco SUSAM, as duas linhas com número (Educação em Saúde Mental e Triagem SAMIA) trazem valores idênticos dia a dia (165 cada), e o relatório não diz se são os mesmos participantes. As somas das linhas fecham com cada subtotal.",
+ "conta": "ofertas em saúde",
+ "observacao": "",
+ "omitir": false
 }

@@ -11,5 +11,7 @@
  "total_trecho": null,
  "itens": [],
  "ressalvas": "Arquivo sem número algum de atendimento: o item 'Indicadores' lista apenas rótulos ('Centenas de Pessoas atendidas', sementes distribuídas, resíduos coletados, demandas registradas no SISDIA, materiais distribuídos) sem quantidades. O texto usa linguagem de planejamento ('foram previstas ações', 'Resultados esperados'). Cita outra edição/RA: chama a edição de Santa Maria de '8ª edição' (é a 16ª) e as considerações finais dizem 'A edição de São Sebastião consolida...'. O item 2 escreve período '08/09 a 11/09/2026' (9h às 16h) e 'Dia 12/09/2026 9h as 13h'. Painel sem número para este órgão.",
- "conta": null
+ "conta": null,
+ "observacao": "",
+ "omitir": true
 }

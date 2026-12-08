@@ -1,20 +1,22 @@
 {
-  "orgao": "022 - IBRAM",
-  "cod_ra": "P003",
-  "file_id": "1IS6qno4EY02_EvWnr-q39AsF8BxJv_A-",
-  "arquivo": "Relatorio_Riacho_Fundo 2.pdf",
-  "leitura": "ok",
-  "periodo": "Período Oficial: 11/05/2026 a 15/05/2026",
-  "local": "Riacho Fundo II",
-  "atuacao": "Atendimento presencial com orientações técnicas, registro de demandas de ouvidoria e educação ambiental.",
-  "total_declarado": 120,
-  "total_trecho": "Registros de Ouvidoria – 120 manifestações registradas",
-  "itens": [
-    {
-      "servico": "Registros de Ouvidoria - manifestações registradas",
-      "quantidade": "120"
-    }
-  ],
-  "conta": "manifestações de ouvidoria registradas",
-  "ressalvas": "Painel = 120 corresponde a '120 manifestações registradas' (registros de ouvidoria); é o único número do relatório e não é apresentado como total de atendimentos. ATENÇÃO: o relatório informa 'Período Oficial: 11/05/2026 a 15/05/2026', diferente da semana da edição informada pelos demais órgãos (04 a 08/05/2026); no texto extraído a data aparece com espaços ('1 1 /05/2026 a 1 5/05/2026'). Os atendimentos presenciais e os cartazes não têm quantidade numérica (a coluna 'Quantidade / Volume' traz 'Atendimento Direto' e 'Material Institucional'). O relatório cita 'GDF na Sua Porta / GDF na Sua Casa'."
+ "orgao": "022 - IBRAM",
+ "cod_ra": "P003",
+ "file_id": "1IS6qno4EY02_EvWnr-q39AsF8BxJv_A-",
+ "arquivo": "Relatorio_Riacho_Fundo 2.pdf",
+ "leitura": "ok",
+ "periodo": "Período Oficial: 11/05/2026 a 15/05/2026",
+ "local": "Riacho Fundo II",
+ "atuacao": "Atendimento presencial com orientações técnicas, registro de demandas de ouvidoria e educação ambiental.",
+ "total_declarado": 120,
+ "total_trecho": "Registros de Ouvidoria – 120 manifestações registradas",
+ "itens": [
+  {
+   "servico": "Registros de Ouvidoria - manifestações registradas",
+   "quantidade": "120"
+  }
+ ],
+ "conta": "manifestações de ouvidoria registradas",
+ "ressalvas": "Painel = 120 corresponde a '120 manifestações registradas' (registros de ouvidoria); é o único número do relatório e não é apresentado como total de atendimentos. ATENÇÃO: o relatório informa 'Período Oficial: 11/05/2026 a 15/05/2026', diferente da semana da edição informada pelos demais órgãos (04 a 08/05/2026); no texto extraído a data aparece com espaços ('1 1 /05/2026 a 1 5/05/2026'). Os atendimentos presenciais e os cartazes não têm quantidade numérica (a coluna 'Quantidade / Volume' traz 'Atendimento Direto' e 'Material Institucional'). O relatório cita 'GDF na Sua Porta / GDF na Sua Casa'.",
+ "observacao": "",
+ "omitir": false
 }

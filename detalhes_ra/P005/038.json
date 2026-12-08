@@ -1,32 +1,34 @@
 {
-  "orgao": "038 - Deficiência",
-  "cod_ra": "P005",
-  "file_id": "12aVp_Kf-sZXyrIdzY_c5oopxyI5Po6cX",
-  "arquivo": "Relatório de Atividade da Região Administrativa da 26 de Setembro.pdf",
-  "leitura": "ok",
-  "periodo": "25 de maio de 2026 a 29 de maio de 2026, de 9h às 16h",
-  "local": "região administrativa da 26 de Setembro",
-  "atuacao": "Atendimento e orientações sobre direitos e benefícios da pessoa com deficiência; Cadastro da Pessoa com Deficiência.",
-  "conta": "atendimentos da Secretaria da Pessoa com Deficiência (soma dos quatro serviços)",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Realização do Cadastro da Pessoa com Deficiência",
-      "quantidade": "9 atendimentos"
-    },
-    {
-      "servico": "Orientações de benefícios do INSS, principalmente o BPC",
-      "quantidade": "1 atendimentos"
-    },
-    {
-      "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
-      "quantidade": "3 atendimentos"
-    },
-    {
-      "servico": "Passe livre Interestadual",
-      "quantidade": "1 atendimentos"
-    }
-  ],
-  "ressalvas": "O relatório não declara total: traz quatro linhas de serviço (9, 1, 3 e 1 atendimentos). O painel (14) corresponde à soma dessas linhas, feita fora do relatório."
+ "orgao": "038 - Deficiência",
+ "cod_ra": "P005",
+ "file_id": "12aVp_Kf-sZXyrIdzY_c5oopxyI5Po6cX",
+ "arquivo": "Relatório de Atividade da Região Administrativa da 26 de Setembro.pdf",
+ "leitura": "ok",
+ "periodo": "25 de maio de 2026 a 29 de maio de 2026, de 9h às 16h",
+ "local": "região administrativa da 26 de Setembro",
+ "atuacao": "Atendimento e orientações sobre direitos e benefícios da pessoa com deficiência; Cadastro da Pessoa com Deficiência.",
+ "conta": "atendimentos da Secretaria da Pessoa com Deficiência",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Realização do Cadastro da Pessoa com Deficiência",
+   "quantidade": "9 atendimentos"
+  },
+  {
+   "servico": "Orientações de benefícios do INSS, principalmente o BPC",
+   "quantidade": "1 atendimentos"
+  },
+  {
+   "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
+   "quantidade": "3 atendimentos"
+  },
+  {
+   "servico": "Passe livre Interestadual",
+   "quantidade": "1 atendimentos"
+  }
+ ],
+ "ressalvas": "O relatório não declara total: traz quatro linhas de serviço (9, 1, 3 e 1 atendimentos). O painel (14) corresponde à soma dessas linhas, feita fora do relatório.",
+ "observacao": "",
+ "omitir": false
 }

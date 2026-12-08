@@ -20,5 +20,7 @@
   }
  ],
  "ressalvas": "Confere com o painel (10). O cabeçalho traz o período '18/08/2026 a 14/08/2026' (data inicial posterior à final); a tabela do mesmo arquivo diz '10/08/2026 A 14/08/2026'. Traz lista nominal de 10 registros (5 de ouvidoria, com protocolo e situação 'REGISTRADA'; 5 de cartão PCD, tipo 'INFORMAÇÃO'); um mesmo nome aparece em dois protocolos de ouvidoria; nomes não copiados. Cita só Sobradinho.",
- "conta": "atendimentos (ouvidoria e cartões BRB)"
+ "conta": "atendimentos (ouvidoria e cartões BRB)",
+ "observacao": "",
+ "omitir": false
 }

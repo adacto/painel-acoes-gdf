@@ -1,40 +1,42 @@
 {
-  "orgao": "039 - SEAGRI",
-  "cod_ra": "P017",
-  "file_id": "1R3UztGHcfMxrCTGiCLJezsQrkDLU4OuY",
-  "arquivo": "Relatório GDF na Sua Porta Brazlândia.pdf",
-  "leitura": "ok",
-  "periodo": "14 a 18 de setembro de 2026",
-  "local": "Região Administrativa de Brazlândia",
-  "atuacao": "Orientações aos cidadãos, principalmente produtores rurais, e Programa Reflorestar com disponibilização de mudas e kits de sementes.",
-  "total_declarado": 182,
-  "total_trecho": "Foram realizados 182 atendimentos",
-  "itens": [
-    {
-      "servico": "Regularização Fundiária",
-      "quantidade": "15"
-    },
-    {
-      "servico": "Defesa Agropecuária",
-      "quantidade": "11"
-    },
-    {
-      "servico": "Apreensão de Animais",
-      "quantidade": "05"
-    },
-    {
-      "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
-      "quantidade": "151"
-    },
-    {
-      "servico": "Mudas de espécies nativas do Cerrado distribuídas",
-      "quantidade": "25"
-    },
-    {
-      "servico": "Kits de sementes distribuídos",
-      "quantidade": "100"
-    }
-  ],
-  "ressalvas": "Confere com o painel (182) e a soma fecha (15+11+5+151=182). No parágrafo final o texto fala em 'atendimento direto à população do Sol Nascente', embora título, local e período sejam de Brazlândia (aparente reaproveitamento de texto de outra RA). As 25 mudas e os 100 kits de sementes estão fora do total de atendimentos. O arquivo traz nome e matrícula da servidora responsável: não copiados.",
-  "conta": "atendimentos da SEAGRI (151 do Programa Reflorestar)"
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P017",
+ "file_id": "1R3UztGHcfMxrCTGiCLJezsQrkDLU4OuY",
+ "arquivo": "Relatório GDF na Sua Porta Brazlândia.pdf",
+ "leitura": "ok",
+ "periodo": "14 a 18 de setembro de 2026",
+ "local": "Região Administrativa de Brazlândia",
+ "atuacao": "Orientações aos cidadãos, principalmente produtores rurais, e Programa Reflorestar com disponibilização de mudas e kits de sementes.",
+ "total_declarado": 182,
+ "total_trecho": "Foram realizados 182 atendimentos",
+ "itens": [
+  {
+   "servico": "Regularização Fundiária",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Defesa Agropecuária",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Apreensão de Animais",
+   "quantidade": "05"
+  },
+  {
+   "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+   "quantidade": "151"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "25"
+  },
+  {
+   "servico": "Kits de sementes distribuídos",
+   "quantidade": "100"
+  }
+ ],
+ "ressalvas": "Confere com o painel (182) e a soma fecha (15+11+5+151=182). No parágrafo final o texto fala em 'atendimento direto à população do Sol Nascente', embora título, local e período sejam de Brazlândia (aparente reaproveitamento de texto de outra RA). As 25 mudas e os 100 kits de sementes estão fora do total de atendimentos. O arquivo traz nome e matrícula da servidora responsável: não copiados.",
+ "conta": "atendimentos da SEAGRI (151 do Programa Reflorestar)",
+ "observacao": "",
+ "omitir": false
 }

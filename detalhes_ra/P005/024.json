@@ -1,48 +1,17 @@
 {
-  "orgao": "024 - SEJUS",
-  "cod_ra": "P005",
-  "file_id": "116wAqqORq5bWiSjX4F7ljpvJx6wjJZ6l",
-  "arquivo": "PLANILHA DE ATENDIMENTO - 26 DE SETEMBRO 29.05.pdf",
-  "leitura": "parcial",
-  "periodo": "25 a 29 de maio de 2026",
-  "local": null,
-  "atuacao": "Planilha diária de atendimentos por órgão/serviço (autoatendimento, Detran, Sedes, DPDF, Neoenergia, SEEC, PCDF e outros).",
-  "conta": null,
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "TOTAL (todos os órgãos da planilha)",
-      "quantidade": "1478"
-    },
-    {
-      "servico": "AUTOATENDIMENTO",
-      "quantidade": "19"
-    },
-    {
-      "servico": "DETRAN",
-      "quantidade": "93"
-    },
-    {
-      "servico": "SEDES",
-      "quantidade": "401"
-    },
-    {
-      "servico": "DPDF",
-      "quantidade": "172"
-    },
-    {
-      "servico": "NEOENERGIA",
-      "quantidade": "69"
-    },
-    {
-      "servico": "SEEC",
-      "quantidade": "33"
-    },
-    {
-      "servico": "PCDF",
-      "quantidade": "599"
-    }
-  ],
-  "ressalvas": "O arquivo tem o mesmo título e o mesmo conteúdo da planilha lançada no órgão 021 - Na Hora (outro file_id). A planilha NÃO tem coluna nem linha 'SEJUS' e não declara total da SEJUS; o total 1478 é de todos os órgãos listados e já está no painel sob o 021 — por isso total_declarado ficou nulo. Painel sem número para este órgão. Mesmas limitações de leitura do 021: a linha de 29/05 tem uma célula a menos no texto extraído, as colunas a partir de PROCON não puderam ser atribuídas com segurança, e os valores por órgão da linha 'TOTAL ORGÃO' como extraídos somam 1454, não 1478."
+ "orgao": "024 - SEJUS",
+ "cod_ra": "P005",
+ "file_id": "116wAqqORq5bWiSjX4F7ljpvJx6wjJZ6l",
+ "arquivo": "PLANILHA DE ATENDIMENTO - 26 DE SETEMBRO 29.05.pdf",
+ "leitura": "parcial",
+ "periodo": "25 a 29 de maio de 2026",
+ "local": null,
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
+ "conta": null,
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "O arquivo tem o mesmo título e o mesmo conteúdo da planilha lançada no órgão 021 - Na Hora (outro file_id). A planilha NÃO tem coluna nem linha 'SEJUS' e não declara total da SEJUS; o total 1478 é de todos os órgãos listados e já está no painel sob o 021 — por isso total_declarado ficou nulo. Painel sem número para este órgão. Mesmas limitações de leitura do 021: a linha de 29/05 tem uma célula a menos no texto extraído, as colunas a partir de PROCON não puderam ser atribuídas com segurança, e os valores por órgão da linha 'TOTAL ORGÃO' como extraídos somam 1454, não 1478.",
+ "observacao": "",
+ "omitir": false
 }

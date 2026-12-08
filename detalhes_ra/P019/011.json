@@ -1,20 +1,22 @@
 {
-  "orgao": "011 - CAESB",
-  "cod_ra": "P019",
-  "file_id": "1YUEFuMYlM1GnEzYGArjILbKoIRcAD8Q6",
-  "arquivo": "Plano de Ação Caesb - Arniqueiras.pdf",
-  "leitura": "ok",
-  "periodo": "Período do relatório: 01/01/2025 a 25/09/2026 (gerado em 25/09/2026); capa: 28 de setembro - 02 de outubro",
-  "local": "RA Arniqueira (3 endereços de tickets)",
-  "atuacao": "Relatório de Plano de Ação: tickets de 'Galeria de água potável – Reparos' na RA Arniqueira.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Total de registros (tickets de galeria de água potável – reparos)",
-      "quantidade": "3"
-    }
-  ],
-  "ressalvas": "DIVERGE do painel: painel = 48 e o número 48 não aparece no arquivo. O único total do arquivo é 'Total de registros: 3', que são tickets do plano de ação (não atendimentos), por isso total_declarado ficou nulo. O relatório foi gerado em 25/09/2026, antes do evento, e cobre 01/01/2025 a 25/09/2026; não informa se os reparos foram executados (campos de início em branco). Um ticket traz nome e telefone de solicitante (não copiados).",
-  "conta": null
+ "orgao": "011 - CAESB",
+ "cod_ra": "P019",
+ "file_id": "1YUEFuMYlM1GnEzYGArjILbKoIRcAD8Q6",
+ "arquivo": "Plano de Ação Caesb - Arniqueiras.pdf",
+ "leitura": "ok",
+ "periodo": "Período do relatório: 01/01/2025 a 25/09/2026 (gerado em 25/09/2026); capa: 28 de setembro - 02 de outubro",
+ "local": "RA Arniqueira (3 endereços de tickets)",
+ "atuacao": "Relatório de Plano de Ação: tickets de 'Galeria de água potável – Reparos' na RA Arniqueira.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Total de registros (tickets de galeria de água potável – reparos)",
+   "quantidade": "3"
+  }
+ ],
+ "ressalvas": "DIVERGE do painel: painel = 48 e o número 48 não aparece no arquivo. O único total do arquivo é 'Total de registros: 3', que são tickets do plano de ação (não atendimentos), por isso total_declarado ficou nulo. O relatório foi gerado em 25/09/2026, antes do evento, e cobre 01/01/2025 a 25/09/2026; não informa se os reparos foram executados (campos de início em branco). Um ticket traz nome e telefone de solicitante (não copiados).",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
 }

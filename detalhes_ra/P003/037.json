@@ -1,20 +1,22 @@
 {
-  "orgao": "037 - CULTURA",
-  "cod_ra": "P003",
-  "file_id": "1huiJCzZkH_Acyh_bt3-ummsTxUUdJxxX",
-  "arquivo": "Riacho Fundo II.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Apresentação do Projeto Mala do Livro, com exposição, orientações ao público e doação de livros.",
-  "total_declarado": null,
-  "total_trecho": "efetuou a doação de aproximadamente 500 livros",
-  "itens": [
-    {
-      "servico": "Livros doados (Projeto Mala do Livro)",
-      "quantidade": "aproximadamente 500"
-    }
-  ],
-  "conta": "livros doados (Mala do Livro)",
-  "ressalvas": "Painel = 500 corresponde a 'aproximadamente 500 livros' doados: é número aproximado e conta livros, não atendimentos nem pessoas. O relatório não declara total de atendimentos nem de pessoas atendidas e não informa as datas da ação."
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P003",
+ "file_id": "1huiJCzZkH_Acyh_bt3-ummsTxUUdJxxX",
+ "arquivo": "Riacho Fundo II.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Apresentação do Projeto Mala do Livro, com exposição, orientações ao público e doação de livros.",
+ "total_declarado": null,
+ "total_trecho": "efetuou a doação de aproximadamente 500 livros",
+ "itens": [
+  {
+   "servico": "Livros doados (Projeto Mala do Livro)",
+   "quantidade": "aproximadamente 500"
+  }
+ ],
+ "conta": "livros doados (Mala do Livro)",
+ "ressalvas": "Painel = 500 corresponde a 'aproximadamente 500 livros' doados: é número aproximado e conta livros, não atendimentos nem pessoas. O relatório não declara total de atendimentos nem de pessoas atendidas e não informa as datas da ação.",
+ "observacao": "",
+ "omitir": false
 }

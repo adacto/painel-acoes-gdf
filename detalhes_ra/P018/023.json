@@ -1,40 +1,42 @@
 {
-  "orgao": "023 - NEOENERGIA",
-  "cod_ra": "P018",
-  "file_id": "17UBaxeCzy8GgQqfSW2grXSvtiiS2ngINOt2xriuo-0I",
-  "arquivo": "relatorio_atendimentos_neoenergia_separado",
-  "leitura": "ok",
-  "periodo": "set-26",
-  "local": null,
-  "atuacao": "Atendimentos comerciais e orientações sobre TSEE.",
-  "total_declarado": 58,
-  "total_trecho": "TOTAL DE ATENDIMENTOS / AÇÕES 58",
-  "itens": [
-    {
-      "servico": "Orientados TSEE",
-      "quantidade": "2"
-    },
-    {
-      "servico": "Cadastrados TSEE",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Clientes Atendidos em Troca de Lâmpadas",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Lâmpadas Trocadas",
-      "quantidade": "0"
-    },
-    {
-      "servico": "Atendimentos Comerciais",
-      "quantidade": "56"
-    },
-    {
-      "servico": "Podas de Árvores",
-      "quantidade": "0"
-    }
-  ],
-  "ressalvas": "O período aparece só como \"set-26\", sem os dias.",
-  "conta": "atendimentos / ações (comerciais e orientados TSEE)"
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P018",
+ "file_id": "17UBaxeCzy8GgQqfSW2grXSvtiiS2ngINOt2xriuo-0I",
+ "arquivo": "relatorio_atendimentos_neoenergia_separado",
+ "leitura": "ok",
+ "periodo": "set-26",
+ "local": null,
+ "atuacao": "Atendimentos comerciais e orientações sobre TSEE.",
+ "total_declarado": 58,
+ "total_trecho": "TOTAL DE ATENDIMENTOS / AÇÕES 58",
+ "itens": [
+  {
+   "servico": "Orientados TSEE",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Cadastrados TSEE",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Clientes Atendidos em Troca de Lâmpadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Lâmpadas Trocadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Atendimentos Comerciais",
+   "quantidade": "56"
+  },
+  {
+   "servico": "Podas de Árvores",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "O período aparece só como \"set-26\", sem os dias.",
+ "conta": "atendimentos / ações (comerciais e orientados TSEE)",
+ "observacao": "",
+ "omitir": false
 }
