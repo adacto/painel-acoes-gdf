@@ -1,25 +1,25 @@
 {
-  "orgao": "013 - DFLEGAL",
-  "cod_ra": "P006",
-  "file_id": "1AR0fPaublS-MkBzfqx4F5wanmbi-k4nX",
-  "arquivo": "DF LEGAL_ INFOGRÁFICO_GDF NA SUA PORTA 2026_CEILANDIA.pdf.pdf",
-  "leitura": "parcial",
-  "periodo": "01/06/2026 a 12/06/2026",
-  "local": null,
-  "atuacao": "Ações fiscais realizadas na Região Administrativa de Ceilândia",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Ações fiscais realizadas (01 a 12/06/2026)",
-      "quantidade": "189"
-    },
-    {
-      "servico": "Manifestações de ouvidoria (janeiro a 22/05/2026)",
-      "quantidade": "60"
-    }
-  ],
-  "ressalvas": "Infográfico: o texto extraído traz os números dos gráficos (104, 44, 0, 31, 41, 3, 0 e 104, 16, 9) separados dos rótulos, sem correspondência segura; por isso especialidades e tipos ficaram sem quantidade. O total de 189 é de ações fiscais, não de atendimentos a pessoas. As 60 manifestações de ouvidoria referem-se a janeiro a 22 de maio de 2026, período diferente do das ações fiscais.",
-  "conta": null,
-  "observacao": "As 60 manifestações de ouvidoria são de janeiro a 22 de maio de 2026. O detalhamento por especialidade está em infográfico e não pôde ser transcrito com segurança."
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P006",
+ "file_id": "1AR0fPaublS-MkBzfqx4F5wanmbi-k4nX",
+ "arquivo": "DF LEGAL_ INFOGRÁFICO_GDF NA SUA PORTA 2026_CEILANDIA.pdf.pdf",
+ "leitura": "parcial",
+ "periodo": "01/06/2026 a 12/06/2026",
+ "local": null,
+ "atuacao": "Ações fiscais realizadas na Região Administrativa de Ceilândia",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Ações fiscais realizadas (01 a 12/06/2026)",
+   "quantidade": "189"
+  },
+  {
+   "servico": "Manifestações de ouvidoria (janeiro a 22/05/2026)",
+   "quantidade": "60"
+  }
+ ],
+ "ressalvas": "Infográfico: o texto extraído traz os números dos gráficos (104, 44, 0, 31, 41, 3, 0 e 104, 16, 9) separados dos rótulos, sem correspondência segura; por isso especialidades e tipos ficaram sem quantidade. O total de 189 é de ações fiscais, não de atendimentos a pessoas. As 60 manifestações de ouvidoria referem-se a janeiro a 22 de maio de 2026, período diferente do das ações fiscais.",
+ "conta": null,
+ "observacao": ""
 }

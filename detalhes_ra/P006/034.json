@@ -1,37 +1,37 @@
 {
-  "orgao": "034 - Atendimento a Comunidade",
-  "cod_ra": "P006",
-  "file_id": "1TYvOai-nhW8PIYeqFGoUL7--P3XcrPEf",
-  "arquivo": "GDF NA SUA PORTA - CEILANDIA 1 VISITA - SEAC.pdf",
-  "leitura": "ok",
-  "periodo": "01/06/2026 a 03/06/2026",
-  "local": null,
-  "atuacao": "Projeto Atendimento em Movimento: registro de demandas da população.",
-  "total_declarado": 340,
-  "total_trecho": "TOTAL 340 158 (colunas DEMANDAS e CPF)",
-  "itens": [
-    {
-      "servico": "Demandas – total",
-      "quantidade": "340"
-    },
-    {
-      "servico": "CPF – total",
-      "quantidade": "158"
-    },
-    {
-      "servico": "01/06/2026 – demandas / CPF",
-      "quantidade": "167 / 72"
-    },
-    {
-      "servico": "02/06/2026 – demandas / CPF",
-      "quantidade": "106 / 53"
-    },
-    {
-      "servico": "03/06/2026 – demandas / CPF",
-      "quantidade": "67 / 33"
-    }
-  ],
-  "ressalvas": "Painel = 340 corresponde ao total de DEMANDAS; a coluna CPF soma 158 (o arquivo não explica a coluna; aparenta ser o número de pessoas). Totais fecham com os lançamentos diários. O arquivo cobre apenas 01 a 03/06/2026 (o título do arquivo diz \"1 VISITA\"); não há dados de 08 a 12/06. Não informa endereço nem descreve os tipos de demanda.",
-  "conta": "demandas registradas",
-  "observacao": "O arquivo cobre 01 a 03/06/2026 (1ª visita). A coluna CPF soma 158."
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P006",
+ "file_id": "1TYvOai-nhW8PIYeqFGoUL7--P3XcrPEf",
+ "arquivo": "GDF NA SUA PORTA - CEILANDIA 1 VISITA - SEAC.pdf",
+ "leitura": "ok",
+ "periodo": "01/06/2026 a 03/06/2026",
+ "local": null,
+ "atuacao": "Projeto Atendimento em Movimento: registro de demandas da população.",
+ "total_declarado": 340,
+ "total_trecho": "TOTAL 340 158 (colunas DEMANDAS e CPF)",
+ "itens": [
+  {
+   "servico": "Demandas – total",
+   "quantidade": "340"
+  },
+  {
+   "servico": "CPF – total",
+   "quantidade": "158"
+  },
+  {
+   "servico": "01/06/2026 – demandas / CPF",
+   "quantidade": "167 / 72"
+  },
+  {
+   "servico": "02/06/2026 – demandas / CPF",
+   "quantidade": "106 / 53"
+  },
+  {
+   "servico": "03/06/2026 – demandas / CPF",
+   "quantidade": "67 / 33"
+  }
+ ],
+ "ressalvas": "Painel = 340 corresponde ao total de DEMANDAS; a coluna CPF soma 158 (o arquivo não explica a coluna; aparenta ser o número de pessoas). Totais fecham com os lançamentos diários. O arquivo cobre apenas 01 a 03/06/2026 (o título do arquivo diz \"1 VISITA\"); não há dados de 08 a 12/06. Não informa endereço nem descreve os tipos de demanda.",
+ "conta": "demandas registradas",
+ "observacao": ""
 }

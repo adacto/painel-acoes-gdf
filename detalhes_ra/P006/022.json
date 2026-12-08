@@ -1,37 +1,16 @@
 {
-  "orgao": "022 - IBRAM",
-  "cod_ra": "P006",
-  "file_id": "1mc9s4nKIoJuyUEiubUagWvpLpLGsL7lz",
-  "arquivo": "Ceilândia 1.pdf",
-  "leitura": "ok",
-  "periodo": "01, 10, 11 e 12 de junho de 2026",
-  "local": "Ceilândia",
-  "atuacao": "Atendimento presencial com orientações sobre serviços ambientais, registro de demandas de ouvidoria (162), cartazes informativos e educação ambiental.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Atendimentos Presenciais (orientações sobre serviços ambientais, recepção de solicitações e escuta cidadã)",
-      "quantidade": null
-    },
-    {
-      "servico": "Cartazes Informativos (divulgação da Ouvidoria 162, prevenção do parcelamento irregular do solo e fiscalização)",
-      "quantidade": null
-    },
-    {
-      "servico": "Orientação sobre Licenciamento e Fiscalização",
-      "quantidade": null
-    },
-    {
-      "servico": "Educação Ambiental",
-      "quantidade": null
-    },
-    {
-      "servico": "Registros de Ouvidoria (\"diversas manifestações\")",
-      "quantidade": null
-    }
-  ],
-  "ressalvas": "Arquivo sem número algum: a coluna \"Quantidade / Volume\" traz apenas \"Atendimento Direto\" e \"Material Institucional\". Não há total de atendimentos. Painel = 220 (mudas entregues) NÃO aparece neste arquivo; o relatório não menciona mudas nem distribuição de mudas. Origem do 220 não localizável neste arquivo. Período escrito no PDF com espaçamento irregular (\"01 , 1 0, 11 e 1 2 de junho de 2026\"), difere do período dos demais órgãos (01 a 03 e 08 a 12/06). Texto cita \"GDF na Sua Porta / GDF na Sua Casa\".",
-  "conta": "mudas entregues",
-  "observacao": "O número (220 mudas) vem do processo SEI 04018-00001132/2026-21, conforme registro da planilha de monitoramento. O relatório da pasta desta edição descreve atendimento presencial e registros de ouvidoria nos dias 01, 10, 11 e 12/06/2026, sem quantidades."
+ "orgao": "022 - IBRAM",
+ "cod_ra": "P006",
+ "file_id": "1mc9s4nKIoJuyUEiubUagWvpLpLGsL7lz",
+ "arquivo": "Ceilândia 1.pdf",
+ "leitura": "ok",
+ "periodo": "01, 10, 11 e 12 de junho de 2026",
+ "local": "Ceilândia",
+ "atuacao": "Atendimento presencial com orientações sobre serviços ambientais, registro de demandas de ouvidoria (162), cartazes informativos e educação ambiental.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "Arquivo sem número algum: a coluna \"Quantidade / Volume\" traz apenas \"Atendimento Direto\" e \"Material Institucional\". Não há total de atendimentos. Painel = 220 (mudas entregues) NÃO aparece neste arquivo; o relatório não menciona mudas nem distribuição de mudas. Origem do 220 não localizável neste arquivo. Período escrito no PDF com espaçamento irregular (\"01 , 1 0, 11 e 1 2 de junho de 2026\"), difere do período dos demais órgãos (01 a 03 e 08 a 12/06). Texto cita \"GDF na Sua Porta / GDF na Sua Casa\".",
+ "conta": "mudas entregues",
+ "observacao": "O número (220 mudas) vem do processo SEI 04018-00001132/2026-21, conforme registro da planilha de monitoramento. O relatório da pasta desta edição descreve atendimento presencial e registros de ouvidoria nos dias 01, 10, 11 e 12/06/2026, sem quantidades."
 }

@@ -1,53 +1,53 @@
 {
-  "orgao": "038 - Deficiência",
-  "cod_ra": "P006",
-  "file_id": "1BM-M74y0-f1k7C6Ll2GwKoCO6Y8yzMTU",
-  "arquivo": "Relatório de Atividade da Região Administrativa da Ceilândia.pdf",
-  "leitura": "ok",
-  "periodo": "01 de junho de 2026 a 03 de junho de 2026 e de 08 de junho de 2026 a 12 de junho de 2026, de 9h às 16h",
-  "local": "região administrativa de Ceilândia",
-  "atuacao": "Atendimento e orientações sobre direitos e benefícios da Pessoa com Deficiência, incluindo Cadastro da Pessoa com Deficiência e passe livre interestadual.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Realização do Cadastro da Pessoa com Deficiência",
-      "quantidade": "50 atendimentos"
-    },
-    {
-      "servico": "Consulta de cadastros ao status do processo do CADPCD",
-      "quantidade": "2 atendimentos"
-    },
-    {
-      "servico": "Entrada e orientações de benefícios do INSS, principalmente o BPC",
-      "quantidade": "8 atendimentos"
-    },
-    {
-      "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
-      "quantidade": "4 atendimentos"
-    },
-    {
-      "servico": "Passe livre Interestadual",
-      "quantidade": "18 atendimentos"
-    },
-    {
-      "servico": "Recuperação da senha do gov.br",
-      "quantidade": "2 atendimentos"
-    },
-    {
-      "servico": "Dúvidas da credencial de estacionamento do Detran",
-      "quantidade": "1 atendimento"
-    },
-    {
-      "servico": "Solicitação da confecção da carteirinha física",
-      "quantidade": "19 atendimentos"
-    },
-    {
-      "servico": "Assessoria habitacional",
-      "quantidade": "2 atendimentos"
-    }
-  ],
-  "ressalvas": "O relatório NÃO declara um total; traz apenas os 9 itens. Painel = 106 corresponde à soma dos 9 itens listados (50+2+8+4+18+2+1+19+2 = 106), soma feita fora do relatório. O arquivo cita a \"6ª edição\".",
-  "conta": "atendimentos",
-  "observacao": "O relatório lista nove serviços, sem total; 106 é a soma."
+ "orgao": "038 - Deficiência",
+ "cod_ra": "P006",
+ "file_id": "1BM-M74y0-f1k7C6Ll2GwKoCO6Y8yzMTU",
+ "arquivo": "Relatório de Atividade da Região Administrativa da Ceilândia.pdf",
+ "leitura": "ok",
+ "periodo": "01 de junho de 2026 a 03 de junho de 2026 e de 08 de junho de 2026 a 12 de junho de 2026, de 9h às 16h",
+ "local": "região administrativa de Ceilândia",
+ "atuacao": "Atendimento e orientações sobre direitos e benefícios da Pessoa com Deficiência, incluindo Cadastro da Pessoa com Deficiência e passe livre interestadual.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Realização do Cadastro da Pessoa com Deficiência",
+   "quantidade": "50 atendimentos"
+  },
+  {
+   "servico": "Consulta de cadastros ao status do processo do CADPCD",
+   "quantidade": "2 atendimentos"
+  },
+  {
+   "servico": "Entrada e orientações de benefícios do INSS, principalmente o BPC",
+   "quantidade": "8 atendimentos"
+  },
+  {
+   "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
+   "quantidade": "4 atendimentos"
+  },
+  {
+   "servico": "Passe livre Interestadual",
+   "quantidade": "18 atendimentos"
+  },
+  {
+   "servico": "Recuperação da senha do gov.br",
+   "quantidade": "2 atendimentos"
+  },
+  {
+   "servico": "Dúvidas da credencial de estacionamento do Detran",
+   "quantidade": "1 atendimento"
+  },
+  {
+   "servico": "Solicitação da confecção da carteirinha física",
+   "quantidade": "19 atendimentos"
+  },
+  {
+   "servico": "Assessoria habitacional",
+   "quantidade": "2 atendimentos"
+  }
+ ],
+ "ressalvas": "O relatório NÃO declara um total; traz apenas os 9 itens. Painel = 106 corresponde à soma dos 9 itens listados (50+2+8+4+18+2+1+19+2 = 106), soma feita fora do relatório. O arquivo cita a \"6ª edição\".",
+ "conta": "atendimentos",
+ "observacao": ""
 }

@@ -1,21 +1,21 @@
 {
-  "orgao": "035 - SETUR (Turismo)",
-  "cod_ra": "P006",
-  "file_id": "1YQvQq0kOah9yFWHsCgy9ldhdI_g4p5k-",
-  "arquivo": "ATENDIMENTO CEILÂNDIA.xls",
-  "leitura": "ok",
-  "periodo": "01/06/2026 a 12/06/2026 (datas lançadas na planilha: 01, 02, 03, 04, 05, 06, 07 e 12/06/2026)",
-  "local": "Ceilândia",
-  "atuacao": "Atendimento carteiras de artesãos e manualistas.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Atendimento carteiras de artesãos e manualistas",
-      "quantidade": "35 (soma dos lançamentos diários)"
-    }
-  ],
-  "ressalvas": "Lido por download do .xls (read_file_content não suporta o formato). A planilha (aba \"CEILÂNDIA\") traz só lançamentos diários, sem linha de total: 5, 4, 6, 3, 1, 6, 4 e 6 atendimentos; a soma (35) confere com o painel, mas foi feita fora do arquivo. As datas lançadas são 01 a 07/06 e 12/06/2026, incluindo 04 a 07/06 (quinta a domingo), dias que os demais órgãos não indicam como dias de evento (01 a 03 e 08 a 12/06) — possível erro de digitação das datas. Título da planilha diz \"PROGRAMA GDF BATE À SUA PORTA\". Segunda aba (\"Planilha1\") vazia.",
-  "conta": "atendimentos de carteira de artesão",
-  "observacao": "A planilha não tem linha de total: 35 é a soma dos lançamentos diários. As datas lançadas incluem 04 a 07/06, fora dos dias de evento informados pelos demais órgãos."
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P006",
+ "file_id": "1YQvQq0kOah9yFWHsCgy9ldhdI_g4p5k-",
+ "arquivo": "ATENDIMENTO CEILÂNDIA.xls",
+ "leitura": "ok",
+ "periodo": "01/06/2026 a 12/06/2026 (datas lançadas na planilha: 01, 02, 03, 04, 05, 06, 07 e 12/06/2026)",
+ "local": "Ceilândia",
+ "atuacao": "Atendimento carteiras de artesãos e manualistas.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Atendimento carteiras de artesãos e manualistas",
+   "quantidade": "35 (soma dos lançamentos diários)"
+  }
+ ],
+ "ressalvas": "Lido por download do .xls (read_file_content não suporta o formato). A planilha (aba \"CEILÂNDIA\") traz só lançamentos diários, sem linha de total: 5, 4, 6, 3, 1, 6, 4 e 6 atendimentos; a soma (35) confere com o painel, mas foi feita fora do arquivo. As datas lançadas são 01 a 07/06 e 12/06/2026, incluindo 04 a 07/06 (quinta a domingo), dias que os demais órgãos não indicam como dias de evento (01 a 03 e 08 a 12/06) — possível erro de digitação das datas. Título da planilha diz \"PROGRAMA GDF BATE À SUA PORTA\". Segunda aba (\"Planilha1\") vazia.",
+ "conta": "atendimentos de carteira de artesão",
+ "observacao": ""
 }

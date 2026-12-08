@@ -115,7 +115,7 @@ def secao_orgao(i, n, nome, v, d, entrega, slu, e):
     if v:
         q = f'<div class="q"><b>{milhar(v)}</b><span>no total da região</span></div>'
     else:
-        q = '<div class="q fora"><b>fora do total</b></div>'
+        q = ""
     h = [f'<div class="cab"><span class="k">{i}</span><h2>{e(nome)}</h2>{q}</div>']
     if v and d.get("conta"):
         h.append(f'<p class="num">O número conta: <b>{e(d["conta"])}</b>.</p>')
@@ -158,7 +158,9 @@ def montar(ra, social, cobertura, tpl, logos, nomes):
     slu = [b for b in social.get("slu_ras", []) if b["ed"] == ra["ed"]]
 
     # todos os órgãos da edição, na ordem do código — a mesma do modelo
-    todos = sorted(set(com) | set(entregas), key=ordem_orgao)
+    # órgão sem dado quantitativo marcado "omitir" no detalhamento fica fora do relatório
+    todos = sorted((n for n in set(com) | set(entregas)
+                    if n in com or not (det.get(n) or {}).get("omitir")), key=ordem_orgao)
     nome = lambda n: nomes.get(n) or sigla(n)
     num_secao = {n: i + 1 for i, n in enumerate(todos)}
 
@@ -182,25 +184,15 @@ def montar(ra, social, cobertura, tpl, logos, nomes):
     apres = [
         f'Este documento consolida a prestação de contas do programa GDF na sua Porta na Região Administrativa '
         f'de {e(ra["ra"])}, referente à <b>{ra["ed"]}ª edição</b>{quando}.{onde}',
-        f'Entregaram relatório <b>{len(todos)} órgãos e entidades</b>. Desses, {len(com)} informaram número de '
+        f'Constam deste relatório <b>{len(todos)} órgãos e entidades</b>. Desses, {len(com)} informaram número de '
         f'atendimentos ou de entregas, que somam <b>{milhar(total)}</b>. Os demais atuaram com serviços de outra '
-        f'natureza — limpeza urbana, fiscalização, segurança, obras — ou entregaram relatório sem quantidade.',
+        f'natureza: limpeza urbana, fiscalização, segurança, obras e apoio ao evento.',
         'O relatório traz, primeiro, um quadro-resumo com o número de cada órgão e o que esse número conta. '
         'Em seguida, uma seção por órgão descreve o que foi feito, com os serviços e as quantidades como constam '
         'do relatório que o próprio órgão depositou na pasta oficial de prestação de contas.',
         'Os números são os informados pelos órgãos e não foram auditados. Onde o relatório traz valor aproximado, '
         'unidade diferente de pessoa atendida ou informação a confirmar, a seção do órgão registra uma observação.',
     ]
-    top3 = "; ".join(f'{e(nome(n).split(" – ")[-1])}, com {milhar(com[n])}' for n in rank[:3])
-    conc = [
-        f'Na {ra["ed"]}ª edição do programa, em {e(ra["ra"])}, {len(todos)} órgãos e entidades entregaram relatório '
-        f'e {len(com)} informaram quantidade, num total de <b>{milhar(total)} atendimentos e entregas</b>. '
-        f'Os três maiores números são: {top3}.',
-        'O total reúne unidades diferentes — pessoas atendidas, itens entregues, vagas e cadastros — conforme cada '
-        'órgão informou. A leitura de cada número deve considerar o que ele conta e as observações registradas '
-        'na seção do órgão.',
-    ]
-    conc_html = "\n".join(f'<p>{p}</p>' for p in conc)
     apres_html = "\n".join(f'<p class="txt">{p}</p>' for p in apres)
 
     meta = "<br>".join(x for x in [
@@ -213,7 +205,7 @@ def montar(ra, social, cobertura, tpl, logos, nomes):
         "__LOGO_GDF__": logos["gdf"], "__LOGO_GDF_BRANCA__": logos["gdf_branca"],
         "__RA_CLASSE__": "longo" if len(ra["ra"]) > 18 else "",
         "__RA__": e(ra["ra"]), "__DATA_EXTENSO__": data_extenso(social["atualizado"]),
-        "__APRESENTACAO__": apres_html, "__CONCLUSAO__": conc_html,
+        "__APRESENTACAO__": apres_html,
         "__TOTAL__": milhar(total), "__N_PARTICIPANTES__": str(len(todos)), "__N_COM_NUMERO__": str(len(com)),
         "__PANORAMA_FRENTES__": frentes, "__LINHAS_RESUMO__": "\n".join(linhas),
         "__SECOES_ORGAOS__": "\n".join(secoes),

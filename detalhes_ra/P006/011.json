@@ -1,33 +1,33 @@
 {
-  "orgao": "011 - CAESB",
-  "cod_ra": "P006",
-  "file_id": "1wrcItrMFOJJXNEnrbv6u5vQEMgNk9IHT",
-  "arquivo": "Relatório GDF na Sua Porta - Ceilândia.pdf",
-  "leitura": "ok",
-  "periodo": "01 a 12/06/2026",
-  "local": "Ceilândia",
-  "atuacao": "Unidade móvel para fornecimento de água potável, atendimento comercial e de ouvidoria, distribuição de panfletos e educação ambiental.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Unidade móvel de água potável (capacidade)",
-      "quantidade": "até 500 litros por dia"
-    },
-    {
-      "servico": "Atendimento comercial (negociação de débitos e serviços)",
-      "quantidade": null
-    },
-    {
-      "servico": "Atendimento de ouvidoria",
-      "quantidade": null
-    },
-    {
-      "servico": "Distribuição de panfletos e educação ambiental",
-      "quantidade": null
-    }
-  ],
-  "ressalvas": "Relatório não traz total de atendimentos nem qualquer contagem de pessoas; painel = 184 NÃO aparece neste arquivo (não há quadro da Ouvidoria nem quantitativos aqui; o número deve vir de outro arquivo). Único número é a capacidade da unidade móvel (\"até 500 litros de água por dia\"), que é capacidade, não volume distribuído. Inconsistência de data no próprio arquivo: título diz \"01 a 12/06/2026\" e o corpo diz \"nos dias 01 a 12/09/2026\".",
-  "conta": "atendimentos da Ouvidoria da Caesb (protocolos, ordens de serviço e orientações)",
-  "observacao": "O número (184) vem do quadro geral “Atendimentos realizados pela Ouvidoria” da Caesb, linha Ceilândia, conforme registro da planilha de monitoramento. O relatório da pasta desta edição descreve a atuação e não traz quantidades; o título indica 01 a 12/06/2026 e o corpo do texto, 01 a 12/09/2026."
+ "orgao": "011 - CAESB",
+ "cod_ra": "P006",
+ "file_id": "1wrcItrMFOJJXNEnrbv6u5vQEMgNk9IHT",
+ "arquivo": "Relatório GDF na Sua Porta - Ceilândia.pdf",
+ "leitura": "ok",
+ "periodo": "01 a 12/06/2026",
+ "local": "Ceilândia",
+ "atuacao": "Unidade móvel para fornecimento de água potável, atendimento comercial e de ouvidoria, distribuição de panfletos e educação ambiental.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Unidade móvel de água potável (capacidade)",
+   "quantidade": "até 500 litros por dia"
+  },
+  {
+   "servico": "Atendimento comercial (negociação de débitos e serviços)",
+   "quantidade": null
+  },
+  {
+   "servico": "Atendimento de ouvidoria",
+   "quantidade": null
+  },
+  {
+   "servico": "Distribuição de panfletos e educação ambiental",
+   "quantidade": null
+  }
+ ],
+ "ressalvas": "Relatório não traz total de atendimentos nem qualquer contagem de pessoas; painel = 184 NÃO aparece neste arquivo (não há quadro da Ouvidoria nem quantitativos aqui; o número deve vir de outro arquivo). Único número é a capacidade da unidade móvel (\"até 500 litros de água por dia\"), que é capacidade, não volume distribuído. Inconsistência de data no próprio arquivo: título diz \"01 a 12/06/2026\" e o corpo diz \"nos dias 01 a 12/09/2026\".",
+ "conta": "atendimentos da Ouvidoria da Caesb (protocolos, ordens de serviço e orientações)",
+ "observacao": "O número (184) vem do quadro geral “Atendimentos realizados pela Ouvidoria” da Caesb, linha Ceilândia, conforme registro da planilha de monitoramento."
 }

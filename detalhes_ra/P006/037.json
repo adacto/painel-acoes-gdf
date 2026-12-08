@@ -1,29 +1,29 @@
 {
-  "orgao": "037 - CULTURA",
-  "cod_ra": "P006",
-  "file_id": "1bCRpEXi8pZWuhDtUdVQzRGpcFY1J8zLe",
-  "arquivo": "Ceilândia.pdf",
-  "leitura": "ok",
-  "periodo": null,
-  "local": null,
-  "atuacao": "Apresentação do Projeto Mala do Livro, com exposição, orientação ao público e doação de livros; apoio à programação cultural do evento.",
-  "total_declarado": null,
-  "total_trecho": null,
-  "itens": [
-    {
-      "servico": "Livros doados (Projeto Mala do Livro)",
-      "quantidade": "aproximadamente 800"
-    },
-    {
-      "servico": "Exposição do projeto e orientação ao público",
-      "quantidade": null
-    },
-    {
-      "servico": "Apoio à programação cultural do evento",
-      "quantidade": null
-    }
-  ],
-  "ressalvas": "O relatório NÃO declara total de atendimentos nem de pessoas. Painel = 800 parece vir de \"doação de aproximadamente 800 livros\": é quantidade de livros, e aproximada, não atendimentos. O arquivo não informa datas nem endereço; cita apenas a edição realizada na Região Administrativa de Ceilândia.",
-  "conta": "livros doados (Mala do Livro)",
-  "observacao": "O relatório informa “aproximadamente 800 livros”. Não traz número de pessoas atendidas nem datas."
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P006",
+ "file_id": "1bCRpEXi8pZWuhDtUdVQzRGpcFY1J8zLe",
+ "arquivo": "Ceilândia.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Apresentação do Projeto Mala do Livro, com exposição, orientação ao público e doação de livros; apoio à programação cultural do evento.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Livros doados (Projeto Mala do Livro)",
+   "quantidade": "aproximadamente 800"
+  },
+  {
+   "servico": "Exposição do projeto e orientação ao público",
+   "quantidade": null
+  },
+  {
+   "servico": "Apoio à programação cultural do evento",
+   "quantidade": null
+  }
+ ],
+ "ressalvas": "O relatório NÃO declara total de atendimentos nem de pessoas. Painel = 800 parece vir de \"doação de aproximadamente 800 livros\": é quantidade de livros, e aproximada, não atendimentos. O arquivo não informa datas nem endereço; cita apenas a edição realizada na Região Administrativa de Ceilândia.",
+ "conta": "livros doados (Mala do Livro)",
+ "observacao": ""
 }

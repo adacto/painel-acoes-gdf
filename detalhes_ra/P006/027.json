@@ -1,33 +1,33 @@
 {
-  "orgao": "027 - Ouvidoria Geral",
-  "cod_ra": "P006",
-  "file_id": "1gvdvZUW16ISpSPmQacnZ-QxkFoRI3OT5",
-  "arquivo": "Relatório do Ouvidor da RA Ceilândia.pdf",
-  "leitura": "ok",
-  "periodo": "Dia 1º a 12 de Junho de 2026 (8 dias)",
-  "local": null,
-  "atuacao": "Ouvidoria Itinerante: registro de manifestações por pesquisa de campo/busca ativa e orientações aos cidadãos.",
-  "total_declarado": 297,
-  "total_trecho": "foram formalizadas 297 manifestações, sendo 211 reclamações, 22 elogios e 59 solicitações",
-  "itens": [
-    {
-      "servico": "Manifestações formalizadas",
-      "quantidade": "297"
-    },
-    {
-      "servico": "Reclamações (texto do relatório)",
-      "quantidade": "211"
-    },
-    {
-      "servico": "Solicitações",
-      "quantidade": "59"
-    },
-    {
-      "servico": "Elogios",
-      "quantidade": "22"
-    }
-  ],
-  "ressalvas": "Painel = 297 confere com o total declarado de manifestações. Inconsistência interna: o texto diz 211 reclamações + 22 elogios + 59 solicitações, que somam 292, não 297; já o gráfico/consolidação rotula \"Reclamações (297)\" ao lado de Solicitações (59) e Elogios (22). O relatório esclarece que todas as demandas decorreram de pesquisa de campo/busca ativa (entrevistas), dado o baixo fluxo espontâneo na estrutura local. Não informa endereço. Lista 8 assuntos de orientação sem quantidades.",
-  "conta": "manifestações de ouvidoria formalizadas",
-  "observacao": "Segundo o relatório, as manifestações foram colhidas por busca ativa (entrevistas). O texto cita 211 reclamações, 59 solicitações e 22 elogios, que somam 292."
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P006",
+ "file_id": "1gvdvZUW16ISpSPmQacnZ-QxkFoRI3OT5",
+ "arquivo": "Relatório do Ouvidor da RA Ceilândia.pdf",
+ "leitura": "ok",
+ "periodo": "Dia 1º a 12 de Junho de 2026 (8 dias)",
+ "local": null,
+ "atuacao": "Ouvidoria Itinerante: registro de manifestações por pesquisa de campo/busca ativa e orientações aos cidadãos.",
+ "total_declarado": 297,
+ "total_trecho": "foram formalizadas 297 manifestações, sendo 211 reclamações, 22 elogios e 59 solicitações",
+ "itens": [
+  {
+   "servico": "Manifestações formalizadas",
+   "quantidade": "297"
+  },
+  {
+   "servico": "Reclamações (texto do relatório)",
+   "quantidade": "211"
+  },
+  {
+   "servico": "Solicitações",
+   "quantidade": "59"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "22"
+  }
+ ],
+ "ressalvas": "Painel = 297 confere com o total declarado de manifestações. Inconsistência interna: o texto diz 211 reclamações + 22 elogios + 59 solicitações, que somam 292, não 297; já o gráfico/consolidação rotula \"Reclamações (297)\" ao lado de Solicitações (59) e Elogios (22). O relatório esclarece que todas as demandas decorreram de pesquisa de campo/busca ativa (entrevistas), dado o baixo fluxo espontâneo na estrutura local. Não informa endereço. Lista 8 assuntos de orientação sem quantidades.",
+ "conta": "manifestações de ouvidoria formalizadas",
+ "observacao": ""
 }

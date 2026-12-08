@@ -1,89 +1,89 @@
 {
-  "orgao": "021 - Na Hora",
-  "cod_ra": "P006",
-  "file_id": "16UZQlVLaAmGTk-nOqzIFUuuoI2Z7_EK2",
-  "arquivo": "PLANILHA DE ATENDIMENTO - CEILANDIA 08 A 12 DE JUNHO.pdf",
-  "leitura": "ok",
-  "periodo": "08 A 12 DE JUNHO DE 2026",
-  "local": "CEILANDIA",
-  "atuacao": "Posto de atendimento com autoatendimento e guichês de 17 órgãos.",
-  "total_declarado": 3549,
-  "total_trecho": "TOTAL ORGÃO ... 3549 (coluna TOTAL)",
-  "itens": [
-    {
-      "servico": "AUTOATENDIMENTO (TOTAL ORGÃO)",
-      "quantidade": "29"
-    },
-    {
-      "servico": "DETRAN (TOTAL ORGÃO)",
-      "quantidade": "49"
-    },
-    {
-      "servico": "SEDES (TOTAL ORGÃO)",
-      "quantidade": "584"
-    },
-    {
-      "servico": "DPDF (TOTAL ORGÃO)",
-      "quantidade": "618"
-    },
-    {
-      "servico": "NEOENERGIA (TOTAL ORGÃO)",
-      "quantidade": "204"
-    },
-    {
-      "servico": "SEEC (TOTAL ORGÃO)",
-      "quantidade": "83"
-    },
-    {
-      "servico": "PROCON (TOTAL ORGÃO)",
-      "quantidade": "19"
-    },
-    {
-      "servico": "PCDF (TOTAL ORGÃO)",
-      "quantidade": "907"
-    },
-    {
-      "servico": "MTE (TOTAL ORGÃO)",
-      "quantidade": "18"
-    },
-    {
-      "servico": "JUNTA COMERCIAL (TOTAL ORGÃO)",
-      "quantidade": "2"
-    },
-    {
-      "servico": "CBM (TOTAL ORGÃO)",
-      "quantidade": "0"
-    },
-    {
-      "servico": "PROCURADORIA (TOTAL ORGÃO)",
-      "quantidade": "47"
-    },
-    {
-      "servico": "BRB MOBILIDADE (TOTAL ORGÃO)",
-      "quantidade": "161"
-    },
-    {
-      "servico": "BIOMETRIA (TOTAL ORGÃO)",
-      "quantidade": "27"
-    },
-    {
-      "servico": "DF LEGAL (TOTAL ORGÃO)",
-      "quantidade": "11"
-    },
-    {
-      "servico": "DER (TOTAL ORGÃO)",
-      "quantidade": "0"
-    },
-    {
-      "servico": "CAESB (TOTAL ORGÃO)",
-      "quantidade": "84"
-    },
-    {
-      "servico": "CODHAB (TOTAL ORGÃO)",
-      "quantidade": "706"
-    }
-  ],
-  "ressalvas": "Confere com o painel (3549). A planilha cobre apenas 08 a 12/06/2026 (5 dias); não traz os dias 01 a 03/06 que constam nos relatórios de outros órgãos desta edição. O total inclui atendimentos em guichês de órgãos que têm relatório próprio nesta edição (SEDES 584, NEOENERGIA 204, CODHAB 706, DETRAN 49); o arquivo não diz se esses atendimentos também estão nos relatórios desses órgãos. Itens listam os 18 guichês (acima do limite de 10 linhas, por instrução). A planilha não descreve os serviços prestados, só quantidades. CBM e DER com 0. Endereço não informado.",
-  "conta": "atendimentos no posto, somados os guichês de todos os órgãos",
-  "observacao": "A planilha cobre 08 a 12/06/2026. O total inclui guichês de órgãos que têm relatório próprio nesta edição (SEDES 584, CODHAB 706, Neoenergia 204 e DETRAN 49); os arquivos não esclarecem se há sobreposição com os números desses órgãos."
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P006",
+ "file_id": "16UZQlVLaAmGTk-nOqzIFUuuoI2Z7_EK2",
+ "arquivo": "PLANILHA DE ATENDIMENTO - CEILANDIA 08 A 12 DE JUNHO.pdf",
+ "leitura": "ok",
+ "periodo": "08 A 12 DE JUNHO DE 2026",
+ "local": "CEILANDIA",
+ "atuacao": "Posto de atendimento com autoatendimento e guichês de 17 órgãos.",
+ "total_declarado": 3549,
+ "total_trecho": "TOTAL ORGÃO ... 3549 (coluna TOTAL)",
+ "itens": [
+  {
+   "servico": "AUTOATENDIMENTO",
+   "quantidade": "29"
+  },
+  {
+   "servico": "DETRAN",
+   "quantidade": "49"
+  },
+  {
+   "servico": "SEDES",
+   "quantidade": "584"
+  },
+  {
+   "servico": "DPDF",
+   "quantidade": "618"
+  },
+  {
+   "servico": "NEOENERGIA",
+   "quantidade": "204"
+  },
+  {
+   "servico": "SEEC",
+   "quantidade": "83"
+  },
+  {
+   "servico": "PROCON",
+   "quantidade": "19"
+  },
+  {
+   "servico": "PCDF",
+   "quantidade": "907"
+  },
+  {
+   "servico": "MTE",
+   "quantidade": "18"
+  },
+  {
+   "servico": "JUNTA COMERCIAL",
+   "quantidade": "2"
+  },
+  {
+   "servico": "CBM",
+   "quantidade": "0"
+  },
+  {
+   "servico": "PROCURADORIA",
+   "quantidade": "47"
+  },
+  {
+   "servico": "BRB MOBILIDADE",
+   "quantidade": "161"
+  },
+  {
+   "servico": "BIOMETRIA",
+   "quantidade": "27"
+  },
+  {
+   "servico": "DF LEGAL",
+   "quantidade": "11"
+  },
+  {
+   "servico": "DER",
+   "quantidade": "0"
+  },
+  {
+   "servico": "CAESB",
+   "quantidade": "84"
+  },
+  {
+   "servico": "CODHAB",
+   "quantidade": "706"
+  }
+ ],
+ "ressalvas": "Confere com o painel (3549). A planilha cobre apenas 08 a 12/06/2026 (5 dias); não traz os dias 01 a 03/06 que constam nos relatórios de outros órgãos desta edição. O total inclui atendimentos em guichês de órgãos que têm relatório próprio nesta edição (SEDES 584, NEOENERGIA 204, CODHAB 706, DETRAN 49); o arquivo não diz se esses atendimentos também estão nos relatórios desses órgãos. Itens listam os 18 guichês (acima do limite de 10 linhas, por instrução). A planilha não descreve os serviços prestados, só quantidades. CBM e DER com 0. Endereço não informado.",
+ "conta": "atendimentos no posto, somados os guichês de todos os órgãos",
+ "observacao": ""
 }
