@@ -1,0 +1,41 @@
+{
+  "orgao": "044 - Família",
+  "cod_ra": "P006",
+  "file_id": "1B4VVVjf1g1NWBFiIcQuRKMjSCKh_hl2H",
+  "arquivo": "RELATÓRIO CEILANDIA.pdf",
+  "leitura": "ok",
+  "periodo": "01 a 03 e 08 a 12 de Junho de 2026",
+  "local": "Região Administrativa de Ceilândia",
+  "atuacao": "Atendimento, orientação e acolhimento ao público pelos Programas Família Protegida e Família Resiliente, com participação da Ouvidoria.",
+  "total_declarado": 84,
+  "total_trecho": "Atendimentos realizados: aproximadamente 84",
+  "itens": [
+    {
+      "servico": "Atendimentos realizados",
+      "quantidade": "aproximadamente 84"
+    },
+    {
+      "servico": "Encaminhamentos de material educacional realizados",
+      "quantidade": "29"
+    },
+    {
+      "servico": "Ouvidoria Coletada",
+      "quantidade": "05"
+    },
+    {
+      "servico": "Orientações do Programa Família Protegida (serviços públicos, direitos sociais, canais de denúncia)",
+      "quantidade": null
+    },
+    {
+      "servico": "Orientações do Programa Família Resiliente (organização financeira, consumo consciente, prevenção ao endividamento)",
+      "quantidade": null
+    },
+    {
+      "servico": "Divulgação do curso de gestão financeira (Programa Família Resiliente)",
+      "quantidade": null
+    }
+  ],
+  "ressalvas": "Total é aproximado: o relatório diz \"aproximadamente 84\". Confere com o painel (84). Os 29 encaminhamentos de material educacional e as 05 ouvidorias são listados à parte, sem indicação de que integrem ou não os 84. O texto diz \"01 a 03 (segunda a terça-feira)\", embora sejam três dias. Anexo de registros fotográficos sem conteúdo textual.",
+  "conta": "atendimentos (valor aproximado)",
+  "observacao": "O relatório informa “aproximadamente 84” atendimentos."
+}

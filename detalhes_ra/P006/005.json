@@ -1,0 +1,57 @@
+{
+  "orgao": "005 - SEDET",
+  "cod_ra": "P006",
+  "file_id": "1meYsi7Vh38NMikXCzn3W_nmUY_LxoIhq",
+  "arquivo": "Relatório Programa GDF na Sua Porta Ceilândia.pdf",
+  "leitura": "ok",
+  "periodo": "1º a 3 de junho e 8 a 12 de junho de 2026",
+  "local": "CNM 01, Praça do Restaurante Comunitário DJ Jamaika",
+  "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante prestou apoio aos atendimentos (trabalho, emprego e renda).",
+  "total_declarado": 1794,
+  "total_trecho": "foram contabilizados 1.794 atendimentos",
+  "itens": [
+    {
+      "servico": "Atendimentos e orientações relacionadas aos programas Cesta do Trabalhador, QualificaDF e RenovaDF",
+      "quantidade": "711"
+    },
+    {
+      "servico": "Cestas do Trabalhador entregues",
+      "quantidade": "473"
+    },
+    {
+      "servico": "Solicitações indeferidas (requerentes já recebendo benefícios incompatíveis com o programa)",
+      "quantidade": "465"
+    },
+    {
+      "servico": "Cartas de encaminhamento para oportunidades de emprego",
+      "quantidade": "106"
+    },
+    {
+      "servico": "Orientações e emissões de Carteira de Trabalho Digital (CTPS Digital)",
+      "quantidade": "32"
+    },
+    {
+      "servico": "Atendimentos de orientação jurídica",
+      "quantidade": "03"
+    },
+    {
+      "servico": "Orientações contábeis",
+      "quantidade": "03"
+    },
+    {
+      "servico": "Orientações relacionadas ao Programa Prospera",
+      "quantidade": "Não houve demanda"
+    },
+    {
+      "servico": "Seguro-Desemprego",
+      "quantidade": null
+    },
+    {
+      "servico": "Orientação profissional com psicólogos",
+      "quantidade": null
+    }
+  ],
+  "ressalvas": "Confere com o painel (1794). A soma dos itens numéricos citados (473+465+32+711+106+3+3) dá 1793, um a menos que o total declarado de 1.794. O total inclui 465 solicitações indeferidas de Cesta do Trabalhador. Seguro-Desemprego e orientação com psicólogos são listados como ofertados, sem número.",
+  "conta": "atendimentos na carreta da Agência do Trabalhador",
+  "observacao": "O total inclui 465 solicitações de Cesta do Trabalhador indeferidas. As parcelas citadas no texto do relatório somam 1.793."
+}

@@ -1,0 +1,29 @@
+{
+  "orgao": "036 - SEL",
+  "cod_ra": "P006",
+  "file_id": "1E35X5OassT1ORcDuiMY4QOdnw64TJLbT",
+  "arquivo": "Relatório Matriculados Parque da Vaquejada - 01_06 a 12_06_26-mesclado.pdf",
+  "leitura": "ok",
+  "periodo": "01/06/26 À 12/06/26 (\"Período Solicitado\" dos relatórios; emitidos em 18 de Jun de 2026)",
+  "local": null,
+  "atuacao": "Matrículas e inscrições nos Centros Olímpicos e Paralímpicos do Parque da Vaquejada e do Setor O.",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Lista de Matriculados – Centro Olímpico e Paraolímpico Parque da Vaquejada (Quantitativo)",
+      "quantidade": "133"
+    },
+    {
+      "servico": "Lista de Inscritos – Centro Olímpico e Paraolímpico Parque da Vaquejada (Quantitativo)",
+      "quantidade": "114"
+    },
+    {
+      "servico": "Lista de Inscritos – Centro Olímpico e Paraolímpico Setor O (Quantitativo)",
+      "quantidade": "186"
+    }
+  ],
+  "ressalvas": "O arquivo NÃO declara um total único. Painel = 433 corresponde à soma dos três \"Quantitativo\" (133 + 114 + 186). Essa soma mistura matriculados e inscritos e contém repetição: há números de inscrição que aparecem em mais de uma lista (verificados pelo menos três casos, um deles presente nas três listas), logo 433 não é contagem de pessoas distintas. O arquivo é composto só de listas nominais (nº de inscrição e nome completo, 133 + 114 + 186 linhas segundo os cabeçalhos; não recontadas linha a linha), não copiadas. O texto não menciona o programa GDF na sua Porta nem Ceilândia; o vínculo é apenas o período do filtro e os nomes dos centros. Ao final há as anotações soltas \"02/06\" e \"03/06\", sem explicação.",
+  "conta": "matrículas e inscrições nos Centros Olímpicos e Paralímpicos",
+  "observacao": "Soma de três listas emitidas para o período de 01 a 12/06/2026. Há inscrições repetidas entre as listas: não é contagem de pessoas distintas. O arquivo não menciona o programa."
+}

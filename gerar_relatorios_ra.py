@@ -81,6 +81,16 @@ def sigla(nome):
     return re.sub(r"^\d+\s*-\s*", "", nome)
 
 
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
+         "setembro", "outubro", "novembro", "dezembro"]
+
+
+def data_extenso(carimbo):
+    """'07/12/2026 08:00' -> '07 de dezembro de 2026'."""
+    m = re.match(r"(\d{2})/(\d{2})/(\d{4})", carimbo or "")
+    return f"{m.group(1)} de {MESES[int(m.group(2)) - 1]} de {m.group(3)}" if m else carimbo
+
+
 def ler_detalhes(cod):
     """Detalhamento por órgão, extraído dos relatórios e revisado à mão.
     Um JSON por órgão em detalhes_ra/<cod>/NNN.json; _edicao.json traz período e local."""
@@ -93,156 +103,120 @@ def ler_detalhes(cod):
                 edicao = d
             elif d.get("orgao"):
                 det[d["orgao"]] = d
+    if not edicao.get("revisado"):
+        det = {}          # extração ainda não revisada não vai para o papel
     return det, edicao
 
 
-def bloco_detalhe(o, d, entrega, e, fora=False):
-    """Cartão 'o que o órgão fez'. Só entra o que está no JSON revisado."""
-    if not d or not (d.get("atuacao") or d.get("itens")):
-        return ""
-    qtd = ""
-    if not fora:
-        qtd = f'<span class="q">{milhar(o["v"])} <small>{e(d.get("conta") or "atendimentos")}</small></span>'
-    itens = "".join(
-        f'<li><span>{e(i["servico"])}</span>' + (f'<b>{e(str(i["quantidade"]))}</b>' if i.get("quantidade") else "") + "</li>"
-        for i in d.get("itens") or [])
+def secao_orgao(i, n, nome, v, d, entrega, slu, e):
+    """Seção numerada de um órgão, no formato do modelo: título, número, texto,
+    tabela Ações/Serviços x Total, observação e fonte."""
+    d = d or {}
+    h = [f'<h2>{i}. {e(nome)}</h2>']
+    if v:
+        h.append(f'<p class="num">No total da região: <b>{milhar(v)}</b>'
+                 + (f' — {e(d["conta"])}' if d.get("conta") else "") + ".</p>")
+    else:
+        h.append('<p class="num">Não entra no total de atendimentos e entregas.</p>')
+    if d.get("atuacao"):
+        at = d["atuacao"].rstrip(". ") + "."
+        h.append(f'<p class="at">{e(at)}</p>')
+    topo = "".join(h)
+    linhas = [(x["servico"], x.get("quantidade")) for x in d.get("itens") or []]
+    if slu:
+        linhas = [((f'{b["ra"]} – ' if len(slu) > 1 else "") + s["s"], s["v"]) for b in slu for s in b["servicos"]]
+    tab = ""
+    if linhas:
+        corpo = "".join(f'<tr><td>{e(a)}</td><td class="n">{e(str(q)) if q not in (None, "") else "–"}</td></tr>'
+                        for a, q in linhas)
+        tab = f'<table><thead><tr><th>Ações / Serviços</th><th>Total</th></tr></thead><tbody>{corpo}</tbody></table>'
+    fim = ""
+    if d.get("observacao"):
+        fim += f'<p class="obs"><b>Observação:</b> {e(d["observacao"])}</p>'
     fonte = []
     if entrega.get("arq"):
-        fonte.append(f'arquivo “{e(entrega["arq"])}”')
+        fonte.append(f'relatório “{e(entrega["arq"])}”')
     if entrega.get("data"):
         fonte.append(f'depositado em {e(entrega["data"])}')
-    return (f'<div class="det{" fora" if fora else ""}"><div class="det-h"><span class="n">{e(o["n"])}</span>{qtd}</div>'
-            + (f'<p class="at">{e(d["atuacao"])}</p>' if d.get("atuacao") else "")
-            + (f"<ul>{itens}</ul>" if itens else "")
-            + (f'<p class="res"><b>Ressalva:</b> {e(d["ressalva_publica"])}</p>' if d.get("ressalva_publica") else "")
-            + (f'<p class="fonte">Fonte: {", ".join(fonte)}.</p>' if fonte else "")
-            + "</div>")
+    if slu:
+        fonte.append("quadro da SLU na planilha de monitoramento")
+    if fonte:
+        fim += f'<p class="fonte">Fonte: {", ".join(fonte)}.</p>'
+    return f'<div class="org"><div class="topo">{topo}</div>{tab}{fim}</div>'
 
 
-def montar(ra, social, cobertura, tpl, logos):
+def montar(ra, social, cobertura, tpl, logos, nomes):
     cod, e = ra["cod"], html.escape
     det, edicao = ler_detalhes(cod)
 
-    # órgãos com número nesta RA, do maior para o menor
-    orgs = []
+    com = {}
+    urls = {}
     for o in social["orgaos"]:
         for it in o["itens"]:
             if it["cod"] == cod and it["atend"] > 0:
-                orgs.append({"n": o["n"], "v": it["atend"], "url": it.get("url")})
-    orgs.sort(key=lambda x: (-x["v"], ordem_orgao(x["n"])))
-    total = sum(o["v"] for o in orgs)
+                com[o["n"]] = it["atend"]
+    total = sum(com.values())
     if total != ra["atend"]:
         sys.exit(f"{cod}: soma dos órgãos ({total}) difere do total da RA ({ra['atend']}).")
 
     ed = next((x for x in cobertura["editions"] if x["cod"] == cod), None)
-    entregas = {o["n"]: o for o in (ed["orgaos"] if ed else [])}
+    entregas = {}
+    for o in (ed["orgaos"] if ed else []):
+        entregas.setdefault(o["n"], o)
+    slu = [b for b in social.get("slu_ras", []) if b["ed"] == ra["ed"]]
 
-    def conta(n):
-        return (det.get(n) or {}).get("conta") or ""
+    # todos os órgãos da edição, na ordem do código — a mesma do modelo
+    todos = sorted(set(com) | set(entregas), key=ordem_orgao)
+    nome = lambda n: nomes.get(n) or sigla(n)
+    num_secao = {n: i + 1 for i, n in enumerate(todos)}
 
-    linhas = []
-    for i, o in enumerate(orgs):
-        nome = e(o["n"])
-        if o["url"]:
-            nome = f'<a href="{e(o["url"])}">{nome}</a>'
-        linhas.append(
-            f'      <tr{" class=\"top\"" if i == 0 else ""}><td class="pos">{i + 1}º</td>'
-            f'<td class="nome">{nome}</td><td class="conta">{e(conta(o["n"]))}</td>'
-            f'<td class="num">{milhar(o["v"])}</td><td class="pct">{pct(o["v"], total)}</td></tr>')
-    linhas.append(
-        f'      <tr class="total"><td></td><td class="rot" colspan="2">Total da região</td>'
-        f'<td class="num">{milhar(total)}</td><td class="pct">100%</td></tr>')
+    # quadro-resumo: só quem tem número, do maior para o menor
+    rank = sorted(com, key=lambda n: (-com[n], ordem_orgao(n)))
+    linhas = [f'    <tr><td class="c">{num_secao[n]}</td><td class="o">{e(nome(n))}</td>'
+              f'<td class="u">{e((det.get(n) or {}).get("conta") or "")}</td><td class="n">{milhar(com[n])}</td></tr>'
+              for n in rank]
+    linhas.append(f'    <tr class="tot"><td class="rot" colspan="3">TOTAL DA REGIÃO</td><td class="n">{milhar(total)}</td></tr>')
 
-    # capa: as maiores frentes
-    frentes = "".join(
-        f'<div><span class="n">{e(o["n"])}<span class="c">{e(conta(o["n"]))}</span></span>'
-        f'<span class="q">{milhar(o["v"])}</span></div>' for o in orgs[:6])
-    frentes_html = f'  <div class="sec">Maiores frentes</div>\n  <div class="frentes">{frentes}</div>'
+    frentes = "".join(f'  <div><b>{milhar(com[n])}</b><span>{e((det.get(n) or {}).get("conta") or sigla(n))}'
+                      f' ({e(nome(n).split(" – ")[-1])})</span></div>\n' for n in rank[:6])
 
-    # o que cada órgão fez
-    cartoes = [bloco_detalhe(o, det.get(o["n"]), entregas.get(o["n"], {}), e) for o in orgs]
-    cartoes = [c for c in cartoes if c]
-    detalhe_html = ""
-    if cartoes:
-        detalhe_html = ('<div class="pad quebra">\n  <div class="sec primeira">O que cada órgão fez</div>\n'
-                        '  <p class="sec-sub">Serviços e quantidades como constam no relatório de cada órgão. '
-                        'Na mesma ordem da tabela.</p>\n  ' + "\n  ".join(cartoes) + "\n</div>")
+    secoes = []
+    for n in todos:
+        e_slu = slu if sigla(n).upper() == "SLU" else None
+        secoes.append(secao_orgao(num_secao[n], n, nome(n), com.get(n), det.get(n), entregas.get(n, {}), e_slu, e))
 
-    # SLU: zeladoria, em unidade física — fora do total
-    blocos_slu = [b for b in social.get("slu_ras", []) if b["ed"] == ra["ed"]]
-    slu_html = ""
-    if blocos_slu:
-        partes = []
-        for b in blocos_slu:
-            titulo = f'<div class="slu-ra">{e(b["ra"])}</div>' if len(blocos_slu) > 1 else ""
-            itens = "".join(f'<div><span class="s">{e(s["s"])}</span><span class="v">{e(s["v"])}</span></div>'
-                            for s in b["servicos"])
-            partes.append(f'<div class="slu-bloco">{titulo}<div class="slu">{itens}</div></div>')
-        slu_html = ('  <div class="sec">Zeladoria e limpeza urbana — SLU</div>\n'
-                    '  <p class="sec-sub">Serviços medidos em unidade física (toneladas, km, m²). Não entram no total.</p>\n  '
-                    + "\n  ".join(partes))
-
-    # demais órgãos com relatório entregue nesta edição, fora do total
-    com_numero = {o["n"] for o in orgs}
-    area = {x["orgao"]: x["area"] for x in social.get("especial", [])}
-    outros, vistos = [], set()
-    for n in sorted(entregas, key=ordem_orgao):
-        if n in com_numero or n in vistos or (blocos_slu and sigla(n).upper() == "SLU"):
-            continue
-        vistos.add(n)
-        outros.append(n)
-    outros_html = ""
-    if outros:
-        com_det = [bloco_detalhe({"n": n}, det.get(n), entregas[n], e, fora=True) for n in outros]
-        lista = [n for n, c in zip(outros, com_det) if not c]
-        partes = [c for c in com_det if c]
-        if lista:
-            itens = "".join(f'<div><span class="n">{e(n)}</span><span class="a">{e(area.get(n, ""))}</span></div>' for n in lista)
-            partes.append(f'<div class="outros" style="margin-top:3mm">{itens}</div>')
-        outros_html = ('  <div class="sec">Também participaram — fora do total</div>\n'
-                       '  <p class="sec-sub">Órgãos com relatório entregue nesta edição, sem número somado ao total: '
-                       'entregas de outra natureza ou relatório sem atendimento registrado.</p>\n  ' + "\n  ".join(partes))
-
-    n_part = len(orgs) + len(outros) + (1 if blocos_slu else 0)
-    n_fora = n_part - len(orgs)
-    sub_part = f"{len(orgs)} com número no total"
-    if n_fora:
-        sub_part += f" · {n_fora} com relatório entregue, fora do total"
-    top = orgs[0]
-    quando = f', de {e(edicao["periodo"])}' if edicao.get("periodo") else ""
-    lead = (f'A {ra["ed"]}ª edição do GDF na sua Porta{quando}, registrou em {e(ra["ra"])} '
-            f'<b>{milhar(total)} atendimentos e entregas</b>, informados por <b>{len(orgs)} órgãos</b>.')
-    meta = "Programa GDF na sua Porta"
-    if edicao.get("periodo"):
-        meta += f'&nbsp;·&nbsp;{e(edicao["periodo"])}'
-    if edicao.get("local"):
-        meta += f'&nbsp;·&nbsp;{e(edicao["local"])}'
-
-    ress = edicao.get("ressalvas_gerais") or []
-    ress_html = ""
-    if ress:
-        ress_html = ('  <div class="sec">Ressalvas desta edição</div>\n  <ul class="ler">'
-                     + "".join(f"<li>{e(r)}</li>" for r in ress) + "</ul>")
+    quando = f', realizada de {e(edicao["periodo"])}' if edicao.get("periodo") else ""
+    onde = f' As ações se concentraram na {e(edicao["local"])}.' if edicao.get("local") else ""
+    apres = [
+        f'Este documento consolida a prestação de contas do programa GDF na sua Porta na Região Administrativa '
+        f'de {e(ra["ra"])}, referente à <b>{ra["ed"]}ª edição</b>{quando}.{onde}',
+        f'Entregaram relatório <b>{len(todos)} órgãos e entidades</b>. Desses, {len(com)} informaram número de '
+        f'atendimentos ou de entregas, que somam <b>{milhar(total)}</b>. Os demais atuaram com serviços de outra '
+        f'natureza — limpeza urbana, fiscalização, segurança, obras — ou entregaram relatório sem quantidade.',
+        'O relatório traz, primeiro, um quadro-resumo com o número de cada órgão e o que esse número conta. '
+        'Em seguida, uma seção por órgão descreve o que foi feito, com os serviços e as quantidades como constam '
+        'do relatório que o próprio órgão depositou na pasta oficial de prestação de contas.',
+        'Os números são os informados pelos órgãos e não foram auditados. Onde o relatório traz valor aproximado, '
+        'unidade diferente de pessoa atendida ou informação a confirmar, a seção do órgão registra uma observação.',
+    ]
+    apres_html = "\n".join(f'<p class="txt">{p}</p>' for p in apres)
 
     campos = {
-        "__TITULO__": f'Relatório consolidado de atendimentos — {ra["ra"]} — GDF na sua Porta',
-        "__LOGO_PROGRAMA__": logos["programa"], "__LOGO_GDF__": logos["gdf"],
-        "__H1_CLASSE__": "longo" if len(ra["ra"]) > 20 else "",
-        "__RA__": e(ra["ra"]), "__EDICAO__": str(ra["ed"]), "__COD__": cod, "__META__": meta,
-        "__LEAD__": lead, "__TOTAL__": milhar(total),
-        "__N_PARTICIPANTES__": str(n_part), "__PARTICIPANTES_SUB__": sub_part,
-        "__TOP_PCT__": pct(top["v"], total),
-        "__TOP_SUB__": f'{e(top["n"])} · {milhar(top["v"])}',
-        "__BLOCO_FRENTES__": frentes_html,
-        "__LINHAS_ORGAOS__": "\n".join(linhas), "__BLOCO_DETALHE__": detalhe_html,
-        "__BLOCO_SLU__": slu_html, "__BLOCO_OUTROS__": outros_html, "__BLOCO_RESSALVAS__": ress_html,
+        "__TITULO__": f'Relatório de Gestão — {ra["ra"]} — GDF na sua Porta',
+        "__CAPA__": logos["capa"], "__LOGO_PROGRAMA__": logos["programa"], "__LOGO_CABECALHO__": logos["cabecalho"],
+        "__RA_CLASSE__": "longo" if len(ra["ra"]) > 18 else "",
+        "__RA__": e(ra["ra"]), "__DATA_EXTENSO__": data_extenso(social["atualizado"]),
+        "__APRESENTACAO__": apres_html,
+        "__TOTAL__": milhar(total), "__N_PARTICIPANTES__": str(len(todos)), "__N_COM_NUMERO__": str(len(com)),
+        "__PANORAMA_FRENTES__": frentes, "__LINHAS_RESUMO__": "\n".join(linhas),
+        "__SECOES_ORGAOS__": "\n".join(secoes),
         "__ATUALIZADO__": e(social["atualizado"]),
-        "__RA_CSS__": ra["ra"].replace("\\", "").replace('"', ""),
+        "__RA_CSS__": ra["ra"].upper().replace("\\", "").replace('"', ""),
     }
     out = tpl
     for k, v in campos.items():
         out = out.replace(k, v)
-    return out, {"total": total, "orgaos": len(orgs), "participantes": n_part}
+    return out, {"total": total, "orgaos": len(com), "participantes": len(todos)}
 
 
 def main():
@@ -252,8 +226,14 @@ def main():
 
     social, cobertura = ler_snap("index.html"), ler_snap("cobertura.html")
     tpl = open(TEMPLATE, encoding="utf-8").read()
-    logos = {"programa": data_uri("assets/gdf-na-sua-porta.png"),
-             "gdf": data_uri("assets/gdf-horizontal-cor.png")}
+    prog = data_uri("assets/gdf-na-sua-porta.png")
+    # marca do programa no cabeçalho corrido: 30 mm de largura, sem perder nitidez
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="113" height="27">'
+           f'<image width="113" height="27" xlink:href="{prog}"/></svg>')
+    logos = {"programa": prog,
+             "cabecalho": "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode(),
+             "capa": data_uri("assets/capa-relatorio-gestao.jpg").replace("image/png", "image/jpeg")}
+    nomes = json.load(open(os.path.join(HERE, "orgaos_nomes.json"), encoding="utf-8"))
 
     ras = [r for r in social["ras"] if r["atend"] > 0 and (not pedidas or r["cod"] in pedidas)]
     if not ras:
@@ -267,7 +247,7 @@ def main():
 
     os.makedirs(SAIDA, exist_ok=True)
     for ra in ras:
-        doc, res = montar(ra, social, cobertura, tpl, logos)
+        doc, res = montar(ra, social, cobertura, tpl, logos, nomes)
         base = os.path.join(SAIDA, f'{ra["cod"]}_{slug(ra["ra"])}')
         with tempfile.TemporaryDirectory() as tmp:
             fonte = base + ".html" if manter_html else os.path.join(tmp, "relatorio.html")
@@ -283,7 +263,7 @@ def main():
             esc = PdfWriter()
             for pg in leitor.pages:
                 esc.add_page(pg)
-            esc.add_metadata({"/Title": f'Relatório consolidado de atendimentos — {ra["ra"]}',
+            esc.add_metadata({"/Title": f'Relatório de Gestão — {ra["ra"]} — GDF na sua Porta',
                               "/Author": AUTOR, "/Subject": "GDF na sua Porta", "/Creator": "", "/Producer": ""})
             with open(base + ".pdf", "wb") as f:
                 esc.write(f)

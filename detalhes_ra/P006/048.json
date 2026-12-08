@@ -1,0 +1,49 @@
+{
+  "orgao": "048 - SERINTER",
+  "cod_ra": "P006",
+  "file_id": "19f5vf3wDcirIwYcYnx4FSRX8JA9Lcnds",
+  "arquivo": "gdf relatório.docx",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Articulação com Embaixadas, que realizaram atividades de caráter cultural, educativo, promocional e institucional em espaço institucional do Programa.",
+  "total_declarado": 1090,
+  "total_trecho": "um total de 23 Embaixadas e cerca de 1090 atendimentos à população",
+  "itens": [
+    {
+      "servico": "Embaixadas participantes",
+      "quantidade": "23"
+    },
+    {
+      "servico": "Atendimentos à população",
+      "quantidade": "cerca de 1090"
+    },
+    {
+      "servico": "Distribuição de materiais institucionais e promocionais",
+      "quantidade": null
+    },
+    {
+      "servico": "Exibição de vídeos sobre os países participantes",
+      "quantidade": null
+    },
+    {
+      "servico": "Realização de aulas de yoga",
+      "quantidade": null
+    },
+    {
+      "servico": "Apresentações de danças típicas",
+      "quantidade": null
+    },
+    {
+      "servico": "Degustação de comidas tradicionais",
+      "quantidade": null
+    },
+    {
+      "servico": "Oferta de cafés, sucos e biscoitos característicos de diferentes culturas",
+      "quantidade": null
+    }
+  ],
+  "ressalvas": "Painel = 1090 corresponde a 'cerca de 1090 atendimentos' (número aproximado). O arquivo NÃO cita Ceilândia, nem a edição, nem o período ou local da ação: é um relatório genérico de participação de Embaixadas no Programa, datado de 19/06/2026, que fala em 'ações itinerantes realizadas nas Regiões Administrativas' e 'edições do Programa' no plural; não é possível afirmar, pelo texto, que os 1090 atendimentos são só de Ceilândia. Não há detalhamento por Embaixada nem por dia. Lista 23 países.",
+  "conta": "atendimentos em estandes de embaixadas (valor aproximado)",
+  "observacao": "O relatório informa “cerca de 1090 atendimentos” e 23 embaixadas, sem citar Ceilândia, datas ou local. Pelo texto, não é possível afirmar que o número se refere só a esta edição."
+}

@@ -6,196 +6,129 @@
 <title>__TITULO__</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300;600;800&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-/* MODELO DO RELATÓRIO CONSOLIDADO POR RA — GDF na sua Porta
-   Folha A4 retrato. Paleta e tipografia do Manual da Marca GDF 2026, no mesmo
-   padrão dos painéis (template_social.html): azul dominante, roxo e magenta como
-   apoio, amarelo só na tira de cor — nunca em texto sobre branco.
+/* MODELO DO RELATÓRIO DE GESTÃO POR RA — GDF na sua Porta
+   Segue o Relatório de Gestão do Itapoã (01/06/2026): capa ilustrada, cabeçalho
+   corrido com o nome da RA e a marca do programa, títulos em Unbounded leve azul,
+   texto em Garamond, tabelas com cabeçalho roxo e linha de total lilás.
    Quem preenche os campos __ASSIM__ é o gerar_relatorios_ra.py. */
-:root{
-  --az:#0071bb;--az-md:#0098d9;--az-cl:#2fb4e9;--az-pl:#e6f1f9;
-  --rx:#512178;--mg:#7a2380;--am:#f4a100;
-  --txt:#0e1b27;--mut:#53687a;--line:#dbe6ef;
+:root{--az:#0098d9;--az-esc:#0141a2;--marinho:#0b1f5e;--rx:#7a2380;--lilas:#d9c7e6;--lilas-cl:#f3ecf7;--txt:#1a1a1a;--mut:#666;--lin:#bdbdbd}
+@page{size:A4;margin:33mm 20mm 24mm 29mm;
+  @top-left{content:"__RA_CSS__";font-family:'Unbounded',sans-serif;font-weight:300;font-size:9.5pt;letter-spacing:.04em;color:#0098d9;vertical-align:bottom;padding-bottom:2.2mm;border-bottom:.25mm solid #0098d9;margin-bottom:6mm}
+  @top-center{content:"";border-bottom:.25mm solid #0098d9;margin-bottom:6mm}
+  @top-right{content:url("__LOGO_CABECALHO__");vertical-align:bottom;text-align:right;padding-bottom:1.6mm;border-bottom:.25mm solid #0098d9;margin-bottom:6mm}
+  @bottom-left{content:"";border-top:.25mm solid #0098d9;margin-top:6mm}
+  @bottom-center{content:"";border-top:.25mm solid #0098d9;margin-top:6mm}
+  @bottom-right{content:counter(page);font-family:'Unbounded',sans-serif;font-weight:200;font-size:9.5pt;color:#0098d9;vertical-align:top;padding-top:2.5mm;border-top:.25mm solid #0098d9;margin-top:6mm}
 }
-@page{size:A4;margin:13mm 0 15mm;
-  @bottom-left{content:"GDF na sua Porta · Relatório consolidado · __RA_CSS__";font:6.5pt Arial,sans-serif;color:#53687a;padding-left:14mm}
-  @bottom-right{content:"página " counter(page) " de " counter(pages);font:6.5pt Arial,sans-serif;color:#53687a;padding-right:14mm}
-}
-@page:first{margin-top:0}
+@page:first{margin:0;
+  @top-left{content:none;border:none}@top-center{content:none;border:none}@top-right{content:none;border:none}
+  @bottom-left{content:none;border:none}@bottom-center{content:none;border:none}@bottom-right{content:none;border:none}}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{font-family:'Inter','Segoe UI',Arial,sans-serif;color:var(--txt);font-size:9pt;line-height:1.35;background:#fff}
-.u{font-family:'Unbounded','Segoe UI',Arial,sans-serif}
-.pad{padding:0 14mm}
+body{font-family:'EB Garamond','Garamond','Times New Roman',serif;color:var(--txt);font-size:11pt;line-height:1.28;background:#fff}
 
-/* cabeçalho: programa à esquerda, assinatura conjunta da SEGOV à direita */
-.hdr{display:flex;align-items:center;justify-content:space-between;padding:9mm 14mm 6mm}
-.hdr-prog{height:13mm;width:auto;display:block}
-.assin{display:flex;align-items:center}
-.assin .nome{font-family:'Unbounded',sans-serif;font-weight:600;font-size:7.4pt;line-height:1em;color:var(--az);text-align:right;padding-right:2.2mm}
-.assin .bico{width:0;height:0;border-top:1.8mm solid transparent;border-bottom:1.8mm solid transparent;border-right:2.1mm solid #0097d8}
-.assin img{width:40mm;height:auto;display:block}   /* redução mínima da marca: 4 cm */
-.stripe{height:1.3mm;background:linear-gradient(90deg,var(--az) 0%,var(--az-cl) 30%,var(--mg) 66%,var(--am) 100%)}
+/* capa: a arte do modelo, com o nome da RA e a data por cima */
+.capa{position:relative;width:210mm;height:297mm;overflow:hidden;break-after:page}
+.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.capa .ra{position:absolute;left:11mm;top:115.5mm;min-width:62mm;max-width:108mm;height:12.5mm;padding:0 6mm;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:3mm;box-shadow:0 .3mm 1.2mm rgba(1,65,162,.18);
+  font-family:'Unbounded',sans-serif;font-weight:800;font-size:15pt;color:var(--az-esc);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.capa .ra.longo{font-size:9pt}
+.capa .data{position:absolute;right:26mm;bottom:11.6mm;font-family:'Unbounded',sans-serif;font-weight:300;font-size:8pt;color:#fff}
 
-/* faixa de identificação da RA */
-.capa{background:linear-gradient(120deg,var(--az) 0%,var(--az-md) 62%,var(--rx) 135%);color:#fff;padding:6.5mm 14mm 7mm}
-.capa .tipo{font-family:'Unbounded',sans-serif;font-weight:600;font-size:7pt;letter-spacing:.16em;text-transform:uppercase;opacity:.92}
-.capa h1{font-family:'Unbounded',sans-serif;font-weight:800;font-size:24pt;line-height:1.08;text-transform:uppercase;letter-spacing:-.01em;margin:2.5mm 0 3mm}
-.capa h1.longo{font-size:18pt}
-.capa .meta{display:flex;gap:3mm;align-items:center;flex-wrap:wrap;font-size:8.2pt;font-weight:600}
-.pill{font-family:'Unbounded',sans-serif;font-weight:700;font-size:6.6pt;letter-spacing:.06em;text-transform:uppercase;background:#fff;color:var(--az);padding:1.3mm 3mm;border-radius:10mm}
+h2{font-family:'Unbounded',sans-serif;font-weight:200;font-size:12.5pt;color:var(--az);letter-spacing:.01em;margin:0 0 6mm;break-after:avoid}
+h3{font-family:'EB Garamond',serif;font-weight:700;font-size:12pt;color:var(--az);margin:7mm 0 2.5mm;break-after:avoid}
+p.txt{text-align:justify;text-indent:20mm;margin-bottom:3.2mm}
+p.local{text-align:center;margin:9mm 0 10mm}
+.nota{font-size:8.6pt;font-style:italic;color:var(--mut);margin-top:1.5mm;text-align:justify}
 
-.lead{font-size:10.5pt;font-weight:600;color:var(--txt);margin:5.5mm 0 4mm;line-height:1.4}
-.lead b{color:var(--az);font-weight:800}
+/* panorama geral */
+.pan{display:grid;grid-template-columns:repeat(3,1fr);border:.3mm solid var(--rx);margin-bottom:4mm;break-inside:avoid}
+.pan div{text-align:center;padding:3mm 2mm 3.2mm;background:var(--marinho);color:#fff;border-right:.3mm solid #fff}
+.pan div:nth-child(3n){border-right:none}
+.pan.claro div{background:var(--lilas-cl);color:var(--rx);border-right:.3mm solid var(--rx)}
+.pan.claro div:nth-child(n+4){border-top:.3mm solid var(--rx)}
+.pan.claro div:nth-child(3n){border-right:none}
+.pan b{display:block;font-size:15pt;font-weight:700;line-height:1.15}
+.pan span{display:block;font-size:8.6pt;line-height:1.2}
+.pan.claro span{color:#555}
 
-/* grandes números */
-.kpis{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:3.5mm}
-.kpi{border:1px solid var(--line);border-left:1.4mm solid var(--az-md);border-radius:2.5mm;padding:4mm 4.5mm;break-inside:avoid}
-.kpi.hero{border-left-color:var(--az);background:var(--az-pl)}
-.kpi .l{font-size:6.3pt;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-.kpi .v{font-family:'Unbounded',sans-serif;font-weight:800;font-size:17pt;line-height:1.1;color:var(--rx);margin:1.6mm 0 1.2mm;white-space:nowrap}
-.kpi.hero .v{font-size:25pt;color:var(--az)}
-.kpi .s{font-size:7.2pt;font-weight:600;color:var(--mut)}
+/* tabelas */
+table{width:100%;border-collapse:collapse;font-size:9.4pt;margin-bottom:2mm}
+thead{display:table-header-group}
+tr{break-inside:avoid}
+th{background:var(--rx);color:#fff;font-weight:700;text-align:center;padding:1.6mm 2mm;border:.2mm solid var(--rx);font-size:9pt}
+td{padding:1.4mm 2mm;border:.2mm solid var(--lin);vertical-align:middle}
+td.n{text-align:right;font-weight:700;width:34mm}
+td.c{text-align:center;width:9mm}
+td.u{color:#444;font-size:8.8pt}
+tr.tot td{background:var(--lilas);font-weight:700;border-color:var(--lilas)}
+tr.tot td.rot{text-align:center;letter-spacing:.03em}
+table.res td.n{width:22mm;white-space:nowrap}
+table.res td.o{font-weight:600;width:52mm}
 
-.sec{font-family:'Unbounded',sans-serif;font-weight:700;font-size:7.6pt;letter-spacing:.08em;text-transform:uppercase;color:var(--az);margin:6.5mm 0 1.2mm;padding-left:3mm;border-left:1.2mm solid var(--mg);break-after:avoid}
-.sec-sub{font-size:7.6pt;color:var(--mut);margin:0 0 2.5mm;break-after:avoid}
+/* seção de cada órgão */
+.org{margin-top:8.5mm}
+.org h2{border-bottom:.25mm solid var(--az);padding:0 0 1.6mm 9mm;text-indent:-9mm;margin-bottom:3.2mm;line-height:1.35}
+.org .num{font-size:10.4pt;margin-bottom:2.2mm}
+.org .num b{color:var(--rx)}
+.org p.at{text-align:justify;margin-bottom:2.5mm}
+.org .obs{font-size:9.6pt;text-align:justify;margin-top:1.5mm}
+.org .fonte{font-size:8.6pt;color:var(--mut);margin-top:1.2mm}
+.topo{break-inside:avoid}
 
-/* tabela de órgãos */
-table.org{width:100%;border-collapse:collapse}
-table.org thead{display:table-header-group}
-table.org th{font-size:6.2pt;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);text-align:left;padding:1.6mm 1.5mm;border-bottom:.5mm solid var(--az)}
-table.org td{padding:1.35mm 1.5mm;border-bottom:1px solid var(--line);vertical-align:middle}
-table.org tr{break-inside:avoid}
-table.org .pos{width:8mm;font-family:'Unbounded',sans-serif;font-weight:700;font-size:7pt;color:var(--mg)}
-table.org .nome{font-weight:700;font-size:8.6pt;width:58mm}
-table.org .nome a{color:inherit;text-decoration:none}
-table.org .barra{padding-right:3mm}
-.trk{display:block;height:3.2mm;background:var(--az-pl);border-radius:2mm;overflow:hidden}
-.trk i{display:block;height:100%;min-width:.8mm;border-radius:2mm;background:linear-gradient(90deg,var(--az),var(--az-cl))}
-table.org .num{width:23mm;text-align:right;font-family:'Unbounded',sans-serif;font-weight:700;font-size:8pt;color:var(--rx);white-space:nowrap}
-table.org .pct{width:15mm;text-align:right;font-size:7.6pt;font-weight:600;color:var(--mut);white-space:nowrap}
-table.org th.num,table.org th.pct{text-align:right;font-family:inherit;color:var(--mut)}
-table.org .fora{font-size:7pt;font-weight:700;color:var(--az);letter-spacing:.02em}
-table.org tr.top td{background:var(--az-pl)}
-table.org tr.top .num{color:var(--az)}
-table.org tr.top .trk{background:#fff}
-table.org tr.total td{border-bottom:none;border-top:.5mm solid var(--az);font-weight:800;padding-top:2.2mm}
-table.org tr.total .rot{font-family:'Unbounded',sans-serif;font-size:7pt;letter-spacing:.07em;text-transform:uppercase;color:var(--az)}
-table.org tr.total .num{font-size:9.5pt;color:var(--az)}
-
-/* SLU */
-.slu-bloco{break-inside:avoid;margin-bottom:2.5mm}
-.slu-ra{font-weight:800;font-size:8pt;color:var(--rx);margin:1.5mm 0 1.5mm}
-.slu{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm}
-.slu div{border:1px solid var(--line);border-radius:2mm;padding:2.2mm 3mm}
-.slu .s{display:block;font-size:6.8pt;font-weight:700;color:var(--mut)}
-.slu .v{display:block;font-size:8.6pt;font-weight:800;color:var(--txt);margin-top:.6mm}
-
-/* demais participantes */
-.outros{display:grid;grid-template-columns:repeat(2,1fr);gap:0 6mm}
-.outros div{display:flex;justify-content:space-between;align-items:baseline;gap:3mm;padding:1.5mm 0;border-bottom:1px solid var(--line);break-inside:avoid}
-.outros .n{font-weight:700;font-size:8.4pt}
-.outros .a{font-size:7.2pt;color:var(--mut);text-align:right}
-
-.rodape{margin-top:9mm;padding-top:3mm;border-top:1px solid var(--line);font-size:7pt;color:var(--mut);line-height:1.5;break-inside:avoid}
-.rodape b{color:var(--txt)}
-
-/* capa-resumo e detalhamento por órgão */
-.quebra{break-before:page}
-.sec.primeira{margin-top:0}
-.capa{padding:13mm 14mm 13mm}
-.capa h1{font-size:30pt;margin:4mm 0 5mm}
-.capa h1.longo{font-size:21pt}
-.frentes{display:grid;grid-template-columns:1fr 1fr;gap:0 7mm}
-.frentes div{display:flex;justify-content:space-between;align-items:baseline;gap:3mm;padding:1.7mm 0;border-bottom:1px solid var(--line)}
-.frentes .n{font-weight:700;font-size:8.6pt}
-.frentes .c{display:block;font-weight:500;font-size:7.2pt;color:var(--mut)}
-.frentes .q{font-family:'Unbounded',sans-serif;font-weight:700;font-size:8.4pt;color:var(--rx);white-space:nowrap}
-.ler{list-style:none;font-size:8.2pt;line-height:1.5;color:var(--txt)}
-.ler li{padding:1.4mm 0 1.4mm 4mm;border-left:.6mm solid var(--az-pl);margin-bottom:1.2mm}
-.capa-rod{margin-top:6mm}
-table.org .conta{font-size:7.6pt;color:var(--mut);line-height:1.3}
-table.org .nome{width:50mm}
-.det{break-inside:avoid;border:1px solid var(--line);border-left:1.2mm solid var(--az-md);border-radius:2.5mm;padding:3.5mm 4.5mm 3.2mm;margin-top:3.2mm}
-.det-h{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
-.det-h .n{font-family:'Unbounded',sans-serif;font-weight:700;font-size:8.6pt;color:var(--az)}
-.det-h .q{font-family:'Unbounded',sans-serif;font-weight:700;font-size:9pt;color:var(--rx);white-space:nowrap}
-.det-h .q small{font-family:'Inter',sans-serif;font-weight:600;font-size:6.8pt;color:var(--mut)}
-.det .at{font-size:8.4pt;margin:1.4mm 0 1.6mm;line-height:1.4}
-.det ul{list-style:none;columns:2;column-gap:7mm}
-.det li{display:flex;justify-content:space-between;gap:3mm;font-size:7.8pt;padding:.9mm 0;border-bottom:1px dotted var(--line);break-inside:avoid}
-.det li b{font-weight:700;white-space:nowrap;color:var(--txt)}
-.det .res{font-size:7.3pt;color:#5a3d00;background:#fff6dd;border-radius:1.5mm;padding:1.4mm 2.2mm;margin-top:1.8mm;line-height:1.4}
-.det .fonte{font-size:6.8pt;color:var(--mut);margin-top:1.6mm}
-.det.fora{border-left-color:var(--mg)}
-.det.fora .det-h .n{color:var(--mg)}
+.fim{break-before:page;text-align:center;padding-top:30mm}
+.fim img{width:95mm;height:auto}
+.fim h4{font-size:10.5pt;font-variant:small-caps;font-weight:700;color:var(--az-esc);letter-spacing:.04em;text-align:left;margin:34mm 0 5mm}
+.fim p{text-align:left;font-size:10pt;padding-left:8mm;line-height:1.5}
+.fim p b{font-variant:small-caps;color:var(--rx);letter-spacing:.03em}
 </style>
 </head>
 <body>
 
-<div class="hdr">
-  <img class="hdr-prog" src="__LOGO_PROGRAMA__" alt="GDF na sua Porta">
-  <span class="assin">
-    <span class="nome">Secretaria de Estado<br>de Governo</span>
-    <span class="bico"></span>
-    <img src="__LOGO_GDF__" alt="Governo do Distrito Federal">
-  </span>
-</div>
-<div class="stripe"></div>
-
 <div class="capa">
-  <div class="tipo">Relatório consolidado de atendimentos</div>
-  <h1 class="__H1_CLASSE__">__RA__</h1>
-  <div class="meta"><span class="pill">__EDICAO__ª edição</span><span>__META__</span></div>
+  <img src="__CAPA__" alt="">
+  <div class="ra __RA_CLASSE__">__RA__</div>
+  <div class="data">__DATA_EXTENSO__</div>
 </div>
 
-<div class="pad">
-  <p class="lead">__LEAD__</p>
+<h2>Apresentação</h2>
+__APRESENTACAO__
+<p class="local">Brasília – DF, __DATA_EXTENSO__.</p>
 
-  <div class="kpis">
-    <div class="kpi hero"><div class="l">Total de atendimentos e entregas</div><div class="v">__TOTAL__</div><div class="s">soma dos números informados pelos órgãos na região</div></div>
-    <div class="kpi"><div class="l">Órgãos participantes</div><div class="v">__N_PARTICIPANTES__</div><div class="s">__PARTICIPANTES_SUB__</div></div>
-    <div class="kpi"><div class="l">Maior volume</div><div class="v">__TOP_PCT__</div><div class="s">__TOP_SUB__</div></div>
-  </div>
+<h3>Panorama Geral</h3>
+<div class="pan">
+  <div><b>__N_PARTICIPANTES__</b><span>órgãos com relatório entregue</span></div>
+  <div><b>__N_COM_NUMERO__</b><span>órgãos com número no total</span></div>
+  <div><b>__TOTAL__</b><span>atendimentos e entregas</span></div>
+</div>
+<div class="pan claro">
+__PANORAMA_FRENTES__
+</div>
+<p class="nota">Números informados pelos órgãos nos relatórios depositados na pasta oficial de prestação de contas, sem auditoria. O que cada número conta está no quadro-resumo e na seção de cada órgão.</p>
 
-__BLOCO_FRENTES__
+<h2 style="break-before:page">Quadro-resumo por órgão</h2>
+<table class="res">
+  <thead><tr><th>#</th><th>Órgão</th><th>O que o número conta</th><th>Quantidade</th></tr></thead>
+  <tbody>
+__LINHAS_RESUMO__
+  </tbody>
+</table>
+<p class="nota">O total soma um número por órgão: atendimentos a pessoas e entregas de itens. Serviços medidos em unidade física (limpeza urbana, fiscalização, obras, segurança) estão descritos nas seções dos órgãos e não entram na soma. O número remete à seção do órgão neste relatório.</p>
 
-  <div class="sec">Como ler este relatório</div>
-  <ul class="ler">
-    <li><b>Origem dos números.</b> Cada número foi informado pelo próprio órgão, no relatório que ele depositou na pasta oficial “Prestação de Contas” do programa. Não houve auditoria do conteúdo.</li>
-    <li><b>O que entra no total.</b> Um número por órgão: atendimentos a pessoas e entregas de itens (livros, mudas, vagas de castração, materiais). A coluna “O que o número conta” diz a unidade de cada um.</li>
-    <li><b>O que fica fora do total.</b> Serviços medidos em unidade física (limpeza urbana, fiscalização, obras, segurança) aparecem descritos, sem somar.</li>
-    <li><b>Data do retrato.</b> Dados de __ATUALIZADO__.</li>
-  </ul>
+<div style="break-before:page"></div>
+__SECOES_ORGAOS__
 
-  <div class="rodape capa-rod">
-    <b>Elaboração:</b> Adacto Artur Dornas de Oliveira · Secretaria de Estado de Governo — SEGOV.
-  </div>
+<div class="org topo">
+  <h2 style="padding-left:0;text-indent:0">Fontes e critérios</h2>
+  <p class="at">Os números deste relatório vêm da planilha de monitoramento do programa (abas ATENDIMENTOS, ACOES_SOCIAIS e SLU), alimentada a partir dos relatórios que cada órgão depositou na pasta oficial “Prestação de Contas”. Registra-se um número por órgão, conforme o próprio relatório, e não houve auditoria do conteúdo. As observações de cada seção apontam onde o relatório traz valor aproximado, unidade diferente de pessoa atendida ou informação a confirmar. Retrato dos dados de __ATUALIZADO__.</p>
 </div>
 
-<div class="pad quebra">
-  <div class="sec primeira">Atendimentos e entregas por órgão</div>
-  <p class="sec-sub">Do maior para o menor. Constam apenas os órgãos com número registrado nesta região.</p>
-  <table class="org">
-    <thead><tr><th>#</th><th>Órgão</th><th>O que o número conta</th><th class="num">Quantidade</th><th class="pct">% da RA</th></tr></thead>
-    <tbody>
-__LINHAS_ORGAOS__
-    </tbody>
-  </table>
-</div>
-
-__BLOCO_DETALHE__
-
-<div class="pad">
-__BLOCO_SLU__
-__BLOCO_OUTROS__
-__BLOCO_RESSALVAS__
-
-  <div class="rodape">
-    <b>Fonte:</b> planilha de monitoramento do programa (abas ATENDIMENTOS e ACOES_SOCIAIS) e relatórios depositados por cada órgão na pasta oficial “Prestação de Contas”. Números conforme informado pelos órgãos, sem auditoria. Retrato dos dados de <b>__ATUALIZADO__</b>.<br>
-    <b>Elaboração:</b> Adacto Artur Dornas de Oliveira · Secretaria de Estado de Governo — SEGOV.
-  </div>
+<div class="fim">
+  <img src="__LOGO_PROGRAMA__" alt="GDF na sua Porta">
+  <h4>Equipe responsável</h4>
+  <p><b>Consolidação (SEGOV)</b><br>Adacto Artur Dornas de Oliveira</p>
 </div>
 
 </body>

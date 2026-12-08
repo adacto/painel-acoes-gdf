@@ -1,0 +1,21 @@
+{
+  "orgao": "003 - SSP",
+  "cod_ra": "P006",
+  "file_id": "1F96akmbC9IaeEcw9A-QwnDocZy6Wqs1f",
+  "arquivo": "relatorio GDF NA SUA PORTA - Ceilândia.pdf",
+  "leitura": "ok",
+  "periodo": null,
+  "local": null,
+  "atuacao": "Providências sobre solicitações de veículos abandonados em logradouros públicos, em articulação com o Departamento de Trânsito do DF",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [
+    {
+      "servico": "Pontos onde as ações foram executadas",
+      "quantidade": "8"
+    }
+  ],
+  "ressalvas": "O relatório não informa período nem quantidade de veículos notificados, retirados ou recolhidos ('parte dos proprietários'). Lista 8 pontos numerados, mas os Pontos 4 e 6 trazem o mesmo endereço (QNO 06, conjunto M, casa 30). Não declara total de atendimentos.",
+  "conta": null,
+  "observacao": "O relatório não informa o período nem a quantidade de veículos."
+}

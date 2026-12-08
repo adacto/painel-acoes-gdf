@@ -1,0 +1,45 @@
+{
+  "orgao": "019 - SEC Mulher",
+  "cod_ra": "P006",
+  "file_id": "1OF3GwHDVoSIfyXERJ4z1d5hnkvlKyVBi",
+  "arquivo": "gdf ceilandia UNIDADE MÓVEL SMDF.pdf",
+  "leitura": "ok",
+  "periodo": "01 a 03 de junho e 8 a 12 de junho, 9h até 16h",
+  "local": "Ceilândia - DF, Estacionamento do Restaurante comunitário",
+  "atuacao": "Unidade Móvel SMDF/SUBATPP prestou informação sobre ferramentas de proteção às mulheres e entregou folders informativos, viseiras e leques.",
+  "total_declarado": 1834,
+  "total_trecho": "Nossa unidade abordou (1834)",
+  "itens": [
+    {
+      "servico": "Abordagens diretas",
+      "quantidade": "945"
+    },
+    {
+      "servico": "Abordagens indiretas (entrega de material)",
+      "quantidade": "889"
+    },
+    {
+      "servico": "Folder “Sou Força”",
+      "quantidade": "218 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Viseiras",
+      "quantidade": "253 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Cartilha garoto/garota",
+      "quantidade": "125 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Folder “Violência tem Nome”",
+      "quantidade": "120 (soma dos lançamentos diários)"
+    },
+    {
+      "servico": "Kit dignidade",
+      "quantidade": "52 (soma dos lançamentos diários)"
+    }
+  ],
+  "ressalvas": "Confere com o painel (1834). 1834 = 945 abordagens diretas + 889 indiretas; o mesmo número é igual à soma dos totais diários de materiais distribuídos (1834), ou seja, a contagem de pessoas abordadas coincide com a contagem de itens de material entregues. O texto fala em 'oito dias de evento' e, em outro ponto, 'cinco dias de evento'; estima público geral de '(oito mil)' ('Acreditamos'), sem base informada. O nome do evento está grafado '6ª Edição Do GDF Bate em sua porta'. Ano não informado no campo Data (aparece nas legendas diárias: 2026). A tabela de materiais não traz total por material (somas por linha feitas aqui). O arquivo lista nomes da equipe (não copiados).",
+  "conta": "abordagens (945 diretas e 889 indiretas)",
+  "observacao": "Abordagem indireta é a entrega de material, sem conversa. O total coincide com a soma diária de materiais distribuídos (1.834)."
+}

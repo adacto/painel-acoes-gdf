@@ -15,8 +15,14 @@ Cada painel tem um botão no cabeçalho para o outro.
 
 Um PDF por Região Administrativa, na pasta `relatorios/` — só das RAs que tiveram
 atendimento (edições só de obras ficam fora) e só com os órgãos que participaram de cada uma.
-Cada relatório traz o total da região, os atendimentos por órgão do maior para o menor, o
-quadro da SLU e os demais órgãos com relatório entregue na edição.
+O modelo segue o Relatório de Gestão do Itapoã: capa, apresentação com panorama geral,
+quadro-resumo por órgão e uma seção por órgão com o que foi feito.
+
+O detalhamento de cada órgão (serviços, quantidades, observações) não vem do painel: foi lido
+nos relatórios do Drive e revisado à mão, e fica em `detalhes_ra/<P0xx>/NNN.json`. Só entra no
+PDF a edição cujo `_edicao.json` tem `"revisado": true` — hoje, **só Ceilândia (P006)**. As
+demais RAs saem sem o detalhamento até serem lidas e revisadas. Os nomes por extenso dos órgãos
+estão em `orgaos_nomes.json`; órgão sem nome ali aparece pela sigla.
 
 ```bash
 pip install pypdf                     # só na 1ª vez; precisa também de Chrome/Chromium

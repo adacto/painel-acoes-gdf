@@ -1,0 +1,57 @@
+{
+  "orgao": "002 - SEE",
+  "cod_ra": "P006",
+  "file_id": "1Ej38gxx3PnAu38fMaP3YwYVpiG3lgedo",
+  "arquivo": "GDF NA SUA PORTA - CEILÂNDIA.pdf",
+  "leitura": "ok",
+  "periodo": "1º a 3 de Junho de 2026 / 8 a 12 de Junho de 2026",
+  "local": null,
+  "atuacao": "Atendimentos à comunidade e orientações educacionais: Cartão Uniforme, inscrição para creche, matrículas, remanejamento de ENEEs e Blitz Educativa.",
+  "total_declarado": 180,
+  "total_trecho": "resultou em 180 atendimentos e 400 materiais educativos distribuídos à população",
+  "itens": [
+    {
+      "servico": "Informações sobre Cartão Uniforme",
+      "quantidade": "72"
+    },
+    {
+      "servico": "Orientações para inscrição em creche",
+      "quantidade": "15"
+    },
+    {
+      "servico": "Orientações sobre matrículas na rede pública",
+      "quantidade": "43"
+    },
+    {
+      "servico": "Total de atendimentos registrados (individuais)",
+      "quantidade": "130"
+    },
+    {
+      "servico": "Blitz Educativa SEMA DF/SEEDF",
+      "quantidade": "50 (Estudantes)"
+    },
+    {
+      "servico": "Materiais educativos distribuídos",
+      "quantidade": "400"
+    },
+    {
+      "servico": "Total de participantes nas ações coletivas",
+      "quantidade": "50"
+    },
+    {
+      "servico": "Remanejamento de estudantes com Necessidades Educacionais Específicas (ENEEs)",
+      "quantidade": null
+    },
+    {
+      "servico": "Esclarecimentos sobre pagamento para professores temporários",
+      "quantidade": null
+    },
+    {
+      "servico": "Encaminhamentos para unidades escolares e registro de demandas",
+      "quantidade": null
+    }
+  ],
+  "ressalvas": "Total de 180 = 130 atendimentos individuais + 50 estudantes da Blitz Educativa (ação coletiva); confere com o painel (180). Os 400 materiais educativos distribuídos não entram no total. O arquivo não informa endereço/local além de \"Ceilândia\".",
+  "conta": "atendimentos individuais (130) e estudantes em ação coletiva (50)",
+  "observacao": "Os 400 materiais educativos distribuídos não entram no número."
+}
