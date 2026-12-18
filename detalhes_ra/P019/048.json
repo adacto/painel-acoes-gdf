@@ -1,0 +1,26 @@
+{
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P019",
+ "file_id": "1CzZXiRyH8ny3xUubuglYK542ZC45haZ5",
+ "arquivo": "Arniqueira Relatório GDF na sua porta.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Região Administrativa de Arniqueira (citada apenas no destaque das Embaixadas da Coreia do Sul e do Japão)",
+ "atuacao": "Articulação com Embaixadas para atividades culturais e institucionais; em Arniqueira, Coreia do Sul e Japão distribuíram materiais impressos.",
+ "total_declarado": 370,
+ "total_trecho": "participação de 25 Embaixadas, com aproximadamente 370 atendimentos à população",
+ "itens": [
+  {
+   "servico": "Embaixadas participantes (conforme relação do relatório)",
+   "quantidade": "25"
+  },
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "aproximadamente 370"
+  }
+ ],
+ "ressalvas": "Confere com o painel (370), mas com ressalvas fortes: (1) o número é aproximado ('aproximadamente 370'); (2) o relatório não tem data e a frase do total não diz que os 370 atendimentos e as 25 Embaixadas são só de Arniqueira: o texto fala das 'ações itinerantes realizadas nas Regiões Administrativas' e das 'edições do Programa', e para Arniqueira destaca apenas duas Embaixadas (Coreia do Sul e Japão). O arquivo não permite afirmar que 370 é o número desta RA.",
+ "conta": "atendimentos à população pelas Embaixadas (número aproximado)",
+ "observacao": "",
+ "omitir": false
+}

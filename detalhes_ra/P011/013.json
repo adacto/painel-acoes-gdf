@@ -1,0 +1,17 @@
+{
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P011",
+ "file_id": "1IFCvLljCeyLnb9rcSWoMGMHUWE4O6p6W",
+ "arquivo": "DF LEGAL_ INFOGRÁFICO_GDF NA SUA RUA_ ESTRUTURAL.pdf",
+ "leitura": "falhou: PDF só de imagem (infográfico .jpg impresso em PDF); o texto extraído traz apenas nome do arquivo, data de impressão e um link",
+ "periodo": null,
+ "local": null,
+ "atuacao": null,
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "Nenhum conteúdo legível: o PDF é a impressão de uma imagem ('DF LEGAL_ INFOGRÁFICO_GDF NA SUA RUA_ ESTRUTURAL.jpg', impressa em 17/08/2026). Nada foi deduzido do nome do arquivo. Painel sem número para este órgão. Para registrar o conteúdo é preciso leitura visual do infográfico.",
+ "observacao": "",
+ "omitir": true
+}

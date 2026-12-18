@@ -1,0 +1,17 @@
+{
+ "orgao": "024 - SEJUS",
+ "cod_ra": "P003",
+ "file_id": "1qM0czhclfbfKIQYx7Np98QK7vjwjlHEa",
+ "arquivo": "PLANILHA DE ATENDIMENTO - RIACHO FUNDO II 05.05 a 08.05.pdf",
+ "leitura": "ok",
+ "periodo": "04 A 08 DE MAIO DE 2026",
+ "local": null,
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
+ "total_declarado": 1942,
+ "total_trecho": "TOTAL ORGÃO ... TOTAL 1942",
+ "itens": [],
+ "conta": null,
+ "ressalvas": "ATENÇÃO: o conteúdo deste arquivo é igual, número por número, ao da planilha lida para o órgão 021 - Na Hora (mesmo título, mesmo total 1942, outro file_id). O arquivo não cita a SEJUS nem traz coluna com esse nome. O painel está sem número para a SEJUS, enquanto o total 1942 já está publicado no painel para o órgão 021 - Na Hora; lançar 1942 também aqui duplicaria o número. Demais colunas: BIOMETRIA 50, DF LEGAL 40, AUTOATENDIMENTO 19, DER 17, MTE 10, PROCON 0. O nome do arquivo diz '05.05 a 08.05', mas a planilha cobre 04/05 a 08/05/2026.",
+ "observacao": "",
+ "omitir": false
+}

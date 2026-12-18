@@ -1,0 +1,38 @@
+{
+ "orgao": "010 - DETRAN",
+ "cod_ra": "P017",
+ "file_id": "1NWoF17SteqN8foIk3DRtAya22ymp_tIT",
+ "arquivo": "Planilha GDF NA SUA PORTA - 17ª EDIÇÃO - BRAZLÂNDIA - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx",
+ "leitura": "ok",
+ "periodo": "14/09 a 18/09 (segunda a sexta)",
+ "local": null,
+ "atuacao": "Público atendido no evento GDF na sua Porta - edição Brazlândia (planilha de educação de trânsito).",
+ "total_declarado": 960,
+ "total_trecho": "Público Atendido ... TOTAL 960",
+ "itens": [
+  {
+   "servico": "Público atendido - Segunda 14/09",
+   "quantidade": "170"
+  },
+  {
+   "servico": "Público atendido - Terça 15/09",
+   "quantidade": "200"
+  },
+  {
+   "servico": "Público atendido - Quarta 16/09",
+   "quantidade": "220"
+  },
+  {
+   "servico": "Público atendido - Quinta 17/09",
+   "quantidade": "180"
+  },
+  {
+   "servico": "Público atendido - Sexta 18/09",
+   "quantidade": "190"
+  }
+ ],
+ "ressalvas": "Confere com o painel (960) e a soma dos dias fecha (170+200+220+180+190=960). A planilha tem uma única linha ('Público Atendido'), sem descrever a atividade; 'educação de trânsito' consta só no título do arquivo. Todos os valores diários são dezenas redondas. Não informa local.",
+ "conta": "público atendido (educação de trânsito)",
+ "observacao": "",
+ "omitir": false
+}

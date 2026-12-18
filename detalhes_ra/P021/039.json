@@ -1,0 +1,46 @@
+{
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P021",
+ "file_id": "1O5APr_3Fysj17WnyKmVbKmqr-ogmNvhM",
+ "arquivo": "Relatório de Atendimento GDF na Sua Porta Riacho Fundo.pdf",
+ "leitura": "ok",
+ "periodo": "19 a 23 de outubro de 2026",
+ "local": "Região Administrativa do Riacho Fundo",
+ "atuacao": "Orientações aos cidadãos sobre serviços da Secretaria, principalmente aos produtores rurais; distribuição de mudas e kits de sementes",
+ "total_declarado": 182,
+ "total_trecho": "Foram realizados 182 atendimentos",
+ "conta": "atendimentos da SEAGRI (orientações e Programa Reflorestar)",
+ "itens": [
+  {
+   "servico": "Programa Reflorestar – informações e disponibilização de mudas",
+   "quantidade": "157"
+  },
+  {
+   "servico": "Defesa Agropecuária",
+   "quantidade": "18"
+  },
+  {
+   "servico": "Regularização Fundiária",
+   "quantidade": "04"
+  },
+  {
+   "servico": "Apreensão de Animais",
+   "quantidade": "03"
+  },
+  {
+   "servico": "Total de Atendimentos",
+   "quantidade": "182"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "25"
+  },
+  {
+   "servico": "Kits de sementes distribuídos",
+   "quantidade": "30"
+  }
+ ],
+ "ressalvas": "4+18+3+157 = 182. No parágrafo final o relatório cita outra RA: 'facilitando o atendimento direto à população do Sol Nascente'. Traz o nome e a matrícula da responsável pelo atendimento (não copiados).",
+ "observacao": "",
+ "omitir": false
+}

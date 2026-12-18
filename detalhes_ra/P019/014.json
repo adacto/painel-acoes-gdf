@@ -1,0 +1,34 @@
+{
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P019",
+ "file_id": "1r_dUicrZfZIRnX1XrrgZ-Fryv_PivIMN",
+ "arquivo": "GDF na Sua Porta ARNIQUEIRA - Google Docs.pdf",
+ "leitura": "ok",
+ "periodo": "28 de setembro a 02 de outubro de 2026",
+ "local": "Arniqueira/DF",
+ "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
+ "total_declarado": 380,
+ "total_trecho": "foram distribuídas ao público 380 vagas de castração",
+ "itens": [
+  {
+   "servico": "Vagas de castração – cachorros",
+   "quantidade": "93"
+  },
+  {
+   "servico": "Vagas de castração – cadelas",
+   "quantidade": "163"
+  },
+  {
+   "servico": "Vagas de castração – gatas",
+   "quantidade": "69"
+  },
+  {
+   "servico": "Vagas de castração – gatos",
+   "quantidade": "55"
+  }
+ ],
+ "ressalvas": "Confere com o painel (380); soma fecha (93+163+69+55=380). O número é de vagas de castração distribuídas, não de castrações realizadas.",
+ "conta": "vagas de castração distribuídas ao público",
+ "observacao": "",
+ "omitir": false
+}

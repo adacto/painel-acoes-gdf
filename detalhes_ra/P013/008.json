@@ -1,0 +1,17 @@
+{
+ "orgao": "008 - NOVACAP",
+ "cod_ra": "P013",
+ "file_id": "1UWC93LygffKacFsmO0lohbe2OEpwWEZO",
+ "arquivo": "GDF na sua Porta -SOL NASCENTE (4).pdf",
+ "leitura": "parcial",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atuou na manutenção e conservação conforme plano de ação, além de atuar na implementação das obras conforme Ordens de Serviço expedidas",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "ARQUIVO CITA OUTRA RA: apesar do título 'SOL NASCENTE', os endereços legíveis dos tíquetes são de Sobradinho II (e Lago Oeste; um em Arniqueira); nenhum endereço do Sol Nascente/Pôr do Sol foi localizado no texto. Não há total nem contagem declarada, nem período da edição. É uma tabela de tíquetes (colunas TICKET, STATUS, DATA INÍCIO, ÓRGÃO EXECUTOR, ATIVIDADE, SERVIÇO, LOCAL, ENDEREÇO, PONTO REF.) cujo texto extraído vem embaralhado, por isso leitura parcial e sem contagem de linhas. Cabeçalho 'Atualizado em 18/11/2026'; as datas dos tíquetes vão de 03/2025 a 01/2027, inclusive posteriores à data de atualização impressa. Status que aparecem: Solicitado, Completo, Duplicado, Nada Atender, Em Execução, Encerrado Administração, Aguardando Vistoria. Painel também não tem número para o órgão.",
+ "observacao": "",
+ "omitir": false
+}

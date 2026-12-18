@@ -1,0 +1,41 @@
+{
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P006",
+ "file_id": "1PAvTPsDUx__uC9sKHXibvk8jg7Dq91jd",
+ "arquivo": "RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA CEILANDIA.pdf",
+ "leitura": "ok",
+ "periodo": "01 a 03 e 08 a 12 de junho de 2026",
+ "local": "Região Administrativa de Ceilândia",
+ "atuacao": "Orientações aos cidadãos sobre serviços da Secretaria, principalmente a produtores rurais, e distribuição de mudas e kits de sementes.",
+ "total_declarado": 255,
+ "total_trecho": "Foram realizados 255 atendimentos, distribuídos conforme a tabela abaixo",
+ "itens": [
+  {
+   "servico": "Regularização Fundiária",
+   "quantidade": "06"
+  },
+  {
+   "servico": "Defesa Agropecuária",
+   "quantidade": "23"
+  },
+  {
+   "servico": "Apreensão de Animais",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Programa Reflorestar – Informações e disponibilização de mudas",
+   "quantidade": "215"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "45"
+  },
+  {
+   "servico": "Kits de sementes distribuídos",
+   "quantidade": "100"
+  }
+ ],
+ "ressalvas": "Painel = 255 confere com o total declarado; a soma da tabela (06 + 23 + 11 + 215) fecha em 255. O cabeçalho e o local são Ceilândia, mas o parágrafo final fala em \"atendimento direto à população do Sol Nascente\" (outra RA). Mudas (45) e kits (100) são distribuição no âmbito do Programa Reflorestar, listados à parte do total de atendimentos. O local é dado só como a RA, sem endereço.",
+ "conta": "atendimentos",
+ "observacao": ""
+}

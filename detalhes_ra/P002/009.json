@@ -1,0 +1,54 @@
+{
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P002",
+ "file_id": "1R4EcWlji2UWR3klQh11H_p7bsGgnnSOK",
+ "arquivo": "Relatório - Semana 02",
+ "leitura": "ok",
+ "periodo": "13/04/2026 a 17/04/2026",
+ "local": "Região Administrativa do Paranoá",
+ "atuacao": "Atendimentos de ouvidoria, cartões (BRB), motoristas de aplicativo; entregas de miniônibus, viagens e abrigos de ônibus.",
+ "total_declarado": 53,
+ "total_trecho": "Foram realizados um total de 53 atendimentos",
+ "itens": [
+  {
+   "servico": "Demandas relativas à Ouvidoria",
+   "quantidade": "20"
+  },
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "27"
+  },
+  {
+   "servico": "Demandas relativas aos Motoristas de Aplicativo (emissão do QR CODE)",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Demanda da SUFISA",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Demanda da SUTER",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Entrega de miniônibus da Operadora Cobrataete",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Linha 761.2 – criação de viagens",
+   "quantidade": "21"
+  },
+  {
+   "servico": "Viagens criadas aos Sábados e aos Domingos (linhas 0.761 e 0.764)",
+   "quantidade": "46 aos Sábados e 58 aos Domingos"
+  },
+  {
+   "servico": "Ordem de Serviço – implementação de abrigos",
+   "quantidade": "33"
+  }
+ ],
+ "ressalvas": "Confere com o painel (53). Porém a soma dos itens do texto não fecha: 20+27+2+1+1 = 51, não 53. O anexo 'ATENDIMENTOS NO LOCAL' traz lista nominal com 21 registros de ouvidoria e 28 de cartões (mais 2 de aplicativo, 1 SUFISA e 1 SUTER = 53), ou seja, a lista fecha em 53 e os subtotais do texto estão 1 abaixo em cada categoria. O arquivo contém LISTA NOMINAL de cidadãos com protocolos de ouvidoria (53 linhas; há nomes repetidos) — nomes e protocolos não foram copiados. As 'demais entregas' (miniônibus, viagens, abrigos) não são atendimentos e não entram nos 53; 'implementação de 33 abrigos / revitalização de 204' consta como Ordem de Serviço, sem dizer quanto foi executado.",
+ "conta": "atendimentos da SEMOB no evento (ouvidoria, cartões BRB, aplicativo)",
+ "observacao": "",
+ "omitir": false
+}

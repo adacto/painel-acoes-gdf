@@ -1,0 +1,22 @@
+{
+ "orgao": "012 - CEB",
+ "cod_ra": "P013",
+ "file_id": "1YUVOUW8P1cxL9Gz8kpQ8aGIU7ZP6ti_B",
+ "arquivo": "GDF_NaSuaPorta_SolNascentePorDoSol_Atualizacao.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Sol Nascente/Pôr do Sol",
+ "atuacao": "Dados de manutenção de iluminação pública (atendimentos) e dados de obras em execução da CEB-IPES.",
+ "total_declarado": 18,
+ "total_trecho": "Atendimentos: 18",
+ "conta": "atendimentos de manutenção (solicitações registradas no período do evento)",
+ "itens": [
+  {
+   "servico": "Atendimentos (dados de manutenção)",
+   "quantidade": "18"
+  }
+ ],
+ "ressalvas": "Confere com o painel (18). Os 18 atendimentos são 'solicitações registradas no Sistema Administração 24 Horas, nos Sistemas de Registro da CEB-IPES, as registradas via Aplicativo e na Central de Atendimento, no período do evento' (o arquivo não informa as datas). As seis obras constam como 'Em Execução'; o próprio arquivo ressalva que nenhum projeto consta como concluído e que os valores são 'mantidos conforme briefing/Ofício nº 1863/2026', a atualizar para valores As Built. 'População impactada' é dado do relatório, não atendimento.",
+ "observacao": "",
+ "omitir": false
+}

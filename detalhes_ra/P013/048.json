@@ -1,0 +1,26 @@
+{
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P013",
+ "file_id": "1IR5SW5bEQFN9HEx7MbwTdKiSAkWB55gn",
+ "arquivo": "GDF na sua porta Sol Nascente.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Participação de Embaixadas com atividades culturais, educativas, promocionais e institucionais em espaço cedido no programa.",
+ "total_declarado": 380,
+ "total_trecho": "registrou-se a participação de 24 Embaixadas, com aproximadamente 380 atendimentos à população",
+ "conta": "atendimentos à população nas embaixadas participantes",
+ "itens": [
+  {
+   "servico": "Embaixadas participantes",
+   "quantidade": "24"
+  },
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "aproximadamente 380"
+  }
+ ],
+ "ressalvas": "Confere com o painel (380), mas o número é APROXIMADO ('aproximadamente 380'). O corpo do arquivo NÃO menciona o Sol Nascente nem datas (só o nome do arquivo cita a RA) e fala em 'ações itinerantes realizadas nas Regiões Administrativas' e 'edições do Programa', no plural: o texto não permite afirmar que 24 embaixadas e ~380 atendimentos são só desta edição. O arquivo lista os 24 países. Atividades citadas sem quantidade (materiais, vídeos, yoga, danças, degustação).",
+ "observacao": "",
+ "omitir": false
+}

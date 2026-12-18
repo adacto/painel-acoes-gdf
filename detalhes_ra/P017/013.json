@@ -1,0 +1,38 @@
+{
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P017",
+ "file_id": "1RhMv2BBXmr9cLbqlgVWjjI_sBR80fDmG",
+ "arquivo": "BRAZLANDIA.pdf",
+ "leitura": "parcial",
+ "periodo": "14/09/2026 à 18/09/2026",
+ "local": "Brazlândia",
+ "atuacao": "Relatório operacional (painel) de ações fiscais realizadas, manifestações da ouvidoria e atendimentos ao cidadão.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Total de ações realizadas (ações fiscais)",
+   "quantidade": "4"
+  },
+  {
+   "servico": "Manifestações da ouvidoria",
+   "quantidade": "152"
+  },
+  {
+   "servico": "Atendimentos ao cidadão",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Ações fiscais por especialidade (Atividades Econômicas, Resíduos, Obras, Operações)",
+   "quantidade": "valores 1, 3, 0, 0, 0, 0 aparecem soltos; associação com os rótulos incerta"
+  },
+  {
+   "servico": "Autos de interdição",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "Leitura parcial: o PDF é uma tela de painel (dashboard) e o texto extraído separa rótulos e números. Estão inequívocos 'TOTAL DE AÇÕES REALIZADAS: 4' e 'MANIFESTAÇÕES DA OUVIDORIA: 152'; '15' aparece logo após 'ATENDIMENTOS AO CIDADÃO' e '0' após 'AUTOS DE INTERDIÇÃO'. Os valores 1 e 3 aparecem antes de 'ATIVIDADES ECONÔMICAS' e 'RESÍDUOS' (1+3=4), sem que se possa afirmar qual é de qual. O relatório não declara total de atendimentos (4 é total de ações fiscais), por isso total_declarado ficou nulo. Painel sem número para este órgão, embora o arquivo traga 152 manifestações de ouvidoria e 15 atendimentos ao cidadão. Fonte citada: SISAF, informados pela SUTEC/DF-Legal.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

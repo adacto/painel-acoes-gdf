@@ -1,0 +1,50 @@
+{
+ "orgao": "019 - SEC Mulher",
+ "cod_ra": "P002",
+ "file_id": "1Ps0BcuBWn1BZEc59ogug2IROzT5ICLec",
+ "arquivo": "GDF PARANOÁ SMDF SUBATPP UNIDADE MOVEL.pdf",
+ "leitura": "ok",
+ "periodo": "Data: 16/04/2026, 9h até 16h (a tabela de materiais cobre 13/abr a 16/abr)",
+ "local": "Praça Central S/N - lt 01, ao lado da Administração Regional do Paranoá",
+ "atuacao": "Unidade Móvel SMDF/SUBATPP: informação sobre ferramentas de proteção às mulheres e entrega de folderes, viseiras e leques.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Materiais distribuídos em 13/abr",
+   "quantidade": "567"
+  },
+  {
+   "servico": "Materiais distribuídos em 14/abr",
+   "quantidade": "307"
+  },
+  {
+   "servico": "Materiais distribuídos em 15/abr",
+   "quantidade": "345"
+  },
+  {
+   "servico": "Materiais distribuídos em 16/abr",
+   "quantidade": "448"
+  },
+  {
+   "servico": "Pessoas abordadas diretamente (ouvindo e explicando sobre a secretaria)",
+   "quantidade": "600"
+  },
+  {
+   "servico": "Pessoas abordadas de forma indireta (apenas entregando o material)",
+   "quantidade": "467"
+  },
+  {
+   "servico": "Pessoas cadastradas",
+   "quantidade": "75"
+  },
+  {
+   "servico": "Público presente no evento (estimativa do relatório)",
+   "quantidade": "1000 por dia"
+  }
+ ],
+ "ressalvas": "O relatório não declara um total de atendimentos. O painel (1067) corresponde à soma das abordagens diretas (600) e indiretas (467), soma que não está escrita no arquivo; as 467 indiretas são 'apenas entregando o material'. O total de materiais (1667) fecha com os dias (567+307+345+448). O campo 'Data' diz 16/04/2026, mas a tabela e a equipe cobrem 13 a 16/abr (sem 17/04). O nome do evento está escrito '2ª Edição Do GDF Bate em sua porta'. 'Acreditamos que o público presente no evento: (1000) por dia' é estimativa. O arquivo lista nomes da equipe (não copiados); o restante do texto extraído é ruído de fotos.",
+ "conta": "pessoas abordadas direta e indiretamente pela unidade móvel",
+ "observacao": "",
+ "omitir": false
+}

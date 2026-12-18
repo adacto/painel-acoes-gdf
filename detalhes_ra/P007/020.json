@@ -1,0 +1,38 @@
+{
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P007",
+ "file_id": "1EW5_BgZhBdlS9z2f0jiiIJSrLDs8Jof9",
+ "arquivo": "SEI_206929032_Relatorio_81.pdf",
+ "leitura": "ok",
+ "periodo": "15 de junho de 2026 a 19 de junho de 2026, das 9h às 16h",
+ "local": "Estacionamento de Funções Múltiplas, ao lado da Administração Regional, Avenida de Uberdan Cardoso, Setor Administrativo, Planaltina - DF",
+ "atuacao": "Núcleo de Assistência Jurídica Itinerante: orientação jurídica e encaminhamentos a núcleos da Defensoria e instituições parceiras.",
+ "total_declarado": 312,
+ "total_trecho": "Foram realizados 312 (trezentos e doze) atendimentos no total do evento",
+ "conta": "atendimentos da Defensoria Pública no evento",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 15/06",
+   "quantidade": "77"
+  },
+  {
+   "servico": "Atendimentos no dia 16/06",
+   "quantidade": "72"
+  },
+  {
+   "servico": "Atendimentos no dia 17/06",
+   "quantidade": "62"
+  },
+  {
+   "servico": "Atendimentos no dia 18/06",
+   "quantidade": "57"
+  },
+  {
+   "servico": "Atendimentos no dia 19/06",
+   "quantidade": "44"
+  }
+ ],
+ "ressalvas": "Confere com o painel (312); a soma dos dias fecha (77+72+62+57+44=312). O relatório lista nominalmente 11 defensores(as) da equipe (não copiados).",
+ "observacao": "",
+ "omitir": false
+}

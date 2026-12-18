@@ -1,0 +1,32 @@
+{
+ "orgao": "018 - SLU",
+ "cod_ra": "P012",
+ "file_id": [
+  "1dUwMZByMoMH2oJNnlI2H8Bno4q9OsMhQ",
+  "1kntAjT44NlELdaWPbecl2_uTKr0xbape"
+ ],
+ "arquivo": [
+  "remocao_entulho.xlsx",
+  "coleta_animais_mortos.xlsx"
+ ],
+ "leitura": "ok",
+ "periodo": "10/08/2026 a 14/08/2026 (remoção de entulho); '10/08/2026 a 14/07/2026' (coleta de animais mortos, como está escrito)",
+ "local": null,
+ "atuacao": "Remoção de entulho e coleta de animais mortos",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Remoção de Entulho",
+   "quantidade": "60 Toneladas"
+  },
+  {
+   "servico": "Coleta de Animais Mortos",
+   "quantidade": "11 Animais"
+  }
+ ],
+ "ressalvas": "Dois arquivos, um por serviço (remoção de entulho; coleta de animais mortos), cada um com uma única linha. Não há total de atendimentos nem de pessoas (são quantidades de serviço: toneladas e animais); painel sem número. A planilha de animais mortos traz o período '10/08/2026 a 14/07/2026)' (mês final 07, anterior ao inicial; provável erro de digitação do próprio arquivo). Nenhum dos arquivos informa a região administrativa nem o local (o nome Sobradinho não aparece no conteúdo), portanto não há separação entre Sobradinho e Sobradinho II.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

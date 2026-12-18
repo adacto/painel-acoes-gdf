@@ -1,0 +1,22 @@
+{
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P004",
+ "file_id": "1RP81tHSh1x4_68IgqHkY1v1CUy64Fhmw",
+ "arquivo": "Samambaia.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Região Administrativa de Samambaia",
+ "atuacao": "Apresentação do programa Mala do Livro, orientação ao público e distribuição de livros.",
+ "total_declarado": 500,
+ "total_trecho": "foram distribuídos aproximadamente 500 livros",
+ "itens": [
+  {
+   "servico": "Livros distribuídos (Mala do Livro)",
+   "quantidade": "aproximadamente 500"
+  }
+ ],
+ "ressalvas": "Painel = 500 corresponde a \"aproximadamente 500 livros\" distribuídos: número aproximado e que conta livros, não pessoas atendidas. O relatório não traz número de atendimentos nem datas.",
+ "conta": "livros distribuídos (Mala do Livro), número aproximado",
+ "observacao": "",
+ "omitir": false
+}

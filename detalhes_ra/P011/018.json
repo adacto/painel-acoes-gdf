@@ -1,0 +1,22 @@
+{
+ "orgao": "018 - SLU",
+ "cod_ra": "P011",
+ "file_id": "1a74cxuPkFz79rko6ucX29BatnRmsPM4l",
+ "arquivo": "coleta_animais_mortos.xlsx",
+ "leitura": "ok",
+ "periodo": "27/07/2026 a 31/07/2026",
+ "local": null,
+ "atuacao": "Coleta de animais mortos.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Coleta de Animais Mortos",
+   "quantidade": "15 Animais"
+  }
+ ],
+ "ressalvas": "Planilha de uma única linha (serviço e quantidade); não traz total de atendimentos e o painel não tem número para este órgão. O arquivo não cita Estrutural nem o programa no conteúdo (só o período). É apenas um arquivo da SLU; não informa outros serviços (coleta, varrição etc.).",
+ "observacao": "",
+ "omitir": false
+}

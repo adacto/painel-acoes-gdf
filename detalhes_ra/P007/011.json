@@ -1,0 +1,17 @@
+{
+ "orgao": "011 - CAESB",
+ "cod_ra": "P007",
+ "file_id": "10B6NppLFzvWTJ-qZqdy_6I8lhulzx-1Q",
+ "arquivo": "Relatório GDF na Sua Porta - Planaltina.pdf",
+ "leitura": "ok",
+ "periodo": "15 a 19/06/2026",
+ "local": null,
+ "atuacao": "Unidade móvel de fornecimento de água potável, atendimento comercial (Carreta Na Hora), ouvidoria, panfletos e educação ambiental.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "O relatório não traz nenhum número de atendimentos. O único número é a capacidade da unidade móvel ('até 500 litros de água por dia'), que não é quantidade realizada. O painel publica 64 e esse número NÃO aparece neste arquivo; não foi possível localizar a origem.",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,57 @@
+{
+ "orgao": "001 - SES",
+ "cod_ra": "P006",
+ "file_id": "1LOGavNNAfsI9hAAUvq0sINRBgTc-DNNq",
+ "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - CEILÂNDIA.pdf",
+ "leitura": "ok",
+ "periodo": "01/06/2026, 02/06/2026, 03/06/2026, 08/06/2026 a 12/06/2026",
+ "local": null,
+ "atuacao": "Ofertas em saúde em três blocos: SAIS (odontologia, Implanon, vacinação, absorventes), SUSAM (saúde mental) e SVS (vigilância, visitas domiciliares).",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "SAIS – total de ofertas em saúde",
+   "quantidade": "29.836"
+  },
+  {
+   "servico": "SUSAM – total de ofertas em saúde (saúde mental)",
+   "quantidade": "795"
+  },
+  {
+   "servico": "SVS – total de ofertas em saúde (vigilância)",
+   "quantidade": "8.894"
+  },
+  {
+   "servico": "SAIS – absorventes entregues (unidades)",
+   "quantidade": "8.084"
+  },
+  {
+   "servico": "SAIS – kits de higiene bucal entregues",
+   "quantidade": "7.186"
+  },
+  {
+   "servico": "SAIS – pessoas orientadas em higiene bucal",
+   "quantidade": "7.186"
+  },
+  {
+   "servico": "SAIS – vacinação (doses)",
+   "quantidade": "1.937"
+  },
+  {
+   "servico": "SAIS – Implanon inseridos",
+   "quantidade": "1.378"
+  },
+  {
+   "servico": "SVS – depósitos inspecionados em visitas domiciliares",
+   "quantidade": "3.697"
+  },
+  {
+   "servico": "SVS – imóveis inspecionados em visitas domiciliares",
+   "quantidade": "2.064"
+  }
+ ],
+ "ressalvas": "O relatório não traz um total geral único: traz três totais de bloco 'TOTAL DE OFERTAS EM SAÚDE' (SAIS 29836, SUSAM 795, SVS 8894). Painel = 39525 corresponde à soma desses três blocos (soma feita fora do relatório). Os totais são de 'ofertas em saúde', não de pessoas: incluem unidades/kits entregues junto com pessoas atendidas pelo mesmo serviço (absorventes: 8.084 unidades e 2021 pessoas; kit bucal 7.186 e pessoas orientadas 7.186), triagens junto com o procedimento (Implanon 1378 e triagem 1387), e no bloco SVS imóveis/depósitos inspecionados, tratados, eliminados e imóveis fechados (631) e animais vacinados (111). Na linha SUSAM 'Triagem em Saúde Mental - SAMIA' há apenas 7 valores diários para 8 datas. Várias linhas com 0 (testes rápidos, drone, consulta em nefrologia etc.). Local não informado.",
+ "conta": "ofertas em saúde (SAIS + SUSAM + SVS)",
+ "observacao": "Oferta não é pessoa atendida: a conta inclui itens entregues (absorventes, kits de higiene bucal), doses de vacina, triagens e, na vigilância, imóveis e depósitos inspecionados."
+}

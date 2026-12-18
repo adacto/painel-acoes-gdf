@@ -1,0 +1,30 @@
+{
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P004",
+ "file_id": "1lHzd6LSwDGOOMqbco6sWiJMDBAcbbbXD",
+ "arquivo": "Relatório - Semana 04 (2).pdf",
+ "leitura": "ok",
+ "periodo": "18/05/2026 a 22/05/2026",
+ "local": "Região Administrativa de Samambaia",
+ "atuacao": "Atendimentos sobre demandas de Ouvidoria, Cartões (BRB) e Motoristas de Aplicativos.",
+ "total_declarado": 18,
+ "total_trecho": "Foram realizados um total de 18 atendimentos",
+ "itens": [
+  {
+   "servico": "Demandas relativas à Ouvidoria",
+   "quantidade": "6"
+  },
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Demandas relativas aos Motoristas de Aplicativos",
+   "quantidade": "2"
+  }
+ ],
+ "ressalvas": "Confere com o painel (18) e a soma dos itens fecha (6+10+2). O arquivo traz lista nominal das 18 pessoas atendidas (nome, tipo de cartão/solicitação e, na ouvidoria, número de protocolo); nomes e protocolos não foram copiados. O documento se intitula \"Relatório de Ação de Zeladoria\" e o arquivo \"Relatório - Semana 04 (2).pdf\".",
+ "conta": "atendimentos (ouvidoria, cartões BRB, motoristas de aplicativo)",
+ "observacao": "",
+ "omitir": false
+}

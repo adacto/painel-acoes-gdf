@@ -1,0 +1,17 @@
+{
+ "orgao": "008 - NOVACAP",
+ "cod_ra": "P017",
+ "file_id": "152R3Ju_I_34EaNvjPOqZcEeVmseB3PUh",
+ "arquivo": "GDF na sua Porta -BRAZLÂNDIA (4).pdf",
+ "leitura": "parcial",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atuou na manutenção e conservação conforme plano de ação, além de atuar na implementação das obras conforme Ordens de Serviço expedidas",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "Leitura parcial: o PDF é uma tabela de tickets (colunas ticket, status, RA, empresa, serviço, local, endereço, ponto de referência, nº SEI) e o texto extraído embaralha as colunas; há linhas de serviço sem número de ticket legível, então a lista pode estar incompleta. O arquivo não traz total, quantidade executada nem período; só 'Atualizado em 18/11/2026'. Contagem minha sobre o texto extraído (não é número escrito no arquivo): 62 números de ticket legíveis, com status 'Não recebido' 37, 'Nada Atender' 10, 'Completo' 8, 'Pendente' 6 e 'Reencaminhado' 1. A coluna RA traz 'Planaltina' em todas as linhas, embora os endereços sejam de Brazlândia (Vila São José, Setor Veredas, Setor Norte, INCRA 08); ao menos um endereço cita Ceilândia e outro 'Setor residencial leste'. Há texto livre de solicitantes com referência a moradores: não copiado. Painel também sem número.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,38 @@
+{
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P011",
+ "file_id": "1SHs55cVAWBsTkmfTD8Ft37IjRVI_HDcZ",
+ "arquivo": "Estrutural_DF (27-31_07).pdf",
+ "leitura": "ok",
+ "periodo": "27 a 31 de julho de 2026",
+ "local": null,
+ "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
+ "total_declarado": 507,
+ "total_trecho": "foram distribuídas ao público 507 vagas de castração",
+ "conta": "vagas de castração distribuídas",
+ "itens": [
+  {
+   "servico": "Vagas de castração distribuídas",
+   "quantidade": "507"
+  },
+  {
+   "servico": "Cadelas",
+   "quantidade": "214"
+  },
+  {
+   "servico": "Cachorros",
+   "quantidade": "104"
+  },
+  {
+   "servico": "Gatas",
+   "quantidade": "111"
+  },
+  {
+   "servico": "Gatos",
+   "quantidade": "78"
+  }
+ ],
+ "ressalvas": "Confere com o painel (507) e a soma fecha (214+104+111+78). O número é de vagas de castração distribuídas, não de castrações realizadas nem de pessoas atendidas. Endereço não informado.",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,22 @@
+{
+ "orgao": "036 - SEL",
+ "cod_ra": "P016",
+ "file_id": "1EvxHc4JN34HZwX-JxiH71dr7qDiPC6Ym",
+ "arquivo": "Relatório Inscritos COP Santa Maria 08.09 a 12.09.2026.pdf",
+ "leitura": "ok",
+ "periodo": "08/09/26 À 12/09/26",
+ "local": "Centro Olímpico e Paraolímpico Santa Maria",
+ "atuacao": "Relatório 'Lista de Inscritos' do Sistema de Inscrições e Gestão dos Centros Olímpicos e Paraolímpicos.",
+ "total_declarado": 67,
+ "total_trecho": "Quantitativo [ 67 ]",
+ "itens": [
+  {
+   "servico": "Inscritos (filtro 'Inscrito', de 0 à 100 anos)",
+   "quantidade": "67"
+  }
+ ],
+ "ressalvas": "Confere com o painel (67); a lista traz 67 linhas, igual ao 'Quantitativo'. O arquivo é só uma lista nominal (nº de inscrição e nome completo de 67 pessoas) e o nome de quem emitiu o relatório — nomes não copiados. Relatório emitido em 17/09/2026; o arquivo não diz que as inscrições foram feitas no evento GDF na Sua Porta, apenas o período solicitado e o Centro Olímpico. Há números de inscrição com prefixos 24 e 25 ao lado dos de prefixo 26; o arquivo não explica a numeração. Modalidade não informada.",
+ "conta": "inscritos no centro olímpico e paraolímpico",
+ "observacao": "",
+ "omitir": false
+}

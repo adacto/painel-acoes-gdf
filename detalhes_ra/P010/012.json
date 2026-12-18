@@ -1,0 +1,22 @@
+{
+ "orgao": "012 - CEB",
+ "cod_ra": "P010",
+ "file_id": "1JMrjLy7vtw83IDtVbn6E-7YJpmExWYbt",
+ "arquivo": "P010 - RecantoDasEmas - GDF_NaSuaPorta_Atualizacao_CEB - 2026-10-22.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "CEB-IPES: atendimentos de manutenção de iluminação pública no período do evento e lista de obras concluídas.",
+ "total_declarado": 50,
+ "total_trecho": "Dados de Manutenção Atendimentos: 50",
+ "conta": "solicitações de manutenção de iluminação registradas no período",
+ "itens": [
+  {
+   "servico": "Atendimentos (dados de manutenção)",
+   "quantidade": "50"
+  }
+ ],
+ "ressalvas": "Confere com o painel (50). Os 50 atendimentos são solicitações registradas (Sistema Administração 24 Horas, sistemas da CEB-IPES, aplicativo e Central de Atendimento) \"no período do evento\"; o arquivo não escreve as datas. O relatório lista 9 obras concluídas com valor investido e população impactada, sem data de conclusão e sem total; esses números não entram nos 50. O nome do arquivo traz a data 2026-10-22.",
+ "observacao": "",
+ "omitir": false
+}

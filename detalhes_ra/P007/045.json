@@ -1,0 +1,17 @@
+{
+ "orgao": "045 - SEPE",
+ "cod_ra": "P007",
+ "file_id": "1XzB3_pIzyDNOMoSswOAk7A1kE7BK6wtm",
+ "arquivo": "RELATORIO_GDF_NA_SUA_PORTA_PLANALTINA (1).docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Planaltina (RA VI)",
+ "atuacao": "Plano estratégico de atuação do programa Adote uma Praça em Planaltina: mapeamento de locais e prospecção de parceiros empresariais.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "O arquivo é um 'Plano Estratégico de Atuação' (GDF na Sua Porta × Adote uma Praça), não um relatório de atendimentos: descreve estratégia, metodologia e locais potenciais, sem número de atendimentos nem datas da edição. Os únicos números são de contexto (população, 'mais de 1.666 empresas ativas', 'seis adoções já formalizadas') e não foram lançados em itens. Os dados de população divergem dentro do próprio texto ('mais de 105.031 habitantes' pelo Censo 2022 e '186.498 habitantes (PDAD 2021)'). Há anotações soltas sobre locais com processo de adoção já aberto, com prenomes de adotantes e números de processo (não copiados). Painel sem número para este órgão.",
+ "observacao": "",
+ "omitir": true
+}

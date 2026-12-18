@@ -1,0 +1,26 @@
+{
+ "orgao": "044 - Família",
+ "cod_ra": "P019",
+ "file_id": "1muyVkwaisGj3iOMbTeqVG1ImGvkqKHio",
+ "arquivo": "RELATÓRIO ARNIQUEIRA.pdf",
+ "leitura": "ok",
+ "periodo": "28 de Setembro a 02 de Outubro de 2026",
+ "local": "Região Administrativa de Arniqueira",
+ "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público.",
+ "total_declarado": 19,
+ "total_trecho": "Atendimentos realizados: 19",
+ "itens": [
+  {
+   "servico": "Atendimentos realizados",
+   "quantidade": "19"
+  },
+  {
+   "servico": "Orientação educacional realizada",
+   "quantidade": "19"
+  }
+ ],
+ "ressalvas": "Confere com o painel (19). O relatório traz também 'Orientação educacional realizada: 19' (mesmo valor; não diz se são as mesmas pessoas).",
+ "conta": "atendimentos realizados pela Secretaria da Família",
+ "observacao": "",
+ "omitir": false
+}

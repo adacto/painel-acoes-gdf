@@ -1,0 +1,30 @@
+{
+ "orgao": "018 - SLU",
+ "cod_ra": "P017",
+ "file_id": "1B0ntgcaE1fwCYNjZlZZObaYuuAOl4Dhl",
+ "arquivo": "catacao.xlsx",
+ "leitura": "ok",
+ "periodo": "14/09/2026 a 18/09/2026",
+ "local": null,
+ "atuacao": "Serviço de catação: 1 equipe por dia, 15 catadores por equipe.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Catação - quantidade de equipes",
+   "quantidade": "1 equipe por dia"
+  },
+  {
+   "servico": "Catação - catadores por equipe",
+   "quantidade": "15 catadores"
+  },
+  {
+   "servico": "Catação - área total",
+   "quantidade": "600m²"
+  }
+ ],
+ "ressalvas": "A planilha tem uma única linha de serviço (catação) e não traz total de atendimentos nem peso recolhido. Não cita a RA nem o local no conteúdo (o nome do arquivo também não). Painel sem número.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

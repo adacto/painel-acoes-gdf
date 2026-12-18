@@ -1,0 +1,34 @@
+{
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P010",
+ "file_id": "1r4TVDVAubFl2k1E23O1nZCMqDhCWxfKO",
+ "arquivo": "SEAGRI RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA.pdf",
+ "leitura": "ok",
+ "periodo": "13/07 a 17/07/2026",
+ "local": "Região Administrativa do Recanto das Emas – DF",
+ "atuacao": "Atendimentos da SEAGRI-DF: Programa Reflorestar (mudas), defesa agropecuária, apreensão de animais e regularização fundiária.",
+ "total_declarado": 198,
+ "total_trecho": "foram realizados 198 atendimentos",
+ "conta": "atendimentos da SEAGRI (maioria Programa Reflorestar – mudas)",
+ "itens": [
+  {
+   "servico": "Programa Reflorestar – Mudas",
+   "quantidade": "186"
+  },
+  {
+   "servico": "Defesa Agropecuária",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Apreensão de Animais",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Regularização Fundiária",
+   "quantidade": "2"
+  }
+ ],
+ "ressalvas": "Confere com o painel (198) e a soma fecha (2+7+3+186=198). 186 dos 198 são atendimentos do Programa Reflorestar (\"procura por mudas e orientações\"); o relatório não informa quantas mudas foram entregues.",
+ "observacao": "",
+ "omitir": false
+}

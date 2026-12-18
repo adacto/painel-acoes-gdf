@@ -1,0 +1,58 @@
+{
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P019",
+ "file_id": "1iwKbcf9awm16hHGz-UfwCzWPJJmJVYIA",
+ "arquivo": "PLANILHA DE ATENDIMENTO - ARNIQUEIRAS 28 DE SETEMBRO A 02 DE OUTUBRO 2026 - dia 3 (1).pdf",
+ "leitura": "parcial",
+ "periodo": "28 de setembro a 2 de outubro de 2026",
+ "local": "Arniqueira",
+ "atuacao": "Planilha de atendimento do Na Hora por dia e por órgão/serviço participante.",
+ "total_declarado": 1477,
+ "total_trecho": "TOTAL ORGÃO ... 1477 (coluna TOTAL)",
+ "itens": [
+  {
+   "servico": "Total do dia 28/09/2026",
+   "quantidade": "230"
+  },
+  {
+   "servico": "Total do dia 29/09/2026",
+   "quantidade": "280"
+  },
+  {
+   "servico": "Total do dia 30/09/2026",
+   "quantidade": "293"
+  },
+  {
+   "servico": "Total do dia 01/10/2026",
+   "quantidade": "358"
+  },
+  {
+   "servico": "Total do dia 02/10/2026",
+   "quantidade": "316"
+  },
+  {
+   "servico": "AUTOATENDIMENTO (total)",
+   "quantidade": "39"
+  },
+  {
+   "servico": "CODHAB (total)",
+   "quantidade": "134"
+  },
+  {
+   "servico": "CAESB (total)",
+   "quantidade": "103"
+  },
+  {
+   "servico": "PROCURADORIA DO DF (total)",
+   "quantidade": "9"
+  },
+  {
+   "servico": "DF LEGAL (total)",
+   "quantidade": "6"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1477); a soma dos totais diários fecha (230+280+293+358+316=1477). Leitura parcial por dois motivos: (1) no texto extraído não dá para saber se 'BRB MOBILIDADE' e 'PCDF BIOMETRIA' são uma ou duas colunas cada, então os totais das colunas intermediárias (valores 55, 74, 296, 165, 113, 44, 11, 396, 28) não foram atribuídos a órgãos; só entraram em 'itens' as colunas de posição inequívoca. (2) A linha 'TOTAL ORGÃO' soma 1473, não 1477: a coluna DER mostra total 0, mas tem lançamentos diários 1 (30/09) e 3 (01/10). O total 1477 reúne atendimentos de vários órgãos (inclusive DPDF, DETRAN, CODHAB, CAESB), que também têm relatórios próprios nesta RA. Nome do arquivo traz 'dia 3'.",
+ "conta": "atendimentos na unidade Na Hora, todos os órgãos somados",
+ "observacao": "",
+ "omitir": false
+}

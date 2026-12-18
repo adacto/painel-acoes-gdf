@@ -1,0 +1,17 @@
+{
+ "orgao": "022 - IBRAM",
+ "cod_ra": "P019",
+ "file_id": "1Qfw9r4IXMjy2O56ly60NRWD0I24OFSLe",
+ "arquivo": "Arniqueira.pdf",
+ "leitura": "parcial",
+ "periodo": "1º e 2 de outubro de 2026 ('Período Oficial')",
+ "local": "Arniqueira",
+ "atuacao": "Atendimento presencial com orientações técnicas, registro de demandas de ouvidoria, cartazes informativos e educação ambiental.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "DIVERGE do painel: painel = 220 e esse número não aparece no texto extraído. O único quantitativo legível é '13 manifestações registradas' (ouvidoria). A coluna 'Quantidade / Volume' da tabela traz textos ('Atendimento Direto', 'Material Institucional') e não números. Leitura parcial: o texto extraído só mostra a seção 4 e o rodapé 'Página 2 de 2', de modo que pode haver conteúdo (inclusive números) que não veio na extração; recomenda-se conferência visual. O período escrito é só 1º e 2 de outubro (o evento foi de 28/09 a 02/10). '1 62' no texto é o número do canal de Ouvidoria (162), não quantidade.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

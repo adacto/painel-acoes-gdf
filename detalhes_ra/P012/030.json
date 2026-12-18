@@ -1,0 +1,54 @@
+{
+ "orgao": "030 - Juventude",
+ "cod_ra": "P012",
+ "file_id": "1MgamjeYFrIxCAiFwqfDKrbacNfQKhqhf",
+ "arquivo": "Relatorio_SEJUVE_Sobradinho_Agosto2026.pdf",
+ "leitura": "ok",
+ "periodo": "10 a 14 de Agosto de 2026",
+ "local": null,
+ "atuacao": "Oficinas de Barbeiro, Inteligência Artificial e Confeitaria, com cadastro de jovens; informações sobre ID Jovem e Estatuto da Juventude",
+ "total_declarado": 189,
+ "total_trecho": "TOTAL 5 dias · 9 sessões · 3 modalidades 189",
+ "itens": [
+  {
+   "servico": "Cadastros (total)",
+   "quantidade": "189"
+  },
+  {
+   "servico": "Oficina de Barbeiro (4 sessões) – cadastros",
+   "quantidade": "105"
+  },
+  {
+   "servico": "Inteligência Artificial – IA (3 sessões) – cadastros",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Oficina de Confeitaria (2 sessões) – cadastros",
+   "quantidade": "34"
+  },
+  {
+   "servico": "Cadastros em 10/08",
+   "quantidade": "55"
+  },
+  {
+   "servico": "Cadastros em 11/08",
+   "quantidade": "45"
+  },
+  {
+   "servico": "Cadastros em 12/08",
+   "quantidade": "45"
+  },
+  {
+   "servico": "Cadastros em 13/08",
+   "quantidade": "30"
+  },
+  {
+   "servico": "Cadastros em 14/08",
+   "quantidade": "14"
+  }
+ ],
+ "ressalvas": "Confere com o painel (189). Os totais fecham por dia (55+45+45+30+14), por sessão e por modalidade (105+50+34). O número é de CADASTROS nas oficinas. Pintura de rosto e distribuição de pipoca são citadas sem número. O relatório diz que 'todos os 189 jovens cadastrados' receberam informações sobre o ID Jovem e um exemplar do Estatuto da Juventude. A tabela por faixa etária inclui 'Até 15' (16) e '26–30' (9). Local não informado; cita só Sobradinho.",
+ "conta": "cadastros nas oficinas",
+ "observacao": "",
+ "omitir": false
+}

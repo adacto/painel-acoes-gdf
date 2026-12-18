@@ -1,0 +1,17 @@
+{
+ "orgao": "011 - CAESB",
+ "cod_ra": "P004",
+ "file_id": "17erUUqorzK8n4hto4IXI8_SpJ4GJs8d8",
+ "arquivo": "Relatório GDF na Sua Porta - Samambaia.pdf",
+ "leitura": "ok",
+ "periodo": "18 a 22/05/2026",
+ "local": "Região Administrativa de Samambaia",
+ "atuacao": "Unidade móvel para fornecimento de água potável, atendimento comercial e de ouvidoria; mutirão de manutenção; Expresso Ambiental.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "O relatório não traz nenhum número de atendimentos. Os únicos números são a capacidade da unidade móvel (\"até 500 litros de água por dia\") e a maquete \"de 6 metros\". Painel = 141 não aparece no arquivo; não foi possível localizar a origem desse número.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

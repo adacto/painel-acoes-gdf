@@ -1,0 +1,17 @@
+{
+ "orgao": "008 - NOVACAP",
+ "cod_ra": "P021",
+ "file_id": "1rwBdnTsuIDHYqfElyvYq9865Gyjl3zmy",
+ "arquivo": "GDF na sua Porta -RIACHO FUNDO 1.pdf",
+ "leitura": "parcial",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atuou na manutenção e conservação conforme plano de ação, além de atuar na implementação das obras conforme Ordens de Serviço expedidas",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "Leitura parcial: o texto extraído da tabela veio embaralhado (colunas misturadas), o que impede contar os tickets com segurança. O arquivo é uma listagem ('Atualizado em 18/11/2026') de tickets abertos entre 02/01/2026 e 17/03/2026, portanto antes do período da edição; não traz total nem quantidade executada. Status que aparecem: Em Execução, Solicitado, Não recebido, Aguardando Vistoria, Nada Atender, Duplicado, Reencaminhado, Em Programação. Pelo menos um endereço cita Riacho Fundo II e outro cita Paranoá. Contém endereços residenciais de solicitantes (não copiados). Painel sem número para este órgão.",
+ "observacao": "",
+ "omitir": false
+}

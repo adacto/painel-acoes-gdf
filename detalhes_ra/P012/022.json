@@ -1,0 +1,23 @@
+{
+ "orgao": "022 - IBRAM",
+ "cod_ra": "P012",
+ "file_id": [
+  "1zHisXsRpISvO-Uj-O03mi-SAdezCnfEEngYNjfAqLVw",
+  "1JKFf0XpH46rnlJaPbxWJ8Pj1ix8dXfzxSdSwZCD5vGI"
+ ],
+ "arquivo": [
+  "Atendimento IBRAM",
+  "Atendimento IBRAM"
+ ],
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimentos compostos por cartazes e mudas",
+ "total_declarado": null,
+ "total_trecho": "Total de Atendimentos – 500 (um arquivo); Total de Atendimentos – 400 (outro arquivo)",
+ "itens": [],
+ "ressalvas": "DIVERGE DO PAINEL: os dois arquivos têm o mesmo título ('Atendimento IBRAM') e números diferentes: um declara 'Total de Atendimentos – 500' (Cartazes 400, Mudas 100) e o outro 'Total de Atendimentos – 400' (Cartazes 300, Mudas 100). Painel = 200, número que não aparece em nenhum dos arquivos; a única combinação que dá 200 é a soma das mudas dos dois arquivos (100+100), mas isso não está escrito. Nenhum arquivo diz a que região (Sobradinho ou Sobradinho II), data ou local se refere, nem se um substitui o outro ou se são um por região; por isso não foi preenchido um total único do órgão. Os 'atendimentos' são contagens de cartazes e mudas (objetos), não de pessoas.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

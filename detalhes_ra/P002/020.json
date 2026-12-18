@@ -1,0 +1,38 @@
+{
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P002",
+ "file_id": "1n3wSR-SyUL-0LS_2xuGFzRoUrQUMWiXi",
+ "arquivo": "SEI_200685819_Relatorio_50.pdf",
+ "leitura": "ok",
+ "periodo": "13 a 17 de abril, das 09h às 16h",
+ "local": "ao lado da Administração Regional do Paranoá - Praça Central, s/n - lt 01",
+ "atuacao": "Núcleo de Assistência Jurídica Itinerante: atendimento jurídico e psicossocial gratuito, com orientação e encaminhamentos.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 13/04",
+   "quantidade": "32"
+  },
+  {
+   "servico": "Atendimentos no dia 14/04",
+   "quantidade": "35"
+  },
+  {
+   "servico": "Atendimentos no dia 15/04",
+   "quantidade": "30"
+  },
+  {
+   "servico": "Atendimentos no dia 16/04",
+   "quantidade": "41"
+  },
+  {
+   "servico": "Atendimentos no dia 17/04",
+   "quantidade": "40"
+  }
+ ],
+ "ressalvas": "O relatório traz os atendimentos por dia, mas NÃO escreve o total. O painel (178) corresponde à soma dos cinco dias (32+35+30+41+40 = 178). O relatório é assinado em 22/04/2026 e datado de 17 de abril de 2026.",
+ "conta": "atendimentos jurídicos da Defensoria",
+ "observacao": "",
+ "omitir": false
+}

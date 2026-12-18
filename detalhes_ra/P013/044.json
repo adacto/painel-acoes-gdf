@@ -1,0 +1,26 @@
+{
+ "orgao": "044 - Família",
+ "cod_ra": "P013",
+ "file_id": "1SAAA-oiBRvkgzlQcvkpIwjhk91kPpMYR",
+ "arquivo": "RELATÓRIO SOL NASCENTE.pdf",
+ "leitura": "ok",
+ "periodo": "17 a 21 de Agosto de 2026",
+ "local": "Região Administrativa de Sol Nascente",
+ "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria.",
+ "total_declarado": 51,
+ "total_trecho": "Atendimentos realizados: aproximadamente 51",
+ "conta": "atendimentos (família protegida e família resiliente)",
+ "itens": [
+  {
+   "servico": "Atendimentos realizados",
+   "quantidade": "aproximadamente 51"
+  },
+  {
+   "servico": "Encaminhamentos de material educacional realizados",
+   "quantidade": "aproximadamente 51"
+  }
+ ],
+ "ressalvas": "Confere com o painel (51), mas o número é APROXIMADO no relatório ('aproximadamente 51'). O mesmo número aparece para atendimentos e para encaminhamentos de material educacional. Arquivo não informa endereço.",
+ "observacao": "",
+ "omitir": false
+}

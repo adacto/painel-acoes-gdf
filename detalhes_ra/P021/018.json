@@ -1,0 +1,42 @@
+{
+ "orgao": "018 - SLU",
+ "cod_ra": "P021",
+ "file_id": "1UWJz4dj01ETRfCFFL3ZG2cb-GAzpPYi1",
+ "arquivo": "pintura_meio_fio.xlsx",
+ "leitura": "ok",
+ "periodo": "10/19/2026 a 10/23/2026 (datas das linhas, como estão na planilha)",
+ "local": null,
+ "atuacao": "Frisagem e Pintura de Meio-fio, em km executados por dia (circuito 32001)",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Frisagem e Pintura de Meio-fio - 10/19/2026 (km)",
+   "quantidade": "9.07"
+  },
+  {
+   "servico": "Frisagem e Pintura de Meio-fio - 10/20/2026 (km)",
+   "quantidade": "8.96"
+  },
+  {
+   "servico": "Frisagem e Pintura de Meio-fio - 10/21/2026 (km)",
+   "quantidade": "9.3"
+  },
+  {
+   "servico": "Frisagem e Pintura de Meio-fio - 10/22/2026 (km)",
+   "quantidade": "4.12"
+  },
+  {
+   "servico": "Frisagem e Pintura de Meio-fio - 10/23/2026 (km)",
+   "quantidade": "3.45"
+  },
+  {
+   "servico": "Total de KM executado",
+   "quantidade": "34.9"
+  }
+ ],
+ "ressalvas": "A célula 'Total de KM executado' da planilha está com erro (#REF!); o total 34.9 km foi obtido somando os cinco lançamentos diários. A planilha não cita a Região Administrativa nem o programa: identifica apenas o 'Código do Circuito' 32001. São quilômetros de serviço, não atendimentos. Painel sem número para este órgão.",
+ "observacao": "",
+ "omitir": false
+}

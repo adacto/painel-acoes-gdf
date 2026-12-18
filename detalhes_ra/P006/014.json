@@ -1,0 +1,21 @@
+{
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P006",
+ "file_id": "1gRm9zLVVmfwD4VfCq3XfbDJADP3Wy_si",
+ "arquivo": "Programa GDF Na Sua Porta – Ceilândia_DF.pdf",
+ "leitura": "ok",
+ "periodo": "1º ao 12 de junho de 2026",
+ "local": null,
+ "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração.",
+ "total_declarado": 808,
+ "total_trecho": "foram distribuídas ao público 808 vagas de castração nas clínicas credenciadas",
+ "itens": [
+  {
+   "servico": "Atendimentos do Programa de Castração (total)",
+   "quantidade": "808"
+  }
+ ],
+ "ressalvas": "Painel = 808 confere com o total declarado, mas o número é de VAGAS de castração distribuídas (agendamentos), não de atendimentos/castrações realizadas. Soma das vagas por clínica = 808 (fecha). Inconsistência interna: na clínica Dr. Juzo (Samambaia) o relatório declara 202 vagas, mas o detalhamento por espécie (127 cachorros, 154 cadelas, 106 gatas, 37 gatos) soma 424; nas demais clínicas o detalhamento fecha. O arquivo não informa o local do atendimento em Ceilândia; as clínicas citadas ficam em outras RAs (Paranoá, Recanto das Emas, Samambaia, Gama, Sobradinho).",
+ "conta": "vagas de castração distribuídas",
+ "observacao": ""
+}

@@ -1,0 +1,42 @@
+{
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P019",
+ "file_id": "1ClHzytMI4tP_WF8V8cPidP8yerLfIP17",
+ "arquivo": "ARNIQUEIRAS.xlsx",
+ "leitura": "ok",
+ "periodo": "28/09/2026 a 02/10/2026 (linhas diárias)",
+ "local": "Arniqueiras",
+ "atuacao": "Atendimento carteiras de artesãos e manualistas.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Atendimentos – carteiras de artesãos e manualistas",
+   "quantidade": "70"
+  },
+  {
+   "servico": "Atendimentos 28/09",
+   "quantidade": "18"
+  },
+  {
+   "servico": "Atendimentos 29/09",
+   "quantidade": "12"
+  },
+  {
+   "servico": "Atendimentos 30/09",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Atendimentos 01/10",
+   "quantidade": "14"
+  },
+  {
+   "servico": "Atendimentos 02/10",
+   "quantidade": "11"
+  }
+ ],
+ "ressalvas": "A planilha não traz linha de total; só valores diários (18, 12, 15, 14, 11). Painel = 70 corresponde à soma desses lançamentos diários. O título interno diz 'PROGRAMA GDF BATE À SUA PORTA' (nome diferente do programa).",
+ "conta": "atendimentos de carteiras de artesãos e manualistas",
+ "observacao": "",
+ "omitir": false
+}

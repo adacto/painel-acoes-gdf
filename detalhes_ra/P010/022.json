@@ -1,0 +1,17 @@
+{
+ "orgao": "022 - IBRAM",
+ "cod_ra": "P010",
+ "file_id": "1Ysb1TduTg_gITPKrRG3Bfal9fn7UzHB-",
+ "arquivo": "Recanto das Emas.pdf",
+ "leitura": "ok",
+ "periodo": "13 a 17 de julho de 2026",
+ "local": "Recanto das Emas",
+ "atuacao": "Atendimento presencial do IBRAM/Ouvidoria: orientações sobre serviços ambientais, registro de demandas de ouvidoria e cartazes informativos.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "DIVERGE do painel: painel = 120, mas o arquivo não traz número algum de atendimentos. Na coluna \"Quantidade / Volume\" o relatório escreve apenas \"Atendimento Direto\" e \"Material Institucional\". O \"162\" que aparece no texto é o canal telefônico da Ouvidoria, não uma quantidade. Origem do 120 não localizada neste arquivo.",
+ "observacao": "",
+ "omitir": false
+}

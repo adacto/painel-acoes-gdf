@@ -1,0 +1,50 @@
+{
+ "orgao": "031 - SEMA",
+ "cod_ra": "P006",
+ "file_id": "11kjbFtRrpkyAd3jtZjy7qSpq_5Yu4ngE",
+ "arquivo": "RELATÓRIO SEMA CEILÂNDIA (2).pdf",
+ "leitura": "parcial",
+ "periodo": "01 a 12 de junho de 2026 (9h às 16h)",
+ "local": "Praça do Restaurante Comunitário DJ Jamaika",
+ "atuacao": "Estande institucional do Sistema Ambiental com atendimento ao cidadão, educação ambiental, mudas e sementes e PEV eletroeletrônico",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Dias de programação temática (01, 02, 03, 08, 09, 10, 11 e 12/06)",
+   "quantidade": "oito dias"
+  },
+  {
+   "servico": "Atendimento técnico à população e orientações técnicas ambientais",
+   "quantidade": null
+  },
+  {
+   "servico": "Distribuição de material educativo",
+   "quantidade": null
+  },
+  {
+   "servico": "Área para mudas e sementes",
+   "quantidade": null
+  },
+  {
+   "servico": "PEV eletroeletrônico",
+   "quantidade": null
+  },
+  {
+   "servico": "Espaço kids ambiental",
+   "quantidade": null
+  },
+  {
+   "servico": "Apresentação de maquetes ambientais",
+   "quantidade": null
+  },
+  {
+   "servico": "Espaço SISDIA",
+   "quantidade": null
+  }
+ ],
+ "ressalvas": "O relatório não traz nenhum número de atendimentos, mudas ou materiais; os 'resultados alcançados' são apenas qualitativos. O anexo 'Lista de atendimentos' é uma lista nominal manuscrita e digitalizada (folhas datadas de 02/06, 03/06, 10/06 e 11/06), com nome, documento e contato de cidadãos; o texto extraído está ilegível/embaralhado, sem total, e as linhas não foram contadas. As seções 'Programação' e 'Registros fotográficos' vieram sem texto (imagens). A numeração das seções pula o item 5.",
+ "conta": null,
+ "observacao": "O relatório não traz quantidades.",
+ "omitir": true
+}

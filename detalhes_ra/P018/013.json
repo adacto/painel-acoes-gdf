@@ -1,0 +1,26 @@
+{
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P018",
+ "file_id": "1LINX77OuoL3oirCCDGU_QAksXhwJ_CMe",
+ "arquivo": "GAMA.pdf",
+ "leitura": "parcial",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Ações fiscais realizadas, manifestações da Ouvidoria e atendimentos ao cidadão (infográfico).",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "TOTAL DE AÇÕES REALIZADAS (como veio no texto extraído)",
+   "quantidade": "0"
+  },
+  {
+   "servico": "MANIFESTAÇÕES DA OUVIDORIA (como veio no texto extraído)",
+   "quantidade": "15"
+  }
+ ],
+ "ressalvas": "Leitura parcial: o PDF é um infográfico e o texto extraído veio fora de ordem; não é possível associar com segurança os demais números (9, 0, 0, 2, 1, 0, 11, 9, 4) aos rótulos (obras, operações, vistorias, autos de notificação, autos de interdição, relatório operacional, atividades econômicas, resíduos, atendimentos ao cidadão). Mesmo os dois itens registrados devem ser conferidos no PDF: \"total de ações realizadas: 0\" convive com outros números maiores que zero. Não informa período. Painel sem número para o órgão.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,42 @@
+{
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P002",
+ "file_id": "10bNAXyXZuN5BMwvKTTGYzywKNBZI58Qgtl_C-ETref0",
+ "arquivo": "NeoEnergia GDF_na_Sua_Porta_Resultados_2026_Paranoá",
+ "leitura": "ok",
+ "periodo": "abr.-26",
+ "local": "Paranoá",
+ "atuacao": "Orientação sobre TSEE, troca de lâmpadas, atendimentos comerciais e podas.",
+ "total_declarado": 1015,
+ "total_trecho": "Subtotal 1.015 / Total detalhado 1.015",
+ "itens": [
+  {
+   "servico": "Orientados TSEE",
+   "quantidade": "272"
+  },
+  {
+   "servico": "Clientes atendidos em troca de lâmpadas",
+   "quantidade": "127"
+  },
+  {
+   "servico": "Lâmpadas trocadas",
+   "quantidade": "514"
+  },
+  {
+   "servico": "Atendimentos comerciais",
+   "quantidade": "91"
+  },
+  {
+   "servico": "Podas",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Subtotal",
+   "quantidade": "1.015"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1015); a soma fecha (272+127+514+91+11). ATENÇÃO: o subtotal soma coisas diferentes — pessoas (orientados, clientes atendidos, atendimentos comerciais), lâmpadas trocadas (514) e podas (11); os 127 clientes da troca de lâmpadas e as 514 lâmpadas entram ambos na soma. Não é número de pessoas. 'Cadastrados TSEE' está em branco (0 no total). O período é só 'abr.-26', sem dias.",
+ "conta": "soma de orientados, clientes, lâmpadas trocadas, atendimentos e podas",
+ "observacao": "",
+ "omitir": false
+}

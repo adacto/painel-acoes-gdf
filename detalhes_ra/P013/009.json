@@ -1,0 +1,26 @@
+{
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P013",
+ "file_id": "19POnEEwZM9eyYQAVR0qmIu8v5VVjBAlg",
+ "arquivo": "Relatório Semana 13",
+ "leitura": "ok",
+ "periodo": "17/08/2026 a 21/08/2026",
+ "local": "Região Administrativa do Sol Nascente",
+ "atuacao": "Atendimentos da SEMOB: demandas relativas à ouvidoria e demandas relativas aos Cartões (BRB).",
+ "total_declarado": 15,
+ "total_trecho": "Foram realizados um total de 15 atendimentos",
+ "conta": "atendimentos (ouvidoria e cartões BRB)",
+ "itens": [
+  {
+   "servico": "Demandas relativas à ouvidoria",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "12"
+  }
+ ],
+ "ressalvas": "Confere com o painel (15) e a soma fecha (3+12=15). O arquivo traz lista nominal das 15 pessoas atendidas (3 com protocolo de ouvidoria e situação 'REGISTRADA'; 12 com tipo de cartão e solicitação 'INFORMAÇÃO') — nomes e protocolos não copiados. Os 12 atendimentos de cartão constam como 'INFORMAÇÃO'. O documento se intitula 'Relatório de Ação de Zeladoria'.",
+ "observacao": "",
+ "omitir": false
+}

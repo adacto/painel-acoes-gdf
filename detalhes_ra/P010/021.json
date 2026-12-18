@@ -1,0 +1,58 @@
+{
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P010",
+ "file_id": "1Vo-C0XW_wSq0d_m6sIJ9l4EbDB4ehgib",
+ "arquivo": "PLANILHA DE ATENDIMENTO - RECANTO DAS EMAS 17.07.pdf",
+ "leitura": "ok",
+ "periodo": "13 de julho a 17 de julho de 2026",
+ "local": null,
+ "atuacao": "Planilha de atendimento do Na Hora por dia e por órgão (PCDF, SEDES, DPDF, CODHAB, CAESB, Neoenergia, Detran e outros).",
+ "total_declarado": 1876,
+ "total_trecho": "TOTAL ORGÃO ... 1876",
+ "conta": "atendimentos no Na Hora (todos os órgãos do balcão)",
+ "itens": [
+  {
+   "servico": "PCDF",
+   "quantidade": "742"
+  },
+  {
+   "servico": "SEDES",
+   "quantidade": "280"
+  },
+  {
+   "servico": "DPDF",
+   "quantidade": "254"
+  },
+  {
+   "servico": "CODHAB",
+   "quantidade": "124"
+  },
+  {
+   "servico": "CAESB",
+   "quantidade": "114"
+  },
+  {
+   "servico": "NEOENERGIA",
+   "quantidade": "107"
+  },
+  {
+   "servico": "DETRAN",
+   "quantidade": "95"
+  },
+  {
+   "servico": "SEEC",
+   "quantidade": "84"
+  },
+  {
+   "servico": "BIOMETRIA",
+   "quantidade": "33"
+  },
+  {
+   "servico": "PROCURADORIA",
+   "quantidade": "20"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1876), que também é a soma dos totais diários (288+392+404+395+397). Porém a soma dos totais por órgão dá 1877: a linha de 16/07/2026 soma 396 nas colunas e o total escrito é 395 (diferença de 1). Demais órgãos: DF LEGAL 11, PROCON 8, AUTOATENDIMENTO 3, MTE 2; CBM, BRB MOBILIDADE, DER e JUNTA C. com 0. A atribuição dos valores a cada órgão segue a ordem das colunas no texto extraído do PDF. O total reúne atendimentos de vários órgãos que também têm relatório próprio (ex.: SEDES, DPDF, CODHAB, Neoenergia, Detran, CAESB).",
+ "observacao": "",
+ "omitir": false
+}

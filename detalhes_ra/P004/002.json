@@ -1,0 +1,54 @@
+{
+ "orgao": "002 - SEE",
+ "cod_ra": "P004",
+ "file_id": "107CxAhpkMO-ScFar1uDZYxHFRc-hTPVA",
+ "arquivo": "GDF NA SUA PORTA - SAMAMBAIA.pdf",
+ "leitura": "ok",
+ "periodo": "18 a 22 de Maio de 2026",
+ "local": null,
+ "atuacao": "Atendimentos individuais (orientações sobre cartão uniforme, creche, matrículas, professores temporários) e ações coletivas (aulas, reunião, lançamento, formação).",
+ "total_declarado": 1236,
+ "total_trecho": "resultou em 1.236 atendimentos à população",
+ "itens": [
+  {
+   "servico": "Dúvidas sobre pagamento de professores temporários",
+   "quantidade": "27"
+  },
+  {
+   "servico": "Orientações cartão uniforme",
+   "quantidade": "6"
+  },
+  {
+   "servico": "Total de atendimentos registrados (individuais)",
+   "quantidade": "36"
+  },
+  {
+   "servico": "Formação Promotor de Segurança Cidadã",
+   "quantidade": "750"
+  },
+  {
+   "servico": "Lançamento do Programa Geração Enem",
+   "quantidade": "250"
+  },
+  {
+   "servico": "Reunião com gestores das instituições públicas educacionais de Samambaia",
+   "quantidade": "100"
+  },
+  {
+   "servico": "Aula do Programa Ginástica nas Quadras",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Aula de Yoga em parceria com a Serinter (PGinQ)",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Total de participantes nas ações coletivas",
+   "quantidade": "1.200"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1236). O total é a soma de 36 atendimentos individuais e 1.200 participantes em ações coletivas (formação, lançamento de programa, reunião com gestores, aulas); a soma dos itens fecha. Arquivo não informa local.",
+ "conta": "atendimentos individuais e participantes de ações coletivas",
+ "observacao": "",
+ "omitir": false
+}

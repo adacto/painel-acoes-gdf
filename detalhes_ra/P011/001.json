@@ -1,0 +1,17 @@
+{
+ "orgao": "001 - SES",
+ "cod_ra": "P011",
+ "file_id": "1WWU6pj8dEwd1CWQR-w_zf7EqwHuMLwa3",
+ "arquivo": "Relatórios de Atendimentos - GDF Na sua Porta - SES_DF - Estrutural.pdf",
+ "leitura": "ok",
+ "periodo": "27/07/2026 a 31/07/2026",
+ "local": null,
+ "atuacao": "Ofertas em saúde: kits e orientação de higiene bucal, consultas, Implanon, testes rápidos, vacinação, saúde mental, vacinação antirrábica, visitas domiciliares.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "ofertas em saúde",
+ "itens": [],
+ "ressalvas": "O relatório não traz um total geral único: traz três totais de bloco 'TOTAL DE OFERTAS EM SAÚDE' (9473, 148 e 19307). Painel = 28928 corresponde à soma desses três blocos (soma feita fora do relatório). Os totais são de 'ofertas em saúde', não de pessoas: somam kits entregues e pessoas orientadas no mesmo serviço (kit bucal 3.233 e orientação 3.233), unidades de absorventes (900) e pessoas atendidas (338), triagens junto com o procedimento (Implanon 425 e triagem 453; consulta médica 74 e triagem 174) e, no terceiro bloco, imóveis inspecionados (4021), fechados (391), recusados (14), depósitos inspecionados (14206), tratados e eliminados, amostras e animais vacinados (279). Várias linhas com 0 (consulta em nefrologia, práticas integrativas, drone etc.). Os nomes dos blocos SAIS/SVS não aparecem no texto; local não informado.",
+ "observacao": "",
+ "omitir": false
+}

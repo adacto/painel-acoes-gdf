@@ -1,0 +1,26 @@
+{
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P016",
+ "file_id": "1Yqn6Mnn77XntcW_1i6OIfXWBEDXKF-KR",
+ "arquivo": "GDF na sua porta Santa Maria.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Articulação com Embaixadas para atividades culturais, educativas, promocionais e institucionais em espaço do programa.",
+ "total_declarado": 320,
+ "total_trecho": "participação de 24 Embaixadas, com aproximadamente 320 atendimentos à população",
+ "itens": [
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "aproximadamente 320"
+  },
+  {
+   "servico": "Embaixadas participantes",
+   "quantidade": "24"
+  }
+ ],
+ "ressalvas": "Número aproximado ('aproximadamente 320 atendimentos'); painel = 320. O texto não diz que os 320 atendimentos e as 24 Embaixadas são só da edição de Santa Maria: o relatório é redigido de forma geral ('ações itinerantes realizadas nas Regiões Administrativas', 'participação presencial nas edições do Programa') e, quanto a Santa Maria, destaca apenas a participação da Embaixada da Rússia, com degustação de kvass. Não informa datas nem local. O arquivo cita pelo nome representantes diplomáticos e o Secretário (não copiados).",
+ "conta": "atendimentos à população pelas embaixadas (aproximado)",
+ "observacao": "",
+ "omitir": false
+}

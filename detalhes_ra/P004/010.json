@@ -1,0 +1,38 @@
+{
+ "orgao": "010 - DETRAN",
+ "cod_ra": "P004",
+ "file_id": "1QJojnAMyQzE3qkn5l3n959jy2ZTy8BsL",
+ "arquivo": "Planilha GDF NA SUA PORTA - 4ª EDIÇÃO SAMAMBAIA - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx - Planilha1.pdf",
+ "leitura": "ok",
+ "periodo": "Segunda 18/05 a Sexta 22/05",
+ "local": null,
+ "atuacao": "Público atendido por dia no evento (planilha de Educação de Trânsito).",
+ "total_declarado": 2850,
+ "total_trecho": "TOTAL 2850",
+ "itens": [
+  {
+   "servico": "Público Atendido - Segunda 18/05",
+   "quantidade": "600"
+  },
+  {
+   "servico": "Público Atendido - Terça 19/05",
+   "quantidade": "700"
+  },
+  {
+   "servico": "Público Atendido - Quarta 20/05",
+   "quantidade": "750"
+  },
+  {
+   "servico": "Público Atendido - Quinta 21/05",
+   "quantidade": "600"
+  },
+  {
+   "servico": "Público Atendido - Sexta 22/05",
+   "quantidade": "200"
+  }
+ ],
+ "ressalvas": "Confere com o painel (2850) e a soma diária fecha. O arquivo só traz a linha \"Público Atendido\" por dia, com valores redondos (600, 700, 750, 600, 200), sem descrição da atividade; \"Educação de Trânsito\" consta apenas no título do arquivo. Não informa ano nem local no corpo.",
+ "conta": "público atendido (educação de trânsito)",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,26 @@
+{
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P012",
+ "file_id": "191__EzxecQpdmB6CzS107z3Xl-kSpU8y",
+ "arquivo": "Relatório Semana 12",
+ "leitura": "ok",
+ "periodo": "18/08/2026 a 14/08/2026 (cabeçalho); 10/08/2026 a 14/08/2026 (título da tabela)",
+ "local": "Região Administrativa de Sobradinho",
+ "atuacao": "Atendimentos de demandas relativas à ouvidoria e aos Cartões (BRB)",
+ "total_declarado": 10,
+ "total_trecho": "Foram realizados um total de 10 atendimentos",
+ "itens": [
+  {
+   "servico": "Demandas relativas à ouvidoria",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "5"
+  }
+ ],
+ "ressalvas": "Confere com o painel (10). O cabeçalho traz o período '18/08/2026 a 14/08/2026' (data inicial posterior à final); a tabela do mesmo arquivo diz '10/08/2026 A 14/08/2026'. Traz lista nominal de 10 registros (5 de ouvidoria, com protocolo e situação 'REGISTRADA'; 5 de cartão PCD, tipo 'INFORMAÇÃO'); um mesmo nome aparece em dois protocolos de ouvidoria; nomes não copiados. Cita só Sobradinho.",
+ "conta": "atendimentos (ouvidoria e cartões BRB)",
+ "observacao": "",
+ "omitir": false
+}

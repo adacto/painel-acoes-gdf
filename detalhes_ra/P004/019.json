@@ -1,0 +1,54 @@
+{
+ "orgao": "019 - SEC Mulher",
+ "cod_ra": "P004",
+ "file_id": "1X6KMYDkdue_1ACxp4CBgNxPPVMnsO66S",
+ "arquivo": "GDF SAMAMBAIA UNIDADE MÓVEL SMDF.pdf",
+ "leitura": "ok",
+ "periodo": "18 a 22 de maio, 9h até 16h",
+ "local": "Quadra 301 conjunto 05, lote 01 – no estacionamento do complexo cultural",
+ "atuacao": "Unidade móvel SMDF/SUBATPP: informação sobre ferramentas de proteção às mulheres e entrega de folders, cartilhas, kits, viseiras e leques.",
+ "total_declarado": 1727,
+ "total_trecho": "Nossa unidade abordou (1727)",
+ "itens": [
+  {
+   "servico": "Pessoas abordadas diretamente (ouvindo e explicando sobre a secretaria)",
+   "quantidade": "857"
+  },
+  {
+   "servico": "Pessoas abordadas de forma indireta (apenas entregando o material)",
+   "quantidade": "870"
+  },
+  {
+   "servico": "Materiais distribuídos em 18/05",
+   "quantidade": "260"
+  },
+  {
+   "servico": "Materiais distribuídos em 19/05",
+   "quantidade": "497"
+  },
+  {
+   "servico": "Materiais distribuídos em 20/05",
+   "quantidade": "390"
+  },
+  {
+   "servico": "Materiais distribuídos em 21/05",
+   "quantidade": "355"
+  },
+  {
+   "servico": "Materiais distribuídos em 22/05",
+   "quantidade": "225"
+  },
+  {
+   "servico": "Kit força da mulher",
+   "quantidade": "150"
+  },
+  {
+   "servico": "Kit dignidade",
+   "quantidade": "90"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1727). 1727 = 857 abordagens diretas + 870 indiretas (\"apenas entregando o material\"); o mesmo número é a soma dos totais diários de materiais distribuídos (260+497+390+355+225). O público de 6000 é estimativa do órgão (\"Acreditamos que...\"). O arquivo não informa o ano e chama o evento de \"4ª Edição Do GDF Bate em sua porta\". Traz os nomes da equipe da unidade móvel por dia (servidores), não copiados.",
+ "conta": "pessoas abordadas pela unidade móvel (direta e indiretamente)",
+ "observacao": "",
+ "omitir": false
+}

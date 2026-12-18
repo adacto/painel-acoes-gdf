@@ -1,0 +1,17 @@
+{
+ "orgao": "041 - TERRACAP",
+ "cod_ra": "P001",
+ "file_id": "1-2g8-PMhNs26I6nfGZXL1gWqVL6aH58xZrOiHZlz_cI",
+ "arquivo": "Dados - Terracap",
+ "leitura": "ok",
+ "periodo": "30/03 à 02/04",
+ "local": "Itapoã",
+ "atuacao": "Planilha de entregas (Termos e Contratos, Escrituras, Pró-DF, Atendimento GEATE) com a observação 'Não tivemos entregas nesse evento.'",
+ "total_declarado": null,
+ "total_trecho": "Não tivemos entregas nesse evento.",
+ "conta": null,
+ "itens": [],
+ "ressalvas": "O órgão declara que não teve entregas no evento; todas as quantidades e a linha 'Total' estão em branco. Arquivo sem número algum. Painel sem número.",
+ "observacao": "",
+ "omitir": true
+}

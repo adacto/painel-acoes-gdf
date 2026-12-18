@@ -1,0 +1,26 @@
+{
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P009",
+ "file_id": "1phD89Y2LZmG1mgChvLnj22YBJpMkpEeX",
+ "arquivo": "Relatório - Semana 09",
+ "leitura": "ok",
+ "periodo": "30/06/2026 a 04/07/2026",
+ "local": "Região Administrativa de São Sebastião",
+ "atuacao": "Atendimentos de demandas relativas à ouvidoria e aos Cartões (BRB)",
+ "total_declarado": 23,
+ "total_trecho": "Foram realizados um total de 23 atendimentos",
+ "itens": [
+  {
+   "servico": "Demandas relativas à ouvidoria",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "13"
+  }
+ ],
+ "ressalvas": "A página 2 traz lista nominal de cidadãos (10 registros de ouvidoria com protocolo e 13 de cartão com tipo de cartão); nomes e protocolos não copiados. Na lista de ouvidoria há nomes repetidos (10 registros). O título do relatório é 'Relatório de Ação de Zeladoria'. Total confere com o painel (23).",
+ "conta": "atendimentos de ouvidoria e de cartões (BRB)",
+ "observacao": "",
+ "omitir": false
+}

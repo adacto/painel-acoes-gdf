@@ -1,0 +1,42 @@
+{
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P016",
+ "file_id": "1rjk8DIiXpjt3OXxOtcijKMFH1S6v-Cfe",
+ "arquivo": "GDF BATE - SANTA MARIA.xlsx",
+ "leitura": "ok",
+ "periodo": "9/8/2026 a 9/12/2026 (datas como escritas na planilha, formato mês/dia)",
+ "local": "SANTA MARIA",
+ "atuacao": "Atendimento carteiras de artesãos e manualistas.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Atendimentos",
+   "quantidade": "47"
+  },
+  {
+   "servico": "9/8/2026",
+   "quantidade": "10"
+  },
+  {
+   "servico": "9/9/2026",
+   "quantidade": "9"
+  },
+  {
+   "servico": "9/10/2026",
+   "quantidade": "10"
+  },
+  {
+   "servico": "9/11/2026",
+   "quantidade": "11"
+  },
+  {
+   "servico": "9/12/2026",
+   "quantidade": "7"
+  }
+ ],
+ "ressalvas": "A planilha traz só lançamentos diários, sem linha de total: 10, 9, 10, 11 e 7; a soma (47) confere com o painel, mas foi feita fora do arquivo. As datas aparecem no texto extraído como 9/8/2026 a 9/12/2026 (formato mês/dia, isto é, 8 a 12 de setembro). O título da planilha diz 'PROGRAMA GDF BATE À SUA PORTA'. Endereço não informado.",
+ "conta": "atendimentos de carteira de artesão e manualista",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,17 @@
+{
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P010",
+ "file_id": "1C7ECwZ9DTSUisg5kmmoDVEhjGrSIlcU4",
+ "arquivo": "Relatório do Ouvidora da RA Recanto das Emas",
+ "leitura": "parcial",
+ "periodo": "13 a 17 de julho de 2026",
+ "local": "Região Administrativa do Recanto das Emas",
+ "atuacao": "Ouvidorias: atendimentos presenciais, registro de manifestações no Participa DF e orientações sobre serviços públicos.",
+ "total_declarado": 129,
+ "total_trecho": "Foram registrados 38 protocolos oficiais, realizados 77 atendimentos de orientação e 14 atendimentos anônimos, totalizando 129 atendimentos diretos",
+ "conta": null,
+ "itens": [],
+ "ressalvas": "DIVERGE do painel: painel = 58; o arquivo declara 129 atendimentos diretos (38+77+14=129) e o número 58 não aparece no texto extraído. Leitura parcial: as seções 2 (Resumo Executivo), 3 (Detalhamento), 4 (Distribuição semanal) vieram sem conteúdo no texto extraído (provavelmente quadros em imagem) e podem conter outros números não lidos. O texto traz percentuais das manifestações: Saúde 32%, CODHAB 26%, Assistência Social 11%; reclamações 59%, solicitações 27%, elogios 14%.",
+ "observacao": "",
+ "omitir": false
+}

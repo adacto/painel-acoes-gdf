@@ -1,0 +1,22 @@
+{
+ "orgao": "050 - Emater",
+ "cod_ra": "P013",
+ "file_id": "1TVlGkeUaC_sJ5VQhcFPc8ap-s6jDH2uN",
+ "arquivo": "Edição Sol Nascente.docx",
+ "leitura": "ok",
+ "periodo": "ao longo de toda a semana (sem datas)",
+ "local": null,
+ "atuacao": "Atendimentos realizados pela Emater-DF no GDF na sua porta.",
+ "total_declarado": 15,
+ "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 15 pessoas",
+ "conta": "pessoas atendidas pela emater-df",
+ "itens": [
+  {
+   "servico": "Pessoas atendidas ao longo de toda a semana",
+   "quantidade": "15"
+  }
+ ],
+ "ressalvas": "Confere com o painel (15). Arquivo de duas linhas: não informa datas, endereço nem os serviços prestados. Traz o nome do servidor responsável pela informação (não copiado).",
+ "observacao": "",
+ "omitir": false
+}

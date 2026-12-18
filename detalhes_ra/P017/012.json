@@ -1,0 +1,22 @@
+{
+ "orgao": "012 - CEB",
+ "cod_ra": "P017",
+ "file_id": "1GrgapvPuAm7eBphPsSwkpt40A_N9KAGt",
+ "arquivo": "GDF_NaSuaPorta_Brazlandia_Atualizacao.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "17ª Edição · Brazlândia",
+ "atuacao": "Dados de manutenção (atendimentos de solicitações de iluminação pública) e dados de obras em execução.",
+ "total_declarado": 10,
+ "total_trecho": "Atendimentos: 10",
+ "itens": [
+  {
+   "servico": "Atendimentos (manutenção)",
+   "quantidade": "10"
+  }
+ ],
+ "ressalvas": "Confere com o painel (10). Os 10 atendimentos são solicitações registradas (Sistema Administração 24 Horas, sistemas da CEB-IPES, aplicativo e Central de Atendimento) 'no período do evento'; o arquivo não escreve as datas. As 4 obras constam como 'Em Execução'; o relatório diz que nenhum item consta como concluído e que os valores são os do briefing (Ofício nº 1988/2026), a atualizar. 'População impactada' é número do relatório, não atendimentos.",
+ "conta": "atendimentos de manutenção de iluminação pública registrados",
+ "observacao": "",
+ "omitir": false
+}

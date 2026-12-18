@@ -1,0 +1,22 @@
+{
+ "orgao": "012 - CEB",
+ "cod_ra": "P007",
+ "file_id": "1vuwAj6MMg1FhVfdGU1Yb8-ZUw3NBvQLe",
+ "arquivo": "GDF_NaSuaPorta_Edicao_Planaltina.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Dados de manutenção (solicitações registradas no período do evento) e dados de obra de iluminação pública (CEB-IPES).",
+ "total_declarado": 65,
+ "total_trecho": "Atendimentos: 65",
+ "conta": "solicitações de manutenção registradas no período do evento",
+ "itens": [
+  {
+   "servico": "Atendimentos (dados de manutenção)",
+   "quantidade": "65"
+  }
+ ],
+ "ressalvas": "Confere com o painel (65). Segundo o arquivo, os atendimentos 'incluem as solicitações registradas no Sistema Administração 24 Horas, nos Sistemas de Registro da CEB-IPES, as registradas via Aplicativo e na Central de Atendimento, no período do evento' — isto é, solicitações registradas por esses canais, não atendimentos presenciais no evento. O arquivo não informa as datas. Há ainda uma obra em execução (Condomínio Vivendas Nova Petrópolis, previsão 17/09/2026), sem quantidade.",
+ "observacao": "",
+ "omitir": false
+}

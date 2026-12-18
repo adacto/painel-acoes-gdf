@@ -1,0 +1,22 @@
+{
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P007",
+ "file_id": "19-ZQJykEUG7QzzoxCjrbsb_xpXst0t8G",
+ "arquivo": "GDF NA SUA PORTA - PLANALTINA - SEAC.pdf",
+ "leitura": "ok",
+ "periodo": "15/06/2026 a 19/06/2026 (7ª Edição)",
+ "local": "Planaltina",
+ "atuacao": "Projeto Atendimento em Movimento: registro de demandas por dia e serviços/atendimentos lúdicos.",
+ "total_declarado": 11,
+ "total_trecho": "TOTAL DE ATENDIMENTOS REALIZADOS 11",
+ "conta": "atendimentos realizados (quadro de serviços/atendimentos lúdicos)",
+ "itens": [
+  {
+   "servico": "TOTAL DE ATENDIMENTOS REALIZADOS",
+   "quantidade": "11"
+  }
+ ],
+ "ressalvas": "Painel (11) coincide com a linha 'TOTAL DE ATENDIMENTOS REALIZADOS 11', que está no quadro de serviços/atendimentos lúdicos (22 serviços). ATENÇÃO: o mesmo arquivo traz, no quadro principal do Projeto Atendimento em Movimento, TOTAL de 329 demandas e 171 na coluna 'CPF' (as somas diárias fecham: 74+82+57+50+66=329; 36+30+39+38+28=171) — números muito maiores que o publicado. O arquivo não explica o que é a coluna 'CPF' nem a relação entre 11 atendimentos e 22 serviços. Em outra edição (P006) o JSON deste órgão registrou o total de demandas; conferir o critério.",
+ "observacao": "",
+ "omitir": false
+}

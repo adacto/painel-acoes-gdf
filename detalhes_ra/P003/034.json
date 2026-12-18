@@ -1,0 +1,34 @@
+{
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P003",
+ "file_id": "1FWL2hMWsLTbMYFStkCFVre0pVVSthbaf",
+ "arquivo": "GDF NA SUA PORTA - RIACHO FUNDO II - SEAC.pdf",
+ "leitura": "ok",
+ "periodo": "04/05/2026 a 08/05/2026",
+ "local": null,
+ "atuacao": "Projeto Atendimento em Movimento: registro de demandas por dia e serviços lúdicos e de autocuidado.",
+ "total_declarado": 334,
+ "total_trecho": "TOTAL DE ATENDIMENTOS REALIZADOS 334",
+ "itens": [
+  {
+   "servico": "TOTAL DE ATENDIMENTOS REALIZADOS",
+   "quantidade": "334"
+  },
+  {
+   "servico": "Serviços - AUTOCUIDADO (atendimentos)",
+   "quantidade": "44"
+  },
+  {
+   "servico": "DEMANDAS (total 04 a 08/05)",
+   "quantidade": "212"
+  },
+  {
+   "servico": "CPF (total 04 a 08/05)",
+   "quantidade": "119"
+  }
+ ],
+ "conta": "total de atendimentos realizados (projeto Atendimento em Movimento)",
+ "ressalvas": "Total declarado (334) confere com o painel. O relatório não explica como o 334 é composto: não coincide com a soma das demandas (212), dos CPF (119), de ambos (331) nem dos serviços (347 lúdicos + 44 autocuidado = 391, que é o 'TOTAL DE SERVIÇOS REALIZADOS'). O arquivo traz dois totais diferentes (334 atendimentos e 391 serviços). A coluna 'CPF' traz contagens por dia, sem dados pessoais.",
+ "observacao": "",
+ "omitir": false
+}

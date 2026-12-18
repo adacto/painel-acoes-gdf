@@ -1,0 +1,26 @@
+{
+ "orgao": "044 - Família",
+ "cod_ra": "P007",
+ "file_id": "1HeuyngfBXLunyhMH00EYvqmxCcIPCrf_",
+ "arquivo": "RELATÓRIO PLANALTINA DF.pdf",
+ "leitura": "ok",
+ "periodo": "15 a 19 de Junho de 2026",
+ "local": "Região Administrativa de Sobradinho/DF (como escrito no campo 'Local' do arquivo)",
+ "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público, com participação da Ouvidoria.",
+ "total_declarado": 16,
+ "total_trecho": "Atendimentos realizados: aproximadamente 16",
+ "conta": "atendimentos realizados (valor aproximado)",
+ "itens": [
+  {
+   "servico": "Atendimentos realizados",
+   "quantidade": "aproximadamente 16"
+  },
+  {
+   "servico": "Encaminhamentos de material educacional realizados",
+   "quantidade": "16"
+  }
+ ],
+ "ressalvas": "Número igual ao painel (16), mas o relatório diz 'aproximadamente 16'. ATENÇÃO — RA divergente dentro do arquivo: o título/cabeçalho diz 'PLANALTINA/DF', porém o campo 'Local' e a introdução dizem 'Região Administrativa de Sobradinho/DF' e a conclusão diz 'Região Administrativa da Ceilândia'. O período (15 a 19 de junho de 2026) coincide com o da edição de Planaltina. O próprio relatório registra que o alcance dos atendimentos foi 'inferior em relação ao estimado'.",
+ "observacao": "",
+ "omitir": false
+}

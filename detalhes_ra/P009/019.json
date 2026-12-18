@@ -1,0 +1,46 @@
+{
+ "orgao": "019 - SEC Mulher",
+ "cod_ra": "P009",
+ "file_id": "12IHqsKEZayrPiE1TVvzvZgBDC85c1w0N",
+ "arquivo": "GDF SÃO SEBASTIÃO UNIDADE MÓVEL SMDF.pdf",
+ "leitura": "ok",
+ "periodo": "30 de junho a 04 de julho, 9h até 16h",
+ "local": "PRAÇA DA ADMINISTRAÇÃO REGIONAL AVENIDA COMERCIAL, 1511A",
+ "atuacao": "Unidade Móvel SMDF/SUBATPP: informação sobre ferramentas de proteção às mulheres e entrega de folders, viseiras e leques",
+ "total_declarado": 1360,
+ "total_trecho": "Nossa unidade abordou (1360)",
+ "itens": [
+  {
+   "servico": "Pessoas abordadas diretamente, ouvindo e explicando sobre a secretaria",
+   "quantidade": "480"
+  },
+  {
+   "servico": "Pessoas abordadas de forma indireta, apenas entregando o material",
+   "quantidade": "880"
+  },
+  {
+   "servico": "Materiais distribuídos em 30/06 (total do dia na tabela)",
+   "quantidade": "70"
+  },
+  {
+   "servico": "Materiais distribuídos em 1/07 (total do dia na tabela)",
+   "quantidade": "430"
+  },
+  {
+   "servico": "Materiais distribuídos em 2/07 (total do dia na tabela)",
+   "quantidade": "430"
+  },
+  {
+   "servico": "Materiais distribuídos em 3/7 (total do dia na tabela)",
+   "quantidade": "430"
+  },
+  {
+   "servico": "Materiais distribuídos em 4/7 (total do dia na tabela)",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "O total 1360 são abordagens (480 diretas + 880 indiretas, apenas entrega de material), não atendimentos individuais. O relatório nomeia o evento como '8ª Edição Do GDF Bate em sua porta' (a edição de São Sebastião é a 9ª). O total da tabela para 30/06 é 70, mas as linhas desse dia somam 242; nos dias 1, 2 e 3/07 a soma das linhas fecha em 430. Em 04/07 não houve entrega de material, 'em virtude da lei eleitoral'. O público de '2 mil' é estimativa ('Acreditamos'). O arquivo lista nomes da equipe (não copiados). Total confere com o painel (1360).",
+ "conta": "pessoas abordadas pela unidade móvel (direta e indiretamente)",
+ "observacao": "",
+ "omitir": false
+}

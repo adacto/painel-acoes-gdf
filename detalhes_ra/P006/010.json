@@ -1,0 +1,53 @@
+{
+ "orgao": "010 - DETRAN",
+ "cod_ra": "P006",
+ "file_id": "1HRlgS-vI_8UALoikm2CUEVxmTauYEK76",
+ "arquivo": "Planilha GDF NA SUA PORTA - EDIÇÃO CEILÂNDIA - 2026 - EDUCAÇÃO DE TRÂNSITO.xlsx",
+ "leitura": "ok",
+ "periodo": "Segunda 01/06 a Quarta 03/06 e Segunda 08/06 a Sexta 12/06",
+ "local": null,
+ "atuacao": "Educação de trânsito: público atendido por dia.",
+ "total_declarado": 2970,
+ "total_trecho": "TOTAL Público Atendido ... 2970",
+ "itens": [
+  {
+   "servico": "Público Atendido (total)",
+   "quantidade": "2970"
+  },
+  {
+   "servico": "Público Atendido - Segunda 01/06",
+   "quantidade": "350"
+  },
+  {
+   "servico": "Público Atendido - Terça 02/06",
+   "quantidade": "570"
+  },
+  {
+   "servico": "Público Atendido - Quarta 03/06",
+   "quantidade": "500"
+  },
+  {
+   "servico": "Público Atendido - Segunda 08/06",
+   "quantidade": "310"
+  },
+  {
+   "servico": "Público Atendido - Terça 09/06",
+   "quantidade": "280"
+  },
+  {
+   "servico": "Público Atendido - Quarta 10/06",
+   "quantidade": "340"
+  },
+  {
+   "servico": "Público Atendido - Quinta 11/06",
+   "quantidade": "300"
+  },
+  {
+   "servico": "Público Atendido - Sexta 12/06",
+   "quantidade": "320"
+  }
+ ],
+ "ressalvas": "Confere com o painel (2970). A planilha tem uma única linha ('Público Atendido') e não descreve a atividade; 'Educação de Trânsito' aparece só no título do arquivo. Todos os valores diários são múltiplos de 10. O ano (2026) consta só no título. Local não informado.",
+ "conta": "público atendido (educação de trânsito)",
+ "observacao": ""
+}

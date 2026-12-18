@@ -1,0 +1,26 @@
+{
+ "orgao": "004 - SEDES",
+ "cod_ra": "P021",
+ "file_id": "1OjZBsBWOfLqSaeehiU4C9X7uaAOohs5d",
+ "arquivo": "Cópia de Relatório GDF na sua porta_SUBSAS_SEDES.xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Planilha de famílias e pessoas atendidas e ações de atendimento por dia da semana",
+ "total_declarado": 49,
+ "total_trecho": "Total de pessoas atendidas,49",
+ "conta": "pessoas atendidas (igual ao total de famílias atendidas)",
+ "itens": [
+  {
+   "servico": "Total de Famílias atendidas (coluna Segunda)",
+   "quantidade": "49"
+  },
+  {
+   "servico": "Total de pessoas atendidas (coluna Segunda)",
+   "quantidade": "49"
+  }
+ ],
+ "ressalvas": "A planilha não informa datas nem a Região Administrativa. Só a coluna 'Segunda' está preenchida; terça a sexta em branco. Há um valor 27 em linha sem rótulo. Todas as linhas de serviços (cestas emergenciais, Prato Cheio, prontuário, orientação etc.) e o bloco 'GDF na sua porta (Subsan)' estão sem quantidade.",
+ "observacao": "",
+ "omitir": false
+}

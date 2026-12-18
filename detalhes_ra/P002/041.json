@@ -1,0 +1,17 @@
+{
+ "orgao": "041 - TERRACAP",
+ "cod_ra": "P002",
+ "file_id": "1K0cVfs2Aw5_wuOFWRCX8ArI1g4gNXf98AKMvJAJDB-E",
+ "arquivo": "Dados - Terracap",
+ "leitura": "ok",
+ "periodo": "13/04 à 17/04",
+ "local": "Paranoá",
+ "atuacao": "Planilha de entregas da Terracap, com a observação 'Não tivemos entregas nesse evento.'",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "A planilha está SEM quantidades: 'Termos e Contratos', 'Escrituras', 'Pró-DF', 'Atendimento GEATE' e 'Total' estão em branco, e a observação diz 'Não tivemos entregas nesse evento.' O painel não publica número.",
+ "conta": null,
+ "observacao": "",
+ "omitir": true
+}

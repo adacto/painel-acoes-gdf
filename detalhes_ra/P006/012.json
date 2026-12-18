@@ -1,0 +1,21 @@
+{
+ "orgao": "012 - CEB",
+ "cod_ra": "P006",
+ "file_id": "1LA9rvcPO1kbMGLdON8GOfUQgZLa7Qtsy",
+ "arquivo": "GDF_NaSuaPorta_Edicao_Ceilandia.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Manutenção de iluminação pública (solicitações atendidas)",
+ "total_declarado": 532,
+ "total_trecho": "Atendimentos: 532",
+ "itens": [
+  {
+   "servico": "Atendimentos (dados de manutenção)",
+   "quantidade": "532"
+  }
+ ],
+ "ressalvas": "Painel = 532 confere com \"Atendimentos: 532\". Segundo o próprio relatório, os atendimentos são solicitações registradas no Sistema Administração 24 Horas, nos Sistemas de Registro da CEB-IPES, via Aplicativo e na Central de Atendimento \"no período do evento\" — não necessariamente atendimentos presenciais no local do evento. O arquivo não informa datas nem endereço. \"População impactada\" das obras (1.365, 2.409 e 3.521) não integra os 532.",
+ "conta": "solicitações de manutenção registradas no período do evento",
+ "observacao": "Segundo o relatório, são solicitações registradas nos sistemas da CEB-IPES, no aplicativo e na central de atendimento no período do evento. O arquivo não informa as datas."
+}

@@ -1,0 +1,22 @@
+{
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P019",
+ "file_id": "1UJjkktSDbx0EI8HLblQkGyOI7x5fUpHo",
+ "arquivo": "Relatório - Semana 19",
+ "leitura": "ok",
+ "periodo": "28/09/2026 a 02/10/2026",
+ "local": "Região Administrativa de Arniqueira",
+ "atuacao": "Atendimentos de demandas relativas aos Cartões (BRB): informação sobre cartão sênior, estudantil e PCD.",
+ "total_declarado": 3,
+ "total_trecho": "Foram realizados um total de 3 atendimentos",
+ "itens": [
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "3"
+  }
+ ],
+ "ressalvas": "Confere com o painel (3). O arquivo traz lista nominal de 3 pessoas atendidas (nomes não copiados). Título interno do documento: 'Relatório de Ação de Zeladoria'. Tabela de ouvidoria realizada aparece sem registros preenchidos.",
+ "conta": "atendimentos sobre cartões (BRB)",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,30 @@
+{
+ "orgao": "032 - Ciências e Tecnologia",
+ "cod_ra": "P018",
+ "file_id": "1-3VgJZDNCa6rCOfA04AIML02RI6dFPiw",
+ "arquivo": "GDF Gama.xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "GDF Gama (coluna \"Local de atendimento\")",
+ "atuacao": "Listas nominais por trilha: Inteligência Artificial, Audiovisual e Informática.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Trilha Inteligência Artificial - linhas na lista nominal",
+   "quantidade": "73"
+  },
+  {
+   "servico": "Trilha Audiovisual - linhas na lista nominal",
+   "quantidade": "73"
+  },
+  {
+   "servico": "Trilha Informática - linhas na lista nominal",
+   "quantidade": "73"
+  }
+ ],
+ "ressalvas": "A planilha não declara total: são três abas com lista nominal (nome, CPF, região, local de atendimento, trilha), não reproduzida aqui. Cada aba tem 73 linhas e as três abas trazem a mesma relação de pessoas; o painel = 219 corresponde a 3 x 73 (cada pessoa contada uma vez por trilha), isto é, 73 pessoas listadas em três trilhas. O arquivo não informa período nem descreve a atividade. Contém dados pessoais (nomes e CPF).",
+ "conta": "inscrições nominais por trilha (73 pessoas em 3 trilhas)",
+ "observacao": "",
+ "omitir": false
+}

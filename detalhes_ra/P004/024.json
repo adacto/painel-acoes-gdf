@@ -1,0 +1,17 @@
+{
+ "orgao": "024 - SEJUS",
+ "cod_ra": "P004",
+ "file_id": "1GABXqz-rb9AIY0GKySY_G2Wbo_8Ni8ks",
+ "arquivo": "PLANILHA DE ATENDIMENTO - samambaia 22.05.pdf",
+ "leitura": "ok",
+ "periodo": "18 a 22 de maio de 2026",
+ "local": "Samambaia",
+ "atuacao": "Atuou no apoio logístico, na montagem e na estruturação física do evento",
+ "total_declarado": 1947,
+ "total_trecho": "TOTAL ORGÃO ... 1947",
+ "itens": [],
+ "ressalvas": "ATENÇÃO: o arquivo listado para a SEJUS tem o mesmo título e o mesmo quadro do arquivo do órgão 021 - Na Hora (mesmos valores, total 1947), em outro file_id. Não há coluna nem linha \"SEJUS\" no quadro, e o arquivo não diz qual parcela caberia à SEJUS. O total declarado (1947) é o do quadro inteiro e já está publicado no painel para o Na Hora; lançá-lo também na SEJUS contaria os mesmos atendimentos duas vezes. Painel sem número para a SEJUS. Demais colunas: BRB MOBI 17, PROCON 9, RFB 5, DER 2.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

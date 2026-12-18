@@ -1,0 +1,50 @@
+{
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P018",
+ "file_id": "1eFYD6-O84xN-x3WtqbSYEcmpWs-0xXtE",
+ "arquivo": "SEI_215585175_Relatorio_120.pdf",
+ "leitura": "ok",
+ "periodo": "21 a 25 de Setembro de 2026, das 9h às 16h",
+ "local": "Área Especial nº 07, Setor Central, estacionamento ao lado da Inspetoria de Saúde do Gama",
+ "atuacao": "Atendimento jurídico gratuito com orientação, pelo Núcleo de Assistência Jurídica Itinerante.",
+ "total_declarado": 280,
+ "total_trecho": "Foram realizados 280 (duzentos e oitenta) atendimentos no total do evento",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 21/09",
+   "quantidade": "59"
+  },
+  {
+   "servico": "Atendimentos no dia 22/09",
+   "quantidade": "57"
+  },
+  {
+   "servico": "Atendimentos no dia 23/09",
+   "quantidade": "55"
+  },
+  {
+   "servico": "Atendimentos no dia 24/09",
+   "quantidade": "54"
+  },
+  {
+   "servico": "Atendimentos no dia 25/09",
+   "quantidade": "55"
+  },
+  {
+   "servico": "Petição inicial na área de família",
+   "quantidade": "01"
+  },
+  {
+   "servico": "Petição inicial na área cível",
+   "quantidade": "01"
+  },
+  {
+   "servico": "Encaminhamento para a SEMED",
+   "quantidade": "01"
+  }
+ ],
+ "ressalvas": "O relatório intitula a edição \"Gama/Ponte Alta\". Lista nomes de defensores públicos da equipe, não reproduzidos.",
+ "conta": "atendimentos jurídicos",
+ "observacao": "",
+ "omitir": false
+}

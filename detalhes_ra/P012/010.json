@@ -1,0 +1,48 @@
+{
+ "orgao": "010 - DETRAN",
+ "cod_ra": "P012",
+ "file_id": [
+  "1JOQ1EZKzyWdZkGO9TueF4yLq2u9SHkLP",
+  "1b0ltf284YweBsdy1xp2T_BZ5DZClNiri"
+ ],
+ "arquivo": [
+  "Planilha GDF NA SUA PORTA - 12ª EDIÇÃO - SOBRADINHO - 2026 - EDUCAÇÃO DE TRÂNSITO  .xlsx",
+  "Planilha GDF NA SUA PORTA - 12ª EDIÇÃO - SOBRADINHO - 2026 - EDUCAÇÃO DE TRÂNSITO  .xlsx"
+ ],
+ "leitura": "ok",
+ "periodo": "Segunda 10/08 a Sexta 14/08",
+ "local": null,
+ "atuacao": "Público atendido no evento, por dia (planilha de Educação de Trânsito)",
+ "total_declarado": 1284,
+ "total_trecho": "Público Atendido,350,310,228,156,240,1284",
+ "itens": [
+  {
+   "servico": "Público Atendido – total",
+   "quantidade": "1284"
+  },
+  {
+   "servico": "Segunda - 10/08",
+   "quantidade": "350"
+  },
+  {
+   "servico": "Terça - 11/08",
+   "quantidade": "310"
+  },
+  {
+   "servico": "Quarta - 12/08",
+   "quantidade": "228"
+  },
+  {
+   "servico": "Quinta - 13/08",
+   "quantidade": "156"
+  },
+  {
+   "servico": "Sexta - 14/08",
+   "quantidade": "240"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1284); a soma dos cinco dias fecha. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata; o número não deve ser contado duas vezes). A planilha tem uma única linha ('Público Atendido') e não descreve a atividade nem o local; 'Educação de Trânsito' consta só no título do arquivo. Cita 'EDIÇÃO SOBRADINHO', sem separar as duas regiões.",
+ "conta": "público atendido (educação de trânsito)",
+ "observacao": "",
+ "omitir": false
+}

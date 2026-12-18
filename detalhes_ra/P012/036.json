@@ -1,0 +1,28 @@
+{
+ "orgao": "036 - SEL",
+ "cod_ra": "P012",
+ "file_id": [
+  "1JUPD08Nd-WoZC0qGBF6sujGwpdLMRGSB",
+  "1GbzeSmywJJb7TnWJFJD5A9BYlBRAcCRd"
+ ],
+ "arquivo": [
+  "Relatório - Sobradinho.pdf",
+  "Relatório - Sobradinho.pdf"
+ ],
+ "leitura": "ok",
+ "periodo": "10/08/26 À 14/08/26",
+ "local": null,
+ "atuacao": "Listas de inscritos e de matriculados do Centro Olímpico e Paraolímpico de Sobradinho no período",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Lista de Inscritos (filtro 'Inscrito') – Quantitativo",
+   "quantidade": "33"
+  }
+ ],
+ "ressalvas": "O arquivo NÃO declara um total único: são dois relatórios do Sistema de Inscrições e Gestão dos Centros Olímpicos e Paraolímpicos (emitidos em 25/08/2026), um com Quantitativo 33 (inscritos) e outro com 98 (matriculados), ambos do Centro 'Sobradinho', período 10/08/26 a 14/08/26. Painel = 33 corresponde só ao quantitativo de INSCRITOS; os 98 matriculados não estão no painel (33 + 98 = 131, soma feita fora do relatório; em outras edições o painel usou a soma dos quantitativos). Alguns números de inscrição aparecem nas duas listas, e um mesmo nome aparece duas vezes na lista de inscritos com números diferentes. O conteúdo são listas nominais (número de inscrição e nome completo) de 33 e 98 pessoas, além do nome do emissor; dados pessoais NÃO copiados. Os dois arquivos do Drive têm o mesmo título e conteúdo idêntico (duplicata). Não há dado de Sobradinho II.",
+ "conta": "inscritos no Centro Olímpico e Paralímpico de Sobradinho",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,30 @@
+{
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P009",
+ "file_id": "1LH1eCcgDFwTMwBSozmrhZNltvgeOoEWt",
+ "arquivo": "Atendimento_em_Movimento_Sao_Sebastiao (1).pdf",
+ "leitura": "ok",
+ "periodo": "30/06/2026 a 04/07/2026",
+ "local": "SÃO SEBASTIÃO - 9ª EDIÇÃO",
+ "atuacao": "Projeto Atendimento em Movimento: registro de demandas por dia e atendimentos lúdicos",
+ "total_declarado": 34,
+ "total_trecho": "TOTAL DE ATENDIMENTOS REALIZADOS 34",
+ "itens": [
+  {
+   "servico": "Total de atendimentos realizados",
+   "quantidade": "34"
+  },
+  {
+   "servico": "Demandas em 03/07/2026",
+   "quantidade": "25"
+  },
+  {
+   "servico": "Demandas em 04/07/2026",
+   "quantidade": "23"
+  }
+ ],
+ "ressalvas": "O arquivo traz quatro números distintos sem explicar a relação entre eles: 353 demandas, 171 CPF, 68 serviços/atendimentos lúdicos e 'TOTAL DE ATENDIMENTOS REALIZADOS 34'. O painel (34) corresponde a esta última linha, que é muito menor que o total de demandas (353) e de CPF (171) do mesmo arquivo. Layout conferido no PDF baixado. Total confere com o painel (34).",
+ "conta": "total de atendimentos realizados (linha do relatório)",
+ "observacao": "",
+ "omitir": false
+}

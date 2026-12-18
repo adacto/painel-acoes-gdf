@@ -1,0 +1,17 @@
+{
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P004",
+ "file_id": "19_3NcfDAvcND10pYEFPlwqN3GBzLBuoRwnr4P7wRTzg",
+ "arquivo": "NeoEnergia GDF_na_Sua_Porta_Resultados_2026_Samambaia",
+ "leitura": "parcial",
+ "periodo": "mai.-26",
+ "local": null,
+ "atuacao": "Tabela de resultados: orientados TSEE, clientes atendidos em troca de lâmpadas, lâmpadas trocadas, atendimentos comerciais, podas.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "Leitura parcial: as células \"Podas\" e \"Subtotal\" (e o subtotal da linha \"Total detalhado\") exibem erro de fórmula (#REF!), de modo que a planilha não mostra total; a fórmula da célula Podas é \"=197-#REF!\". \"Cadastrados TSEE\" está em branco (0 na linha de total). DIVERGE do painel: 995 não aparece no arquivo; os quatro valores legíveis somam 896 (soma minha), que inclui lâmpadas trocadas (528) junto com clientes atendidos (134). Planilha lida também pela exportação .xlsx; há uma só aba. Período indicado apenas como \"mai.-26\"; sem local.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

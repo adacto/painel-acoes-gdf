@@ -1,0 +1,45 @@
+{
+ "orgao": "052 - JUCIS",
+ "cod_ra": "P006",
+ "file_id": "1KydA8vqLoD7D_8KAGmbF2EzPV1m5UwGN",
+ "arquivo": "Ceilândia.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimentos JUCIS/DF sobre processos, exigências, prazos e viabilidade.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Informações acerca de atendimento presencial",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Verificação de andamento de processo protocolado",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Discordância de exigência e orientação quanto a pedido de reconsideração",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Viabilidade indeferida pela Administração Regional da Ceilândia",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Prazo vencido de processo",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Informações acerca de prazo de análise de processo",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Dúvida quanto ao cumprimento de exigência",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "Arquivo é só uma tabela (quantidade x assunto), sem linha de total, sem datas e sem local. Painel = 8 corresponde à soma das 7 linhas (1+1+2+1+1+1+1 = 8), soma feita fora do arquivo.",
+ "conta": "atendimentos",
+ "observacao": ""
+}

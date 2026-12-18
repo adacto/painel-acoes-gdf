@@ -1,0 +1,26 @@
+{
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P005",
+ "file_id": "1q9uU7L7kH280ykMZY47XUol6vZ1ahU6l",
+ "arquivo": "DF LEGAL_ INFOGRÁFICO_GDF NA SUA PORTA 2026_26 DE SETEMBRO.pdf",
+ "leitura": "parcial",
+ "periodo": "25/05/2026 a 29/05/2026",
+ "local": "Região Administrativa 26 de Setembro",
+ "atuacao": "Infográfico de ações fiscais realizadas, por especialidade fiscal e por tipo, e manifestações de ouvidoria.",
+ "conta": null,
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "TOTAL DE AÇÕES FISCAIS REALIZADAS",
+   "quantidade": "30"
+  },
+  {
+   "servico": "Manifestações de ouvidoria (Janeiro a 22 de Maio 2026)",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "Leitura parcial: o PDF é um infográfico e o texto extraído separa rótulos e números. Só estão inequívocos 'TOTAL DE AÇÕES FISCAIS REALIZADAS 30' e 'MANIFESTAÇÕES DE OUVIDORIA 0'. Os números 7, 20, 3, 3, 0, 3, 18, 0, 27 e 1 aparecem soltos perto dos rótulos de especialidade (Atividades Econômicas, Resíduos, Obras, Operações) e de tipo (Vistorias, Autos de Notificação, Autos de Infração, Autos de Interdição, Ações Operacionais, Atendimentos ao Cidadão), sem que se possa afirmar a qual rótulo cada um pertence — conferir no PDF. O relatório não declara total de atendimentos (30 são ações fiscais), por isso total_declarado ficou nulo. O período das manifestações de ouvidoria (janeiro a 22 de maio) é diferente do período das ações. O título interno do PDF cita outra RA ('..._SAMAMBAIA.pdf'). Painel sem número para este órgão.",
+ "observacao": "",
+ "omitir": false
+}

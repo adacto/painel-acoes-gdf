@@ -1,0 +1,16 @@
+{
+ "orgao": "008 - NOVACAP",
+ "cod_ra": "P006",
+ "file_id": "1KAwYF8o79VVeQ2q7GT1GsdZTeMCO10GD",
+ "arquivo": "GDF na sua Porta -CEILÂNDIA (6).pdf",
+ "leitura": "parcial",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atuou na manutenção e conservação conforme plano de ação, além de atuar na implementação das obras conforme Ordens de Serviço expedidas",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "Tabela de tickets extraída embaralhada (colunas fora de ordem, linhas incompletas); o arquivo não traz total nem resumo, e as linhas não foram contadas. Não há texto que relacione os tickets à edição do programa nem ao período do evento: as datas de abertura vão de 14/01/2026 a 25/05/2026, as datas-limite de 13/07/2026 a 21/11/2026, e consta 'Atualizado em 18/11/2026'. Os status incluem 'Completo', 'Em Execução', 'Em Programação', 'Nada Atender' e 'Não recebido', ou seja, nem todos os tickets foram executados.",
+ "conta": null,
+ "observacao": ""
+}
