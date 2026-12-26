@@ -1,0 +1,30 @@
+{
+ "orgao": "052 - JUCIS",
+ "cod_ra": "P013",
+ "file_id": "1WdWi9T503neRZ_mca_EDtbdwUHp1U6-x",
+ "arquivo": "Sol nascente.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Sol Nascente",
+ "atuacao": "Atendimentos JUCIS DF: dúvidas sobre exigências em processo, instruções de abertura de MEI, transformação de MEI para ME.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "atendimentos jucis df",
+ "itens": [
+  {
+   "servico": "Dúvidas sobre exigências em processo",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Instruções de abertura de MEI (redirecionado para a carreta do SEBRAE)",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Informações de transformação de MEI para ME",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "O arquivo NÃO declara total. Painel = 3 corresponde à soma das três linhas listadas (1+1+1), feita fora do relatório. Um dos três atendimentos foi 'redirecionado para a carreta do SEBRAE'. Arquivo sem datas.",
+ "observacao": "",
+ "omitir": false
+}

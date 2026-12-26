@@ -1,0 +1,58 @@
+{
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P009",
+ "file_id": "1SCI6kEbBQVa0w32T_JHfBj6pf6wa-6Qr",
+ "arquivo": "Relatório da Ouvidoria-geral do DF",
+ "leitura": "ok",
+ "periodo": "30 jun–4 jul 2026 (5 dias)",
+ "local": "RA XIV",
+ "atuacao": "Ouvidoria Itinerante (canal Eventos): registro de manifestações (reclamações, solicitações, elogios, sugestões)",
+ "total_declarado": 70,
+ "total_trecho": "70 Total de Manifestações",
+ "itens": [
+  {
+   "servico": "Reclamações",
+   "quantidade": "29 (41.4%)"
+  },
+  {
+   "servico": "Solicitações",
+   "quantidade": "29 (41.4%)"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "11 (15.7%)"
+  },
+  {
+   "servico": "Sugestão",
+   "quantidade": "1 (1%)"
+  },
+  {
+   "servico": "Informação",
+   "quantidade": "0 (0%)"
+  },
+  {
+   "servico": "Manifestações em 30/06",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Manifestações em 01/07",
+   "quantidade": "23"
+  },
+  {
+   "servico": "Manifestações em 02/07",
+   "quantidade": "9"
+  },
+  {
+   "servico": "Manifestações em 03/07",
+   "quantidade": "19"
+  },
+  {
+   "servico": "Manifestações em 04/07",
+   "quantidade": "11"
+  }
+ ],
+ "ressalvas": "O infográfico identifica a região apenas como 'RA XIV', sem escrever 'São Sebastião'. Unidades mais demandadas: SES 19, SEDES 10, SEMOB 8, ADASA 4, SEGOV 4, DFLEGAL 3. Nota metodológica informa que o assunto 'GDF na sua Porta' (8) consolida três assuntos do Participa-DF. O relatório do IBRAM (órgão 022) também declara 70 manifestações. Total confere com o painel (70), com a classificação e com a soma diária.",
+ "conta": "manifestações registradas na ouvidoria itinerante",
+ "observacao": "",
+ "omitir": false
+}

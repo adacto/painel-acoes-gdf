@@ -1,0 +1,16 @@
+{
+  "orgao": "018 - SLU",
+  "cod_ra": "P006",
+  "file_id": "1TiC7d4NULXs3w2-qlRJPx_c_-DWiwBc3",
+  "arquivo": "seletiva_conv_test",
+  "leitura": "ok",
+  "periodo": "01/06/2026 à 12/06/2026",
+  "local": null,
+  "atuacao": "Planilha de circuitos de coleta com codigo_circuito, enderecamento e frequencia, em setores de Ceilândia",
+  "total_declarado": null,
+  "total_trecho": null,
+  "itens": [],
+  "ressalvas": "Este é só um dos arquivos da SLU para a edição. É um .xls (o leitor de texto do Drive não o abre; foi lido pelo download do próprio arquivo), com uma única aba. A linha 'Total de Residuos Recolhidos durante o período (01/06/2026 à 12/06/2026)' está sem valor preenchido: o arquivo não informa peso nem quantidade recolhida. Frequências: 5 circuitos 'Segunda, Quarta e Sexta', 5 'Terça, Quinta e Sábado' e 1 'Segunda' cujo endereçamento é uma lista de códigos numéricos, não de endereços. O arquivo não diz se a coleta é seletiva ou convencional (só o título sugere).",
+  "conta": null,
+  "observacao": null
+}

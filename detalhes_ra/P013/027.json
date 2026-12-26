@@ -1,0 +1,30 @@
+{
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P013",
+ "file_id": "1pjU5uT1DFYkZVQZpOwDsOm1GHBspbwo9",
+ "arquivo": "Relatório da Ouvidora da RA Sol Nascente",
+ "leitura": "ok",
+ "periodo": "17 - 21 de agosto de 2026",
+ "local": "Sol Nascente/Pôr do Sol",
+ "atuacao": "Ouvidoria da Administração Regional: registro de manifestações (reclamações, elogios, solicitação) e orientações por assunto.",
+ "total_declarado": 10,
+ "total_trecho": "foram formalizadas 10 manifestações, sendo 7 reclamações, 2 elogios e 1 solicitação",
+ "conta": "manifestações formalizadas na ouvidoria",
+ "itens": [
+  {
+   "servico": "Reclamações",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Solicitação",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "Confere com o painel (10) e a soma fecha (7+2+1=10). Além das 10 manifestações, o relatório traz 'orientações realizadas' por assunto, sem total declarado; fora dos itens listados há Defensoria Pública 12, Neoenergia e CAESB 09, INSS 7 (aparece duas vezes no texto extraído), SEMOB – Passe Livre 2 e Na Hora 2. Essa parte é um infográfico cujo texto vem embaralhado. O gráfico de assuntos mostra percentuais de 11,1%, 22,2% e 33,3%, e o texto fala em 10 manifestações. O texto extraído começa com o rótulo 'Relatório 26 de Setembro RA-VP - GDF Na Sua Porta.pdf (2).pdf' (nome interno do documento), embora o conteúdo seja do Sol Nascente/Pôr do Sol.",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,26 @@
+{
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P001",
+ "file_id": "11v2_W1Y5wHA2wLlI5u3k0KXHIugdZd2s",
+ "arquivo": "ITAPOA.pdf",
+ "leitura": "parcial",
+ "periodo": "30/03/2026 a 02/04/2026",
+ "local": "Itapoã",
+ "atuacao": "Relatório operacional de ações fiscais realizadas, manifestações da ouvidoria e atendimentos ao cidadão.",
+ "total_declarado": 128,
+ "total_trecho": "TOTAL DE AÇÕES REALIZADAS: 128",
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Total de ações realizadas (ações fiscais)",
+   "quantidade": "128"
+  },
+  {
+   "servico": "Manifestações da ouvidoria",
+   "quantidade": "90"
+  }
+ ],
+ "ressalvas": "Painel sem número; o relatório declara 128 ações fiscais (não são atendimentos ao público). Leitura parcial: o PDF é uma tela de painel e o texto extraído separa rótulos e números; só 'TOTAL DE AÇÕES REALIZADAS: 128' e 'MANIFESTAÇÕES DA OUVIDORIA: 90' estão inequívocos. Os valores 9, 0, 51, 10, 3, 0, 45 e 0 aparecem soltos junto aos rótulos de especialidade fiscal (Obras, Operações, Atividades Econômicas, Resíduos), tipo de ação (Vistorias, Autos de Notificação, Autos de Interdição) e 'Atendimentos ao cidadão', sem associação segura. A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) fala em 64 ações de fiscalização, número diferente do deste arquivo. Período informado vai até 02/04/2026.",
+ "observacao": "",
+ "omitir": false
+}

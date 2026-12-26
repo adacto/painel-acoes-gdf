@@ -1,0 +1,26 @@
+{
+ "orgao": "013 - DFLEGAL",
+ "cod_ra": "P021",
+ "file_id": "1XCUCxnTG88ytW7DvxABo5z9l_t6JrfwB",
+ "arquivo": "RIACHO FUNDO.pdf",
+ "leitura": "parcial",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Painel 'Relatório Operacional' de ações fiscais realizadas e manifestações da ouvidoria na RA Riacho Fundo",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Total de ações realizadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Manifestações da ouvidoria",
+   "quantidade": "6"
+  }
+ ],
+ "ressalvas": "Leitura parcial: o arquivo é a imagem de um painel e o texto extraído separa os números dos rótulos. Só duas quantidades vêm coladas ao rótulo: 'TOTAL DE AÇÕES REALIZADAS: 0' e 'MANIFESTAÇÕES DA OUVIDORIA: 6'. Aparecem ainda os números 9, 1, 0, 0, 0, 0 junto a 'RESIDUOS', 'OBRAS', 'OPERAÇÕES', 'VISTORIAS', 'AUTOS DE NOTIFICAÇÃO', 'AUTOS DE INTERDIÇÃO' e '9' e '0' junto a 'ATENDIMENTOS AO CIDADÃO', sem que se possa afirmar a qual rótulo cada número pertence. Sem datas. Painel sem número para este órgão.",
+ "observacao": "",
+ "omitir": false
+}

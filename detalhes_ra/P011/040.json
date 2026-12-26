@@ -1,0 +1,38 @@
+{
+ "orgao": "040 - CODHAB",
+ "cod_ra": "P011",
+ "file_id": "1AFD3yKnQvW1Rd_4IhGForIMXkbfXv19g",
+ "arquivo": "Relatorio de atendimento - GDF na sua porta - ESTRUTURAL.pdf",
+ "leitura": "ok",
+ "periodo": "27 de julho a 31 de julho de 2026",
+ "local": "Praça da Administração Regional da Estrutural, Área Especial do Setor Central, Cidade Estrutural",
+ "atuacao": "Carreta da Regularização: esclarecimento de dúvidas sobre regularização fundiária, orientações ao público e consultas de processos.",
+ "total_declarado": 498,
+ "total_trecho": "totalizando 498 atendimentos nesse período",
+ "conta": "atendimentos na Carreta da Regularização",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 27 de julho de 2026",
+   "quantidade": "69"
+  },
+  {
+   "servico": "Atendimentos no dia 28 de julho de 2026",
+   "quantidade": "106"
+  },
+  {
+   "servico": "Atendimentos no dia 29 de julho de 2026",
+   "quantidade": "109"
+  },
+  {
+   "servico": "Atendimentos no dia 30 de julho de 2026",
+   "quantidade": "94"
+  },
+  {
+   "servico": "Atendimentos no dia 31 de julho de 2026",
+   "quantidade": "120"
+  }
+ ],
+ "ressalvas": "Confere com o painel (498) e a soma diária fecha (69+106+109+94+120). O relatório ressalva que todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária, incluindo orientações ao público e consultas de processos'. A planilha do Na Hora desta edição (órgão 021) traz coluna CODHAB com 154; o arquivo não diz se há sobreposição.",
+ "observacao": "",
+ "omitir": false
+}

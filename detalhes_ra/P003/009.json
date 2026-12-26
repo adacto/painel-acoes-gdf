@@ -1,0 +1,30 @@
+{
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P003",
+ "file_id": "1UEPDKJ-uSpUk1vtR28v3AkfYTni5UjoG",
+ "arquivo": "Relatório - Semana 03.pdf",
+ "leitura": "ok",
+ "periodo": "04/05/2026 a 08/05/2026",
+ "local": "Região Administrativa de Riacho Fundo",
+ "atuacao": "Atendimentos de demandas relativas à Ouvidoria, aos Cartões (BRB) e aos Motoristas de Aplicativos.",
+ "total_declarado": 8,
+ "total_trecho": "Foram realizados um total de 8 atendimentos",
+ "itens": [
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Demandas relativas à Ouvidoria",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Demanda relativa aos Motoristas de Aplicativos",
+   "quantidade": "1"
+  }
+ ],
+ "conta": "atendimentos (demandas de ouvidoria, cartões BRB e motoristas de aplicativo)",
+ "ressalvas": "Total declarado (8) confere com o painel. O arquivo traz lista nominal das 8 pessoas atendidas (com protocolos de ouvidoria); nomes não copiados. O cabeçalho diz 'Local: Região Administrativa de Riacho Fundo' e a tabela diz 'RIACHO FUNDO II'.",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,17 @@
+{
+ "orgao": "036 - SEL",
+ "cod_ra": "P021",
+ "file_id": "1KUJo7GZ5zhpyWKzyTnS3U4i5O0lYo1r5",
+ "arquivo": "Relatório Lista de inscritos Riacho Fundo PDF.pdf",
+ "leitura": "falhou: texto extraído ilegível (PDF de 2 páginas com fontes codificadas; só símbolos)",
+ "periodo": null,
+ "local": null,
+ "atuacao": null,
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "Não foi possível ler o conteúdo: a extração devolveu apenas símbolos sem sentido nas 2 páginas. Nenhum dado foi registrado e o número do painel (78) não pôde ser conferido.",
+ "observacao": "",
+ "omitir": false
+}

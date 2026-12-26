@@ -1,0 +1,22 @@
+{
+ "orgao": "018 - SLU",
+ "cod_ra": "P007",
+ "file_id": "1QHJxNG255CQuBCQbjlwAF6AG3A6zA8nn",
+ "arquivo": "de_cara_nova.xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Planilha com uma única linha: serviço 'GDF de cara nova', quantidade '10% do planejado'.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "GDF de cara nova",
+   "quantidade": "10% do planejado"
+  }
+ ],
+ "ressalvas": "Arquivo tem só uma linha de dado ('GDF de cara nova' = '10% do planejado'); não cita Planaltina, datas, nem número absoluto, e não diz qual é o planejado. Sem total de atendimentos. Painel sem número para este órgão.",
+ "observacao": "",
+ "omitir": false
+}

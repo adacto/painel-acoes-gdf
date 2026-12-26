@@ -1,0 +1,50 @@
+{
+ "orgao": "019 - SEC Mulher",
+ "cod_ra": "P011",
+ "file_id": "16paPHlCEbRHNXBpORUOCLDc4kE3BRG2d",
+ "arquivo": "GDF EM SUA PORTA - SUBPROTM ESTRUTURAL.pdf",
+ "leitura": "ok",
+ "periodo": "30/07 À 04/08, 8h até 16h",
+ "local": "Estrutural",
+ "atuacao": "Stand do Comitê de Proteção à Mulher (SUBPROTM): busca ativa e entrega de cartilhas e pockets informativos.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Materiais distribuídos",
+   "quantidade": "866"
+  },
+  {
+   "servico": "Cartilhas",
+   "quantidade": "150"
+  },
+  {
+   "servico": "Pockets",
+   "quantidade": "200"
+  },
+  {
+   "servico": "Mulheres com quem se conversou de maneira direta",
+   "quantidade": "aproximadamente 130"
+  },
+  {
+   "servico": "Encaminhamentos ao Comitê de Proteção à Mulher da Estrutural",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Casos de vítimas de violência (entre os encaminhamentos)",
+   "quantidade": "4"
+  },
+  {
+   "servico": "Atendimentos de demanda social (entre os encaminhamentos)",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Stand do Comitê de Proteção à Mulher",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "O relatório não declara total de atendimentos e o painel não tem número para este órgão. Números aproximados: 'aproximadamente 130 mulheres' e público estimado de 'aproximadamente 200 pessoas por dia' (do evento, não do stand). Total de materiais não fecha: declara 866 materiais, mas detalha só 150 cartilhas + 200 pockets (350). A data do relatório é '30/07 À 04/08', diferente do período da edição informado pelos demais órgãos (27 a 31/07/2026); ano não informado. O evento é chamado de 'GDF em Sua Porta'.",
+ "observacao": "",
+ "omitir": false
+}

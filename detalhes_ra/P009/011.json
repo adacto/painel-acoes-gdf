@@ -1,0 +1,17 @@
+{
+ "orgao": "011 - CAESB",
+ "cod_ra": "P009",
+ "file_id": "1FrUDwvgUZXjj55WkOHfaEazEF3A6inbJ",
+ "arquivo": "Relatório GDF na Sua Porta - São Sebastião.pdf",
+ "leitura": "ok",
+ "periodo": "29/06 a 04/07/2026",
+ "local": "São Sebastião",
+ "atuacao": "Unidade móvel de fornecimento de água potável, atendimento comercial (Carreta Na Hora), ouvidoria e educação ambiental",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "O relatório não traz nenhum número de atendimentos. O único número é a capacidade da unidade móvel ('até 500 litros de água por dia'), que não é quantidade realizada. Painel = 63 não foi localizado no arquivo. O título interno do PDF é 'Relatório GDF na Sua Porta - Planaltina', embora o texto trate de São Sebastião. Período escrito começa em 29/06 (outros órgãos: 30/06).",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

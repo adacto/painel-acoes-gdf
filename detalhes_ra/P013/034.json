@@ -1,0 +1,26 @@
+{
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P013",
+ "file_id": "1zQwXSiOlGJkidlNJ3A1TWTaBoYUardWd",
+ "arquivo": "Atendimento_em_Movimento_Sol_Nascente_13Edicao.pdf",
+ "leitura": "ok",
+ "periodo": "17/08/2026 a 21/08/2026",
+ "local": "SOL NASCENTE / PÔR DO SOL",
+ "atuacao": "Projeto Atendimento em Movimento (SEAC): tabela diária de demandas e de CPF.",
+ "total_declarado": 362,
+ "total_trecho": "TOTAL 362 148 (colunas DEMANDAS e CPF)",
+ "conta": "demandas do projeto atendimento em movimento",
+ "itens": [
+  {
+   "servico": "Demandas – total",
+   "quantidade": "362"
+  },
+  {
+   "servico": "CPF – total",
+   "quantidade": "148"
+  }
+ ],
+ "ressalvas": "Confere com o painel (362); as somas diárias fecham (80+87+104+46+45=362 demandas; 32+39+36+20+21=148 na coluna CPF). O painel publica o total de DEMANDAS (362); o relatório traz também a coluna 'CPF' com total 148, sem explicar o que ela conta. O arquivo é só a tabela, sem descrição dos serviços e sem endereço.",
+ "observacao": "",
+ "omitir": false
+}

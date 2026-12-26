@@ -1,0 +1,54 @@
+{
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P004",
+ "file_id": "1rmpHVkuGZ3TjnpkzRsmEHg1HQLZX9X8c",
+ "arquivo": "Relatório da Ouvidoria-geral do DF",
+ "leitura": "ok",
+ "periodo": "18–22 mai 2026 (5 dias)",
+ "local": "Samambaia (RA XII)",
+ "atuacao": "Ouvidoria Itinerante (canal Eventos): registro de manifestações — reclamações, elogios, solicitações, sugestões.",
+ "total_declarado": 74,
+ "total_trecho": "74 manifestações · 5 dias",
+ "itens": [
+  {
+   "servico": "Reclamações",
+   "quantidade": "53"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "13"
+  },
+  {
+   "servico": "Solicitações",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Sugestão",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Informação",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Assunto mais demandado: GDF na Sua Porta",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Unidade mais demandada: SES — Saúde",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Unidade demandada: SEDES — Desenv. Social",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Unidade demandada: CAESB — Saneamento",
+   "quantidade": "8"
+  }
+ ],
+ "ressalvas": "Confere com o painel (74) e a classificação fecha (53+13+7+1+0). O número conta manifestações de ouvidoria (\"74 manifestações únicas\"), das quais 53 são reclamações. É um infográfico: a evolução diária (19, 23, 10, 12, 10) veio com rótulos de data separados dos valores no texto extraído.",
+ "conta": "manifestações registradas na Ouvidoria Itinerante",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,30 @@
+{
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P020",
+ "file_id": "1v3VNN_wqY9jDUwNuCDvb_XhBUQQHjMJ4",
+ "arquivo": "Relatório do ouvidor da RA Nucleo Bandeirante ",
+ "leitura": "ok",
+ "periodo": "13/10/2026 a 17/10/2026",
+ "local": "NÚCLEO BANDEIRANTE / VILA CAUHY - DF",
+ "atuacao": "Tenda da Ouvidoria: manifestações formalizadas (reclamações, elogios e solicitações) e orientações ao cidadão.",
+ "total_declarado": 19,
+ "total_trecho": "foram formalizadas 19 manifestações",
+ "itens": [
+  {
+   "servico": "Reclamações",
+   "quantidade": "14"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "03"
+  },
+  {
+   "servico": "Solicitações",
+   "quantidade": "02"
+  }
+ ],
+ "ressalvas": "Confere com o painel (19) e a soma fecha (14+3+2=19). O número conta manifestações formalizadas, não pessoas. Inconsistências internas do relatório: diz \"média de 4,2 por dia\" para 19 manifestações em 5 dias; os percentuais informados são 76%, 14% e 10%. O quadro \"orientações realizadas\" traz números (01 a 08) que o texto extraído não permite associar com segurança a cada tema, por isso não entraram em itens.",
+ "conta": "manifestações formalizadas na ouvidoria",
+ "observacao": "",
+ "omitir": false
+}

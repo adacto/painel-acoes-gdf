@@ -1,0 +1,58 @@
+{
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P002",
+ "file_id": "1oahVDFpWPElktjQnrPYpk38Lv_J2nzgh",
+ "arquivo": "PLANILHA DE ATENDIMENTO - PARANOA 13 A 17 .04.2026 (1).pdf",
+ "leitura": "ok",
+ "periodo": "13 A 17 DE ABRIL 2026",
+ "local": "PARANOÁ",
+ "atuacao": "Planilha de atendimentos por dia e por órgão (Autoatendimento, DETRAN, SEDES, DPDF, Neoenergia, SEEC, PROCON, PCDF Biometria, DF Legal, DER, CAESB, CODHAB).",
+ "total_declarado": 1492,
+ "total_trecho": "TOTAL ORGÃO 1 108 201 255 84 143 8 318 40 3 2 47 249 1492",
+ "itens": [
+  {
+   "servico": "TOTAL (todos os órgãos, 13 a 17/04)",
+   "quantidade": "1492"
+  },
+  {
+   "servico": "Total do dia 13/04/2026",
+   "quantidade": "294"
+  },
+  {
+   "servico": "Total do dia 14/04/2026",
+   "quantidade": "297"
+  },
+  {
+   "servico": "Total do dia 15/04/2026",
+   "quantidade": "307"
+  },
+  {
+   "servico": "Total do dia 16/04/2026",
+   "quantidade": "314"
+  },
+  {
+   "servico": "Total do dia 17/04/2026",
+   "quantidade": "280"
+  },
+  {
+   "servico": "PCDF BIOMETRIA (total do órgão)",
+   "quantidade": "318"
+  },
+  {
+   "servico": "DPDF (total do órgão)",
+   "quantidade": "255"
+  },
+  {
+   "servico": "CODHAB (total do órgão)",
+   "quantidade": "249"
+  },
+  {
+   "servico": "SEDES (total do órgão)",
+   "quantidade": "201"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1492); a soma dos totais diários fecha (294+297+307+314+280). O total é de atendimentos de VÁRIOS órgãos reunidos na planilha, vários dos quais também têm relatório próprio nesta RA (risco de dupla contagem se somados). Outros totais por órgão lidos: DETRAN 108, NEOENERGIA 84, SEEC 143, PROCON 8, AUTOATENDIMENTO 1. No texto extraído, a linha 'TOTAL ORGÃO' fica desalinhada depois de PCDF (os valores 40, 3, 2, 47 não correspondem todos às somas diárias das colunas DF LEGAL, DER e CAESB) e a linha de 17/04 tem um valor a menos; por isso essas colunas não foram registradas — conferir no PDF. Os números da planilha para outros órgãos diferem dos relatórios próprios deles (ex.: DPDF 255 aqui e 178 no relatório da Defensoria; CODHAB 249 aqui e 228 no da CODHAB; SEDES 201 aqui e 206 no da SEDES). O mesmo conteúdo foi depositado na pasta da SEJUS (024).",
+ "conta": "atendimentos de todos os órgãos na planilha do Na Hora",
+ "observacao": "",
+ "omitir": false
+}

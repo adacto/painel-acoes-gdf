@@ -1,0 +1,38 @@
+{
+ "orgao": "040 - CODHAB",
+ "cod_ra": "P005",
+ "file_id": "19tIoo0163Q8R_6AbqweKDYKPZURzgR0k",
+ "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - 26 de Setembro.pdf",
+ "leitura": "ok",
+ "periodo": "25 de maio a 29 de maio de 2026",
+ "local": "Região Administrativa de Vicente Pires - Rua 1, Entrada 2, Col. Agrícola 26 de Setembro",
+ "atuacao": "Carreta da Regularização: esclarecimento de dúvidas sobre regularização fundiária, orientações ao público e consultas de processos.",
+ "conta": "atendimentos na Carreta da Regularização",
+ "total_declarado": 209,
+ "total_trecho": "totalizando 209 atendimentos nesse período",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 25 de maio de 2026",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Atendimentos no dia 26 de maio de 2026",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Atendimentos no dia 27 de maio de 2026",
+   "quantidade": "123"
+  },
+  {
+   "servico": "Atendimentos no dia 28 de maio de 2026",
+   "quantidade": "14"
+  },
+  {
+   "servico": "Atendimentos no dia 29 de maio de 2026",
+   "quantidade": "48"
+  }
+ ],
+ "ressalvas": "Confere com o painel (209) e a soma diária fecha (16+8+123+14+48). O relatório ressalva que todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária'. O dia 27/05 concentra 123 dos 209. As frases diárias terminam em 'conforme .', sem o anexo referido.",
+ "observacao": "",
+ "omitir": false
+}

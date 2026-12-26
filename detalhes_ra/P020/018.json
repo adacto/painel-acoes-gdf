@@ -1,0 +1,38 @@
+{
+ "orgao": "018 - SLU",
+ "cod_ra": "P020",
+ "file_id": "1D696wnfLMO4trxeSFDDEh5FKBV0cvYkt",
+ "arquivo": "pintura_meio_fio.xlsx",
+ "leitura": "ok",
+ "periodo": "13/10/2026 a 16/10/2026 (datas de serviço)",
+ "local": null,
+ "atuacao": "Pintura e Frisagem de Meio-fio, circuito 32001, com km executado por dia.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Pintura e Frisagem de Meio-fio - 13/10/2026 (Total KM executado)",
+   "quantidade": "13.44"
+  },
+  {
+   "servico": "Pintura e Frisagem de Meio-fio - 14/10/2026 (Total KM executado)",
+   "quantidade": "9.56"
+  },
+  {
+   "servico": "Pintura e Frisagem de Meio-fio - 15/10/2026 (Total KM executado)",
+   "quantidade": "14.12"
+  },
+  {
+   "servico": "Pintura e Frisagem de Meio-fio - 16/10/2026 (Total KM executado)",
+   "quantidade": "16.73"
+  },
+  {
+   "servico": "Total KM executado no período",
+   "quantidade": "53.85"
+  }
+ ],
+ "ressalvas": "A linha \"Total de KM ecexutado\" da planilha está com erro de fórmula (\"#REF!\"), portanto o arquivo não declara total; 53,85 km é soma feita aqui dos quatro lançamentos diários. A planilha não cita a RA nem a edição (só código do circuito 32001); não há lançamento em 17/10. A unidade é km de meio-fio, não atendimentos. Sem número no painel.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

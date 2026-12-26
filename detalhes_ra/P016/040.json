@@ -1,0 +1,38 @@
+{
+ "orgao": "040 - CODHAB",
+ "cod_ra": "P016",
+ "file_id": "1Py90vU-kHA1yCsu72R1TnLeW5k0-Jo0e",
+ "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - SANTA MARIA.pdf",
+ "leitura": "ok",
+ "periodo": "08 a 12 de setembro de 2026",
+ "local": "Administração Regional de Santa Maria",
+ "atuacao": "Carreta da Regularização: esclarecimentos sobre regularização fundiária, orientações ao público e consultas de processos.",
+ "total_declarado": 336,
+ "total_trecho": "totalizando 336 atendimentos nesse período",
+ "itens": [
+  {
+   "servico": "Dia 08 de setembro de 2026 – atendimentos",
+   "quantidade": "48"
+  },
+  {
+   "servico": "Dia 09 de setembro de 2026 – atendimentos",
+   "quantidade": "62"
+  },
+  {
+   "servico": "Dia 10 de setembro de 2026 – atendimentos",
+   "quantidade": "77"
+  },
+  {
+   "servico": "Dia 11 de setembro de 2026 – atendimentos",
+   "quantidade": "67"
+  },
+  {
+   "servico": "'Dia 18 de setembro de 2026' (como escrito) – atendimentos",
+   "quantidade": "82"
+  }
+ ],
+ "ressalvas": "Confere com o painel (336); a soma dos cinco lançamentos diários fecha em 336. O quinto lançamento está escrito como 'Dia 18 de setembro de 2026', embora o próprio relatório declare que cobre os dias 08, 09, 10, 11 e 12 de setembro — data divergente dentro do arquivo. O relatório informa que todos os atendimentos 'referem-se exclusivamente a dúvidas acerca da regularização fundiária'. A planilha do posto (órgão 021) também tem uma coluna CODHAB, com números diferentes; os arquivos não dizem se há sobreposição.",
+ "conta": "atendimentos na Carreta da Regularização",
+ "observacao": "",
+ "omitir": false
+}

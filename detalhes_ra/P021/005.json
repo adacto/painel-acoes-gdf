@@ -1,0 +1,46 @@
+{
+ "orgao": "005 - SEDET",
+ "cod_ra": "P021",
+ "file_id": "1EDcMxhgQPrReyHCAwHojE0BkK2_RDZBO",
+ "arquivo": "RelatÃ³rio Programa GDF na Sua Porta Riacho Fundo I.pdf",
+ "leitura": "ok",
+ "periodo": "19/10 a 23/10/2026, das 9h às 17h",
+ "local": "AC 03, Lote 06, estacionamento ao lado do Conselho Tutelar, próximo à Administração Regional do Riacho Fundo I",
+ "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante",
+ "total_declarado": 874,
+ "total_trecho": "foram realizados 874 atendimentos",
+ "conta": "atendimentos na carreta da Agência do Trabalhador Itinerante",
+ "itens": [
+  {
+   "servico": "Cestas do Trabalhador entregues",
+   "quantidade": "178"
+  },
+  {
+   "servico": "Solicitações indeferidas (Cesta do Trabalhador)",
+   "quantidade": "327"
+  },
+  {
+   "servico": "Atendimentos e orientações sobre Cesta do Trabalhador, QualificaDF e RenovaDF",
+   "quantidade": "314"
+  },
+  {
+   "servico": "Cartas de encaminhamento para oportunidades de emprego",
+   "quantidade": "47"
+  },
+  {
+   "servico": "Orientações contábeis",
+   "quantidade": "06"
+  },
+  {
+   "servico": "Orientação e emissão de CTPS Digital",
+   "quantidade": "01"
+  },
+  {
+   "servico": "Orientação sobre o Programa Prospera",
+   "quantidade": "01"
+  }
+ ],
+ "ressalvas": "A soma dos itens listados (178+327+01+314+47+01+06) é 874, igual ao total declarado; o total inclui 327 solicitações indeferidas. O relatório registra que não houve atendimentos de Seguro-Desemprego nem orientações jurídicas.",
+ "observacao": "",
+ "omitir": false
+}

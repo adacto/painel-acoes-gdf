@@ -1,0 +1,22 @@
+{
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P001",
+ "file_id": "1UoF5wcMKNQXikhNHqn6_k43Lughg2NML",
+ "arquivo": "P001_conv",
+ "leitura": "ok",
+ "periodo": "datas na planilha: 29/06/2026, 30/09/2026, 01/07/2026, 02/07/2026 e 03/07/2026",
+ "local": "cabeçalho 'ITAPUÃ'; aba da planilha chamada 'SÃO SEBASTIÃO'",
+ "atuacao": "Atendimento carteiras de artesãos e manualistas, por data.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "atendimentos carteiras de artesãos e manualistas",
+ "itens": [
+  {
+   "servico": "Atendimento carteiras de artesãos e manualistas",
+   "quantidade": "12"
+  }
+ ],
+ "ressalvas": "ARQUIVO CITA OUTRA DATA E POSSIVELMENTE OUTRA RA: as datas dos lançamentos (29/06/2026 a 03/07/2026, mais uma linha com 30/09/2026) não são as do evento do Itapoã (30/03 a 01/04/2026); a aba se chama 'SÃO SEBASTIÃO', embora o cabeçalho diga 'ITAPUÃ'. Lançamentos: 3, 0, 2, 3 e 4, sem linha de total; a soma é 12, igual ao painel (12). A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) registra a SETUR como 'Não teve participação no evento'. Arquivo .xls (título no Drive 'P001_conv') lido por download; as datas estavam como número de série do Excel e foram convertidas.",
+ "observacao": "",
+ "omitir": false
+}

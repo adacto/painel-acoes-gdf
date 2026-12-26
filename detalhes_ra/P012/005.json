@@ -1,0 +1,46 @@
+{
+ "orgao": "005 - SEDET",
+ "cod_ra": "P012",
+ "file_id": "1YlIbF33cqqfYXqEWUOVZQROwUcfWcLjm",
+ "arquivo": "RelatÃ³rio Programa GDF na Sua Porta Sobradinho.pdf",
+ "leitura": "ok",
+ "periodo": "10 a 14 de agosto de 2026",
+ "local": "Setor Esportivo, ao lado do Estádio Augustinho Lima, Região Administrativa de Sobradinho",
+ "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante: vagas de emprego, Cesta do Trabalhador, CTPS Digital, seguro-desemprego.",
+ "total_declarado": 991,
+ "total_trecho": "Ao todo, foram realizados 991 atendimentos",
+ "itens": [
+  {
+   "servico": "Atendimentos e orientações relacionados a Cesta do Trabalhador, QualificaDF e RenovaDF",
+   "quantidade": "476"
+  },
+  {
+   "servico": "Cestas do Trabalhador entregues",
+   "quantidade": "321"
+  },
+  {
+   "servico": "Solicitações indeferidas (requerentes com benefícios incompatíveis)",
+   "quantidade": "136"
+  },
+  {
+   "servico": "Cartas de encaminhamento para oportunidades de emprego",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Orientações contábeis",
+   "quantidade": "05"
+  },
+  {
+   "servico": "Requerimentos de seguro-desemprego",
+   "quantidade": "02"
+  },
+  {
+   "servico": "Orientação jurídica",
+   "quantidade": "01"
+  }
+ ],
+ "ressalvas": "Confere com o painel (991) e a soma dos itens numéricos fecha (476+321+136+50+5+2+1 = 991). O total inclui 136 solicitações indeferidas de Cesta do Trabalhador. Emissões/orientações de CTPS Digital são citadas sem número. O relatório situa a ação em Sobradinho (não menciona Sobradinho II).",
+ "conta": "atendimentos na carreta da Agência do Trabalhador",
+ "observacao": "",
+ "omitir": false
+}

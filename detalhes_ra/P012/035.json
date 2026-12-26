@@ -1,0 +1,32 @@
+{
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P012",
+ "file_id": [
+  "1nGe1ALBREhYSgKxRL5kW2eeTQJSLsiir",
+  "176YtEGBl5yTpEWREA9hPUsH_wQ33HYAC"
+ ],
+ "arquivo": [
+  "GDF BATE SOBRADINHO.xls",
+  "ATENDIMENTO DE CARTEIRAS DE ARTESANATOS - SETUR - SOBRADINHO.xlsx"
+ ],
+ "leitura": "ok",
+ "periodo": "10/08/2026 a 14/08/2026 (lançamentos diários)",
+ "local": null,
+ "atuacao": "Atendimento de carteiras de artesãos e manualistas",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Arquivo .xls (cabeçalho 'SOBRADINHO'; aba 'SOBRADIMJO II') – atendimentos de 10 a 14/08/2026: 10, 12, 8, 7, 2",
+   "quantidade": "39"
+  },
+  {
+   "servico": "Arquivo .xlsx (cabeçalho 'RECANTO DAS EMAS') – atendimentos: 5, 8, 10, 12, 4",
+   "quantidade": "39"
+  }
+ ],
+ "ressalvas": "Nenhum dos dois arquivos traz linha de total, só lançamentos diários; painel sem número. Relação entre os arquivos (não fica clara nos próprios arquivos): (1) 'GDF BATE SOBRADINHO.xls' — lido por download (read_file_content não suporta .xls) — tem cabeçalho 'PROGRAMA GDF BATE À SUA PORTA / SOBRADINHO / ATENDIMENTO CARTEIRAS DE ARTESÃOS E MANUALISTAS', numa aba chamada 'SOBRADIMJO II', com 10, 12, 8, 7 e 2 atendimentos em 10 a 14/08/2026; (2) o .xlsx tem 'SOBRADINHO' só no título do arquivo: ARQUIVO CITA OUTRA RA, o cabeçalho interno diz 'RECANTO DAS EMAS / PROGRAMA GDF BATE À SUA PORTA, RECANTO DAS EMAS', com 5, 8, 10, 12 e 4 atendimentos e datas grafadas de forma irregular ('10/08/2026', '8/11/2026', '8/12/2026', '13/082026', '14/082026'). As duas séries somam 39 cada, com valores diários diferentes. Não está escrito que uma seja de Sobradinho e a outra de Sobradinho II; os números não devem ser somados entre si sem confirmação do órgão.",
+ "conta": "atendimentos de carteira de artesão",
+ "observacao": "",
+ "omitir": false
+}

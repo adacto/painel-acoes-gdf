@@ -1,0 +1,26 @@
+{
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P003",
+ "file_id": "1hMp1clw4TogthRkoswq121qO6rbQpWb0",
+ "arquivo": "gdf relatório.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Articulação com Embaixadas para atividades culturais, educativas e institucionais nas ações itinerantes do Programa.",
+ "total_declarado": null,
+ "total_trecho": "um total de 22 Embaixadas e cerca de 890 atendimentos a população",
+ "itens": [
+  {
+   "servico": "Embaixadas participantes",
+   "quantidade": "22"
+  },
+  {
+   "servico": "Atendimentos a população",
+   "quantidade": "cerca de 890"
+  }
+ ],
+ "conta": null,
+ "ressalvas": "ATENÇÃO: o relatório não cita o Riacho Fundo II nem qualquer Região Administrativa ou edição específica; é um relatório geral da participação de Embaixadas no Programa (fala em 'edições do Programa'), datado de 31/07/2026. Os números '22 Embaixadas' e 'cerca de 890 atendimentos' (aproximado) são do conjunto, sem separação por RA; por isso total_declarado ficou nulo: não há total declarado para esta RA. Não informa datas nem local das atividades. Painel sem número para o órgão.",
+ "observacao": "",
+ "omitir": false
+}

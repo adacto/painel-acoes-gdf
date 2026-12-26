@@ -1,0 +1,38 @@
+{
+ "orgao": "010 - DETRAN",
+ "cod_ra": "P016",
+ "file_id": "1jWoRh1TOann3_1y63bxZDyCKjz1rBMlR",
+ "arquivo": "Planilha GDF NA SUA PORTA - 16ª EDIÇÃO - SANTA MARIA - 2026 - EDUCAÇÃO DE TRÂNSITO",
+ "leitura": "ok",
+ "periodo": "08/09 a 12/09",
+ "local": "EDIÇÃO SANTA MARIA",
+ "atuacao": "Educação de trânsito: público atendido por dia no evento.",
+ "total_declarado": 1110,
+ "total_trecho": "TOTAL Público Atendido ... 1110",
+ "itens": [
+  {
+   "servico": "Público Atendido – Terça 08/09",
+   "quantidade": "300"
+  },
+  {
+   "servico": "Público Atendido – Quarta 09/09",
+   "quantidade": "250"
+  },
+  {
+   "servico": "Público Atendido – Quinta 10/09",
+   "quantidade": "210"
+  },
+  {
+   "servico": "Público Atendido – Sexta 11/09",
+   "quantidade": "200"
+  },
+  {
+   "servico": "Público Atendido – Sábado 12/09",
+   "quantidade": "150"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1110); a soma dos cinco dias fecha em 1110. A planilha tem uma única linha ('Público Atendido') e não descreve as atividades; 'educação de trânsito' consta apenas no título do arquivo. Todos os valores diários são números redondos. Ano não escrito nas datas da planilha (consta no título). Endereço não informado.",
+ "conta": "público atendido (educação de trânsito)",
+ "observacao": "",
+ "omitir": false
+}

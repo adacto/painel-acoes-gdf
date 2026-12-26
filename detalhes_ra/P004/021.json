@@ -1,0 +1,58 @@
+{
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P004",
+ "file_id": "1OSsZiER_z9zwhQe90av-JWR3eZhDaClc",
+ "arquivo": "PLANILHA DE ATENDIMENTO - samambaia 22.05.pdf",
+ "leitura": "ok",
+ "periodo": "18 a 22 de maio de 2026",
+ "local": "Samambaia",
+ "atuacao": "Planilha de atendimento por dia e por coluna (Autoatendimento, Detran, Sedes, DPDF, Neoenergia, SEEC, Procon, PCDF, DF Legal, DER, Caesb, RFB, Biometria, BRB Mobi).",
+ "total_declarado": 1947,
+ "total_trecho": "TOTAL ORGÃO ... 1947",
+ "itens": [
+  {
+   "servico": "PCDF",
+   "quantidade": "630"
+  },
+  {
+   "servico": "SEDES",
+   "quantidade": "516"
+  },
+  {
+   "servico": "DPDF",
+   "quantidade": "363"
+  },
+  {
+   "servico": "NEOENERGIA",
+   "quantidade": "112"
+  },
+  {
+   "servico": "DETRAN",
+   "quantidade": "89"
+  },
+  {
+   "servico": "SEEC",
+   "quantidade": "86"
+  },
+  {
+   "servico": "BIOMETRIA",
+   "quantidade": "37"
+  },
+  {
+   "servico": "DF LEGAL",
+   "quantidade": "35"
+  },
+  {
+   "servico": "CAESB",
+   "quantidade": "29"
+  },
+  {
+   "servico": "AUTOATENDIMENTO",
+   "quantidade": "17"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1947) e a soma das colunas fecha. Além dos 10 itens listados, a planilha traz BRB MOBI 17, PROCON 9, RFB 5 e DER 2. Totais diários: 338, 488, 384, 380 e 357. O total inclui colunas com nome de outros órgãos que têm relatório próprio nesta mesma RA (SEDES 516, DPDF 363, NEOENERGIA 112, DETRAN 89, DF LEGAL 35, CAESB 29, PROCON 9); o arquivo não diz se esses atendimentos também constam dos relatórios daqueles órgãos. O arquivo não traz o nome \"Na Hora\" no corpo (só títulos de colunas). O mesmo quadro aparece no arquivo listado para o órgão 024 - SEJUS.",
+ "conta": "atendimentos da planilha por órgão/serviço (total geral)",
+ "observacao": "",
+ "omitir": false
+}

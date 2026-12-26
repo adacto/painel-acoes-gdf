@@ -1,0 +1,26 @@
+{
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P021",
+ "file_id": "1H9bsI322pG21f8F2zP5P_eI9eW2X3kYH",
+ "arquivo": "GDF - Riacho Fundo I.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Participação de Embaixadas em espaço institucional, com atividades culturais, educativas e distribuição de materiais",
+ "total_declarado": 290,
+ "total_trecho": "participação de 26 Embaixadas, com aproximadamente 290 atendimentos à população",
+ "conta": "atendimentos à população nas atividades das embaixadas (aproximado)",
+ "itens": [
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "aproximadamente 290"
+  },
+  {
+   "servico": "Embaixadas participantes",
+   "quantidade": "26"
+  }
+ ],
+ "ressalvas": "Número aproximado ('aproximadamente 290'). O relatório não traz datas e apresenta o número como resultado da iniciativa de convite às Embaixadas para o Programa, com lista de 26 países, sem dizer que os 290 atendimentos são só do Riacho Fundo; sobre o Riacho Fundo, o texto destaca especificamente a participação das Embaixadas da Coreia do Sul e do Japão (distribuição de materiais impressos e biscoitos da sorte), sem quantidade.",
+ "observacao": "",
+ "omitir": false
+}

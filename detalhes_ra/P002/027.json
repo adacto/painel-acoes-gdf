@@ -1,0 +1,42 @@
+{
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P002",
+ "file_id": "1tmSZhfKi73ptBL8q2OK3yhjMniJKlrEI",
+ "arquivo": "Relatório da Ouvidoria da RA Paranoá",
+ "leitura": "ok",
+ "periodo": "13/04 à 17/04/2026",
+ "local": "Administração Regional do Paranoá",
+ "atuacao": "Ouvidoria itinerante: recebimento de manifestações (reclamações, elogios, solicitações, denúncias, sugestões) e orientações.",
+ "total_declarado": 99,
+ "total_trecho": "O evento consolidou 99 registros",
+ "itens": [
+  {
+   "servico": "Registros consolidados",
+   "quantidade": "99"
+  },
+  {
+   "servico": "Reclamações",
+   "quantidade": "67"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "22"
+  },
+  {
+   "servico": "Solicitações",
+   "quantidade": "8"
+  },
+  {
+   "servico": "Denúncias",
+   "quantidade": "6"
+  },
+  {
+   "servico": "Sugestões",
+   "quantidade": "5"
+  }
+ ],
+ "ressalvas": "Confere com o painel (99). Porém a tabela por tipologia NÃO fecha: 67+22+8+6+5 = 108, não 99; os percentuais também são inconsistentes entre si (67 = 67,7% e 22 = 22,2% usam base 99; 8 = 7,92%, 6 = 5,94% e 5 = 4,95% usam base 101). O relatório é assinado pela Ouvidoria da RA Paranoá e diz que os registros reúnem ouvidorias de vários órgãos (Administrações do Paranoá e Jardim Botânico, CAESB, CEB, SEAGRI, IBRAM, OGDF, Governadoria, Controladoria) — o relatório do IBRAM (022) declara o mesmo número, 99. Parte das manifestações estava em papel, 'em processo de migração' para o Participa DF. O item 6 lista orientações 'que não foram registrados' (fora dos 99).",
+ "conta": "registros (manifestações) de ouvidoria no evento",
+ "observacao": "",
+ "omitir": false
+}

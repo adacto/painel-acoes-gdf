@@ -1,0 +1,30 @@
+{
+ "orgao": "032 - Ciências e Tecnologia",
+ "cod_ra": "P016",
+ "file_id": "1ipyzUz3KEfMuvW4AAIgeKBGeUCTOHjPG",
+ "arquivo": "GDF Santa Maria.xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "GDF Santa Maria",
+ "atuacao": "Listas de pessoas por trilha: Inteligência Artificial, Audiovisual e Informática.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Aba 'Inteligência Artificial' – linhas (pessoas listadas)",
+   "quantidade": "76"
+  },
+  {
+   "servico": "Aba 'Audiovisual' – linhas (pessoas listadas)",
+   "quantidade": "76"
+  },
+  {
+   "servico": "Aba 'Informática' – linhas (pessoas listadas)",
+   "quantidade": "76"
+  }
+ ],
+ "ressalvas": "O arquivo NÃO declara total nem traz qualquer número de atendimento: é composto só de três listas nominais (colunas Nome, CPF, Região, Local de atendimento, Trilha) — nomes e CPFs não copiados. Cada aba tem 76 linhas; painel = 228 corresponde a 76 × 3 (contagem feita fora do arquivo). As três abas trazem exatamente as mesmas 76 pessoas (conferido pelo campo de identificação, lendo o .xlsx baixado): 228 é o número de inscrições por trilha, e as pessoas distintas são 76. O arquivo não informa datas nem descreve a atividade (oficina, curso, inscrição); só o nome das trilhas.",
+ "conta": "linhas das listas por trilha (76 pessoas × 3 trilhas)",
+ "observacao": "",
+ "omitir": false
+}

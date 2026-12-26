@@ -1,0 +1,50 @@
+{
+ "orgao": "005 - SEDET",
+ "cod_ra": "P016",
+ "file_id": "1Qitjql8TY1IfkHbA4kKyQvjtEiNTkMN0",
+ "arquivo": "RelatÃ³rio Programa GDF na Sua Santa Maria.pdf",
+ "leitura": "ok",
+ "periodo": "08 a 12 de setembro de 2026",
+ "local": "Conj. H, QC 1 - estacionamento ao lado do Ginásio Poliesportivo de Santa Maria-DF",
+ "atuacao": "Carreta SEDET Mais Perto de Você – Agência do Trabalhador Itinerante.",
+ "total_declarado": 455,
+ "total_trecho": "foram realizados 455 atendimentos",
+ "itens": [
+  {
+   "servico": "Atendimentos e orientações relacionados aos programas Cesta do Trabalhador, QualificaDF, Programa Prospera e RenovaDF",
+   "quantidade": "177"
+  },
+  {
+   "servico": "Indeferimento de solicitações (requerentes já recebendo benefícios incompatíveis com o programa)",
+   "quantidade": "151"
+  },
+  {
+   "servico": "Cestas do Trabalhador entregues",
+   "quantidade": "109"
+  },
+  {
+   "servico": "Cartas de encaminhamento para oportunidades de emprego",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Orientações contábeis",
+   "quantidade": "04"
+  },
+  {
+   "servico": "Orientações jurídicas",
+   "quantidade": "03"
+  },
+  {
+   "servico": "Atendimento de orientação e emissão de Carteira de Trabalho Digital (CTPS Digital)",
+   "quantidade": "01"
+  },
+  {
+   "servico": "Atendimento de qualificação profissional",
+   "quantidade": "01"
+  }
+ ],
+ "ressalvas": "Confere com o painel (455). A soma dos itens discriminados no texto dá 457 (177 + 151 + 109 + 11 + 4 + 3 + 1 + 1), 2 a mais que o total declarado de 455; o relatório não explica a diferença. O total inclui 151 solicitações indeferidas.",
+ "conta": "atendimentos na carreta da Agência do Trabalhador",
+ "observacao": "",
+ "omitir": false
+}

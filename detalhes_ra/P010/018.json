@@ -1,0 +1,22 @@
+{
+ "orgao": "018 - SLU",
+ "cod_ra": "P010",
+ "file_id": "1lvI9SBfM7dXdrd15-beQ7ZUfXRlt3CnU",
+ "arquivo": "animais_mortos.xlsx",
+ "leitura": "ok",
+ "periodo": "13/07/2026 a 18/07/2026",
+ "local": null,
+ "atuacao": "Coleta de animais mortos.",
+ "total_declarado": 25,
+ "total_trecho": "Coleta de Animais Mortos,25 Animais",
+ "conta": "animais mortos coletados",
+ "itens": [
+  {
+   "servico": "Coleta de Animais Mortos",
+   "quantidade": "25 Animais"
+  }
+ ],
+ "ressalvas": "Painel sem número para o órgão nesta RA; o arquivo declara 25 animais (quantidade de animais coletados, não atendimentos a pessoas). O período escrito vai até 18/07/2026. O arquivo (animais_mortos.xlsx) traz só esse serviço e não cita a RA no conteúdo.",
+ "observacao": "",
+ "omitir": false
+}

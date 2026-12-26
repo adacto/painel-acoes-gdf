@@ -1,0 +1,30 @@
+{
+ "orgao": "045 - SEPE",
+ "cod_ra": "P006",
+ "file_id": "19VmO_Ktu1WIBESL_-YWidCvHSNzTWdzM",
+ "arquivo": "GDF_NA_SUA_PORTA_CEILANDIA.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Plano estratégico de atuação do programa Adote uma Praça em Ceilândia, com locais potenciais para adoção e visitas in loco",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Locais potenciais para adoção: Praça do Cidadão; Praça da Bíblia; Praça dos Eucaliptos; Feira Central de Ceilândia e Entorno; Parque Urbano do Setor O – áreas de apoio e entorno",
+   "quantidade": null
+  },
+  {
+   "servico": "Possíveis prospecções (locais prioritários): Praça da Bíblia; Entorno da Feira Central; Praça dos Eucaliptos",
+   "quantidade": null
+  },
+  {
+   "servico": "Visitas in loco e reuniões com colégios, comerciantes e moradores interessados em adotar áreas",
+   "quantidade": null
+  }
+ ],
+ "ressalvas": "O documento é um plano ('Plano Estratégico de Atuação'), não um relatório de execução: não informa período do evento, número de atendimentos nem adoções concluídas; traz apenas 'Governo do Distrito Federal | 2026'. A seção 'Visitas in loco' são anotações informais em primeira pessoa, com nomes de particulares (não copiados) e sem datas nem total. O texto do perfil socioeconômico admite dados 'inferidos do padrão de Samambaia' e recomenda verificação dos dados de empresas. A cifra de R$ 8 milhões refere-se a obras anteriores do Parque Urbano do Setor O, não a esta edição.",
+ "conta": null,
+ "observacao": "O documento é um plano de atuação, não um relatório de execução: não traz números nem período.",
+ "omitir": true
+}

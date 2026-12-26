@@ -1,0 +1,22 @@
+{
+ "orgao": "050 - Emater",
+ "cod_ra": "P017",
+ "file_id": "1FPDgElZII0_CdVt2jGnDGiifOlDLlkGp",
+ "arquivo": "Edição Brazlândia.docx",
+ "leitura": "ok",
+ "periodo": "ao longo de toda a semana (sem datas)",
+ "local": "Edição Brazlândia",
+ "atuacao": "Atendimentos realizados pela Emater-DF no GDF na sua Porta.",
+ "total_declarado": 14,
+ "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 14 pessoas",
+ "itens": [
+  {
+   "servico": "Pessoas atendidas ao longo de toda a semana",
+   "quantidade": "14 pessoas"
+  }
+ ],
+ "ressalvas": "Confere com o painel (14). O relatório tem uma única frase com o número; não descreve os serviços prestados nem as datas. Traz o nome do servidor responsável pela informação: não copiado.",
+ "conta": "pessoas atendidas pela Emater-DF",
+ "observacao": "",
+ "omitir": false
+}

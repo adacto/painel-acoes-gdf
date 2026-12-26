@@ -1,0 +1,42 @@
+{
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P011",
+ "file_id": "14tBfamjbYEyC1uKNNvpF5RnFweu5lqGwOMbT5ff1zJQ",
+ "arquivo": "relatorio_atendimentos_neoenergia_separado",
+ "leitura": "ok",
+ "periodo": "jul-26",
+ "local": null,
+ "atuacao": "Atendimentos comerciais, orientação e cadastro TSEE e podas de árvores.",
+ "total_declarado": 135,
+ "total_trecho": "TOTAL DE ATENDIMENTOS / AÇÕES 135",
+ "conta": "atendimentos e ações (comerciais, TSEE e podas)",
+ "itens": [
+  {
+   "servico": "Orientados TSEE",
+   "quantidade": "17"
+  },
+  {
+   "servico": "Cadastrados TSEE",
+   "quantidade": "6"
+  },
+  {
+   "servico": "Clientes Atendidos em Troca de Lâmpadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Lâmpadas Trocadas",
+   "quantidade": "0"
+  },
+  {
+   "servico": "Atendimentos Comerciais",
+   "quantidade": "109"
+  },
+  {
+   "servico": "Podas de Árvores",
+   "quantidade": "3"
+  }
+ ],
+ "ressalvas": "Confere com o painel (135) e a soma fecha (17+6+0+0+109+3). O total é de 'atendimentos / ações': soma pessoas orientadas/cadastradas e atendimentos com 3 podas de árvores. O período informado é só 'jul-26', sem os dias. A sigla TSEE não é explicada no arquivo. A leitura devolveu a aba 'Estrutural'; o nome do arquivo ('..._separado') sugere outras abas, não devolvidas. A planilha do Na Hora desta edição (órgão 021) traz coluna NEOENERGIA com 110.",
+ "observacao": "",
+ "omitir": false
+}

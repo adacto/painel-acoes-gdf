@@ -1,0 +1,26 @@
+{
+ "orgao": "044 - Família",
+ "cod_ra": "P020",
+ "file_id": "1iZV6TPONhUmo7l2NARUP47_3vAWSlcVU",
+ "arquivo": "RELATÓRIO Nucleo Bandeirante.pdf",
+ "leitura": "ok",
+ "periodo": "13 a 17 de Outubro de 2026",
+ "local": "Região Administrativa do Núcleo Bandeirante",
+ "atuacao": "Programas Família Protegida e Família Resiliente: atendimento, orientação e acolhimento ao público.",
+ "total_declarado": 29,
+ "total_trecho": "Atendimentos realizados: 29",
+ "itens": [
+  {
+   "servico": "Atendimentos realizados",
+   "quantidade": "29"
+  },
+  {
+   "servico": "Orientação educacional realizada",
+   "quantidade": "29"
+  }
+ ],
+ "ressalvas": "Confere com o painel (29). O relatório traz duas linhas com o mesmo número (atendimentos realizados: 29; orientação educacional realizada: 29), sem dizer se são as mesmas pessoas.",
+ "conta": "atendimentos dos programas Família Protegida e Família Resiliente",
+ "observacao": "",
+ "omitir": false
+}

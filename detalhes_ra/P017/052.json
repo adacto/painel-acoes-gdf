@@ -1,0 +1,26 @@
+{
+ "orgao": "052 - JUCIS",
+ "cod_ra": "P017",
+ "file_id": "1FRm_8BUIwWqCdxld7PRhCwyPd0i7_aSo",
+ "arquivo": "Brazlândia.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Brazlândia",
+ "atuacao": "Atendimentos da JUCIS/DF: instrução para solicitar cópia de contrato social e andamento de processo.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Instrução para solicitar cópia de contrato social",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Andamento de processo na JUCIS/DF",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "O relatório não escreve total: lista dois atendimentos de 1 cada; o painel (2) corresponde à soma dessas duas linhas. Não informa datas. Para registro: a planilha do Na Hora (órgão 021) traz a coluna JUCIS com 0.",
+ "conta": "atendimentos da JUCIS/DF (dois, de 1 cada)",
+ "observacao": "",
+ "omitir": false
+}

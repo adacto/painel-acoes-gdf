@@ -1,0 +1,38 @@
+{
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P021",
+ "file_id": "1R0LpKVHHvVwlYE6EXni7ahV9Wgd4uY2h",
+ "arquivo": "Relatório da Ouvidora da RA RIACHO FUNDO I ",
+ "leitura": "ok",
+ "periodo": "19/10/2026 a 23/10/2026",
+ "local": "Tenda da Ouvidoria - Riacho Fundo I",
+ "atuacao": "Atendimento e entrevistas com cidadãos na Tenda da Ouvidoria e de forma proativa junto à comunidade",
+ "total_declarado": 76,
+ "total_trecho": "foram formalizadas 76 manifestações, sendo 36 reclamações, 16 elogios e 24 solicitações",
+ "conta": "manifestações formalizadas na Tenda da Ouvidoria",
+ "itens": [
+  {
+   "servico": "Manifestações formalizadas",
+   "quantidade": "76"
+  },
+  {
+   "servico": "Reclamações",
+   "quantidade": "36"
+  },
+  {
+   "servico": "Solicitações",
+   "quantidade": "24"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Registros nos dois primeiros dias",
+   "quantidade": "31"
+  }
+ ],
+ "ressalvas": "36+16+24 = 76. Os percentuais do próprio relatório não batem entre si nem com essas quantidades: o gráfico traz Reclamação 52,2%, Solicitação 31,9% e Elogio 15,9%; as considerações finais dizem 50%, 30% e 20%. A média escrita é 14,40 por dia para 76 manifestações em 5 dias. O relatório também lista orientações por órgão, sem quantidade associada de forma legível.",
+ "observacao": "",
+ "omitir": false
+}

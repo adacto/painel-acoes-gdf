@@ -1,0 +1,17 @@
+{
+ "orgao": "011 - CAESB",
+ "cod_ra": "P011",
+ "file_id": "1RfvOkL1g1tOvU7APyjICUCcmRRTSwrm4",
+ "arquivo": "Relatório GDF na Sua Porta - Estrutural.pdf",
+ "leitura": "ok",
+ "periodo": "27/07 a 31/07/2026",
+ "local": null,
+ "atuacao": "Unidade móvel de fornecimento de água potável, atendimento comercial (Carreta Na Hora), atendimento de Ouvidoria e educação ambiental.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "O relatório NÃO traz nenhum número de atendimentos; painel = 57 não aparece neste arquivo e sua origem não é localizável aqui. O único número é capacidade ('até 500 litros de água por dia'), não quantidade realizada. O título cita Estrutural, mas o texto diz que a Caesb participou 'na Região Administrativa do Recanto das Emas' (provável texto reaproveitado de outra edição); cita ainda visita da equipe de governo às obras em Santa Luzia. A planilha do Na Hora desta edição (órgão 021) registra 171 na coluna CAESB, número também diferente do painel.",
+ "observacao": "",
+ "omitir": false
+}

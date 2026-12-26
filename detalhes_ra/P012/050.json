@@ -1,0 +1,28 @@
+{
+ "orgao": "050 - Emater",
+ "cod_ra": "P012",
+ "file_id": [
+  "14VwrOkP9RDO4O4aXgl4FWDwEnvHV9yYi",
+  "1jPEe5rUbyeIZ5ttFRf0Pec7-zb6Z-Q1S"
+ ],
+ "arquivo": [
+  "Edição Sobradinho.docx",
+  "Edição Sobradinho.docx"
+ ],
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimentos realizados pela Emater-DF no GDF na sua porta – Edição Sobradinho",
+ "total_declarado": 67,
+ "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 67 pessoas",
+ "itens": [
+  {
+   "servico": "Pessoas atendidas ao longo de toda a semana",
+   "quantidade": "67"
+  }
+ ],
+ "ressalvas": "Confere com o painel (67). Relatório de uma única linha: não informa datas, local nem tipo de serviço prestado. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata; não contar duas vezes). Cita 'Edição Sobradinho', sem separar as duas regiões. Nome do responsável pela informação não copiado.",
+ "conta": "pessoas atendidas",
+ "observacao": "",
+ "omitir": false
+}

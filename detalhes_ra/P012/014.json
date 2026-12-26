@@ -1,0 +1,38 @@
+{
+ "orgao": "014 - SEPAN",
+ "cod_ra": "P012",
+ "file_id": "1Oka48Gv5mVgqNflXh2sbIjvcFa8A-_Yv",
+ "arquivo": "GDF na Sua Porta Sobradinho (1).pdf",
+ "leitura": "ok",
+ "periodo": "10 a 14 de agosto de 2026",
+ "local": null,
+ "atuacao": "Distribuição ao público de vagas de castração nas clínicas credenciadas para o Programa de Castração",
+ "total_declarado": 468,
+ "total_trecho": "foram distribuídas ao público 468 vagas de castração",
+ "itens": [
+  {
+   "servico": "Vagas de castração distribuídas",
+   "quantidade": "468"
+  },
+  {
+   "servico": "Vagas – cadelas",
+   "quantidade": "183"
+  },
+  {
+   "servico": "Vagas – gatas",
+   "quantidade": "119"
+  },
+  {
+   "servico": "Vagas – cachorros",
+   "quantidade": "98"
+  },
+  {
+   "servico": "Vagas – gatos",
+   "quantidade": "68"
+  }
+ ],
+ "ressalvas": "Confere com o painel (468) e a soma por espécie fecha (98+183+119+68 = 468). O número é de VAGAS de castração distribuídas, não de castrações realizadas nem de pessoas atendidas. Local não informado; cita só 'Sobradinho/DF'.",
+ "conta": "vagas de castração distribuídas",
+ "observacao": "",
+ "omitir": false
+}

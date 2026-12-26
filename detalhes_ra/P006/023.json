@@ -1,0 +1,41 @@
+{
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P006",
+ "file_id": "1s8dy5msIF-vHLeM1KK2T2rqlw7SIck6Hdu1I6s3poJc",
+ "arquivo": "NeoEnergia GDF_na_Sua_Porta_Resultados_2026_Ceilândia",
+ "leitura": "ok",
+ "periodo": "jun.-26",
+ "local": "Ceilândia",
+ "atuacao": "Orientação e cadastro TSEE, troca de lâmpadas e atendimentos comerciais (tabela de resultados por localidade).",
+ "total_declarado": 1779,
+ "total_trecho": "Subtotal 1.779 / Total detalhado 1.779",
+ "itens": [
+  {
+   "servico": "Lâmpadas trocadas",
+   "quantidade": "1.156"
+  },
+  {
+   "servico": "Clientes atendidos em troca de lâmpadas",
+   "quantidade": "286"
+  },
+  {
+   "servico": "Orientados TSEE",
+   "quantidade": "236"
+  },
+  {
+   "servico": "Atendimentos comerciais",
+   "quantidade": "98"
+  },
+  {
+   "servico": "Cadastrados TSEE",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Podas",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1779). O subtotal 1.779 é a soma de todas as colunas (236+3+286+1.156+98+0) e por isso inclui 1.156 lâmpadas trocadas (objetos) junto com os 286 clientes atendidos nessa mesma troca; não é contagem de pessoas. Período só como 'jun.-26', sem dias; endereço não informado.",
+ "conta": "subtotal do relatório: atendimentos e lâmpadas trocadas",
+ "observacao": ""
+}

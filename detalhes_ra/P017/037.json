@@ -1,0 +1,22 @@
+{
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P017",
+ "file_id": "1bhs0-tJS9xw2ffkMvk8vMKy5Jgim2CBO",
+ "arquivo": "Brazlândia.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Região Administrativa de Brazlândia",
+ "atuacao": "Projeto Mala do Livro: distribuição gratuita de exemplares à população e informações sobre o programa.",
+ "total_declarado": 500,
+ "total_trecho": "distribuição gratuita de aproximadamente 500 exemplares à população",
+ "itens": [
+  {
+   "servico": "Exemplares distribuídos gratuitamente (Projeto Mala do Livro)",
+   "quantidade": "aproximadamente 500"
+  }
+ ],
+ "ressalvas": "Número aproximado ('aproximadamente 500 exemplares'). Coincide com o painel (500), mas o número é de livros distribuídos, não de pessoas atendidas. O arquivo não informa datas.",
+ "conta": "livros distribuídos (Mala do Livro)",
+ "observacao": "",
+ "omitir": false
+}

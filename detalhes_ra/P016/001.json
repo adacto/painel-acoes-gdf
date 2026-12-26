@@ -1,0 +1,58 @@
+{
+ "orgao": "001 - SES",
+ "cod_ra": "P016",
+ "file_id": "1JFvL346LzfiTHG2n5IC1XE_fYq2tJWI2",
+ "arquivo": "Relatórios de Atendimentos - SES_DF - Santa Maria.pdf",
+ "leitura": "parcial",
+ "periodo": "08/09/2026 a 12/09/2026",
+ "local": null,
+ "atuacao": "Ofertas em saúde em três quadros: odontologia, Implanon, absorventes, testes rápidos, vacinação; saúde mental (SUSAM); vigilância e visitas domiciliares.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "1º quadro (CATES, COASIS/COAPS) – TOTAL DE OFERTAS EM SAÚDE",
+   "quantidade": "7990"
+  },
+  {
+   "servico": "Quadro SUSAM – TOTAL DE OFERTAS EM SAÚDE",
+   "quantidade": "272"
+  },
+  {
+   "servico": "3º quadro (DIVAL, DIVISA, DISAT) – TOTAL DE OFERTAS EM SAÚDE",
+   "quantidade": "5053"
+  },
+  {
+   "servico": "Entrega kit higiene bucal – kits entregues",
+   "quantidade": "1.371"
+  },
+  {
+   "servico": "Orientação higiene bucal – pessoas orientadas",
+   "quantidade": "1.371"
+  },
+  {
+   "servico": "Atendimento Básico - Unidade de Odontologia Móvel – pessoas atendidas",
+   "quantidade": "223"
+  },
+  {
+   "servico": "TOTAL DE TESTES RÁPIDOS",
+   "quantidade": "264"
+  },
+  {
+   "servico": "TOTAL DE DOSES (vacinação)",
+   "quantidade": "92"
+  },
+  {
+   "servico": "Educação em Saúde Mental e prevenção da violência – participantes",
+   "quantidade": "136"
+  },
+  {
+   "servico": "Triagem em Saúde Mental - SAMIA – participantes",
+   "quantidade": "136"
+  }
+ ],
+ "ressalvas": "O relatório não traz um total geral único: traz três linhas 'TOTAL DE OFERTAS EM SAÚDE' (7990, 272 e 5053). Painel = 13315 corresponde à soma dessas três linhas (soma feita fora do relatório); cada uma fecha com os seus totais diários. Os totais são de 'ofertas em saúde', não de pessoas: incluem kits e absorventes entregues ao lado das pessoas atendidas pelo mesmo serviço, triagens ao lado do procedimento, testes, doses de vacina e, no 3º quadro, imóveis e depósitos inspecionados/tratados, imóveis fechados e recusados e animais vacinados. Leitura parcial: o texto extraído do PDF veio com a coluna de totais por linha embaralhada; só entraram em 'itens' os totais legíveis com segurança (os demais serviços têm apenas valores diários no texto extraído e não foram somados). Várias linhas com 0 nos cinco dias (nefrologia, práticas integrativas, atendimentos individuais de psicologia/assistência social/psiquiatria). Local não informado.",
+ "conta": "ofertas em saúde",
+ "observacao": "",
+ "omitir": false
+}

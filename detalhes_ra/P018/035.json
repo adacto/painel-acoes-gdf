@@ -1,0 +1,42 @@
+{
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P018",
+ "file_id": "1gOf9jOTuXjyQxf7IkU4-qEXvlMUH8pDZ",
+ "arquivo": "GDF BATE-GAMA.xlsx",
+ "leitura": "ok",
+ "periodo": "9/21/2026 a 9/25/2026 (datas como escritas na planilha)",
+ "local": null,
+ "atuacao": "Atendimento de carteiras de artesãos e manualistas.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Atendimentos em 9/21/2026",
+   "quantidade": "10"
+  },
+  {
+   "servico": "Atendimentos em 9/22/2026",
+   "quantidade": "14"
+  },
+  {
+   "servico": "Atendimentos em 9/23/2026",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Atendimentos em 9/24/2026",
+   "quantidade": "12"
+  },
+  {
+   "servico": "Atendimentos em 9/25/2026",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Atendimentos - total",
+   "quantidade": "67"
+  }
+ ],
+ "ressalvas": "A planilha não traz linha de total; só valores diários (10, 14, 16, 12, 15), cuja soma é 67, igual ao painel. O título interno é \"PROGRAMA GDF BATE À SUA PORTA\".",
+ "conta": "atendimentos de carteiras de artesãos e manualistas",
+ "observacao": "",
+ "omitir": false
+}

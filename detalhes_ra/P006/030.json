@@ -1,0 +1,41 @@
+{
+ "orgao": "030 - Juventude",
+ "cod_ra": "P006",
+ "file_id": "1D6yebVC5OnRxKxXiBUyJ95rYTQFAeXjd",
+ "arquivo": "Relatorio_SEJUVE_Ceilandia_Junho2026.pdf",
+ "leitura": "ok",
+ "periodo": "01 a 12 de Junho de 2026 (atividades em 01, 02, 03, 09, 10 e 12/06)",
+ "local": "CNM 01 — Praça do Restaurante Comunitário DJ Jamaika — Ceilândia Centro",
+ "atuacao": "Oficinas de Barbeiro (cortes gratuitos, com Projeto SW Studio) e de Confeitaria; informações do ID Jovem e Estatuto da Juventude.",
+ "total_declarado": 295,
+ "total_trecho": "TOTAL 6 dias · 8 sessões · 2 modalidades 295",
+ "itens": [
+  {
+   "servico": "Cadastros em 01/06 – barbeiro",
+   "quantidade": "44"
+  },
+  {
+   "servico": "Cadastros em 02/06 – confeitaria e barbeiro",
+   "quantidade": "69"
+  },
+  {
+   "servico": "Cadastros em 03/06 – barbeiro",
+   "quantidade": "58"
+  },
+  {
+   "servico": "Cadastros em 09/06 – barbeiro",
+   "quantidade": "65"
+  },
+  {
+   "servico": "Cadastros em 10/06 – barbeiro",
+   "quantidade": "46"
+  },
+  {
+   "servico": "Cadastros em 12/06 – confeitaria",
+   "quantidade": "13"
+  }
+ ],
+ "ressalvas": "Painel = 295 confere com o total de CADASTROS declarado (soma dos 6 dias fecha em 295). Inconsistência interna: a tabela geral dá 257 para a Oficina de Barbeiro, mas as faixas etárias dessa linha (22+69+88+54+18) e as sessões de barbeiro (44+38+58+65+46) somam 251; 257 + 44 daria 301, e só 251 + 44 fecha os 295. O relatório fala em \"6 sessões\" e \"seis dias\" de barbeiro, mas a programação lista barbeiro em 5 dias. Faixas etárias vão até 26–30 anos. Pintura de rosto, pipoca e apresentações não têm número.",
+ "conta": "cadastros nas oficinas",
+ "observacao": ""
+}

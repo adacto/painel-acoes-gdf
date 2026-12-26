@@ -1,0 +1,22 @@
+{
+ "orgao": "050 - Emater",
+ "cod_ra": "P007",
+ "file_id": "1DhHcrXbcMzKUOxH1VrwdbjQcrMUJ_sZ5",
+ "arquivo": "Edição Planaltina.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimentos realizados pela Emater-DF no GDF na sua porta – Edição Planaltina.",
+ "total_declarado": 30,
+ "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 30 pessoas",
+ "conta": "pessoas atendidas ao longo de toda a semana",
+ "itens": [
+  {
+   "servico": "Pessoas atendidas ao longo de toda a semana",
+   "quantidade": "30"
+  }
+ ],
+ "ressalvas": "Confere com o painel (30). O arquivo tem só essa informação: não diz datas, local nem quais serviços foram prestados. Traz o nome do responsável pela informação (não copiado).",
+ "observacao": "",
+ "omitir": false
+}

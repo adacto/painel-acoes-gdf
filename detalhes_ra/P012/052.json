@@ -1,0 +1,44 @@
+{
+ "orgao": "052 - JUCIS",
+ "cod_ra": "P012",
+ "file_id": [
+  "1jllSOTAWW0SmudhcqNaBKUi6pCDxVXvk",
+  "13wZEnkxTMZ35Lah_OYH6oEfr-RPoo5ZW"
+ ],
+ "arquivo": [
+  "Sobradinho I e II.pdf",
+  "Sobradinho I e II.pdf"
+ ],
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimentos da JUCIS DF: instruções sobre abertura de MEI, certidão de inteiro teor e baixa de empresa",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Instruções de Abertura de MEI (redirecionado para o SEBRAE)",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Instruções sobre como obter Certidão de Inteiro Teor de empresário individual",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Retorno – Instruções de Abertura de MEI (direcionado para o SEBRAE)",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Baixa da empresa",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Instruções sobre documentos a entregar na CODHAB (direcionado à CODHAB; grafada 'COHDAB' no arquivo)",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "Arquivo é só uma tabela (quantidade x assunto), sem linha de total, sem datas e sem local. Painel = 5 corresponde à soma das 5 linhas (1+1+1+1+1 = 5), soma feita fora do relatório. O cabeçalho diz 'Sobradinho e Sobradinho II': os atendimentos são das duas regiões em conjunto, sem separação. Uma das linhas é 'Retorno' de atendimento anterior sobre abertura de MEI. Os dois arquivos têm o mesmo título e conteúdo idêntico (duplicata; não contar duas vezes).",
+ "conta": "atendimentos",
+ "observacao": "",
+ "omitir": false
+}

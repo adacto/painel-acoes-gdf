@@ -1,0 +1,30 @@
+{
+ "orgao": "032 - Ciências e Tecnologia",
+ "cod_ra": "P017",
+ "file_id": "1tdcUWjKuY8zIpoMQQ4rP-lB94XOODWIb",
+ "arquivo": "GDF Brazlândia.xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "GDF Brazlândia (coluna 'Local de atendimento')",
+ "atuacao": "Listas nominais de inscritos nas trilhas Inteligência Artificial, Audiovisual e Informática.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Trilha Inteligência Artificial - linhas na lista",
+   "quantidade": "77"
+  },
+  {
+   "servico": "Trilha Audiovisual - linhas na lista",
+   "quantidade": "77"
+  },
+  {
+   "servico": "Trilha Informática - linhas na lista",
+   "quantidade": "77"
+  }
+ ],
+ "ressalvas": "A planilha não escreve total nem data: são três abas (uma por trilha) com lista nominal de pessoas com nome e CPF — dados pessoais NÃO copiados. Contagem minha: 77 linhas em cada aba, 231 no total, o que corresponde ao painel (231). A mesma relação de 77 pessoas se repete nas três abas: o painel conta 231 inscrições em trilhas, que correspondem a 77 pessoas. O arquivo não diz o que a lista representa (inscrição, matrícula ou atendimento); só traz as colunas Nome, CPF, Região, Local de atendimento e Trilha.",
+ "conta": "linhas nas listas nominais das três trilhas",
+ "observacao": "",
+ "omitir": false
+}

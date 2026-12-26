@@ -1,0 +1,50 @@
+{
+ "orgao": "041 - TERRACAP",
+ "cod_ra": "P016",
+ "file_id": "1iA9b4qZyqoMw9CBYTtYoHC4WdZguIWYAoUOIoGT9FcE",
+ "arquivo": "Dados - Terracap",
+ "leitura": "ok",
+ "periodo": "08/09 a 12/09",
+ "local": "Santa Maria",
+ "atuacao": "Atendimento GEATE: formalização de doação, escritura pública, andamento de processos, informações fundiárias e outros.",
+ "total_declarado": 28,
+ "total_trecho": "Total ... 28",
+ "itens": [
+  {
+   "servico": "Atendimento GEATE",
+   "quantidade": "28"
+  },
+  {
+   "servico": "Formalização de doação",
+   "quantidade": "18 atendimentos"
+  },
+  {
+   "servico": "Escritura Pública",
+   "quantidade": "03 atendimentos"
+  },
+  {
+   "servico": "Andamento de processos",
+   "quantidade": "02 atendimentos"
+  },
+  {
+   "servico": "Informações fundiárias",
+   "quantidade": "02 atendimentos"
+  },
+  {
+   "servico": "Negociação de Débitos",
+   "quantidade": "01 atendimento"
+  },
+  {
+   "servico": "Participar de licitação",
+   "quantidade": "01 atendimento"
+  },
+  {
+   "servico": "Outros assuntos: Novacap",
+   "quantidade": "01 atendimento"
+  }
+ ],
+ "ressalvas": "O relatório declara total de 28 atendimentos, mas o painel está sem número para este órgão. O detalhamento da coluna Observações fecha em 28. As linhas 'Termos e Contratos', 'Certidões' e 'Pró-DF' estão em branco. Ano não escrito.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

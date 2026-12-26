@@ -1,0 +1,58 @@
+{
+ "orgao": "004 - SEDES",
+ "cod_ra": "P004",
+ "file_id": "1lortlZjs9xxEaVYN3vvRF5ZeQT1_RWRw",
+ "arquivo": "Relatório GDF na sua porta SAMAMBAIA.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimento a famílias: orientação, apresentação dos serviços, prontuário, consultas ao Cadastro Único/PBF, solicitações Prato Cheio, Carteira do Idoso.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Total de Famílias atendidas",
+   "quantidade": "520"
+  },
+  {
+   "servico": "Total de pessoas atendidas",
+   "quantidade": "520"
+  },
+  {
+   "servico": "Solicitações Prato Cheio",
+   "quantidade": "253"
+  },
+  {
+   "servico": "Abertura/atualização de Prontuário",
+   "quantidade": "254"
+  },
+  {
+   "servico": "Agendamento de atendimento",
+   "quantidade": "160"
+  },
+  {
+   "servico": "Consulta situação cadastral ou do PBF",
+   "quantidade": "160"
+  },
+  {
+   "servico": "Consulta situação do benefício PBF (SIBEC)",
+   "quantidade": "49"
+  },
+  {
+   "servico": "Emissão de declaração para comprovar inscrição no Cadastro Único ou número de NIS",
+   "quantidade": "53"
+  },
+  {
+   "servico": "Entrega da Carteira do Idoso",
+   "quantidade": "29"
+  },
+  {
+   "servico": "Orientação",
+   "quantidade": "520"
+  }
+ ],
+ "ressalvas": "O relatório é uma planilha por dia (Segunda a Sexta) sem coluna de total; todas as quantidades em itens são somas minhas dos cinco valores diários. Painel = 520 corresponde à soma da linha \"Total de Famílias atendidas\" (105+112+103+98+102), idêntica à linha \"Total de pessoas atendidas\". Os campos \"Data:\" e \"Território:\" estão em branco no arquivo (o período e a RA só aparecem no nome do arquivo). Linhas \"Cestas emergenciais\" e \"Concessão de provimentos diversos\" estão sem valores. Há ainda a linha \"Apresentação dos Serviços\" (520, soma), não listada em itens.",
+ "conta": "famílias atendidas",
+ "observacao": "",
+ "omitir": false
+}

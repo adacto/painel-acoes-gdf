@@ -1,0 +1,17 @@
+{
+ "orgao": "005 - SEDET",
+ "cod_ra": "P001",
+ "file_id": "1DyLyWZcNOXs9OrwJuFrAnI6twDEyU7we",
+ "arquivo": "RenovaDF - Relatório. 400 alunos, 4 paradas de ônibus e 8 equipamentos revitalizados ",
+ "leitura": "ok",
+ "periodo": null,
+ "local": "Avenida Murão (paradas de ônibus); Quadra 01 Lote 21 Del Lago I; Quadra 378 Del Lago II; Quadra 318 Mandala",
+ "atuacao": "Programa RENOVA-DF: revitalização de espaços públicos (paradas de ônibus, quadras poliesportivas, praças, PEC, calistenia) por turmas de alunos.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "DIVERGE DO PAINEL: este arquivo trata só do RenovaDF e não declara atendimentos; traz 400 alunos envolvidos, 4 paradas de ônibus e, no título, 8 equipamentos revitalizados. Painel = 821 não aparece neste arquivo; o número 821 consta como TOTAL da SEDET na 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) (cestas do trabalhador, CTPS, cartas de encaminhamento etc.), sem relatório próprio da SEDET nesta lista que o sustente. O arquivo não informa datas.",
+ "observacao": "",
+ "omitir": false
+}

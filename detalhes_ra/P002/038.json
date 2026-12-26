@@ -1,0 +1,34 @@
+{
+ "orgao": "038 - Deficiência",
+ "cod_ra": "P002",
+ "file_id": "17SpM9QgYZREXw1sg6M5kPmaiF96Vxp_p",
+ "arquivo": "Relatório de Atividade do Paranoá - Secretaria da Pessoa com Deficiência",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimento e orientações sobre direitos e benefícios da pessoa com deficiência; cadastro CADPCD; orientações sobre BPC.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Realização do Cadastro da Pessoa com Deficiência",
+   "quantidade": "9 atendimentos"
+  },
+  {
+   "servico": "Orientações gerais sobre direitos das pessoas com deficiência",
+   "quantidade": "8 atendimentos"
+  },
+  {
+   "servico": "Consulta de cadastros ao status do processo do CADPCD",
+   "quantidade": "7 atendimentos"
+  },
+  {
+   "servico": "Orientações sobre o Benefício de Prestação Continuada (BPC)",
+   "quantidade": "2 atendimentos"
+  }
+ ],
+ "ressalvas": "O relatório lista os atendimentos por tipo, mas NÃO escreve o total. O painel (26) corresponde à soma dos quatro itens (7+2+9+8 = 26). O arquivo não informa datas nem endereço; cita apenas a 2ª edição do 'GDF NA SUA PORTA'. O título interno está grafado 'Paronoá'. O relatório traz o nome do secretário que assina (agente público).",
+ "conta": "atendimentos da Secretaria da Pessoa com Deficiência",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,50 @@
+{
+ "orgao": "030 - Juventude",
+ "cod_ra": "P009",
+ "file_id": "1t-_Ak_WddAJjnbYBUBs7FbvQ7tA8iE5x",
+ "arquivo": "Relatorio SEJUVE SaoSebastiao Julho2026 v2.pdf",
+ "leitura": "ok",
+ "periodo": "30/06 (Ter) a 04/07 (Sáb) de 2026",
+ "local": "São Sebastião",
+ "atuacao": "Oficinas de Barbeiro e Cabeleireiro e plantão de Consultoria Contábil, com cadastro de jovens; informações sobre ID Jovem",
+ "total_declarado": 23,
+ "total_trecho": "TOTAL 5 dias · 3 modalidades 23",
+ "itens": [
+  {
+   "servico": "Cadastros - Consultoria Contábil (5 dias de plantão)",
+   "quantidade": "9"
+  },
+  {
+   "servico": "Cadastros - Oficina de Barbeiro (2 sessões)",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Cadastros - Oficina de Cabeleireiro (2 sessões)",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Cadastros em 30/06",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Cadastros em 01/07",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Cadastros em 02/07",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Cadastros em 03/07",
+   "quantidade": "5"
+  },
+  {
+   "servico": "Cadastros em 04/07",
+   "quantidade": "5"
+  }
+ ],
+ "ressalvas": "O número conta cadastros de jovens (participantes das oficinas), não os atendimentos de corte de cabelo à comunidade, que o relatório descreve sem quantificar. Pintura de rosto e distribuição de pipoca também sem número. Total confere com o painel (23) e com as tabelas por dia e por modalidade.",
+ "conta": "cadastros de jovens nas oficinas e na consultoria contábil",
+ "observacao": "",
+ "omitir": false
+}

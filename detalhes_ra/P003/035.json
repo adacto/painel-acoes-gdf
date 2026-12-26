@@ -1,0 +1,42 @@
+{
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P003",
+ "file_id": "1A90rKbNdIBaTM9iLytHx52Oy3hnmQQaH",
+ "arquivo": "ATENDIMENTO RIACHO FUNDO II.xls",
+ "leitura": "ok",
+ "periodo": "04/05/2026 a 08/05/2026",
+ "local": null,
+ "atuacao": "Atendimento carteiras de artesãos e manualistas.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Atendimentos carteiras de artesãos e manualistas",
+   "quantidade": "14"
+  },
+  {
+   "servico": "Atendimentos em 04/05/2026",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Atendimentos em 05/05/2026",
+   "quantidade": "4"
+  },
+  {
+   "servico": "Atendimentos em 06/05/2026",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Atendimentos em 07/05/2026",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Atendimentos em 08/05/2026",
+   "quantidade": "2"
+  }
+ ],
+ "conta": "atendimentos de carteiras de artesãos e manualistas",
+ "ressalvas": "A planilha não tem linha de total: traz só os atendimentos por dia (3, 4, 3, 2, 2). Painel = 14 corresponde à soma desses lançamentos diários. Lido por download (.xls aberto com Python), pois a leitura direta do Drive não suporta o formato. O cabeçalho chama o programa de 'PROGRAMA GDF BATE À SUA PORTA'. Há uma segunda aba ('Planilha1') vazia.",
+ "observacao": "",
+ "omitir": false
+}

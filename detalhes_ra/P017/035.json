@@ -1,0 +1,17 @@
+{
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P017",
+ "file_id": "1bbVZoKzHZ4SoxaPS1km_KHpChY7rZ1BC",
+ "arquivo": "GDF BATE BRANSLÂNDIA.xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atendimento de carteiras de artesãos e manualistas (dados de Ceilândia e Sol Nascente).",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "O arquivo NÃO traz dados de Brazlândia: apesar do nome, as duas abas são 'CEILÂNDIA' (8 datas, de 6/1/2026 a 6/12/2026 no formato da planilha) e 'SOL NASCENTE' (8/17/2026 a 8/21/2026), com atendimentos de carteiras de artesãos e manualistas por dia e sem linha de total. Nenhum número foi registrado em 'itens' porque nenhum se refere a esta RA nem ao período de 14 a 18/09/2026. Painel também sem número.",
+ "conta": null,
+ "observacao": "",
+ "omitir": true
+}

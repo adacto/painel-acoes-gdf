@@ -1,0 +1,42 @@
+{
+ "orgao": "023 - NEOENERGIA",
+ "cod_ra": "P007",
+ "file_id": "1lnQOJ-rNwyPZ0dS5v9uwAY68EXgoFUsfKpTDSRYCxEY",
+ "arquivo": "NeoEnergia GDF_na_Sua_Porta_Resultados_2026_Planaltina",
+ "leitura": "ok",
+ "periodo": "jun.-26",
+ "local": "Planaltina",
+ "atuacao": "Orientação e cadastro na TSEE, troca de lâmpadas e atendimentos comerciais.",
+ "total_declarado": 446,
+ "total_trecho": "Total detalhado | 27 | 4 | 72 | 306 | 37 | 0 | 446 (coluna Subtotal)",
+ "conta": "soma de orientados e cadastrados TSEE, clientes, lâmpadas trocadas e atendimentos comerciais",
+ "itens": [
+  {
+   "servico": "Orientados TSEE",
+   "quantidade": "27"
+  },
+  {
+   "servico": "Cadastrados TSEE",
+   "quantidade": "4"
+  },
+  {
+   "servico": "Clientes atendidos em troca de lâmpadas",
+   "quantidade": "72"
+  },
+  {
+   "servico": "Lâmpadas trocadas",
+   "quantidade": "306"
+  },
+  {
+   "servico": "Atendimentos comerciais",
+   "quantidade": "37"
+  },
+  {
+   "servico": "Podas",
+   "quantidade": "0"
+  }
+ ],
+ "ressalvas": "Confere com o painel (446 = coluna 'Subtotal'). O subtotal soma unidades diferentes: pessoas (27+4+72+37=140) e lâmpadas trocadas (306); as 306 lâmpadas referem-se aos mesmos 72 clientes atendidos em troca de lâmpadas. O período aparece só como 'jun.-26', sem os dias.",
+ "observacao": "",
+ "omitir": false
+}

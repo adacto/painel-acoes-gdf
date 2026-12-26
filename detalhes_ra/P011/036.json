@@ -1,0 +1,22 @@
+{
+ "orgao": "036 - SEL",
+ "cod_ra": "P011",
+ "file_id": "1MraW5v2Yp5nlFBhGBaRnRsb58TW4pMq-",
+ "arquivo": "Relatório PDF Matriculados COP Estrutural 27.07 a 31.07.pdf",
+ "leitura": "ok",
+ "periodo": "27/07/26 À 31/07/26",
+ "local": "Centro Olímpico e Paraolímpico Estrutural",
+ "atuacao": "Lista de Matriculados do Centro Olímpico e Paraolímpico Estrutural no período solicitado.",
+ "total_declarado": 56,
+ "total_trecho": "Quantitativo [ 56 ]",
+ "conta": "matriculados no Centro Olímpico e Paralímpico",
+ "itens": [
+  {
+   "servico": "Lista de Matriculados – Centro Olímpico e Paraolímpico Estrutural (Quantitativo)",
+   "quantidade": "56"
+  }
+ ],
+ "ressalvas": "Confere com o painel (56 = campo 'Quantitativo' do relatório do sistema; a lista tem 56 linhas). O arquivo é lista nominal (nº de inscrição e nome completo de 56 pessoas), NÃO copiada. O texto não menciona o programa GDF na sua Porta: é um relatório do Sistema de Inscrições e Gestão dos Centros Olímpicos e Paraolímpicos, emitido em 03/08/2026, filtro 'Matriculado', 0 a 100 anos; o vínculo com a edição é só o período do filtro e o nome do centro. O arquivo não diz se as matrículas foram feitas no evento. Nome da servidora emitente não copiado.",
+ "observacao": "",
+ "omitir": false
+}

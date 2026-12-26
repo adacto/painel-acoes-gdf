@@ -1,0 +1,22 @@
+{
+ "orgao": "050 - Emater",
+ "cod_ra": "P016",
+ "file_id": "1ejuLDUVuAzScfBXOFcftBO5ORjkhnFqR",
+ "arquivo": "Edição Santa Maria.docx",
+ "leitura": "ok",
+ "periodo": "ao longo de toda a semana (sem datas)",
+ "local": "Edição Santa Maria",
+ "atuacao": "Atendimentos realizados pela Emater-DF.",
+ "total_declarado": 6,
+ "total_trecho": "Quantidade de pessoas atendidas ao longo de toda a semana: 06 pessoas",
+ "itens": [
+  {
+   "servico": "Pessoas atendidas ao longo de toda a semana",
+   "quantidade": "06 pessoas"
+  }
+ ],
+ "ressalvas": "Confere com o painel (6). O relatório tem uma única informação, sem descrever os serviços, datas ou local. Traz o nome do servidor responsável pela informação (não copiado).",
+ "conta": "pessoas atendidas",
+ "observacao": "",
+ "omitir": false
+}

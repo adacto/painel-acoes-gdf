@@ -1,0 +1,30 @@
+{
+ "orgao": "002 - SEE",
+ "cod_ra": "P005",
+ "file_id": "1EMeE1Awx04iRoGo71o43wqPirubAU8TW",
+ "arquivo": "GDF NA SUA PORTA - 26 DE SETEMBRO.pdf",
+ "leitura": "ok",
+ "periodo": "25 a 29 de Maio de 2026",
+ "local": null,
+ "atuacao": "Atendimentos à comunidade e orientações educacionais: Cartão Uniforme, inscrição para creche, matrículas na rede pública.",
+ "conta": "atendimentos individuais registrados pela SEEDF",
+ "total_declarado": 8,
+ "total_trecho": "Total de atendimentos registrados 8",
+ "itens": [
+  {
+   "servico": "Informações sobre Cartão Uniforme",
+   "quantidade": "3"
+  },
+  {
+   "servico": "Orientações para inscrição em creche",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Orientações sobre matrículas na rede pública",
+   "quantidade": "3"
+  }
+ ],
+ "ressalvas": "Confere com o painel (8) e a soma dos itens fecha (3+2+3). A tabela de atendimentos coletivos está em branco (traços).",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,22 @@
+{
+ "orgao": "018 - SLU",
+ "cod_ra": "P003",
+ "file_id": "1r3RvgMF1ZhJv5GZ25blkkTs0T_gV8jdm",
+ "arquivo": "papa_entulho.xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Construção do Papa-Entulho, com andamento informado como 50% construído.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [
+  {
+   "servico": "Construção do Papa-Entulho (andamento)",
+   "quantidade": "50% cosntruido"
+  }
+ ],
+ "conta": null,
+ "ressalvas": "A planilha tem uma única linha (Serviço: Construção do Papa-Entulho; Andamento: '50% cosntruido', grafia do arquivo). Não cita RA, endereço nem data e não traz atendimentos. Painel sem número para o órgão.",
+ "observacao": "",
+ "omitir": false
+}

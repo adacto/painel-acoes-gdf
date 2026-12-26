@@ -1,0 +1,26 @@
+{
+ "orgao": "009 - SEMOB",
+ "cod_ra": "P017",
+ "file_id": "1I6L4hON5mbUwR-XsLaW6jyCKGNV5iEXx",
+ "arquivo": "Relatório Semana 17",
+ "leitura": "ok",
+ "periodo": "14/09/2026 A 18/09/2026",
+ "local": "Região Administrativa de Brazlândia",
+ "atuacao": "Atendimentos de demandas relativas à ouvidoria e aos Cartões (BRB).",
+ "total_declarado": 9,
+ "total_trecho": "Foram realizados um total de 9 atendimentos",
+ "itens": [
+  {
+   "servico": "Demandas relativas à ouvidoria",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Demandas relativas aos Cartões (BRB)",
+   "quantidade": "7"
+  }
+ ],
+ "ressalvas": "Confere com o painel (9) e a soma fecha (2+7=9). O arquivo traz lista nominal das 9 pessoas atendidas (2 linhas de ouvidoria com protocolo e 7 de cartão, todas com solicitação 'informação'): nomes e protocolos não copiados. O título do relatório é 'Relatório de Ação de Zeladoria'.",
+ "conta": "atendimentos de ouvidoria e cartões (BRB)",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,58 @@
+{
+ "orgao": "021 - Na Hora",
+ "cod_ra": "P005",
+ "file_id": "1wx6Q7fbW-LEz1THZt-EUx7UoIszU9i-C",
+ "arquivo": "PLANILHA DE ATENDIMENTO - 26 DE SETEMBRO 29.05.pdf",
+ "leitura": "parcial",
+ "periodo": "25 a 29 de maio de 2026",
+ "local": null,
+ "atuacao": "Planilha diária de atendimentos por órgão/serviço (autoatendimento, Detran, Sedes, DPDF, Neoenergia, SEEC, PCDF e outros).",
+ "conta": "atendimentos de todos os órgãos listados na planilha",
+ "total_declarado": 1478,
+ "total_trecho": "TOTAL ORGÃO ... 1478",
+ "itens": [
+  {
+   "servico": "AUTOATENDIMENTO",
+   "quantidade": "19"
+  },
+  {
+   "servico": "DETRAN",
+   "quantidade": "93"
+  },
+  {
+   "servico": "SEDES",
+   "quantidade": "401"
+  },
+  {
+   "servico": "DPDF",
+   "quantidade": "172"
+  },
+  {
+   "servico": "NEOENERGIA",
+   "quantidade": "69"
+  },
+  {
+   "servico": "SEEC",
+   "quantidade": "33"
+  },
+  {
+   "servico": "PCDF",
+   "quantidade": "599"
+  },
+  {
+   "servico": "Total do dia 25/05/2026",
+   "quantidade": "288"
+  },
+  {
+   "servico": "Total do dia 26/05/2026",
+   "quantidade": "324"
+  },
+  {
+   "servico": "Total do dia 27/05/2026",
+   "quantidade": "300"
+  }
+ ],
+ "ressalvas": "Confere com o painel (1478), que também é a soma dos totais diários (288+324+300+290+276). Leitura parcial: o PDF é uma planilha e, no texto extraído, a linha de 29/05 tem uma célula a menos, de modo que as colunas a partir de PROCON (PROCON, BIOMETRIA, DF LEGAL, DER, CAESB, CODHAB, BRB MOBILIDADE) não puderam ser atribuídas com segurança e não foram lançadas em itens. Na linha 'TOTAL ORGÃO', os valores por órgão como extraídos (19, 93, 401, 172, 69, 33, 0, 599, 4, 0, 0, 15, 49, 0) somam 1454, não 1478, e alguns não batem com os lançamentos diários (ex.: PROCON aparece com 0 no total, mas com 1, 1 e 2 em três dias) — conferir no PDF. O total reúne atendimentos de vários órgãos (entre eles SEDES, DPDF, PROCON e CODHAB, que também têm relatório próprio e número próprio no painel desta RA). O arquivo de mesmo nome consta também na lista do órgão 024 - SEJUS.",
+ "observacao": "",
+ "omitir": false
+}

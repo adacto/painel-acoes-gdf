@@ -1,0 +1,22 @@
+{
+ "orgao": "037 - CULTURA",
+ "cod_ra": "P011",
+ "file_id": "18ZbXzy-_jAAubZ_p-8t0PBh0KTEDVZja",
+ "arquivo": "Cidade Estrutural.pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Apresentação da iniciativa Mala do Livro, com exposição do projeto, orientação ao público e distribuição de livros.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "livros distribuídos (Mala do Livro)",
+ "itens": [
+  {
+   "servico": "Livros distribuídos (Mala do Livro)",
+   "quantidade": "aproximadamente 480"
+  }
+ ],
+ "ressalvas": "O relatório NÃO declara total de atendimentos nem de pessoas. Painel = 480 parece vir de 'distribuição de aproximadamente 480 livros': é quantidade de livros, e aproximada, não atendimentos. O arquivo não informa datas nem endereço; cita apenas a edição realizada na Região Administrativa da Cidade Estrutural.",
+ "observacao": "",
+ "omitir": false
+}

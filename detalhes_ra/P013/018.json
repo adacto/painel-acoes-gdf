@@ -1,0 +1,22 @@
+{
+ "orgao": "018 - SLU",
+ "cod_ra": "P013",
+ "file_id": "1bwl6ZmcjO7odPwH0lUB44i9xbFhw7HPh",
+ "arquivo": "coleta_convencional.xlsx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Planilha de circuitos da coleta convencional (código, endereço, frequência) e quantidade de resíduos recolhidos.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [
+  {
+   "servico": "Quantidade de resíduos recolhidos (27/08/2026 a 21/08/2026)",
+   "quantidade": "396.1"
+  }
+ ],
+ "ressalvas": "O arquivo não traz total de atendimentos nem de pessoas; painel também não tem número para o órgão. Único número: 'Quantidade de resíduos recolhidos (27/08/2026 a 21/08/2026)' = 396.1, SEM UNIDADE de medida no arquivo. O período está escrito com data inicial posterior à final ('27/08/2026 a 21/08/2026') — copiado como está. O restante da planilha lista 10 circuitos de coleta com endereços e frequência semanal (rotina de coleta, sem quantidades); os endereços incluem Setor Habitacional Sol Nascente e também trechos de Setor O, Setor N, Setor P Norte e P Sul.",
+ "observacao": "",
+ "omitir": false
+}

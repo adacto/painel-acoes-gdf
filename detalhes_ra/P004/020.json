@@ -1,0 +1,38 @@
+{
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P004",
+ "file_id": "11STvj6MmIsBj6NkoxDLOYZ23-eMo1sRI",
+ "arquivo": "SEI_204527950_Relatorio_68.pdf",
+ "leitura": "ok",
+ "periodo": "nos dias 18/05 e 22/05 das 09h às 16h (relatório lista atendimentos de 18/05 a 22/05)",
+ "local": "Quadra 301 Conjunto 05, lote 01 - estacionamento do Complexo Cultural de Samambaia - Samambaia Sul",
+ "atuacao": "Núcleo de Assistência Jurídica Itinerante: atendimento jurídico e psicossocial gratuito, orientação jurídica e encaminhamentos.",
+ "total_declarado": 247,
+ "total_trecho": "Foram realizados no total 247 (duzentos e quarenta e sete) atendimentos no evento",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 18/05",
+   "quantidade": "32"
+  },
+  {
+   "servico": "Atendimentos no dia 19/05",
+   "quantidade": "45"
+  },
+  {
+   "servico": "Atendimentos no dia 20/05",
+   "quantidade": "68"
+  },
+  {
+   "servico": "Atendimentos no dia 21/05",
+   "quantidade": "57"
+  },
+  {
+   "servico": "Atendimentos no dia 22/05",
+   "quantidade": "45"
+  }
+ ],
+ "ressalvas": "Confere com o painel (247) e a soma diária fecha (32+45+68+57+45). O texto diz \"nos dias 18/05 e 22/05\", mas lista atendimentos nos cinco dias. O arquivo traz nomes de defensores públicos e do signatário (agentes públicos), não copiados. A planilha do Na Hora (órgão 021) traz uma coluna \"DPDF\" com total 363, número diferente deste relatório.",
+ "conta": "atendimentos do Núcleo de Assistência Jurídica Itinerante",
+ "observacao": "",
+ "omitir": false
+}

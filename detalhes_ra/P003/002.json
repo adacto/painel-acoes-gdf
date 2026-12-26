@@ -1,0 +1,54 @@
+{
+ "orgao": "002 - SEE",
+ "cod_ra": "P003",
+ "file_id": "1VkzwZJEs4uWUGoo-SixL1Gx0p2E-aIZX",
+ "arquivo": "GDF NA SUA PORTA - RIACHO FUNDO II.pdf",
+ "leitura": "ok",
+ "periodo": "4 a 8 de Maio de 2026",
+ "local": null,
+ "atuacao": "Atendimentos à comunidade e orientações educacionais (Cartão Uniforme, creche, matrículas) e apresentação de banda escolar.",
+ "total_declarado": 67,
+ "total_trecho": "resultou em 67 atendimentos à população",
+ "itens": [
+  {
+   "servico": "Total de atendimentos registrados (individuais)",
+   "quantidade": "17"
+  },
+  {
+   "servico": "Total de participantes nas ações coletivas",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Apresentação Banda CEF 1 Riacho Fundo II",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Informações gerais",
+   "quantidade": "6"
+  },
+  {
+   "servico": "Informações sobre Cartão Uniforme Escolar",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Orientações sobre o Programa Pé-de-Meia",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Pré-inscrição para Creche",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Inscrição para Creche",
+   "quantidade": "1"
+  },
+  {
+   "servico": "Troca de Creche",
+   "quantidade": "1"
+  }
+ ],
+ "conta": "atendimentos individuais e participantes nas ações coletivas",
+ "ressalvas": "Total declarado (67) confere com o painel. O total reúne 17 atendimentos individuais e 50 participantes da apresentação da Banda do CEF 1 (ação coletiva).",
+ "observacao": "",
+ "omitir": false
+}

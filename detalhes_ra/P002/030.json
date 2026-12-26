@@ -1,0 +1,54 @@
+{
+ "orgao": "030 - Juventude",
+ "cod_ra": "P002",
+ "file_id": "1cRfxCkiHCcdLuzsHf55K1Of5hBy7pa9D",
+ "arquivo": "Relatorio_Detalhado_SEJUVE_Abril2026_Final.docx",
+ "leitura": "ok",
+ "periodo": "13 a 17/04/2026",
+ "local": null,
+ "atuacao": "Oficinas para jovens (IA, maquiagem e penteado, brigadeiro, cabeleireira, DJ, jiu jitsu, barbeiro); ID Jovem e Estatuto da Juventude.",
+ "total_declarado": 151,
+ "total_trecho": "151 TOTAL INSCRITOS 13 a 17/04/2026",
+ "itens": [
+  {
+   "servico": "Inteligência Artificial (IA) – 3 sessões",
+   "quantidade": "44"
+  },
+  {
+   "servico": "Maquiagem e Penteado",
+   "quantidade": "34"
+  },
+  {
+   "servico": "Brigadeiro",
+   "quantidade": "22"
+  },
+  {
+   "servico": "Cabeleireira",
+   "quantidade": "16"
+  },
+  {
+   "servico": "Oficina de DJ",
+   "quantidade": "13"
+  },
+  {
+   "servico": "Jiu Jitsu",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Barbeiro",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Sessões realizadas",
+   "quantidade": "9"
+  },
+  {
+   "servico": "Participantes por dia (13/04 a 17/04)",
+   "quantidade": "28 / 27 / 56 / 26 / 14"
+  }
+ ],
+ "ressalvas": "Confere com o painel (151); as somas por oficina e por dia fecham. O relatório usa ora 'TOTAL INSCRITOS', ora 'participantes', ora 'jovens atendidos' para o mesmo 151: o número é de inscrições por oficina — o arquivo não diz se a mesma pessoa foi contada em mais de uma oficina. A tabela por faixa etária soma 150 (1 participante sem data registrada). No 'Quadro Consolidado', os dias da semana estão deslocados ('13/04 — Dom', '14/04 — Seg'...), em desacordo com o restante do relatório (13/04 segunda-feira). Não informa endereço.",
+ "conta": "jovens inscritos nas oficinas da SEJUVE",
+ "observacao": "",
+ "omitir": false
+}

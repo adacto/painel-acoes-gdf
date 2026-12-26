@@ -1,0 +1,42 @@
+{
+ "orgao": "039 - SEAGRI",
+ "cod_ra": "P009",
+ "file_id": "1vinM8bcD3YvhiardRHVV-8idohHMFcvA",
+ "arquivo": "SEAGRI RELATÓRIO DE ATENDIMENTO GDF NA SUA PORTA SÃO SEBASTIÃO.pdf",
+ "leitura": "ok",
+ "periodo": "30 de junho a 03 de julho de 2026",
+ "local": "Região Administrativa de São Sebastião",
+ "atuacao": "Orientações sobre regularização fundiária, defesa agropecuária, apreensão de animais e Programa Reflorestar, com distribuição de mudas e sementes",
+ "total_declarado": 205,
+ "total_trecho": "foram realizados 205 atendimentos ao público",
+ "itens": [
+  {
+   "servico": "Regularização fundiária",
+   "quantidade": "7"
+  },
+  {
+   "servico": "Defesa agropecuária",
+   "quantidade": "17"
+  },
+  {
+   "servico": "Apreensão de animais",
+   "quantidade": "9"
+  },
+  {
+   "servico": "Programa Reflorestar – distribuição e orientações sobre mudas e sementes",
+   "quantidade": "172"
+  },
+  {
+   "servico": "Mudas de espécies nativas do Cerrado distribuídas",
+   "quantidade": "30"
+  },
+  {
+   "servico": "Kits de sementes distribuídos",
+   "quantidade": "150"
+  }
+ ],
+ "ressalvas": "Período declarado vai até 03/07. Dos 205 atendimentos, 172 são do Programa Reflorestar (distribuição e orientações sobre mudas e sementes); o relatório informa 30 mudas e 150 kits distribuídos (180 no total, cálculo da extração). O arquivo traz o nome da servidora responsável (não copiado). Total confere com o painel (205) e com a soma das áreas.",
+ "conta": "atendimentos ao público (SEAGRI)",
+ "observacao": "",
+ "omitir": false
+}

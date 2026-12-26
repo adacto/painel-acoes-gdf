@@ -1,0 +1,50 @@
+{
+ "orgao": "019 - SEC Mulher",
+ "cod_ra": "P001",
+ "file_id": "1yDp5hV67-jVs5c9tadv2OEO5qIkBa8llxJT_6Pa9QT0",
+ "arquivo": "SMDF/SUBPROTM - STAND COMITÊS DE PROTEÇÃO",
+ "leitura": "ok",
+ "periodo": "30 e 31/03/26 e 01/04/26, 9h até 16h",
+ "local": "Praça Dos Direitos, Itapoã",
+ "atuacao": "Unidade móvel SMDF/SUBPROTM com stand do Comitê de Proteção à Mulher: busca ativa e entrega de materiais (pockets, viseiras, cartilhas, leques, lembrancinhas).",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "materiais distribuídos mais mulheres com quem conversaram",
+ "itens": [
+  {
+   "servico": "Materiais distribuídos nos dias do evento",
+   "quantidade": "866"
+  },
+  {
+   "servico": "Cartilha",
+   "quantidade": "420"
+  },
+  {
+   "servico": "Viseira",
+   "quantidade": "140"
+  },
+  {
+   "servico": "Leque",
+   "quantidade": "120"
+  },
+  {
+   "servico": "Pocket",
+   "quantidade": "110"
+  },
+  {
+   "servico": "Lembrancinha",
+   "quantidade": "76"
+  },
+  {
+   "servico": "Mulheres com quem conversaram de maneira direta",
+   "quantidade": "aproximadamente 150"
+  },
+  {
+   "servico": "Stand do Comitê de Proteção à Mulher",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "DIVERGE DO PAINEL: o relatório não declara total de atendimentos. Painel = 1016 corresponde a 866 materiais distribuídos + aproximadamente 150 mulheres com quem a equipe conversou; são grandezas diferentes (itens entregues e pessoas), e o relatório diz que as 150 mulheres receberam material, de modo que a soma conta as mesmas pessoas e os materiais. O número 150 é aproximado ('aproximadamente'). A soma dos materiais fecha (76+420+110+120+140 = 866). A 'Prestação de Contas' consolidada da RA (arquivo listado no órgão 045) traz 858 materiais e distribuição por dia diferente. O arquivo lista nomes da equipe do stand (não copiados).",
+ "observacao": "",
+ "omitir": false
+}

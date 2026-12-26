@@ -1,0 +1,50 @@
+{
+ "orgao": "041 - TERRACAP",
+ "cod_ra": "P018",
+ "file_id": "1rzKlz6tQ12_5XCnmrFcqWAldpJftVnsi",
+ "arquivo": "Dados - Terracap.xlsx",
+ "leitura": "ok",
+ "periodo": "21/09/2026 a 25/09/2026",
+ "local": "Gama",
+ "atuacao": "Atendimento GEATE sobre escrituras, informações fundiárias, licitação e serviços da Terracap.",
+ "total_declarado": 34,
+ "total_trecho": "Total,,34",
+ "itens": [
+  {
+   "servico": "Atendimento GEATE",
+   "quantidade": "34"
+  },
+  {
+   "servico": "Escritura / Escritura Definitiva / Escritura de Doação",
+   "quantidade": "12 atendimentos"
+  },
+  {
+   "servico": "Informações fundiárias",
+   "quantidade": "3 atendimentos"
+  },
+  {
+   "servico": "Imóvel rural",
+   "quantidade": "1 atendimentos"
+  },
+  {
+   "servico": "Licitação / participação em licitação / Desenvolve-DF",
+   "quantidade": "6 atendimentos"
+  },
+  {
+   "servico": "Atribuições e serviços da Terracap",
+   "quantidade": "2 atendimentos"
+  },
+  {
+   "servico": "Informações gerais / Programa do GDF",
+   "quantidade": "8 atendimentos"
+  },
+  {
+   "servico": "Ponte Alta do Gama",
+   "quantidade": "2 atendimentos"
+  }
+ ],
+ "ressalvas": "O relatório declara total de 34 atendimentos, mas o painel está sem número para o órgão nesta RA. As linhas \"Termos e Contratos\", \"Certidões\" e \"Pró-DF\" estão em branco.",
+ "conta": "atendimentos geate",
+ "observacao": "",
+ "omitir": false
+}

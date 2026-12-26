@@ -1,0 +1,17 @@
+{
+ "orgao": "035 - SETUR (Turismo)",
+ "cod_ra": "P010",
+ "file_id": "1x1hOoMalUuY8YNxUMCyZiaJfihav86hV",
+ "arquivo": "ATENDIMENTO DE CARTEIRAS DE ARTESANATOS - SETUR - RECANTO DAS EMAS.xlsx",
+ "leitura": "ok",
+ "periodo": "7/13/2026 a 7/17/2026 (linhas diárias, como escrito)",
+ "local": "Recanto das Emas",
+ "atuacao": "Planilha de atendimentos por dia (carteiras de artesanato, conforme o nome do arquivo).",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": null,
+ "itens": [],
+ "ressalvas": "DIVERGE do painel: painel = 2; a planilha não traz total, mas os lançamentos diários somam 39 (5+8+10+12+4) e o número 2 não aparece no arquivo. O conteúdo só diz \"ATENDIMENTOS\" por data; \"carteiras de artesanato\" consta apenas no nome do arquivo. O cabeçalho chama o programa de \"GDF BATE À SUA PORTA\".",
+ "observacao": "",
+ "omitir": false
+}

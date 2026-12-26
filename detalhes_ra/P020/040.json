@@ -1,0 +1,38 @@
+{
+ "orgao": "040 - CODHAB",
+ "cod_ra": "P020",
+ "file_id": "18aSus1IWlrQNl0-RO1fRRi0mag7UscT2",
+ "arquivo": "Relatório de Atendimento - GDF Na Sua Porta - Núcleo Bandeirante.pdf",
+ "leitura": "ok",
+ "periodo": "13 de outubro a 17 de 2026 (dias 13, 14, 15, 16 e 17 de outubro de 2026)",
+ "local": "Projeção II 3ª Avenida - Núcleo Bandeirante/Vila Cauhy, ao lado da Administração Regional",
+ "atuacao": "Carreta da Regularização: esclarecimentos sobre regularização fundiária, orientações ao público e consultas de processos.",
+ "total_declarado": 109,
+ "total_trecho": "totalizando 109 atendimentos nesse período",
+ "itens": [
+  {
+   "servico": "Atendimentos - dia 13 de outubro",
+   "quantidade": "39"
+  },
+  {
+   "servico": "Atendimentos - dia 14 de outubro",
+   "quantidade": "26"
+  },
+  {
+   "servico": "Atendimentos - dia 15 de outubro",
+   "quantidade": "23"
+  },
+  {
+   "servico": "Atendimentos - dia 16 de outubro",
+   "quantidade": "11"
+  },
+  {
+   "servico": "Atendimentos - dia 17 de outubro",
+   "quantidade": "10"
+  }
+ ],
+ "ressalvas": "Confere com o painel (109) e a soma diária fecha (39+26+23+11+10=109). O relatório ressalva que todos os atendimentos referem-se exclusivamente a dúvidas sobre regularização fundiária.",
+ "conta": "atendimentos na Carreta da Regularização",
+ "observacao": "",
+ "omitir": false
+}

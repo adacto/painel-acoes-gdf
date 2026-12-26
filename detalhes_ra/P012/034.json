@@ -1,0 +1,46 @@
+{
+ "orgao": "034 - Atendimento a Comunidade",
+ "cod_ra": "P012",
+ "file_id": "1BLOVRq7asbzRTCDUiDTR5VfVciQS3T9-",
+ "arquivo": "Atendimento_em_Movimento_Sobradinho_12Edicao.pdf",
+ "leitura": "ok",
+ "periodo": "10/08/2026 a 14/08/2026",
+ "local": null,
+ "atuacao": "Projeto Atendimento em Movimento (SEAC): registro de demandas por dia",
+ "total_declarado": 260,
+ "total_trecho": "TOTAL 260 101",
+ "itens": [
+  {
+   "servico": "Demandas (total)",
+   "quantidade": "260"
+  },
+  {
+   "servico": "CPF (total)",
+   "quantidade": "101"
+  },
+  {
+   "servico": "Demandas em 10/08/2026",
+   "quantidade": "59"
+  },
+  {
+   "servico": "Demandas em 11/08/2026",
+   "quantidade": "47"
+  },
+  {
+   "servico": "Demandas em 12/08/2026",
+   "quantidade": "77"
+  },
+  {
+   "servico": "Demandas em 13/08/2026",
+   "quantidade": "50"
+  },
+  {
+   "servico": "Demandas em 14/08/2026",
+   "quantidade": "27"
+  }
+ ],
+ "ressalvas": "Painel = 260 corresponde ao total de DEMANDAS; a coluna 'CPF' soma 101 (o arquivo não explica a coluna; não está escrito que seja o número de pessoas). As somas diárias fecham (59+47+77+50+27 = 260; 25+18+27+21+10 = 101). O arquivo não descreve o tipo de demanda nem o local. Cita só 'SOBRADINHO'.",
+ "conta": "demandas registradas",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,38 @@
+{
+ "orgao": "020 - Defensoria",
+ "cod_ra": "P011",
+ "file_id": "1StP5KcjaU3Rwm9dIBma9YTmTYFUxoN6z",
+ "arquivo": "SEI_210717852_Relatorio_95.pdf",
+ "leitura": "ok",
+ "periodo": "27 de julho de 2026 a 31 de julho de 2026, das 9h às 16h",
+ "local": "ao lado da administração regional, setor central, AE 5 s/n",
+ "atuacao": "Atendimento jurídico gratuito, com orientação à comunidade (Núcleo de Assistência Jurídica Itinerante).",
+ "total_declarado": 313,
+ "total_trecho": "Foram realizados no total 313 (trezentos e treze) atendimentos no evento",
+ "conta": "atendimentos jurídicos da unidade itinerante",
+ "itens": [
+  {
+   "servico": "Atendimentos no dia 27/07",
+   "quantidade": "91"
+  },
+  {
+   "servico": "Atendimentos no dia 28/07",
+   "quantidade": "68"
+  },
+  {
+   "servico": "Atendimentos no dia 29/07",
+   "quantidade": "81"
+  },
+  {
+   "servico": "Atendimentos no dia 30/07",
+   "quantidade": "41"
+  },
+  {
+   "servico": "Atendimentos no dia 31/07",
+   "quantidade": "32"
+  }
+ ],
+ "ressalvas": "Confere com o painel (313) e a soma diária fecha (91+68+81+41+32). O relatório lista nominalmente a equipe de atendimento (10 defensoras e defensores públicos, que são agentes públicos e não cidadãos atendidos), não copiada aqui. Não há quantitativo por área demandada. A planilha do Na Hora desta edição (órgão 021) traz coluna DPDF com 371; o arquivo não diz se há sobreposição.",
+ "observacao": "",
+ "omitir": false
+}

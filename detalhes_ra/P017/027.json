@@ -1,0 +1,58 @@
+{
+ "orgao": "027 - Ouvidoria Geral",
+ "cod_ra": "P017",
+ "file_id": "1Y9lPDvVxYSFGGffeDvj-TOon1erkJud5",
+ "arquivo": "Relatório da Ouvidoria-geral do DF",
+ "leitura": "ok",
+ "periodo": "14-18 SET (5 dias), SET 2026",
+ "local": "BRAZLÂNDIA (RA IV)",
+ "atuacao": "Ouvidoria Itinerante: registro de manifestações (reclamações, elogios, solicitações) no canal Eventos.",
+ "total_declarado": 36,
+ "total_trecho": "36 Total de Manifestações",
+ "itens": [
+  {
+   "servico": "Reclamações",
+   "quantidade": "31 (86%)"
+  },
+  {
+   "servico": "Elogios",
+   "quantidade": "4 (11%)"
+  },
+  {
+   "servico": "Solicitações",
+   "quantidade": "1 (3%)"
+  },
+  {
+   "servico": "Unidade mais demandada: SES — Saúde",
+   "quantidade": "8"
+  },
+  {
+   "servico": "SEMOB — Mobilidade",
+   "quantidade": "7"
+  },
+  {
+   "servico": "SEDES — Desenv. Social",
+   "quantidade": "4"
+  },
+  {
+   "servico": "DFLEGAL — Ord. Urbanística",
+   "quantidade": "4"
+  },
+  {
+   "servico": "IBRAM — Meio Ambiente",
+   "quantidade": "3"
+  },
+  {
+   "servico": "SEGOV — Governo",
+   "quantidade": "2"
+  },
+  {
+   "servico": "Assunto: CRAS — Vagas Atend.",
+   "quantidade": "4"
+  }
+ ],
+ "ressalvas": "Confere com o painel (36) e a soma dos tipos fecha (31+4+1=36). São manifestações de ouvidoria, 86% reclamações, não atendimentos de serviço. O gráfico de evolução diária traz os valores 22, 5, 4, 3 e 2 (soma 36) e 'Média: 7', mas o texto extraído não permite afirmar a que dia cada valor pertence. Três das manifestações têm por assunto o próprio 'GDF na Sua Porta' (2 reclamações e 1 elogio).",
+ "conta": "manifestações registradas na Ouvidoria Itinerante",
+ "observacao": "",
+ "omitir": false
+}

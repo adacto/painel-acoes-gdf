@@ -1,0 +1,58 @@
+{
+ "orgao": "004 - SEDES",
+ "cod_ra": "P001",
+ "file_id": "1UjeE2i4x8LRhK8thDYyKd8C2LmKXzR81",
+ "arquivo": "Relatório GDF na sua porta_SUBSAS_SEDES.xlsx - GDF na sua porta.pdf",
+ "leitura": "ok",
+ "periodo": "Segunda, Terça e Quarta (o arquivo não traz datas)",
+ "local": null,
+ "atuacao": "Atendimento a famílias: cestas emergenciais, solicitações Prato Cheio, prontuário, agendamento, consultas cadastrais, Carteira do Idoso e orientação.",
+ "total_declarado": null,
+ "total_trecho": null,
+ "conta": "pessoas atendidas",
+ "itens": [
+  {
+   "servico": "Total de pessoas atendidas",
+   "quantidade": "231"
+  },
+  {
+   "servico": "Total de Famílias atendidas",
+   "quantidade": "228"
+  },
+  {
+   "servico": "Cestas emergenciais",
+   "quantidade": "21"
+  },
+  {
+   "servico": "Solicitações Prato Cheio",
+   "quantidade": "67"
+  },
+  {
+   "servico": "Agendamento de atendimento",
+   "quantidade": "79"
+  },
+  {
+   "servico": "Consulta situação cadastral ou do PBF",
+   "quantidade": "60"
+  },
+  {
+   "servico": "Abertura/atualização de Prontuário",
+   "quantidade": "37"
+  },
+  {
+   "servico": "Apresentação dos Serviços",
+   "quantidade": "38"
+  },
+  {
+   "servico": "Orientação",
+   "quantidade": "52"
+  },
+  {
+   "servico": "Orientação – GDF na sua porta (Subsan)",
+   "quantidade": "32"
+  }
+ ],
+ "ressalvas": "O arquivo só traz valores por dia (Segunda/Terça/Quarta), sem coluna de total; por isso total_declarado é nulo. Painel = 231 corresponde à soma da linha 'Total de pessoas atendidas' (91+98+42). O arquivo não informa datas, local nem RA no corpo. As linhas de ações (prontuário, agendamento etc.) somam mais que o total de pessoas, pois são ações, não pessoas.",
+ "observacao": "",
+ "omitir": false
+}

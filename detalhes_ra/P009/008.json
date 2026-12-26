@@ -1,0 +1,17 @@
+{
+ "orgao": "008 - NOVACAP",
+ "cod_ra": "P009",
+ "file_id": "1SK-Mf4smVgmSPKB4GyfVeLZXrndFt0pi",
+ "arquivo": "GDF na sua Porta -SÃO SEBASTIÃO (7).pdf",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Atuou na manutenção e conservação conforme plano de ação, além de atuar na implementação das obras conforme Ordens de Serviço expedidas",
+ "total_declarado": null,
+ "total_trecho": null,
+ "itens": [],
+ "ressalvas": "Arquivo é uma listagem de tickets 'Atualizado em 18/11/2026', sem total, sem descrição do serviço e sem menção ao período da edição; as datas de abertura vão de 10/03/2025 a 11/06/2026. Contagem feita na extração (não escrita no arquivo): 36 números de ticket legíveis - Completo 14, Em Execução 8, Encerrado Administração 5, Solicitado 4, Nada Atender 4, Duplicado 1 - mais uma linha final sem número de ticket legível. A extração do PDF embaralha colunas; a contagem pode ter imprecisão. Contém endereços, alguns residenciais (não copiados). Painel sem número.",
+ "conta": null,
+ "observacao": "",
+ "omitir": false
+}

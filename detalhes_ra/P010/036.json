@@ -1,0 +1,22 @@
+{
+ "orgao": "036 - SEL",
+ "cod_ra": "P010",
+ "file_id": "19s-316EPsbLvi8zDdBkT9ZLmanmERQpf",
+ "arquivo": "Relatório Inscritos COP Recanto - 13.07 a 17.07.2026.pdf",
+ "leitura": "ok",
+ "periodo": "13/07/26 À 17/07/26",
+ "local": "Centro Olímpico e Paraolímpico Recanto das Emas",
+ "atuacao": "Lista de inscritos (status \"Inscrito\") no Centro Olímpico e Paraolímpico, extraída do sistema de inscrições.",
+ "total_declarado": 85,
+ "total_trecho": "Quantitativo [ 85 ]",
+ "conta": "inscritos no centro olímpico e paraolímpico",
+ "itens": [
+  {
+   "servico": "Inscritos (quantitativo do relatório)",
+   "quantidade": "85"
+  }
+ ],
+ "ressalvas": "Confere com o painel (85); a lista tem 85 linhas. O arquivo é uma lista nominal com número de inscrição e nome completo de 85 pessoas (filtro \"De 0 à 100 anos\") — nenhum nome copiado. Relatório emitido pelo sistema em 17/09/2026, com período solicitado de 13/07/26 a 17/07/26; o arquivo não menciona o GDF na sua Porta nem diz onde as inscrições foram feitas.",
+ "observacao": "",
+ "omitir": false
+}

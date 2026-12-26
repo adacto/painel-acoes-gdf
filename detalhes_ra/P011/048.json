@@ -1,0 +1,26 @@
+{
+ "orgao": "048 - SERINTER",
+ "cod_ra": "P011",
+ "file_id": "1QOn46ObAKxImoooIzLefz87DaJ_JCtq4",
+ "arquivo": "gdf relatório.docx",
+ "leitura": "ok",
+ "periodo": null,
+ "local": null,
+ "atuacao": "Articulação com Embaixadas, que realizaram atividades de caráter cultural, educativo, promocional e institucional em espaço institucional do Programa.",
+ "total_declarado": 310,
+ "total_trecho": "um total de 23 Embaixadas e cerca de 310 atendimentos a população",
+ "conta": "atendimentos em estandes de embaixadas (valor aproximado)",
+ "itens": [
+  {
+   "servico": "Embaixadas participantes",
+   "quantidade": "23"
+  },
+  {
+   "servico": "Atendimentos à população",
+   "quantidade": "cerca de 310"
+  }
+ ],
+ "ressalvas": "Painel = 310 corresponde a 'cerca de 310 atendimentos' (número aproximado). O arquivo NÃO cita a Estrutural, nem a edição, nem o período ou local da ação: é um relatório genérico de participação de Embaixadas no Programa, datado de 31/07/2026, que fala em 'ações itinerantes realizadas nas Regiões Administrativas' e 'edições do Programa' no plural; não é possível afirmar, pelo texto, que os 310 atendimentos são só da Estrutural. A lista de 23 países é idêntica em quantidade à do relatório depositado para a Ceilândia (P006), que também traz '23 Embaixadas'. Não há detalhamento por Embaixada nem por dia.",
+ "observacao": "",
+ "omitir": false
+}

@@ -1,0 +1,50 @@
+{
+ "orgao": "030 - Juventude",
+ "cod_ra": "P013",
+ "file_id": "1TgHYIqJ3KbkxizN9Q1BCBnUW8Sm8tdW_",
+ "arquivo": "Relatorio_SEJUVE_SolNascente_Agosto2026.pdf",
+ "leitura": "ok",
+ "periodo": "17 a 21 de Agosto de 2026",
+ "local": "Sol Nascente",
+ "atuacao": "Espaço SEJUVE: oficinas de Barbeiro e de Confeitaria, cadastros de jovens, informações sobre ID Jovem e Estatuto da Juventude.",
+ "total_declarado": 245,
+ "total_trecho": "TOTAL 5 dias · 9 sessões · 2 modalidades 245",
+ "conta": "cadastros de jovens nas oficinas da sejuve",
+ "itens": [
+  {
+   "servico": "Oficina de Barbeiro (6 sessões) – cadastros",
+   "quantidade": "175"
+  },
+  {
+   "servico": "Oficina de Confeitaria (2 sessões) – cadastros",
+   "quantidade": "55"
+  },
+  {
+   "servico": "Abertura do Evento – cadastros",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Cadastros 17/08",
+   "quantidade": "15"
+  },
+  {
+   "servico": "Cadastros 18/08",
+   "quantidade": "60"
+  },
+  {
+   "servico": "Cadastros 19/08",
+   "quantidade": "55"
+  },
+  {
+   "servico": "Cadastros 20/08",
+   "quantidade": "60"
+  },
+  {
+   "servico": "Cadastros 21/08",
+   "quantidade": "55"
+  }
+ ],
+ "ressalvas": "Confere com o painel (245); as somas fecham por dia (15+60+55+60+55=245) e por modalidade (175+55+15=245). O número é de 'cadastros' por sessão de oficina; o arquivo não diz se uma mesma pessoa pode ter mais de um cadastro. Os dias da semana estão rotulados de forma inconsistente (17/08 e 18/08 ambos como 'Seg'/'Segunda-feira', 21/08 como 'Quinta-feira'). A distribuição por faixa etária é idêntica em todas as sessões de 30 participantes de Barbeiro. Pintura de rosto e distribuição de pipoca são citadas sem quantidade. Arquivo não informa endereço.",
+ "observacao": "",
+ "omitir": false
+}

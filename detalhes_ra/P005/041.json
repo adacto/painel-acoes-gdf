@@ -1,0 +1,22 @@
+{
+ "orgao": "041 - TERRACAP",
+ "cod_ra": "P005",
+ "file_id": "1LGpSDmvpClBbKYVNG13YKXVlB3Ygq49cN9ZALBhQ-sU",
+ "arquivo": "Dados - Terracap",
+ "leitura": "ok",
+ "periodo": "25/05 à 29/05",
+ "local": "Cidade: 26 de setembro",
+ "atuacao": "Assinatura do Requerimento do Procedimento de Regularização Fundiária Urbana (REURB).",
+ "conta": "atendimentos da Terracap (REURB)",
+ "total_declarado": 1,
+ "total_trecho": "Total | 1",
+ "itens": [
+  {
+   "servico": "REURB",
+   "quantidade": "1"
+  }
+ ],
+ "ressalvas": "A planilha declara Total 1 (um REURB: 'Assinatura do Requerimento do Procedimento de Regularização Fundiária Urbana'), mas o painel não tem número para este órgão. As linhas 'Termos e Contratos', 'Escrituras', 'Pró-DF' e 'Atendimento GEATE' estão em branco.",
+ "observacao": "",
+ "omitir": false
+}
